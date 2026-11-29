@@ -429,6 +429,30 @@
           "icon": "💗"
         },
         {
+          "id": "tc4-04",
+          "no": "4",
+          "title": "Thông tin đời sống",
+          "ko": "생활 정보",
+          "summary": "-대요 · -냬요 · -(으)래요 · -재요",
+          "icon": "📰"
+        },
+        {
+          "id": "tc4-05",
+          "no": "5",
+          "title": "Xin việc",
+          "ko": "취업",
+          "summary": "-아/어야 · -아/어 놓다 · -(으)ㄴ/는지 알다/모르다",
+          "icon": "💼"
+        },
+        {
+          "id": "tc4-06",
+          "no": "6",
+          "title": "Hỏng hóc và sửa chữa",
+          "ko": "고장",
+          "summary": "피동사 · -아/어지다 · -았/었을 때",
+          "icon": "🔧"
+        },
+        {
           "id": "tc4-07",
           "no": "7",
           "title": "Ngày lễ truyền thống",
@@ -453,7 +477,7 @@
           "icon": "💼"
         }
       ],
-      "status": "Đang mở 6 bài"
+      "status": "Đang mở 9 bài"
     }
   ]
 }
