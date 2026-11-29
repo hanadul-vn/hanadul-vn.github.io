@@ -1,0 +1,1007 @@
+{
+  "id": "tc4-02",
+  "title": "Việc nhà",
+  "ko": "집안일",
+  "goal": "Nói về việc nhà, giặt giũ, dọn dẹp và chia việc trong gia đình; dùng “… mà (bạn biết rồi)”, “vừa … là …”, động từ gây khiến và “bắt/cho ai làm gì”.",
+  "vocab": [
+    {
+      "group": "Việc nhà",
+      "words": [
+        [
+          "가사",
+          "việc nhà, việc trong gia đình"
+        ],
+        [
+          "전업주부",
+          "người nội trợ toàn thời gian"
+        ],
+        [
+          "가사 노동",
+          "lao động việc nhà"
+        ],
+        [
+          "가사 도우미",
+          "người giúp việc gia đình"
+        ],
+        [
+          "집안일을 하다",
+          "làm việc nhà"
+        ],
+        [
+          "살림을 하다",
+          "lo việc nội trợ"
+        ],
+        [
+          "가사를 전담하다",
+          "một mình đảm nhận việc nhà"
+        ],
+        [
+          "가사를 분담하다",
+          "chia nhau việc nhà"
+        ]
+      ]
+    },
+    {
+      "group": "Giặt giũ",
+      "words": [
+        [
+          "빨랫비누",
+          "xà phòng giặt (bánh)"
+        ],
+        [
+          "다리미",
+          "bàn là"
+        ],
+        [
+          "손빨래",
+          "giặt tay"
+        ],
+        [
+          "애벌빨래",
+          "giặt sơ (trước khi giặt kỹ)"
+        ],
+        [
+          "빨래를 하다",
+          "giặt quần áo"
+        ],
+        [
+          "세탁기를 돌리다",
+          "cho máy giặt chạy"
+        ],
+        [
+          "널다",
+          "phơi (quần áo)"
+        ],
+        [
+          "개다",
+          "gấp (quần áo, chăn)"
+        ],
+        [
+          "다리다",
+          "là, ủi (quần áo)"
+        ],
+        [
+          "얼룩을 지우다",
+          "tẩy vết bẩn"
+        ],
+        [
+          "드라이클리닝을 맡기다",
+          "gửi giặt khô"
+        ]
+      ]
+    },
+    {
+      "group": "Dọn dẹp",
+      "words": [
+        [
+          "대청소",
+          "tổng vệ sinh"
+        ],
+        [
+          "빗자루",
+          "cái chổi"
+        ],
+        [
+          "먼지떨이",
+          "chổi phất trần"
+        ],
+        [
+          "걸레",
+          "giẻ lau"
+        ],
+        [
+          "분리 수거",
+          "phân loại rác để thu gom"
+        ],
+        [
+          "쓸다",
+          "quét"
+        ],
+        [
+          "닦다",
+          "lau, chùi"
+        ],
+        [
+          "털다",
+          "giũ, phủi (bụi)"
+        ],
+        [
+          "치우다",
+          "dọn, cất đi"
+        ],
+        [
+          "정리하다",
+          "sắp xếp, thu dọn"
+        ],
+        [
+          "청소기를 돌리다",
+          "hút bụi bằng máy"
+        ],
+        [
+          "걸레질을 하다",
+          "lau nhà bằng giẻ"
+        ]
+      ]
+    },
+    {
+      "group": "Từ mới trong bài",
+      "words": [
+        [
+          "기름기",
+          "chất dầu mỡ"
+        ],
+        [
+          "늘어나다",
+          "tăng lên, giãn ra"
+        ],
+        [
+          "다듬다",
+          "sơ chế, cắt tỉa"
+        ],
+        [
+          "돌보다",
+          "chăm sóc, trông nom"
+        ],
+        [
+          "맞벌이 부부",
+          "vợ chồng cùng đi làm"
+        ],
+        [
+          "문지르다",
+          "chà, cọ"
+        ],
+        [
+          "미루다",
+          "trì hoãn, dồn lại"
+        ],
+        [
+          "미지근하다",
+          "âm ấm"
+        ],
+        [
+          "미혼",
+          "chưa kết hôn"
+        ],
+        [
+          "바람직하다",
+          "đáng mong muốn, đúng đắn"
+        ],
+        [
+          "방지",
+          "sự phòng ngừa"
+        ],
+        [
+          "방해",
+          "sự cản trở"
+        ],
+        [
+          "뿌리다",
+          "rắc, xịt, tưới"
+        ],
+        [
+          "상 차리기",
+          "việc dọn bàn ăn"
+        ],
+        [
+          "소독제",
+          "chất khử trùng"
+        ],
+        [
+          "소질",
+          "năng khiếu, tố chất"
+        ],
+        [
+          "수세미",
+          "miếng rửa bát"
+        ],
+        [
+          "식초",
+          "giấm"
+        ],
+        [
+          "액체",
+          "chất lỏng"
+        ],
+        [
+          "어지럽다",
+          "bừa bộn; chóng mặt"
+        ],
+        [
+          "엉망이다",
+          "lộn xộn, tan hoang"
+        ],
+        [
+          "엉키다",
+          "rối tung"
+        ],
+        [
+          "여유롭다",
+          "thong thả, dư dả"
+        ],
+        [
+          "여전히",
+          "vẫn như trước"
+        ],
+        [
+          "완벽하다",
+          "hoàn hảo"
+        ],
+        [
+          "육아",
+          "việc nuôi dạy con nhỏ"
+        ],
+        [
+          "응용하다",
+          "ứng dụng"
+        ],
+        [
+          "인식",
+          "nhận thức"
+        ],
+        [
+          "적절히",
+          "một cách thích hợp"
+        ],
+        [
+          "전문화",
+          "sự chuyên môn hóa"
+        ],
+        [
+          "정전기",
+          "tĩnh điện"
+        ],
+        [
+          "지저분하다",
+          "bẩn thỉu, bề bộn"
+        ],
+        [
+          "책임",
+          "trách nhiệm"
+        ],
+        [
+          "챙기다",
+          "lo, chuẩn bị, mang theo"
+        ],
+        [
+          "취향",
+          "sở thích, khẩu vị"
+        ],
+        [
+          "틈",
+          "khe hở; lúc rảnh"
+        ],
+        [
+          "헹구다",
+          "xả, tráng (nước)"
+        ],
+        [
+          "효율적",
+          "có hiệu quả, hiệu suất cao"
+        ]
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "A/V-잖아요 / N(이)잖아요",
+      "title": "… mà (bạn biết rồi đấy), … còn gì",
+      "note": [
+        "Nhắc lại điều người nghe cũng biết hoặc lẽ ra phải biết, thường để giải thích lý do hay nhắc nhở: 지금 밤 11시잖아요.",
+        "Quá khứ -았/었잖아요; danh từ có patchim + 이잖아요, không patchim + 잖아요.",
+        "Khác -거든요 (đưa thông tin mới người nghe chưa biết). Nói với người trên nên dùng nhẹ nhàng vì nghe có thể như trách."
+      ],
+      "examples": [
+        [
+          "A: 왜 세탁기를 안 돌려요? B: 지금 밤 11시잖아요. 이웃에게 시끄러워요.",
+          "A: Sao không cho máy giặt chạy? B: Bây giờ 11 giờ đêm rồi còn gì. Ồn cho hàng xóm."
+        ],
+        [
+          "어제 내가 설거지했잖아. 오늘은 네 차례야.",
+          "Hôm qua tớ rửa bát rồi mà. Hôm nay đến lượt cậu."
+        ],
+        [
+          "주말에는 마트에 사람이 많잖아요. 그래서 평일에 장을 봐요.",
+          "Cuối tuần siêu thị đông mà. Nên tôi đi chợ ngày thường."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "A: 왜 지금 세탁기를 안 돌려요? B: 지금 밤 ___. 이웃에게 시끄러울 거예요.",
+          "options": [
+            "11시잖아요",
+            "11시자마자요",
+            "11시게 해요",
+            "11시나 봐요"
+          ],
+          "explain": "Nhắc điều ai cũng biết để giải thích lý do → N잖아요."
+        },
+        {
+          "q": "A: 청소 좀 도와줘. B: 어제 내가 다 ___. 오늘은 네 차례야.",
+          "options": [
+            "했잖아",
+            "하잖아",
+            "할잖아",
+            "했나 봐"
+          ],
+          "explain": "Việc đã làm hôm qua → -았/었잖아."
+        },
+        {
+          "q": "Nghĩa của \"주말에는 마트에 사람이 많잖아요. 그래서 평일에 장을 봐요.\"",
+          "options": [
+            "Cuối tuần siêu thị đông mà. Vì thế tôi đi chợ ngày thường.",
+            "Hình như cuối tuần siêu thị đông.",
+            "Bạn nói cuối tuần siêu thị đông á?",
+            "Cuối tuần siêu thị vắng nên tôi đi lúc đó."
+          ],
+          "explain": "-잖아요 = … mà (điều người nghe cũng biết)."
+        },
+        {
+          "q": "Câu nào ĐÚNG?",
+          "options": [
+            "A: 왜 안 먹어요? B: 아까 밥을 먹었잖아요.",
+            "A: 왜 안 먹어요? B: 아까 밥을 먹잖았어요.",
+            "A: 왜 안 먹어요? B: 아까 밥을 먹었잖아도요.",
+            "A: 왜 안 먹어요? B: 아까 밥을 먹는잖아요."
+          ],
+          "explain": "Quá khứ: -았/었 + 잖아요."
+        },
+        {
+          "q": "A: 왜 이렇게 피곤해 보여요? B: 어제 이사해서 하루 종일 짐을 ___.",
+          "options": [
+            "정리했잖아요",
+            "정리하잖아요",
+            "정리하자마자요",
+            "정리하게 해요"
+          ],
+          "explain": "Việc hôm qua (người nghe biết mình chuyển nhà) → -았/었잖아요."
+        }
+      ]
+    },
+    {
+      "pattern": "V-자마자",
+      "title": "vừa … là (ngay lập tức) …",
+      "note": [
+        "Hành động sau xảy ra ngay khi hành động trước vừa xong: 집에 오자마자 손을 씻어요.",
+        "Chỉ gắn vào động từ, không chia thì quá khứ trước -자마자 (오자마자, không nói 왔자마자); thì do vế sau quyết định.",
+        "Gần nghĩa: V-는 대로 (ngay khi), 즉시."
+      ],
+      "examples": [
+        [
+          "저는 집에 들어오자마자 손부터 씻어요.",
+          "Tôi vừa vào nhà là rửa tay trước tiên."
+        ],
+        [
+          "빨래가 마르자마자 개서 옷장에 넣었어요.",
+          "Quần áo vừa khô là tôi gấp cất vào tủ."
+        ],
+        [
+          "아이가 침대에 눕자마자 잠이 들었어요.",
+          "Đứa bé vừa nằm lên giường là ngủ ngay."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "저는 집에 ___ 손부터 씻어요.",
+          "options": [
+            "들어오자마자",
+            "들어왔자마자",
+            "들어올자마자",
+            "들어오잖아요"
+          ],
+          "explain": "Không chia quá khứ trước -자마자."
+        },
+        {
+          "q": "빨래가 ___ 바로 개서 옷장에 넣었어요.",
+          "options": [
+            "마르자마자",
+            "말랐자마자",
+            "마를자마자",
+            "마르게 해서"
+          ],
+          "explain": "Vừa khô là gấp ngay → 마르자마자."
+        },
+        {
+          "q": "A: 언제 연락할 거예요? B: 회의가 ___ 전화할게요.",
+          "options": [
+            "끝나자마자",
+            "끝났자마자",
+            "끝나잖아요",
+            "끝나게 해요"
+          ],
+          "explain": "Ngay khi họp xong → 끝나자마자."
+        },
+        {
+          "q": "Câu nào ĐÚNG?",
+          "options": [
+            "얼룩이 생기자마자 지워야 잘 지워져요.",
+            "얼룩이 생겼자마자 지워야 잘 지워져요.",
+            "얼룩이 생기자마자서 지워야 잘 지워져요.",
+            "얼룩이 생길자마자 지워야 잘 지워져요."
+          ],
+          "explain": "Gốc động từ + -자마자, không thêm -았/었-, không thêm -서."
+        },
+        {
+          "q": "Nghĩa của \"동생은 학교에서 돌아오자마자 게임을 해요.\"",
+          "options": [
+            "Em tôi vừa đi học về là chơi game ngay.",
+            "Em tôi chơi game xong mới đi học.",
+            "Em tôi không được chơi game sau giờ học.",
+            "Em tôi định chơi game sau khi về."
+          ],
+          "explain": "-자마자 = vừa … là …."
+        }
+      ]
+    },
+    {
+      "pattern": "Động từ gây khiến (사동사): -이/히/리/기/우/추-",
+      "title": "làm cho…, cho (ai) … (먹이다, 입히다, 울리다, 웃기다, 재우다…)",
+      "note": [
+        "Gắn -이/히/리/기/우/구/추- vào gốc động từ/tính từ để chủ ngữ trực tiếp làm cho người/vật khác làm gì hoặc thành trạng thái nào đó: 먹다 → 먹이다.",
+        "-이-: 먹이다, 보이다, 죽이다 · -히-: 입히다, 앉히다, 읽히다 · -리-: 울리다, 알리다, 말리다(làm khô) · -기-: 웃기다, 씻기다, 신기다 · -우-: 재우다, 깨우다, 비우다 · -추-: 늦추다, 낮추다.",
+        "Người được tác động thường đi với 을/를 hoặc 에게: 아이에게 밥을 먹여요. Dễ nhầm với bị động (먹히다 = bị ăn)."
+      ],
+      "examples": [
+        [
+          "엄마가 아이에게 밥을 먹여요.",
+          "Mẹ đút cơm cho con."
+        ],
+        [
+          "아기를 재우고 나서 빨래를 갰어요.",
+          "Ru em bé ngủ xong tôi gấp quần áo."
+        ],
+        [
+          "젖은 운동화를 햇빛에 말렸어요.",
+          "Tôi phơi khô đôi giày thể thao ướt dưới nắng."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "엄마가 아이에게 밥을 ___.",
+          "options": [
+            "먹여요",
+            "먹어요",
+            "먹혀요",
+            "먹게요"
+          ],
+          "explain": "Cho ăn (gây khiến) → 먹이다. 먹히다 là bị động."
+        },
+        {
+          "q": "아기에게 옷을 따뜻하게 ___ 주세요.",
+          "options": [
+            "입혀",
+            "입어",
+            "입여",
+            "입기어"
+          ],
+          "explain": "Mặc cho em bé → 입히다 → 입혀 주세요."
+        },
+        {
+          "q": "젖은 빨래는 햇빛에 잘 ___ 냄새가 안 나요.",
+          "options": [
+            "말려야",
+            "말라야",
+            "마르자마자",
+            "마르잖아야"
+          ],
+          "explain": "Làm cho khô (có tân ngữ 빨래는) → 말리다 → 말려야."
+        },
+        {
+          "q": "아이를 일찍 ___ 저녁에 집안일을 해요.",
+          "options": [
+            "재우고",
+            "자고",
+            "자우고",
+            "잠기고"
+          ],
+          "explain": "Cho ngủ → 재우다."
+        },
+        {
+          "q": "Câu nào ĐÚNG?",
+          "options": [
+            "동생이 우는 아이를 웃겼어요.",
+            "동생이 우는 아이를 웃었어요.",
+            "동생이 우는 아이를 웃혔어요.",
+            "동생이 우는 아이를 웃이었어요."
+          ],
+          "explain": "Làm cho cười → 웃기다 (−기−)."
+        }
+      ]
+    },
+    {
+      "pattern": "V-게 하다",
+      "title": "bắt/cho/để (ai) làm gì; làm cho …",
+      "note": [
+        "Chủ ngữ khiến người khác làm việc gì đó (gián tiếp, bằng lời nói hay mệnh lệnh): 아이에게 방을 청소하게 해요.",
+        "Người làm hành động đi với 에게/한테 hoặc 을/를. Phủ định: -지 못하게 하다 (không cho), -지 않게 하다.",
+        "So với động từ gây khiến: 옷을 입혀요 (mẹ trực tiếp mặc cho con) / 옷을 입게 해요 (bảo con tự mặc)."
+      ],
+      "examples": [
+        [
+          "엄마는 아이들에게 자기 방을 스스로 청소하게 해요.",
+          "Mẹ bắt các con tự dọn phòng mình."
+        ],
+        [
+          "룸메이트가 늦게까지 음악을 틀어서 저를 못 자게 해요.",
+          "Bạn cùng phòng mở nhạc đến khuya khiến tôi không ngủ được."
+        ],
+        [
+          "의사 선생님이 할아버지께 짠 음식을 드시지 못하게 하셨어요.",
+          "Bác sĩ không cho ông ăn đồ mặn."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "엄마는 아이들에게 자기 방을 스스로 ___ 해요.",
+          "options": [
+            "청소하게",
+            "청소하자마자",
+            "청소하잖아",
+            "청소해서"
+          ],
+          "explain": "Bắt ai làm gì → V-게 하다."
+        },
+        {
+          "q": "선생님이 학생들에게 교실 창문을 ___ 하셨어요.",
+          "options": [
+            "열게",
+            "열어",
+            "열자마자",
+            "여게"
+          ],
+          "explain": "열다 + -게 하다 → 열게 하다 (giữ ㄹ)."
+        },
+        {
+          "q": "어렸을 때 부모님은 저에게 매일 이불을 직접 ___ 하셨어요.",
+          "options": [
+            "개게",
+            "개자마자",
+            "개잖아",
+            "개어서"
+          ],
+          "explain": "Bắt tự gấp chăn → 개게 하다."
+        },
+        {
+          "q": "Câu nào ĐÚNG?",
+          "options": [
+            "남편은 아이에게 장난감을 정리하게 했어요.",
+            "남편은 아이에게 장난감을 정리하게서 했어요.",
+            "남편은 아이에게 장난감을 정리하기 했어요.",
+            "남편은 아이에게 장난감을 정리했게 했어요."
+          ],
+          "explain": "V-게 + 하다, chia thì ở 하다 (했어요)."
+        },
+        {
+          "q": "Nghĩa của \"엄마는 저를 밤늦게 밖에 나가지 못하게 하세요.\"",
+          "options": [
+            "Mẹ không cho tôi ra ngoài khuya.",
+            "Mẹ bắt tôi ra ngoài lúc khuya.",
+            "Mẹ không thể ra ngoài khuya.",
+            "Mẹ vừa ra ngoài là tôi về."
+          ],
+          "explain": "-지 못하게 하다 = không cho (làm gì)."
+        }
+      ]
+    }
+  ],
+  "usage": [
+    {
+      "q": "빨래를 할 때 흰옷과 색깔 옷은 나눠서 세탁기를 ___.",
+      "options": [
+        "돌려요",
+        "널어요",
+        "개요",
+        "다려요"
+      ],
+      "explain": "Cho máy giặt chạy → 세탁기를 돌리다."
+    },
+    {
+      "q": "빨래가 다 마르면 잘 ___ 서랍에 넣어요.",
+      "options": [
+        "개서",
+        "널어서",
+        "헹궈서",
+        "쓸어서"
+      ],
+      "explain": "Quần áo khô thì gấp → 개다."
+    },
+    {
+      "q": "셔츠가 구겨져서 다리미로 ___.",
+      "options": [
+        "다렸어요",
+        "털었어요",
+        "쓸었어요",
+        "헹궜어요"
+      ],
+      "explain": "Là quần áo → 다리다."
+    },
+    {
+      "q": "마당에 떨어진 낙엽을 빗자루로 ___.",
+      "options": [
+        "쓸었어요",
+        "닦았어요",
+        "다렸어요",
+        "헹궜어요"
+      ],
+      "explain": "Quét bằng chổi → 쓸다."
+    },
+    {
+      "q": "우리 부부는 둘 다 회사에 다녀서 집안일을 반반씩 ___.",
+      "options": [
+        "분담해요",
+        "전담해요",
+        "미뤄요",
+        "방해해요"
+      ],
+      "explain": "Chia nhau → 분담하다."
+    },
+    {
+      "q": "커피를 쏟아서 생긴 ___을 지우려고 세제로 문질렀어요.",
+      "options": [
+        "얼룩",
+        "먼지떨이",
+        "수세미",
+        "빗자루"
+      ],
+      "explain": "Vết bẩn → 얼룩."
+    },
+    {
+      "q": "숙제를 자꾸 내일로 ___ 결국 못 했어요.",
+      "options": [
+        "미루다가",
+        "챙기다가",
+        "헹구다가",
+        "돌보다가"
+      ],
+      "explain": "Dồn lại sau → 미루다."
+    },
+    {
+      "q": "아이를 ___ 일은 생각보다 훨씬 힘들어요.",
+      "options": [
+        "돌보는",
+        "미루는",
+        "엉키는",
+        "뿌리는"
+      ],
+      "explain": "Chăm con → 아이를 돌보다."
+    },
+    {
+      "q": "방이 너무 ___ 손님이 오기 전에 빨리 치워야겠어요.",
+      "options": [
+        "지저분해서",
+        "여유로워서",
+        "완벽해서",
+        "미지근해서"
+      ],
+      "explain": "Bề bộn → 지저분하다."
+    }
+  ],
+  "listening": [
+    {
+      "listen": "가: 이번 주말에 대청소할 거예요? 나: 네, 주말에는 시간이 많잖아요. 같이 해요.",
+      "q": "Người thứ hai đề nghị gì?",
+      "options": [
+        "Cùng tổng vệ sinh vào cuối tuần",
+        "Thuê người giúp việc",
+        "Dọn dẹp ngay hôm nay",
+        "Không dọn dẹp nữa"
+      ],
+      "explain": "주말에 … 같이 해요."
+    },
+    {
+      "listen": "가: 집에 오자마자 뭐 했어요? 나: 세탁기부터 돌렸어요. 빨래가 너무 많았거든요.",
+      "q": "Về đến nhà, người thứ hai làm gì trước tiên?",
+      "options": [
+        "Cho máy giặt chạy",
+        "Nấu cơm",
+        "Đi tắm",
+        "Đi ngủ"
+      ],
+      "explain": "오자마자 … 세탁기부터 돌렸어요."
+    },
+    {
+      "listen": "가: 아이가 혼자 옷을 입어요? 나: 아직 어려서 제가 매일 아침 옷을 입혀요.",
+      "q": "Mỗi sáng người thứ hai làm gì?",
+      "options": [
+        "Mặc quần áo cho con",
+        "Bắt con tự mặc đồ",
+        "Giặt quần áo cho con",
+        "Mua quần áo cho con"
+      ],
+      "explain": "제가 … 옷을 입혀요 (mặc cho con)."
+    },
+    {
+      "listen": "가: 이 니트는 어떻게 빨아야 돼요? 나: 미지근한 물에 손빨래하세요. 뜨거운 물에 빨면 줄어들어요.",
+      "q": "Nên giặt áo len thế nào?",
+      "options": [
+        "Giặt tay bằng nước âm ấm",
+        "Giặt máy bằng nước nóng",
+        "Gửi giặt khô",
+        "Ngâm trong nước sôi"
+      ],
+      "explain": "미지근한 물에 손빨래하세요."
+    },
+    {
+      "listen": "가: 집안일을 혼자 다 해요? 나: 아니요, 남편이 설거지와 분리 수거를 전담해요.",
+      "q": "Chồng của người thứ hai phụ trách việc gì?",
+      "options": [
+        "Rửa bát và đổ rác phân loại",
+        "Giặt giũ",
+        "Nấu ăn",
+        "Lau nhà"
+      ],
+      "explain": "남편이 설거지와 분리 수거를 전담해요."
+    }
+  ],
+  "reading": {
+    "passage": "예전에는 집안일을 주로 여자가 했습니다. 하지만 요즘은 맞벌이 부부가 늘어나면서 남편과 아내가 가사를 분담하는 집이 많아졌습니다. 또 바쁜 사람들은 가사 도우미를 부르거나 빨래를 세탁소에 맡기기도 합니다. 전문가들은 가족 모두가 집안일에 참여하는 것이 바람직하다고 말합니다. 아이들에게도 자기 방 정리 같은 쉬운 일을 하게 하면 책임감을 기를 수 있습니다.",
+    "passageVi": "Trước đây việc nhà chủ yếu do phụ nữ làm. Nhưng ngày nay khi các cặp vợ chồng cùng đi làm tăng lên, nhiều nhà chồng và vợ chia nhau việc nhà. Ngoài ra những người bận rộn còn gọi người giúp việc hoặc gửi quần áo ra tiệm giặt. Các chuyên gia nói rằng cả nhà cùng tham gia việc nhà là điều nên làm. Cho trẻ làm những việc dễ như dọn phòng mình cũng giúp rèn tinh thần trách nhiệm.",
+    "questions": [
+      {
+        "q": "Vì sao ngày nay nhiều nhà chia nhau việc nhà?",
+        "options": [
+          "Vì các cặp vợ chồng cùng đi làm tăng lên",
+          "Vì phụ nữ không thích việc nhà",
+          "Vì nhà nào cũng có máy giặt",
+          "Vì trẻ em làm hết việc nhà"
+        ],
+        "explain": "맞벌이 부부가 늘어나면서 … 분담하는 집이 많아졌습니다."
+      },
+      {
+        "q": "Theo chuyên gia, cho trẻ làm việc dễ có ích gì?",
+        "options": [
+          "Rèn tinh thần trách nhiệm",
+          "Kiếm tiền tiêu vặt",
+          "Học giỏi hơn",
+          "Bớt chi phí thuê giúp việc"
+        ],
+        "explain": "책임감을 기를 수 있습니다."
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "Viết 3–4 câu về cách gia đình bạn chia việc nhà. Dùng -잖아요, -자마자 và -게 하다.",
+    "samples": [
+      [
+        "우리 집은 가족 모두가 집안일을 분담해요.",
+        "Nhà tôi cả gia đình chia nhau việc nhà."
+      ],
+      [
+        "저는 퇴근하자마자 세탁기를 돌리고 빨래를 널어요.",
+        "Tôi vừa tan làm là cho máy giặt chạy và phơi đồ."
+      ],
+      [
+        "어머니는 동생에게 설거지를 하게 하세요.",
+        "Mẹ bắt em tôi rửa bát."
+      ],
+      [
+        "혼자 다 하면 힘들잖아요. 그래서 같이 하는 게 좋아요.",
+        "Một mình làm hết thì mệt mà. Nên làm cùng nhau thì hơn."
+      ]
+    ],
+    "tips": "-잖아요: nhắc điều người nghe cũng biết. -자마자: vừa … là … (không chia quá khứ trước -자마자). -게 하다: bắt/cho ai làm gì."
+  },
+  "topik": [
+    {
+      "type": "blank",
+      "q": "옷에 김치 국물이 묻었을 때는 (    ) 바로 물로 헹궈야 얼룩이 남지 않아요.",
+      "options": [
+        "묻자마자",
+        "묻잖아서",
+        "묻게 해서",
+        "묻나 봐서"
+      ],
+      "explain": "Vừa dính là xả nước ngay → -자마자."
+    },
+    {
+      "type": "blank",
+      "q": "A: 왜 우산을 챙겨요? B: 오늘 오후에 비가 온다고 일기 예보에서 (    ).",
+      "options": [
+        "했잖아요",
+        "하자마자요",
+        "하게 했어요",
+        "할 뻔했어요"
+      ],
+      "explain": "Nhắc điều cả hai đều nghe → -았/었잖아요."
+    },
+    {
+      "type": "blank",
+      "q": "엄마는 아이가 스스로 할 수 있도록 장난감을 직접 (    ).",
+      "options": [
+        "정리하게 해요",
+        "정리하자마자요",
+        "정리했잖아요",
+        "정리한다고요"
+      ],
+      "explain": "Để con tự làm → V-게 하다."
+    },
+    {
+      "type": "similar",
+      "q": "저는 일이 많아서 집안일을 자꾸 __미루게__ 돼요.",
+      "options": [
+        "나중으로 넘기게",
+        "빨리 끝내게",
+        "혼자 다 하게",
+        "남에게 맡기게"
+      ],
+      "explain": "미루다 ≈ để sang sau, nhường lại sau."
+    },
+    {
+      "type": "similar",
+      "q": "퇴근하고 집에 __오자마자__ 빨래부터 했어요.",
+      "options": [
+        "오는 즉시",
+        "오기 전에",
+        "온 지 오래돼서",
+        "오는 동안"
+      ],
+      "explain": "-자마자 ≈ ngay khi (즉시)."
+    },
+    {
+      "type": "notice",
+      "passage": "♻️ 행복아파트 분리 수거 안내\n· 분리 수거 날: 매주 수요일 오전 7시 ~ 오후 8시\n· 병과 캔은 깨끗하게 헹궈서 버려 주십시오.\n· 음식물 쓰레기는 매일 버릴 수 있습니다.\n· 큰 가구는 관리 사무소에 먼저 신고해 주십시오.",
+      "passageVi": "Hướng dẫn phân loại rác chung cư Hạnh Phúc. Ngày thu gom rác phân loại: thứ Tư hằng tuần, 7 giờ sáng – 8 giờ tối. Chai lọ và lon xin tráng sạch rồi mới bỏ. Rác thực phẩm bỏ được mỗi ngày. Đồ gỗ lớn xin báo trước với ban quản lý.",
+      "q": "이 글의 내용과 같은 것을 고르십시오.",
+      "options": [
+        "병과 캔은 헹군 후에 버려야 합니다.",
+        "분리 수거는 매일 합니다.",
+        "음식물 쓰레기는 수요일에만 버릴 수 있습니다.",
+        "큰 가구는 신고 없이 버려도 됩니다."
+      ],
+      "explain": "병과 캔은 깨끗하게 헹궈서 버려 주십시오."
+    },
+    {
+      "type": "order",
+      "passage": "(가) 그래서 요즘은 아이와 함께 빨래를 개거나 상을 차립니다.\n(나) 저는 아이가 어렸을 때 집안일을 하나도 시키지 않았습니다.\n(다) 그런데 아이가 커서도 자기 방도 정리하지 못했습니다.\n(라) 그때 저는 어릴 때부터 집안일을 하게 해야 한다는 것을 깨달았습니다.",
+      "passageVi": "(나) Hồi con còn nhỏ tôi không bắt con làm việc nhà nào cả. (다) Thế nhưng con lớn rồi vẫn không tự dọn được phòng mình. (라) Lúc đó tôi nhận ra phải cho con làm việc nhà từ nhỏ. (가) Vì vậy dạo này tôi cùng con gấp quần áo hay dọn bàn ăn.",
+      "q": "다음을 순서대로 맞게 배열한 것을 고르십시오.",
+      "options": [
+        "(나)-(다)-(라)-(가)",
+        "(나)-(라)-(다)-(가)",
+        "(다)-(나)-(가)-(라)",
+        "(나)-(가)-(다)-(라)"
+      ],
+      "explain": "(나) ngày trước không cho con làm → (다) 그런데 hậu quả → (라) 그때 nhận ra → (가) 그래서 bây giờ."
+    },
+    {
+      "type": "main",
+      "passage": "집안일은 하루만 미뤄도 금방 쌓입니다. 빨래나 설거지를 한꺼번에 하려면 시간도 많이 걸리고 힘도 듭니다. 그러므로 집안일은 그때그때 조금씩 해 두는 것이 좋습니다.",
+      "passageVi": "Việc nhà chỉ cần để một ngày là chất đống ngay. Muốn giặt giũ hay rửa bát một lượt thì vừa tốn thời gian vừa mệt. Vì vậy việc nhà nên làm từng chút ngay lúc phát sinh.",
+      "q": "다음 글의 중심 생각으로 알맞은 것을 고르십시오.",
+      "options": [
+        "집안일은 미루지 말고 그때그때 조금씩 해야 한다.",
+        "집안일은 한꺼번에 하는 것이 좋다.",
+        "빨래는 일주일에 한 번 해야 한다.",
+        "설거지는 시간이 오래 걸리지 않는다."
+      ],
+      "explain": "Câu cuối: nên làm từng chút một ngay lúc đó."
+    },
+    {
+      "type": "dialog",
+      "lines": [
+        [
+          "여자",
+          "여보, 오늘 저녁에 빨래 좀 개 줄 수 있어요?"
+        ],
+        [
+          "남자",
+          "미안해요. 오늘은 회사 일이 늦게 끝날 것 같아요."
+        ],
+        [
+          "여자",
+          "그럼 내일 아침에 일어나자마자 개 줘요. 옷장이 텅 비었잖아요."
+        ],
+        [
+          "남자",
+          "알았어요. 내일 아침에 꼭 할게요."
+        ]
+      ],
+      "linesVi": "Nữ: Mình ơi, tối nay gấp giúp em đống quần áo được không? Nam: Xin lỗi em. Hôm nay chắc anh tan làm muộn. Nữ: Vậy mai vừa dậy là gấp giúp em nhé. Tủ quần áo trống trơn rồi còn gì. Nam: Được rồi. Sáng mai anh nhất định làm.",
+      "q": "들은 내용과 같은 것을 고르십시오.",
+      "options": [
+        "남자는 내일 아침에 빨래를 갤 것입니다.",
+        "남자는 오늘 일찍 퇴근합니다.",
+        "여자는 빨래를 다 갰습니다.",
+        "옷장에 옷이 많이 있습니다."
+      ],
+      "explain": "내일 아침에 꼭 할게요."
+    },
+    {
+      "type": "dialog",
+      "lines": [
+        [
+          "남자",
+          "어, 셔츠에 커피를 쏟았어요. 어떡하죠?"
+        ],
+        [
+          "여자",
+          "바로 지우는 게 좋아요. 세제를 조금 묻혀서 살살 문질러 보세요."
+        ],
+        [
+          "남자",
+          "그래도 안 지워지면요?"
+        ],
+        [
+          "여자",
+          "그럼 세탁소에 드라이클리닝을 맡기세요."
+        ],
+        [
+          "남자",
+          "알겠어요. 먼저 세제로 문질러 볼게요."
+        ]
+      ],
+      "linesVi": "Nam: Ôi, tôi làm đổ cà phê lên áo sơ mi rồi. Làm sao đây? Nữ: Nên tẩy ngay. Chấm chút nước giặt rồi chà nhẹ thử xem. Nam: Nếu vẫn không sạch thì sao? Nữ: Vậy gửi tiệm giặt khô. Nam: Được. Tôi chà bằng nước giặt trước đã.",
+      "q": "남자가 할 행동으로 알맞은 것을 고르십시오.",
+      "options": [
+        "셔츠를 세제로 문질러 봅니다.",
+        "셔츠를 버립니다.",
+        "세탁소에 바로 갑니다.",
+        "새 셔츠를 삽니다."
+      ],
+      "explain": "먼저 세제로 문질러 볼게요."
+    }
+  ],
+  "fillWriting": [
+    {
+      "text": "제목: 세탁실 이용 안내\n기숙사 세탁기는 밤 11시까지만 사용할 수 있습니다. 세탁이 ( ㉠ ) 빨래를 바로 꺼내 주십시오. 다음 사람이 기다리고 있을 수 있습니다. 세탁기 안에 빨래를 오래 ( ㉡ ).",
+      "textVi": "Tiêu đề: Hướng dẫn dùng phòng giặt. Máy giặt ký túc xá chỉ dùng đến 11 giờ đêm. Giặt ( ㉠ ) xin lấy đồ ra ngay. Có thể người sau đang chờ. Xin ( ㉡ ) đồ trong máy giặt lâu.",
+      "blanks": [
+        {
+          "mark": "㉠",
+          "answers": [
+            "끝나자마자",
+            "끝나면"
+          ]
+        },
+        {
+          "mark": "㉡",
+          "answers": [
+            "두지 마십시오",
+            "두시면 안 됩니다"
+          ]
+        }
+      ],
+      "tips": "㉠ “vừa giặt xong là lấy ra ngay” → -자마자. ㉡ cấm đoán trong thông báo: -지 마십시오 / -(으)시면 안 됩니다."
+    },
+    {
+      "text": "아이들에게 집안일을 시키면 귀찮아할 수도 있습니다. 하지만 어릴 때부터 쉬운 일을 스스로 ( ㉠ ) 책임감이 생깁니다. 예를 들어 밥을 먹고 나서 자기 그릇을 직접 ( ㉡ ) 하는 것부터 시작할 수 있습니다.",
+      "textVi": "Bắt trẻ làm việc nhà có thể chúng thấy phiền. Nhưng nếu từ nhỏ ( ㉠ ) tự làm việc dễ thì sẽ hình thành tinh thần trách nhiệm. Ví dụ có thể bắt đầu từ việc ăn xong ( ㉡ ) tự dọn bát của mình.",
+      "blanks": [
+        {
+          "mark": "㉠",
+          "answers": [
+            "하게 하면",
+            "하도록 하면"
+          ]
+        },
+        {
+          "mark": "㉡",
+          "answers": [
+            "치우게",
+            "정리하게"
+          ]
+        }
+      ],
+      "tips": "㉠ cho trẻ tự làm → V-게 하다 + -(으)면. ㉡ trước 하다 trong mẫu “V-게 하다” → 치우게 / 정리하게."
+    }
+  ]
+}
