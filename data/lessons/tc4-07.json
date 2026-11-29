@@ -1,0 +1,850 @@
+{
+  "id": "tc4-07",
+  "title": "Ngày lễ truyền thống",
+  "ko": "명절",
+  "goal": "Nói về Tết, Trung thu và phong tục ngày lễ của Hàn Quốc; dùng “… biết bao”, “thường hay …” và “(thêm/đặt) vào …”.",
+  "vocab": [
+    {
+      "group": "Tết (설날)",
+      "words": [
+        [
+          "덕담을 하다",
+          "nói lời chúc tốt lành đầu năm"
+        ],
+        [
+          "떡국을 먹다",
+          "ăn canh bánh gạo (món ngày Tết)"
+        ],
+        [
+          "세뱃돈",
+          "tiền mừng tuổi, lì xì"
+        ],
+        [
+          "설빔을 입다",
+          "mặc quần áo mới ngày Tết"
+        ],
+        [
+          "새해 복 많이 받으세요",
+          "Chúc mừng năm mới (chúc nhận nhiều phúc)"
+        ],
+        [
+          "만수무강하세요",
+          "Chúc (ông bà) sống lâu trăm tuổi"
+        ],
+        [
+          "소원 성취하세요",
+          "Chúc bạn đạt được mọi điều ước"
+        ],
+        [
+          "올 한 해도 건강하세요",
+          "Chúc cả năm nay mạnh khỏe"
+        ]
+      ]
+    },
+    {
+      "group": "Trung thu (추석)",
+      "words": [
+        [
+          "송편을 빚다",
+          "nặn bánh songpyeon"
+        ],
+        [
+          "벌초를 하다",
+          "phát cỏ, dọn sạch quanh mộ"
+        ],
+        [
+          "성묘를 가다",
+          "đi viếng mộ tổ tiên"
+        ],
+        [
+          "추수를 하다",
+          "thu hoạch mùa màng"
+        ],
+        [
+          "햅쌀",
+          "gạo mới thu hoạch"
+        ],
+        [
+          "햇과일",
+          "trái cây đầu mùa"
+        ],
+        [
+          "햇곡식",
+          "ngũ cốc mới thu hoạch"
+        ],
+        [
+          "더도 말고 덜도 말고 한가위만 같아라",
+          "Mong ngày nào cũng đủ đầy như Trung thu"
+        ],
+        [
+          "풍성한 한가위 보내세요",
+          "Chúc Trung thu sung túc"
+        ]
+      ]
+    },
+    {
+      "group": "Ngày lễ, kỳ nghỉ",
+      "words": [
+        [
+          "명절을 쇠다",
+          "ăn lễ, đón ngày lễ"
+        ],
+        [
+          "웃어른을 찾아뵙다",
+          "đến thăm hỏi bậc bề trên"
+        ],
+        [
+          "세시 풍속",
+          "phong tục theo mùa trong năm"
+        ],
+        [
+          "황금연휴",
+          "kỳ nghỉ dài liền nhiều ngày"
+        ],
+        [
+          "귀성객",
+          "người về quê dịp lễ"
+        ],
+        [
+          "민족대이동",
+          "cuộc di chuyển lớn của cả dân tộc dịp lễ"
+        ],
+        [
+          "명절 증후군",
+          "hội chứng mệt mỏi sau ngày lễ"
+        ]
+      ]
+    },
+    {
+      "group": "Trò chơi dân gian",
+      "words": [
+        [
+          "팽이치기",
+          "chơi quay (con quay)"
+        ],
+        [
+          "제기차기",
+          "đá cầu"
+        ],
+        [
+          "널뛰기",
+          "bập bênh nhảy ván"
+        ],
+        [
+          "줄다리기",
+          "kéo co"
+        ],
+        [
+          "그네뛰기",
+          "đánh đu"
+        ]
+      ]
+    },
+    {
+      "group": "Từ mới trong bài",
+      "words": [
+        [
+          "견과류",
+          "các loại hạt (óc chó, lạc…)"
+        ],
+        [
+          "곡식",
+          "lương thực, ngũ cốc"
+        ],
+        [
+          "깨물다",
+          "cắn (bằng răng)"
+        ],
+        [
+          "단오제",
+          "lễ hội Đoan Ngọ"
+        ],
+        [
+          "댕기",
+          "dải ruy băng buộc tóc tết"
+        ],
+        [
+          "동요",
+          "bài hát thiếu nhi"
+        ],
+        [
+          "동지",
+          "ngày đông chí"
+        ],
+        [
+          "마땅하다",
+          "thích đáng, đương nhiên"
+        ],
+        [
+          "무효",
+          "vô hiệu, không có giá trị"
+        ],
+        [
+          "반죽",
+          "bột nhào"
+        ],
+        [
+          "부정을 막다",
+          "ngăn điều xui xẻo"
+        ],
+        [
+          "수다를 떨다",
+          "tán gẫu, buôn chuyện"
+        ],
+        [
+          "승부를 겨루다",
+          "tranh tài thắng thua"
+        ],
+        [
+          "쟁반",
+          "khay, mâm"
+        ],
+        [
+          "정월 대보름",
+          "rằm tháng Giêng"
+        ],
+        [
+          "조상",
+          "tổ tiên"
+        ],
+        [
+          "찜질방",
+          "phòng xông hơi kiểu Hàn"
+        ],
+        [
+          "초하루",
+          "ngày mùng một"
+        ],
+        [
+          "풍습",
+          "phong tục, tập quán"
+        ]
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "얼마나 A/V -(으)ㄴ지/는지 모르다",
+      "title": "… biết bao, … không sao kể xiết",
+      "note": [
+        "Nhấn mạnh mức độ rất cao của một cảm xúc hay trạng thái: 얼마나 기쁜지 몰라요 = vui biết bao.",
+        "Tính từ: -(으)ㄴ지 (예쁜지, 많은지); động từ và 있다/없다: -는지 (좋아하는지, 맛있는지); quá khứ: -았/었는지.",
+        "Thường dùng 몰라요 / 모르겠어요 / 모릅니다 ở cuối câu."
+      ],
+      "examples": [
+        [
+          "명절에는 고향 가는 길이 얼마나 막히는지 몰라요.",
+          "Dịp lễ đường về quê tắc kinh khủng."
+        ],
+        [
+          "할머니께서 우리를 보시고 얼마나 기뻐하셨는지 몰라요.",
+          "Bà thấy chúng tôi thì vui biết bao."
+        ],
+        [
+          "추석날 밤에 본 보름달이 얼마나 밝은지 몰라요.",
+          "Trăng rằm đêm Trung thu sáng vô cùng."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "설날에는 기차표를 사려는 사람이 얼마나 ___ 몰라요.",
+          "options": [
+            "많은지",
+            "많는지",
+            "많을지",
+            "많아서"
+          ],
+          "explain": "많다 là tính từ → 많은지."
+        },
+        {
+          "q": "A: 명절에 고향에 잘 다녀왔어요? B: 네, 그런데 길이 얼마나 ___ 몰라요.",
+          "options": [
+            "막혔는지",
+            "막혔은지",
+            "막힌지는",
+            "막힐지"
+          ],
+          "explain": "Chuyện đã qua → quá khứ 막혔는지."
+        },
+        {
+          "q": "오랜만에 가족들을 만나서 얼마나 ___ 몰라요.",
+          "options": [
+            "반가웠는지",
+            "반가웠던",
+            "반가워서",
+            "반갑게"
+          ],
+          "explain": "얼마나 + -았/었는지 모르다."
+        },
+        {
+          "q": "Câu nào ĐÚNG?",
+          "options": [
+            "송편이 얼마나 맛있는지 몰라요.",
+            "송편이 얼마나 맛있은지 몰라요.",
+            "송편이 얼마나 맛있는지 알아요.",
+            "송편이 얼마나 맛있지 몰라요."
+          ],
+          "explain": "있다/없다 đi với -는지; cấu trúc cố định là 모르다."
+        },
+        {
+          "q": "Nghĩa của \"세뱃돈을 받은 아이들이 얼마나 좋아하는지 몰라요.\"",
+          "options": [
+            "Bọn trẻ nhận tiền mừng tuổi vui biết bao.",
+            "Không biết bọn trẻ có thích tiền mừng tuổi không.",
+            "Bọn trẻ không nhận tiền mừng tuổi.",
+            "Tôi không biết phải mừng tuổi bao nhiêu."
+          ],
+          "explain": "얼마나 -는지 모르다 = nhấn mạnh mức độ, không phải “không biết”."
+        }
+      ]
+    },
+    {
+      "pattern": "V -곤 하다",
+      "title": "thường hay …, hay … (thói quen lặp lại)",
+      "note": [
+        "Diễn tả việc lặp lại thường xuyên, như một thói quen.",
+        "Hay dùng ở quá khứ -곤 했다 để kể thói quen ngày xưa: 어렸을 때 … -곤 했어요.",
+        "Gắn thẳng vào thân động từ: 가곤 하다, 먹곤 하다."
+      ],
+      "examples": [
+        [
+          "어렸을 때 설날마다 할아버지 댁에 가곤 했어요.",
+          "Hồi nhỏ Tết nào tôi cũng hay về nhà ông."
+        ],
+        [
+          "추석이면 온 가족이 모여서 송편을 빚곤 했어요.",
+          "Cứ Trung thu là cả nhà lại quây quần nặn bánh songpyeon."
+        ],
+        [
+          "스트레스를 받으면 찜질방에 가곤 해요.",
+          "Khi căng thẳng tôi hay đi phòng xông hơi."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "어릴 때는 겨울마다 친구들과 연날리기를 ___.",
+          "options": [
+            "하곤 했어요",
+            "하고 있어요",
+            "할 거예요",
+            "하려고 해요"
+          ],
+          "explain": "어릴 때 + mỗi mùa đông → thói quen ngày xưa: -곤 했다."
+        },
+        {
+          "q": "A: 주말에 보통 뭐 해요? B: 시간이 있으면 등산을 ___.",
+          "options": [
+            "하곤 해요",
+            "하곤 했으면 좋겠어요",
+            "하는 길이에요",
+            "하기 쉬워요"
+          ],
+          "explain": "보통 (thường) → -곤 하다."
+        },
+        {
+          "q": "명절이 되면 할머니께서는 늘 맛있는 음식을 ___.",
+          "options": [
+            "만들어 주시곤 했어요",
+            "만들어 주실 거예요",
+            "만들어 주셨으면 해요",
+            "만들어 주시는 길이에요"
+          ],
+          "explain": "명절이 되면 + 늘 → thói quen lặp lại."
+        },
+        {
+          "q": "Câu nào ĐÚNG?",
+          "options": [
+            "어렸을 때 동생과 자주 싸우곤 했어요.",
+            "어렸을 때 동생과 자주 싸우곤 할 거예요.",
+            "어렸을 때 동생과 자주 싸우고 했어요.",
+            "어렸을 때 동생과 자주 싸우는곤 했어요."
+          ],
+          "explain": "Thân động từ + -곤 했다 (không có 는, không viết -고 했다)."
+        },
+        {
+          "q": "Nghĩa của \"답답할 때는 한강에 가서 산책하곤 해요.\"",
+          "options": [
+            "Những lúc bức bối tôi hay ra sông Hàn đi dạo.",
+            "Tôi định ra sông Hàn đi dạo một lần.",
+            "Tôi chưa từng đi dạo ở sông Hàn.",
+            "Lúc bức bối thì đừng ra sông Hàn."
+          ],
+          "explain": "-곤 하다 = hay, thường."
+        }
+      ]
+    },
+    {
+      "pattern": "N에다가",
+      "title": "(đặt, viết, thêm) vào N",
+      "note": [
+        "Nhấn mạnh nơi một vật được đặt, viết, bỏ vào: 쟁반에다가 담다, 종이에다가 쓰다.",
+        "Còn dùng để thêm một thứ vào thứ khác: 떡국에다가 만두까지 먹었어요.",
+        "Có thể rút gọn thành 에다: 여기에다 놓으세요."
+      ],
+      "examples": [
+        [
+          "송편을 쟁반에다가 담아 주세요.",
+          "Xếp bánh songpyeon vào khay giúp tôi."
+        ],
+        [
+          "떡국에다가 전까지 먹었더니 배가 너무 불러요.",
+          "Ăn canh bánh gạo rồi thêm cả bánh rán nữa nên no quá."
+        ],
+        [
+          "이 종이에다가 이름과 주소를 써 주세요.",
+          "Hãy viết tên và địa chỉ vào tờ giấy này."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "세뱃돈은 봉투___ 넣어서 드리는 게 좋아요.",
+          "options": [
+            "에다가",
+            "에서",
+            "에게서",
+            "하고"
+          ],
+          "explain": "Bỏ vào phong bì → 봉투에다가 넣다."
+        },
+        {
+          "q": "설날에 떡국___ 전까지 먹어서 배가 너무 불러요.",
+          "options": [
+            "에다가",
+            "에서는",
+            "처럼",
+            "보다"
+          ],
+          "explain": "Thêm món này vào món kia → N에다가 N까지."
+        },
+        {
+          "q": "A: 이 과일을 어디에 놓을까요? B: 저기 상 ___ 놓아 주세요.",
+          "options": [
+            "위에다가",
+            "위에서",
+            "위부터",
+            "위하고"
+          ],
+          "explain": "Đặt lên trên bàn → 위에다가 놓다."
+        },
+        {
+          "q": "Câu nào ĐÚNG?",
+          "options": [
+            "메모지에다가 전화번호를 적어 두세요.",
+            "메모지에서다가 전화번호를 적어 두세요.",
+            "메모지에다가서 전화번호를 적어 두세요.",
+            "메모지다에가 전화번호를 적어 두세요."
+          ],
+          "explain": "N + 에다가 (hoặc 에다)."
+        },
+        {
+          "q": "Nghĩa của \"커피에다가 우유를 넣어 드릴까요?\"",
+          "options": [
+            "Tôi cho thêm sữa vào cà phê cho anh nhé?",
+            "Anh muốn uống cà phê hay sữa?",
+            "Tôi mua cà phê và sữa cho anh nhé?",
+            "Anh đã bỏ sữa vào cà phê chưa?"
+          ],
+          "explain": "에다가 = vào (thêm vào)."
+        }
+      ]
+    }
+  ],
+  "usage": [
+    {
+      "q": "설날 아침에 어른들께 ___를 하고 세뱃돈을 받았어요.",
+      "options": [
+        "세배",
+        "성묘",
+        "벌초",
+        "추수"
+      ],
+      "explain": "Lạy chào người lớn ngày Tết → 세배를 하다."
+    },
+    {
+      "q": "추석에는 가족들이 모여서 송편을 ___.",
+      "options": [
+        "빚어요",
+        "깨물어요",
+        "쇠어요",
+        "겨뤄요"
+      ],
+      "explain": "Nặn bánh → 송편을 빚다."
+    },
+    {
+      "q": "명절 아침에는 조상님께 ___를 지내요.",
+      "options": [
+        "차례",
+        "덕담",
+        "부럼",
+        "동요"
+      ],
+      "explain": "Làm lễ cúng tổ tiên → 차례를 지내다."
+    },
+    {
+      "q": "정월 대보름에는 아침에 호두나 땅콩 같은 ___을 깨물어요.",
+      "options": [
+        "부럼",
+        "떡국",
+        "송편",
+        "설빔"
+      ],
+      "explain": "Cắn các loại hạt cứng ngày rằm tháng Giêng → 부럼."
+    },
+    {
+      "q": "올해 추석은 주말과 이어져서 5일 동안 쉬는 ___예요.",
+      "options": [
+        "황금연휴",
+        "귀성객",
+        "세시 풍속",
+        "명절 증후군"
+      ],
+      "explain": "Kỳ nghỉ dài liền nhiều ngày → 황금연휴."
+    },
+    {
+      "q": "명절 음식 준비를 혼자 다 해서 ___이 생겼어요.",
+      "options": [
+        "명절 증후군",
+        "세뱃돈",
+        "햅쌀",
+        "보름달"
+      ],
+      "explain": "Mệt mỏi, đau đầu sau ngày lễ → 명절 증후군."
+    },
+    {
+      "q": "가을에 새로 거둔 쌀을 ___이라고 해요.",
+      "options": [
+        "햅쌀",
+        "오곡밥",
+        "떡국",
+        "견과류"
+      ],
+      "explain": "Gạo mới thu hoạch → 햅쌀."
+    },
+    {
+      "q": "고향에 가려는 ___ 때문에 고속도로가 많이 막혀요.",
+      "options": [
+        "귀성객",
+        "조상",
+        "동지",
+        "웃어른"
+      ],
+      "explain": "Người về quê dịp lễ → 귀성객."
+    },
+    {
+      "q": "설날에 할아버지께서 손자에게 좋은 말씀을 해 주셨어요. 이것을 ___을 한다고 해요.",
+      "options": [
+        "덕담",
+        "세배",
+        "수다",
+        "무효"
+      ],
+      "explain": "Lời chúc tốt lành → 덕담을 하다."
+    }
+  ],
+  "listening": [
+    {
+      "listen": "가: 이번 설에 고향에 가요? 나: 네, 기차표를 겨우 샀어요. 표 사기가 얼마나 힘든지 몰라요.",
+      "q": "Người thứ hai nói gì?",
+      "options": [
+        "Mua vé tàu rất vất vả",
+        "Không mua được vé tàu",
+        "Năm nay không về quê",
+        "Sẽ về quê bằng ô tô"
+      ],
+      "explain": "표 사기가 얼마나 힘든지 몰라요 = mua vé vất vả vô cùng."
+    },
+    {
+      "listen": "가: 어렸을 때 추석에 뭐 했어요? 나: 사촌들과 같이 송편을 빚곤 했어요.",
+      "q": "Hồi nhỏ người thứ hai thường làm gì dịp Trung thu?",
+      "options": [
+        "Cùng anh chị em họ nặn bánh songpyeon",
+        "Một mình đi viếng mộ",
+        "Đi thả diều với bạn",
+        "Đi xem phim với gia đình"
+      ],
+      "explain": "사촌들과 같이 송편을 빚곤 했어요."
+    },
+    {
+      "listen": "가: 떡국에다가 만두까지 넣었어요? 나: 네, 그러면 더 맛있거든요.",
+      "q": "Người thứ hai đã làm gì?",
+      "options": [
+        "Cho thêm bánh bao vào canh bánh gạo",
+        "Chỉ nấu canh bánh gạo",
+        "Ăn bánh bao riêng",
+        "Mua canh bánh gạo ở quán"
+      ],
+      "explain": "떡국에다가 만두까지 넣었어요."
+    },
+    {
+      "listen": "가: 할아버지, 새해 복 많이 받으세요. 오래오래 건강하세요. 나: 그래, 고맙다. 너도 올해 소원 성취해라.",
+      "q": "Đây là tình huống nào?",
+      "options": [
+        "Cháu chúc Tết ông",
+        "Ông tặng quà sinh nhật cháu",
+        "Hai ông cháu đi viếng mộ",
+        "Cháu chào ông đi ngủ"
+      ],
+      "explain": "새해 복 많이 받으세요 = lời chúc Tết."
+    },
+    {
+      "listen": "가: 정월 대보름에는 뭘 먹어요? 나: 오곡밥을 먹고 아침에 땅콩이나 호두 같은 부럼을 깨물어요.",
+      "q": "Rằm tháng Giêng người Hàn ăn gì?",
+      "options": [
+        "Cơm ngũ cốc và cắn các loại hạt cứng",
+        "Canh bánh gạo",
+        "Bánh songpyeon",
+        "Trái cây đầu mùa"
+      ],
+      "explain": "오곡밥을 먹고 … 부럼을 깨물어요."
+    }
+  ],
+  "reading": {
+    "passage": "어렸을 때 추석이 되면 우리 가족은 시골에 계신 할머니 댁에 가곤 했습니다. 길이 막혀서 열 시간이 넘게 걸린 적도 있었지만 할머니를 만나면 얼마나 반가웠는지 모릅니다. 추석 전날에는 사촌들과 함께 송편을 빚었고, 추석 아침에는 차례를 지낸 후에 성묘를 갔습니다. 밤에는 마당에 나가 보름달을 보면서 소원을 빌었습니다. 요즘은 바빠서 자주 못 가지만 올해 추석에는 꼭 할머니 댁에 가려고 합니다.",
+    "passageVi": "Hồi nhỏ cứ đến Trung thu là gia đình tôi lại về nhà bà ở quê. Có lần tắc đường mất hơn mười tiếng, nhưng gặp bà thì vui mừng biết bao. Hôm trước Trung thu tôi cùng các anh chị em họ nặn bánh songpyeon, sáng Trung thu làm lễ cúng xong thì đi viếng mộ. Tối đến chúng tôi ra sân ngắm trăng rằm và cầu ước. Dạo này bận nên không về thường xuyên được, nhưng Trung thu năm nay tôi nhất định sẽ về nhà bà.",
+    "questions": [
+      {
+        "q": "Sáng ngày Trung thu gia đình người viết làm gì?",
+        "options": [
+          "Làm lễ cúng rồi đi viếng mộ",
+          "Nặn bánh songpyeon",
+          "Ngắm trăng và cầu ước",
+          "Lên đường về quê"
+        ],
+        "explain": "추석 아침에는 차례를 지낸 후에 성묘를 갔습니다."
+      },
+      {
+        "q": "Câu nào đúng với bài đọc?",
+        "options": [
+          "Trung thu năm nay người viết định về nhà bà",
+          "Đường về quê chưa bao giờ tắc",
+          "Người viết nặn bánh một mình",
+          "Dạo này người viết vẫn về quê thường xuyên"
+        ],
+        "explain": "올해 추석에는 꼭 할머니 댁에 가려고 합니다."
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "Viết 3–4 câu về một ngày lễ ở nước bạn hoặc kỷ niệm ngày Tết. Dùng -곤 했다, 얼마나 -(으)ㄴ지/는지 모르다 và 에다가.",
+    "samples": [
+      [
+        "어렸을 때 설날이 되면 온 가족이 할머니 댁에 모이곤 했어요.",
+        "Hồi nhỏ cứ đến Tết là cả nhà lại tụ họp ở nhà bà."
+      ],
+      [
+        "베트남에서는 설날에 바나나잎에다가 찹쌀과 고기를 넣어서 반쯩을 만들어요.",
+        "Ở Việt Nam ngày Tết người ta cho gạo nếp và thịt vào lá chuối để gói bánh chưng."
+      ],
+      [
+        "밤새 반쯩을 삶으면서 이야기하던 시간이 얼마나 즐거웠는지 몰라요.",
+        "Những lúc thức đêm luộc bánh chưng và trò chuyện vui biết bao."
+      ],
+      [
+        "올해 설에도 가족들과 같이 반쯩을 만들고 싶어요.",
+        "Tết năm nay tôi cũng muốn gói bánh chưng cùng gia đình."
+      ]
+    ],
+    "tips": "-곤 했다: thói quen ngày xưa. 얼마나 -(으)ㄴ지/는지 모르다: nhấn mạnh cảm xúc. 에다가: nơi đặt/bỏ vào, hoặc thêm vào."
+  },
+  "topik": [
+    {
+      "type": "blank",
+      "q": "어릴 때는 설날마다 친척들과 윷놀이를 (    ).",
+      "options": [
+        "하곤 했어요",
+        "할 줄 몰라요",
+        "할 생각이에요",
+        "하는 길이에요"
+      ],
+      "explain": "어릴 때 + 설날마다 → thói quen ngày xưa: -곤 했다."
+    },
+    {
+      "type": "blank",
+      "q": "명절 음식을 혼자 다 준비해서 (    ) 몰라요.",
+      "options": [
+        "얼마나 힘들었는지",
+        "얼마나 힘들어서",
+        "얼마나 힘들고",
+        "얼마나 힘들면"
+      ],
+      "explain": "얼마나 + -았/었는지 모르다."
+    },
+    {
+      "type": "blank",
+      "q": "떡국(    ) 만두까지 넣으면 더 맛있어요.",
+      "options": [
+        "에다가",
+        "에게서",
+        "처럼",
+        "마다"
+      ],
+      "explain": "Thêm vào món khác → N에다가 N까지."
+    },
+    {
+      "type": "similar",
+      "q": "추석에 고향에 가면 친구들을 __만나곤 했어요__.",
+      "options": [
+        "자주 만났어요",
+        "한 번 만났어요",
+        "만나려고 했어요",
+        "만나지 못했어요"
+      ],
+      "explain": "-곤 했다 ≈ thường xuyên làm (자주 -았/었다)."
+    },
+    {
+      "type": "similar",
+      "q": "할머니께서 손자를 보시고 __얼마나 기뻐하셨는지 몰라요__.",
+      "options": [
+        "무척 기뻐하셨어요",
+        "기뻐하지 않으셨어요",
+        "기뻐하실지 모르겠어요",
+        "조금 기뻐하셨어요"
+      ],
+      "explain": "얼마나 -는지 모르다 = rất, vô cùng."
+    },
+    {
+      "type": "notice",
+      "passage": "🏮 한가위 민속놀이 한마당\n· 날짜: 9월 27일(토)~28일(일) 오전 11시~오후 5시\n· 장소: 시민공원 잔디광장\n· 체험: 윷놀이, 제기차기, 투호, 송편 빚기\n· 참가비: 무료 (송편 빚기만 재료비 3,000원)\n※ 한복을 입고 오시면 기념품을 드립니다.",
+      "passageVi": "Ngày hội trò chơi dân gian Trung thu. Ngày 27 (thứ Bảy) – 28 (Chủ nhật) tháng 9, 11 giờ sáng – 5 giờ chiều. Địa điểm: bãi cỏ công viên thành phố. Trải nghiệm: yut, đá cầu, ném tên vào bình, nặn bánh songpyeon. Phí tham gia: miễn phí (riêng nặn bánh mất 3.000 won tiền nguyên liệu). Ai mặc hanbok đến sẽ được tặng quà lưu niệm.",
+      "q": "이 글의 내용과 같은 것을 고르십시오.",
+      "options": [
+        "한복을 입고 가면 기념품을 받을 수 있습니다.",
+        "행사는 평일에 합니다.",
+        "모든 체험이 무료입니다.",
+        "행사는 실내에서 합니다."
+      ],
+      "explain": "※ 한복을 입고 오시면 기념품을 드립니다."
+    },
+    {
+      "type": "order",
+      "passage": "(가) 그래서 이날 아침에는 호두나 땅콩 같은 부럼을 깨물어 먹습니다.\n(나) 정월 대보름은 음력 1월 15일로, 새해 첫 보름달이 뜨는 날입니다.\n(다) 또 저녁에는 보름달을 보면서 한 해의 소원을 빕니다.\n(라) 옛날 사람들은 부럼을 깨물면 1년 동안 피부병이 생기지 않는다고 믿었습니다.",
+      "passageVi": "(나) Rằm tháng Giêng là ngày 15 tháng 1 âm lịch, ngày trăng tròn đầu tiên của năm mới. (라) Người xưa tin rằng cắn các loại hạt cứng thì cả năm không bị bệnh ngoài da. (가) Vì vậy sáng hôm ấy người ta cắn hạt óc chó, lạc… (다) Ngoài ra buổi tối còn ngắm trăng rằm và cầu điều ước cho cả năm.",
+      "q": "다음을 순서대로 맞게 배열한 것을 고르십시오.",
+      "options": [
+        "(나)-(라)-(가)-(다)",
+        "(나)-(가)-(라)-(다)",
+        "(라)-(나)-(가)-(다)",
+        "(나)-(다)-(라)-(가)"
+      ],
+      "explain": "(나) giới thiệu ngày rằm tháng Giêng → (라) niềm tin xưa về 부럼 → (가) 그래서 sáng cắn hạt → (다) 또 tối ngắm trăng."
+    },
+    {
+      "type": "main",
+      "passage": "명절이 되면 많은 주부들이 음식 준비와 손님 접대 때문에 두통이나 소화불량에 시달립니다. 이것을 '명절 증후군'이라고 합니다. 명절을 모두가 즐겁게 보내려면 한 사람이 일을 다 하지 말고 가족이 함께 나누어서 해야 합니다.",
+      "passageVi": "Đến ngày lễ, nhiều bà nội trợ bị đau đầu, khó tiêu vì chuẩn bị đồ ăn và tiếp khách. Người ta gọi đó là “hội chứng ngày lễ”. Muốn mọi người cùng vui ngày lễ thì không nên để một người làm hết mà cả nhà phải cùng chia nhau làm.",
+      "q": "다음 글의 중심 생각으로 알맞은 것을 고르십시오.",
+      "options": [
+        "명절 일은 가족이 함께 나누어서 해야 합니다.",
+        "명절 음식은 사서 먹는 것이 좋습니다.",
+        "명절 증후군은 병원에서 치료해야 합니다.",
+        "명절에는 손님을 초대하지 않는 것이 좋습니다."
+      ],
+      "explain": "Câu cuối nêu ý chính: việc ngày lễ nên chia nhau làm."
+    },
+    {
+      "type": "dialog",
+      "lines": [
+        [
+          "남자",
+          "이번 설에 고향에 내려가요?"
+        ],
+        [
+          "여자",
+          "아니요, 기차표를 못 구해서 이번에는 서울에 있기로 했어요."
+        ],
+        [
+          "남자",
+          "그럼 설날에 뭐 할 거예요?"
+        ],
+        [
+          "여자",
+          "고궁에서 민속놀이 체험 행사를 한대요. 거기에 가 보려고요."
+        ]
+      ],
+      "linesVi": "Nam: Tết này chị có về quê không? Nữ: Không, tôi không mua được vé tàu nên lần này quyết định ở lại Seoul. Nam: Thế ngày Tết chị làm gì? Nữ: Nghe nói ở cung điện có hội trải nghiệm trò chơi dân gian. Tôi định đến đó.",
+      "q": "들은 내용과 같은 것을 고르십시오.",
+      "options": [
+        "여자는 이번 설에 고향에 가지 않습니다.",
+        "여자는 기차표를 샀습니다.",
+        "남자는 고궁에 가려고 합니다.",
+        "여자는 설날에 집에서 쉽니다."
+      ],
+      "explain": "기차표를 못 구해서 이번에는 서울에 있기로 했어요."
+    },
+    {
+      "type": "dialog",
+      "lines": [
+        [
+          "여자",
+          "송편을 다 빚었는데 어디에 담을까요?"
+        ],
+        [
+          "남자",
+          "저 쟁반에다가 담아 주세요."
+        ],
+        [
+          "여자",
+          "네. 그런데 찜통은 어디 있어요?"
+        ],
+        [
+          "남자",
+          "찜통은 제가 꺼낼게요. 먼저 송편부터 담아 주세요."
+        ]
+      ],
+      "linesVi": "Nữ: Nặn bánh xong rồi, xếp vào đâu ạ? Nam: Xếp vào cái khay kia giúp tôi. Nữ: Vâng. Mà nồi hấp ở đâu ạ? Nam: Nồi hấp để tôi lấy. Chị xếp bánh trước đi.",
+      "q": "여자가 할 행동으로 알맞은 것을 고르십시오.",
+      "options": [
+        "송편을 쟁반에 담습니다.",
+        "찜통을 꺼냅니다.",
+        "송편을 더 빚습니다.",
+        "쟁반을 사러 갑니다."
+      ],
+      "explain": "먼저 송편부터 담아 주세요 → người nữ xếp bánh vào khay."
+    }
+  ],
+  "fillWriting": [
+    {
+      "text": "제목: 설날 연휴 휴무 안내\n저희 식당은 설날 연휴 동안 ( ㉠ ). 2월 13일부터 다시 문을 엽니다. 연휴 기간에는 예약 전화를 받을 수 없으니 예약은 ( ㉡ ).",
+      "textVi": "Tiêu đề: Thông báo nghỉ Tết. Nhà hàng chúng tôi ( ㉠ ) trong kỳ nghỉ Tết. Từ ngày 13/2 sẽ mở cửa lại. Trong kỳ nghỉ không nhận điện thoại đặt bàn nên xin ( ㉡ ).",
+      "blanks": [
+        {
+          "mark": "㉠",
+          "answers": [
+            "쉽니다",
+            "문을 닫습니다",
+            "영업하지 않습니다"
+          ]
+        },
+        {
+          "mark": "㉡",
+          "answers": [
+            "홈페이지에서 해 주시기 바랍니다",
+            "홈페이지를 이용해 주십시오"
+          ]
+        }
+      ],
+      "tips": "㉠ tiêu đề là 휴무 (nghỉ) và câu sau 다시 문을 엽니다 → 쉽니다 / 문을 닫습니다. ㉡ không nhận điện thoại → đề nghị cách khác: -아/어 주시기 바랍니다."
+    },
+    {
+      "text": "한국 사람들은 설날 아침에 떡국을 먹습니다. 떡국을 한 그릇 먹으면 나이를 한 살 ( ㉠ ). 그래서 어렸을 때 빨리 어른이 되고 싶었던 아이들은 떡국을 두 그릇씩 ( ㉡ ).",
+      "textVi": "Người Hàn ăn canh bánh gạo vào sáng mùng một Tết. Ăn một bát canh bánh gạo thì ( ㉠ ) thêm một tuổi. Vì vậy hồi nhỏ những đứa trẻ muốn mau lớn ( ㉡ ) hai bát.",
+      "blanks": [
+        {
+          "mark": "㉠",
+          "answers": [
+            "더 먹는다고 합니다",
+            "먹는다고 합니다"
+          ]
+        },
+        {
+          "mark": "㉡",
+          "answers": [
+            "먹곤 했습니다",
+            "먹기도 했습니다"
+          ]
+        }
+      ],
+      "tips": "㉠ điều người ta hay nói → -는다고 합니다. ㉡ 어렸을 때 + việc lặp lại → -곤 했습니다."
+    }
+  ]
+}
