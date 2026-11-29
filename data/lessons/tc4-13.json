@@ -1,0 +1,988 @@
+{
+  "id": "tc4-13",
+  "title": "Chế độ giáo dục",
+  "ko": "교육제도",
+  "goal": "Nói về hệ thống trường học, thi đại học, học thêm và chính sách giáo dục; dùng “để/đến mức…”, “đã… lại còn…” và “và, đồng thời” (văn viết).",
+  "vocab": [
+    {
+      "group": "Hệ thống giáo dục",
+      "words": [
+        [
+          "초등교육",
+          "giáo dục tiểu học"
+        ],
+        [
+          "중등교육",
+          "giáo dục trung học (cấp 2, cấp 3)"
+        ],
+        [
+          "고등교육",
+          "giáo dục bậc cao (đại học trở lên)"
+        ],
+        [
+          "국립학교",
+          "trường quốc lập (do nhà nước trung ương lập)"
+        ],
+        [
+          "공립학교",
+          "trường công lập (do địa phương lập)"
+        ],
+        [
+          "사립학교",
+          "trường tư thục"
+        ],
+        [
+          "의무교육",
+          "giáo dục bắt buộc"
+        ],
+        [
+          "공교육",
+          "giáo dục công (ở trường)"
+        ],
+        [
+          "사교육",
+          "giáo dục tư (học thêm ngoài trường)"
+        ]
+      ]
+    },
+    {
+      "group": "Thi vào đại học",
+      "words": [
+        [
+          "대학수학능력시험",
+          "kỳ thi năng lực vào đại học (수능)"
+        ],
+        [
+          "검정고시",
+          "kỳ thi lấy bằng tương đương (không qua trường)"
+        ],
+        [
+          "내신 성적",
+          "điểm học bạ ở trường"
+        ],
+        [
+          "논술 고사",
+          "bài thi viết luận"
+        ],
+        [
+          "심층 면접",
+          "phỏng vấn chuyên sâu"
+        ],
+        [
+          "특별 전형",
+          "diện xét tuyển đặc biệt"
+        ],
+        [
+          "정시",
+          "đợt tuyển sinh chính (xét điểm thi)"
+        ],
+        [
+          "수시",
+          "đợt tuyển sinh sớm (xét hồ sơ)"
+        ],
+        [
+          "학생 생활기록부",
+          "sổ ghi chép quá trình học tập của học sinh"
+        ],
+        [
+          "입학사정관",
+          "cán bộ thẩm định hồ sơ tuyển sinh"
+        ],
+        [
+          "수험생",
+          "thí sinh"
+        ],
+        [
+          "선발하다",
+          "tuyển chọn"
+        ]
+      ]
+    },
+    {
+      "group": "Các loại hình giáo dục",
+      "words": [
+        [
+          "조기교육",
+          "giáo dục sớm (cho trẻ nhỏ)"
+        ],
+        [
+          "영재교육",
+          "giáo dục năng khiếu, đào tạo nhân tài"
+        ],
+        [
+          "특수교육",
+          "giáo dục đặc biệt (cho người khuyết tật)"
+        ],
+        [
+          "온라인 교육",
+          "học trực tuyến"
+        ],
+        [
+          "평생교육",
+          "giáo dục suốt đời (cho người trưởng thành)"
+        ],
+        [
+          "가정교육",
+          "giáo dục trong gia đình"
+        ],
+        [
+          "학원",
+          "trung tâm, lò luyện thi"
+        ],
+        [
+          "과외",
+          "học thêm với gia sư"
+        ],
+        [
+          "놀이방",
+          "nhóm trẻ, nhà trẻ nhỏ"
+        ],
+        [
+          "유치원",
+          "trường mẫu giáo"
+        ],
+        [
+          "전문대학",
+          "trường cao đẳng"
+        ],
+        [
+          "사이버 대학교",
+          "đại học từ xa qua mạng"
+        ],
+        [
+          "해외 유학",
+          "du học nước ngoài"
+        ],
+        [
+          "경쟁이 치열하다",
+          "cạnh tranh gay gắt"
+        ],
+        [
+          "교육열이 높다",
+          "rất coi trọng việc học hành"
+        ]
+      ]
+    },
+    {
+      "group": "Từ mới trong bài",
+      "words": [
+        [
+          "또래",
+          "bạn cùng lứa"
+        ],
+        [
+          "가계",
+          "kinh tế gia đình, chi tiêu hộ gia đình"
+        ],
+        [
+          "소속감",
+          "cảm giác thuộc về (một tập thể)"
+        ],
+        [
+          "강제성",
+          "tính cưỡng chế, tính bắt buộc"
+        ],
+        [
+          "거부감",
+          "cảm giác phản cảm, bài xích"
+        ],
+        [
+          "막막하다",
+          "mờ mịt, không biết bắt đầu từ đâu"
+        ],
+        [
+          "시행되다",
+          "được thi hành, được áp dụng"
+        ],
+        [
+          "실시하다",
+          "tiến hành, thực hiện"
+        ],
+        [
+          "정책",
+          "chính sách"
+        ],
+        [
+          "방안",
+          "phương án, biện pháp"
+        ],
+        [
+          "운영하다",
+          "vận hành, điều hành"
+        ],
+        [
+          "지원하다",
+          "hỗ trợ, tài trợ"
+        ],
+        [
+          "지정되다",
+          "được chỉ định"
+        ],
+        [
+          "지출하다",
+          "chi tiêu, chi trả"
+        ],
+        [
+          "총액",
+          "tổng số tiền"
+        ],
+        [
+          "경쟁력",
+          "sức cạnh tranh"
+        ],
+        [
+          "원어민",
+          "người bản ngữ"
+        ],
+        [
+          "보육원",
+          "cơ sở nuôi dạy trẻ (trẻ không nơi nương tựa)"
+        ],
+        [
+          "인문계",
+          "khối xã hội, nhân văn"
+        ],
+        [
+          "창의적",
+          "mang tính sáng tạo, có óc sáng tạo"
+        ],
+        [
+          "창조적",
+          "mang tính sáng tạo ra cái mới"
+        ],
+        [
+          "자율적",
+          "tự giác, tự chủ"
+        ],
+        [
+          "생산적",
+          "hiệu quả, mang tính sản xuất"
+        ],
+        [
+          "구성원",
+          "thành viên"
+        ],
+        [
+          "가족애",
+          "tình cảm gia đình"
+        ],
+        [
+          "보충하다",
+          "bổ sung"
+        ],
+        [
+          "부작용",
+          "tác dụng phụ"
+        ],
+        [
+          "불황",
+          "suy thoái kinh tế"
+        ],
+        [
+          "형편",
+          "hoàn cảnh, điều kiện (kinh tế)"
+        ],
+        [
+          "굴레",
+          "xiềng xích, gông cùm (nghĩa bóng)"
+        ],
+        [
+          "매달리다",
+          "bám lấy, dồn hết sức vào"
+        ],
+        [
+          "맞추다",
+          "làm cho khớp, điều chỉnh cho hợp"
+        ],
+        [
+          "검증하다",
+          "kiểm chứng"
+        ],
+        [
+          "인정하다",
+          "công nhận, thừa nhận"
+        ],
+        [
+          "해석하다",
+          "giải thích, diễn giải"
+        ],
+        [
+          "유도하다",
+          "dẫn dắt, khuyến khích hướng tới"
+        ],
+        [
+          "구체화하다",
+          "cụ thể hóa"
+        ],
+        [
+          "비롯하다",
+          "bắt đầu từ, kể cả (N을 비롯해서)"
+        ],
+        [
+          "치르다",
+          "trải qua (kỳ thi), trả (tiền)"
+        ],
+        [
+          "들이다",
+          "bỏ ra (công sức, tiền bạc)"
+        ],
+        [
+          "거주하다",
+          "cư trú, sinh sống"
+        ],
+        [
+          "일정하다",
+          "nhất định, đều đặn"
+        ],
+        [
+          "현저히",
+          "một cách rõ rệt"
+        ],
+        [
+          "적응력",
+          "khả năng thích ứng"
+        ],
+        [
+          "협의회",
+          "hội đồng hiệp thương"
+        ],
+        [
+          "교육부 장관",
+          "bộ trưởng Bộ Giáo dục"
+        ],
+        [
+          "사설",
+          "bài xã luận"
+        ],
+        [
+          "물음",
+          "câu hỏi"
+        ]
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "V -도록",
+      "title": "để… / đến mức…",
+      "note": [
+        "Gắn sau động từ (và vài tính từ) để nói mục đích hay mức độ: “để cho…”, “đến mức…”.",
+        "Mục đích: 늦지 않도록 일찍 출발하세요 (để không bị muộn). Mức độ: 밤늦도록 공부했어요 (học đến tận khuya).",
+        "Khác -도록 하다 (bảo ai làm gì) đã học ở Trung cấp 3: ở đây -도록 nối hai vế câu."
+      ],
+      "examples": [
+        [
+          "감기에 걸리지 않도록 옷을 따뜻하게 입으세요.",
+          "Mặc ấm vào để không bị cảm."
+        ],
+        [
+          "시험에 합격할 수 있도록 매일 세 시간씩 공부해요.",
+          "Mỗi ngày tôi học ba tiếng để có thể đỗ kỳ thi."
+        ],
+        [
+          "친구와 밤늦도록 이야기를 나눴어요.",
+          "Tôi trò chuyện với bạn đến tận khuya."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "뒤에 앉은 사람도 잘 ___ 크게 말해 주세요.",
+          "options": [
+            "들리도록",
+            "들리는 데다가",
+            "들리며",
+            "들리자"
+          ],
+          "explain": "Để người ngồi sau cũng nghe rõ → 들리도록."
+        },
+        {
+          "q": "아이가 혼자서도 공부할 수 있___ 도와주는 것이 좋아요.",
+          "options": [
+            "도록",
+            "는 데다가",
+            "며",
+            "자"
+          ],
+          "explain": "Mục đích: để trẻ tự học được → -도록."
+        },
+        {
+          "q": "목이 ___ 응원했더니 목소리가 안 나와요.",
+          "options": [
+            "터지도록",
+            "터지는 데다가",
+            "터지며",
+            "터진 척하며"
+          ],
+          "explain": "Mức độ: cổ vỡ ra → 목이 터지도록 (cổ vũ hết cỡ)."
+        },
+        {
+          "q": "Câu nào ĐÚNG?",
+          "options": [
+            "학생들이 이해하기 쉽도록 천천히 설명했어요.",
+            "학생들이 이해하기 쉽도록에 천천히 설명했어요.",
+            "학생들이 이해하기 쉬웠도록 천천히 설명했어요.",
+            "학생들이 이해하기 쉬우도록 천천히 설명했어요."
+          ],
+          "explain": "Thân + -도록, không chia thì quá khứ trước -도록."
+        },
+        {
+          "q": "Nghĩa của \"잊어버리지 않도록 메모해 두세요.\"",
+          "options": [
+            "Hãy ghi chú lại để không quên.",
+            "Vì quên nên đã ghi chú.",
+            "Dù ghi chú vẫn quên.",
+            "Đừng ghi chú nữa."
+          ],
+          "explain": "-지 않도록 = để không…"
+        }
+      ]
+    },
+    {
+      "pattern": "A/V -(으)ㄴ/는 데다가",
+      "title": "đã… lại còn…",
+      "note": [
+        "Thêm một sự việc cùng chiều vào sự việc trước: “không những… mà còn…”.",
+        "Động từ hiện tại -는 데다가; tính từ và quá khứ -(으)ㄴ 데다가; danh từ N인 데다가.",
+        "Hai vế phải cùng hướng (cùng tốt hoặc cùng xấu); vế sau hay có 도, 까지."
+      ],
+      "examples": [
+        [
+          "이 학원은 수업료가 싼 데다가 선생님들도 친절해요.",
+          "Trung tâm này học phí đã rẻ lại còn giáo viên thân thiện."
+        ],
+        [
+          "비가 오는 데다가 바람까지 불어서 너무 추워요.",
+          "Trời đã mưa lại còn có gió nên lạnh quá."
+        ],
+        [
+          "그 친구는 공부를 잘하는 데다가 운동도 잘해요.",
+          "Bạn ấy đã học giỏi lại còn chơi thể thao giỏi."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "요즘은 일이 많은 ___ 감기까지 걸려서 정말 힘들어요.",
+          "options": [
+            "데다가",
+            "도록",
+            "며",
+            "자"
+          ],
+          "explain": "Đã nhiều việc lại còn bị cảm → -(으)ㄴ 데다가."
+        },
+        {
+          "q": "그 식당은 음식이 ___ 데다가 가격도 싸요.",
+          "options": [
+            "맛있는",
+            "맛있을",
+            "맛있도록",
+            "맛있으며"
+          ],
+          "explain": "있다/없다 dùng -는 데다가 → 맛있는 데다가."
+        },
+        {
+          "q": "어제는 늦게 ___ 데다가 숙제도 안 가져와서 선생님께 혼났어요.",
+          "options": [
+            "온",
+            "오도록",
+            "오며",
+            "오자"
+          ],
+          "explain": "Quá khứ → -(으)ㄴ 데다가: 늦게 온 데다가."
+        },
+        {
+          "q": "Câu nào ĐÚNG?",
+          "options": [
+            "그 사람은 의사인 데다가 작가이기도 해요.",
+            "그 사람은 의사는 데다가 작가이기도 해요.",
+            "그 사람은 의사인도록 작가이기도 해요.",
+            "그 사람은 의사 데다가 작가이기도 해요."
+          ],
+          "explain": "Danh từ → N인 데다가."
+        },
+        {
+          "q": "Nghĩa của \"한국은 입시 경쟁이 치열한 데다가 사교육비도 많이 들어요.\"",
+          "options": [
+            "Ở Hàn Quốc cạnh tranh thi cử đã gay gắt lại còn tốn nhiều tiền học thêm.",
+            "Ở Hàn Quốc cạnh tranh gay gắt nhưng tiền học thêm rẻ.",
+            "Ở Hàn Quốc không cần học thêm vì thi dễ.",
+            "Ở Hàn Quốc học thêm để thi đỡ cạnh tranh."
+          ],
+          "explain": "-(으)ㄴ 데다가 = đã… lại còn…"
+        }
+      ]
+    },
+    {
+      "pattern": "A/V -(으)며",
+      "title": "và, đồng thời (văn viết)",
+      "note": [
+        "Nối hai vế ngang hàng, giống -고 nhưng trang trọng, hay dùng trong văn viết, tin tức, báo cáo.",
+        "Cũng diễn tả hai việc xảy ra cùng lúc, giống -(으)면서: 음악을 들으며 공부해요.",
+        "Danh từ: N(이)며. Có thể chia quá khứ: -았/었으며."
+      ],
+      "examples": [
+        [
+          "이 학교는 1950년에 세워졌으며 학생 수는 약 2,000명이다.",
+          "Trường này được lập năm 1950 và số học sinh khoảng 2.000 người."
+        ],
+        [
+          "그는 유명한 교육자이며 작가이다.",
+          "Ông ấy là nhà giáo dục nổi tiếng, đồng thời là nhà văn."
+        ],
+        [
+          "학생들은 노래를 부르며 운동장을 걸었다.",
+          "Học sinh vừa hát vừa đi quanh sân trường."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "이 대학은 서울에 ___ 외국인 학생이 많다.",
+          "options": [
+            "있으며",
+            "있도록",
+            "있는 척하며",
+            "있자"
+          ],
+          "explain": "Liệt kê trang trọng → 있으며."
+        },
+        {
+          "q": "새 교육 정책은 내년부터 ___ 모든 초등학교에 적용된다.",
+          "options": [
+            "시행되며",
+            "시행되도록",
+            "시행되자",
+            "시행되는 척하며"
+          ],
+          "explain": "Văn tin tức, nối 2 vế → -(으)며."
+        },
+        {
+          "q": "그녀는 피아니스트___ 음악 선생님이기도 하다.",
+          "options": [
+            "이며",
+            "이도록",
+            "인 척",
+            "이자마자"
+          ],
+          "explain": "Danh từ có phụ âm cuối → 이며."
+        },
+        {
+          "q": "Câu nào ĐÚNG?",
+          "options": [
+            "지난해 수험생은 50만 명이었으며 올해는 더 줄었다.",
+            "지난해 수험생은 50만 명이었으도록 올해는 더 줄었다.",
+            "지난해 수험생은 50만 명이었어며 올해는 더 줄었다.",
+            "지난해 수험생은 50만 명이며었 올해는 더 줄었다."
+          ],
+          "explain": "Quá khứ → -았/었으며."
+        },
+        {
+          "q": "Nghĩa của \"그는 커피를 마시며 신문을 읽었다.\"",
+          "options": [
+            "Anh ấy vừa uống cà phê vừa đọc báo.",
+            "Anh ấy uống cà phê để đọc báo.",
+            "Anh ấy đọc báo xong mới uống cà phê.",
+            "Anh ấy không uống cà phê mà đọc báo."
+          ],
+          "explain": "-(으)며 = vừa… vừa (đồng thời)."
+        }
+      ]
+    }
+  ],
+  "usage": [
+    {
+      "q": "한국에서는 초등학교와 중학교까지가 ___ 교육이에요.",
+      "options": [
+        "의무",
+        "조기",
+        "영재",
+        "평생"
+      ],
+      "explain": "Bắt buộc theo luật → 의무교육."
+    },
+    {
+      "q": "학교 수업만으로는 부족해서 저녁에 ___에 다녀요.",
+      "options": [
+        "학원",
+        "유치원",
+        "놀이방",
+        "협의회"
+      ],
+      "explain": "Học thêm buổi tối → 학원."
+    },
+    {
+      "q": "고등학교를 못 다닌 사람도 ___에 합격하면 대학에 갈 수 있어요.",
+      "options": [
+        "검정고시",
+        "내신 성적",
+        "특별 전형",
+        "총액"
+      ],
+      "explain": "Thi lấy bằng tương đương → 검정고시."
+    },
+    {
+      "q": "요즘 대학 입시는 ___이 아주 치열해요.",
+      "options": [
+        "경쟁",
+        "불황",
+        "물음",
+        "사설"
+      ],
+      "explain": "경쟁이 치열하다 = cạnh tranh gay gắt."
+    },
+    {
+      "q": "아이를 키우는 데 돈이 많이 들어서 ___에 부담이 돼요.",
+      "options": [
+        "가계",
+        "또래",
+        "정책",
+        "굴레"
+      ],
+      "explain": "Gánh nặng chi tiêu gia đình → 가계에 부담."
+    },
+    {
+      "q": "직장에 다니면서도 공부하고 싶은 사람은 ___ 대학교에서 수업을 들을 수 있어요.",
+      "options": [
+        "사이버",
+        "사립",
+        "국립",
+        "공립"
+      ],
+      "explain": "Học từ xa qua mạng → 사이버 대학교."
+    },
+    {
+      "q": "아이가 같은 반 ___ 친구들과 잘 어울려서 다행이에요.",
+      "options": [
+        "또래",
+        "구성원",
+        "원어민",
+        "입학사정관"
+      ],
+      "explain": "Bạn cùng lứa → 또래 친구."
+    },
+    {
+      "q": "졸업 후에 무엇을 해야 할지 몰라서 앞길이 ___.",
+      "options": [
+        "막막해요",
+        "일정해요",
+        "생산적이에요",
+        "현저해요"
+      ],
+      "explain": "Mờ mịt không biết làm gì → 막막하다."
+    },
+    {
+      "q": "정부는 사교육비를 줄이기 위한 새로운 ___을 발표했어요.",
+      "options": [
+        "정책",
+        "부작용",
+        "거부감",
+        "소속감"
+      ],
+      "explain": "Nhà nước công bố → 정책 (chính sách)."
+    }
+  ],
+  "listening": [
+    {
+      "listen": "가: 수시로 대학에 지원할 거예요? 나: 아니요, 내신 성적이 좋지 않아서 정시로 지원하려고요.",
+      "q": "Người thứ hai sẽ nộp hồ sơ theo đợt nào?",
+      "options": [
+        "Đợt tuyển chính (정시)",
+        "Đợt tuyển sớm (수시)",
+        "Diện tuyển đặc biệt",
+        "Chưa quyết định"
+      ],
+      "explain": "정시로 지원하려고요."
+    },
+    {
+      "listen": "가: 우리 아이를 영어 유치원에 보낼까 해요. 나: 너무 이른 조기교육은 오히려 거부감이 생길 수도 있대요.",
+      "q": "Người thứ hai lo điều gì?",
+      "options": [
+        "Giáo dục quá sớm có thể khiến trẻ bài xích",
+        "Học phí trường mẫu giáo đắt",
+        "Trẻ không có bạn cùng lứa",
+        "Giáo viên không phải người bản ngữ"
+      ],
+      "explain": "조기교육은 오히려 거부감이 생길 수도 있대요."
+    },
+    {
+      "listen": "가: 이번 주말에 무슨 계획 있어요? 나: 시험이 얼마 안 남아서 밤늦도록 도서관에서 공부해야 돼요.",
+      "q": "Cuối tuần người thứ hai sẽ làm gì?",
+      "options": [
+        "Học ở thư viện đến khuya",
+        "Đi chơi với bạn",
+        "Về quê",
+        "Đi học thêm ở trung tâm"
+      ],
+      "explain": "밤늦도록 도서관에서 공부해야 돼요."
+    },
+    {
+      "listen": "가: 그 학원은 어때요? 나: 집에서 가까운 데다가 선생님들도 잘 가르쳐 주셔서 좋아요.",
+      "q": "Người thứ hai nói gì về trung tâm?",
+      "options": [
+        "Gần nhà và giáo viên dạy tốt",
+        "Xa nhà nhưng học phí rẻ",
+        "Gần nhà nhưng giáo viên dạy chưa tốt",
+        "Học phí đắt và lớp đông"
+      ],
+      "explain": "가까운 데다가 선생님들도 잘 가르쳐 주셔서…"
+    },
+    {
+      "listen": "가: 회사 일이 끝나고 무엇을 배우세요? 나: 구청에서 운영하는 평생교육 센터에서 요리를 배워요.",
+      "q": "Người thứ hai học nấu ăn ở đâu?",
+      "options": [
+        "Trung tâm giáo dục suốt đời do quận điều hành",
+        "Trường cao đẳng",
+        "Trung tâm tư nhân gần công ty",
+        "Lớp học trực tuyến"
+      ],
+      "explain": "구청에서 운영하는 평생교육 센터…"
+    }
+  ],
+  "reading": {
+    "passage": "한국은 교육열이 아주 높은 나라입니다. 많은 학생들이 좋은 대학에 들어갈 수 있도록 학교 수업이 끝난 후에도 학원에 다닙니다. 그런데 사교육비가 많이 드는 데다가 학생들이 쉴 시간도 부족해서 문제가 되고 있습니다. 그래서 정부는 학교 안에서 방과 후 수업을 운영하며 사교육비를 줄이기 위한 여러 방안을 실시하고 있습니다.",
+    "passageVi": "Hàn Quốc là đất nước rất coi trọng việc học. Nhiều học sinh vẫn đi học thêm ở trung tâm sau giờ học ở trường để có thể vào được đại học tốt. Thế nhưng tiền học thêm đã tốn nhiều, học sinh lại còn thiếu thời gian nghỉ ngơi nên đang trở thành vấn đề. Vì vậy nhà nước vừa tổ chức các lớp học sau giờ học ngay trong trường, vừa thực hiện nhiều biện pháp để giảm tiền học thêm.",
+    "questions": [
+      {
+        "q": "Vì sao nhiều học sinh đi học thêm?",
+        "options": [
+          "Để có thể vào được đại học tốt",
+          "Vì ở trường không có giờ học",
+          "Vì nhà nước bắt buộc",
+          "Để gặp bạn cùng lứa"
+        ],
+        "explain": "좋은 대학에 들어갈 수 있도록 학원에 다닙니다."
+      },
+      {
+        "q": "Nhà nước đang làm gì?",
+        "options": [
+          "Tổ chức lớp sau giờ học trong trường để giảm tiền học thêm",
+          "Đóng cửa toàn bộ trung tâm học thêm",
+          "Tăng thời gian học ở trường lên gấp đôi",
+          "Cho học sinh nghỉ học thêm một ngày"
+        ],
+        "explain": "방과 후 수업을 운영하며 사교육비를 줄이기 위한 여러 방안을 실시하고 있습니다."
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "Viết 3–4 câu về hệ thống giáo dục hoặc chuyện thi cử ở nước bạn. Dùng -도록, -(으)ㄴ/는 데다가 và -(으)며.",
+    "samples": [
+      [
+        "베트남에서도 고등학교 졸업 시험은 아주 중요하며 대학 입학에도 영향을 줘요.",
+        "Ở Việt Nam kỳ thi tốt nghiệp THPT cũng rất quan trọng và ảnh hưởng tới việc vào đại học."
+      ],
+      [
+        "그래서 많은 학생들이 좋은 점수를 받을 수 있도록 학원에 다녀요.",
+        "Vì vậy nhiều học sinh đi học thêm để được điểm cao."
+      ],
+      [
+        "그런데 학원비가 비싼 데다가 쉬는 시간도 부족해서 힘들어하는 학생이 많아요.",
+        "Nhưng tiền học thêm đã đắt lại còn thiếu thời gian nghỉ nên nhiều học sinh thấy mệt mỏi."
+      ],
+      [
+        "저는 학생들이 자율적으로 공부하는 습관을 가졌으면 좋겠어요.",
+        "Tôi mong học sinh có thói quen tự giác học."
+      ]
+    ],
+    "tips": "-도록: để…/đến mức… -(으)ㄴ/는 데다가: đã… lại còn… (hai ý cùng chiều). -(으)며: “và” trong văn viết, hợp với câu mở đầu trang trọng."
+  },
+  "topik": [
+    {
+      "type": "blank",
+      "q": "학생들이 수업 내용을 잘 이해할 수 (    ) 그림을 많이 보여 줬어요.",
+      "options": [
+        "있도록",
+        "있는 데다가",
+        "있으며",
+        "있자"
+      ],
+      "explain": "Mục đích “để có thể hiểu” → -도록."
+    },
+    {
+      "type": "blank",
+      "q": "이 학교는 시설이 (    ) 장학금도 많아서 인기가 많아요.",
+      "options": [
+        "좋은 데다가",
+        "좋도록",
+        "좋은 척하며",
+        "좋자"
+      ],
+      "explain": "Đã… lại còn… → -(으)ㄴ 데다가."
+    },
+    {
+      "type": "blank",
+      "q": "올해 수험생 수는 작년보다 크게 (    ) 경쟁률도 낮아졌다.",
+      "options": [
+        "줄었으며",
+        "줄도록",
+        "준 척하며",
+        "줄었더니"
+      ],
+      "explain": "Văn tin tức nối hai vế → -았/었으며."
+    },
+    {
+      "type": "similar",
+      "q": "아이가 혼자 할 수 __있도록__ 옆에서 도와주세요.",
+      "options": [
+        "있게",
+        "있으면",
+        "있는데",
+        "있지만"
+      ],
+      "explain": "-도록 (mục đích) ≈ -게."
+    },
+    {
+      "type": "similar",
+      "q": "그 선생님은 설명을 잘하시는 __데다가__ 아주 친절하세요.",
+      "options": [
+        "뿐만 아니라",
+        "반면에",
+        "대신에",
+        "바람에"
+      ],
+      "explain": "-는 데다가 ≈ -(으)ㄹ 뿐만 아니라 (không chỉ… mà còn)."
+    },
+    {
+      "type": "notice",
+      "passage": "📚 구민 평생교육 강좌 안내\n· 강좌: 한국어 회화, 컴퓨터 기초, 요리\n· 시간: 평일 19:00~21:00 / 토 10:00~12:00\n· 대상: 우리 구에 거주하는 성인 누구나\n· 수업료: 무료 (재료비 별도)\n· 신청: 구청 방문 또는 홈페이지",
+      "passageVi": "Hướng dẫn khóa học giáo dục suốt đời cho cư dân quận. Khóa: hội thoại tiếng Hàn, tin học cơ bản, nấu ăn. Giờ học: ngày thường 19–21 giờ / thứ Bảy 10–12 giờ. Đối tượng: mọi người trưởng thành sống ở quận. Học phí: miễn phí (nguyên liệu tính riêng). Đăng ký: đến UBND quận hoặc qua trang web.",
+      "q": "이 글의 내용과 같은 것을 고르십시오.",
+      "options": [
+        "주말에도 수업을 들을 수 있습니다.",
+        "수업료를 내야 합니다.",
+        "고등학생만 신청할 수 있습니다.",
+        "인터넷으로만 신청할 수 있습니다."
+      ],
+      "explain": "토 10:00~12:00 → có lớp thứ Bảy."
+    },
+    {
+      "type": "order",
+      "passage": "(가) 그래서 시험 날이 되면 온 나라가 긴장합니다.\n(나) 이처럼 한국에서 수능은 학생 개인만의 일이 아닙니다.\n(다) 한국의 고등학교 3학년 학생들은 11월에 대학수학능력시험을 치릅니다.\n(라) 듣기 시험 시간에는 비행기도 날지 않으며 회사들도 출근 시간을 늦춥니다.",
+      "passageVi": "(다) Học sinh lớp 12 Hàn Quốc thi năng lực vào đại học vào tháng 11. (가) Vì vậy đến ngày thi cả nước đều căng thẳng. (라) Trong giờ thi nghe máy bay cũng không bay và các công ty lùi giờ đi làm. (나) Như vậy, ở Hàn Quốc kỳ thi 수능 không phải chuyện của riêng học sinh.",
+      "q": "다음을 순서대로 맞게 배열한 것을 고르십시오.",
+      "options": [
+        "(다)-(가)-(라)-(나)",
+        "(다)-(라)-(가)-(나)",
+        "(가)-(다)-(라)-(나)",
+        "(다)-(가)-(나)-(라)"
+      ],
+      "explain": "(다) giới thiệu kỳ thi → (가) 그래서 cả nước căng thẳng → (라) ví dụ: cấm máy bay, đi làm muộn → (나) 이처럼 kết luận."
+    },
+    {
+      "type": "main",
+      "passage": "많은 부모들이 아이를 좋은 학원에 보내기 위해 많은 돈을 들입니다. 하지만 아이는 부모의 말과 행동을 보며 자랍니다. 아무리 좋은 학원에 다녀도 집에서 바른 습관을 배우지 못하면 소용이 없습니다. 아이에게 가장 먼저 필요한 것은 바로 가정교육입니다.",
+      "passageVi": "Nhiều cha mẹ bỏ ra rất nhiều tiền để cho con học trung tâm tốt. Nhưng trẻ lớn lên bằng cách nhìn lời nói và hành động của cha mẹ. Dù học trung tâm tốt đến đâu mà ở nhà không học được thói quen đúng đắn thì cũng vô ích. Điều trẻ cần trước tiên chính là giáo dục trong gia đình.",
+      "q": "다음 글의 중심 생각으로 알맞은 것을 고르십시오.",
+      "options": [
+        "아이에게 가장 중요한 교육은 가정교육이다.",
+        "아이는 일찍 학원에 보내는 것이 좋다.",
+        "학교 교육만으로는 부족하다.",
+        "부모는 아이와 많이 놀아 줘야 한다."
+      ],
+      "explain": "Ý chính nằm ở câu cuối: giáo dục gia đình quan trọng nhất."
+    },
+    {
+      "type": "dialog",
+      "lines": [
+        [
+          "남자",
+          "수진 씨, 요즘 대학교에 다닌다면서요?"
+        ],
+        [
+          "여자",
+          "네, 사이버 대학교에서 경영학을 공부하고 있어요."
+        ],
+        [
+          "남자",
+          "회사 다니면서 공부하기 힘들지 않아요?"
+        ],
+        [
+          "여자",
+          "퇴근하고 집에서 온라인으로 수업을 들어서 괜찮아요."
+        ]
+      ],
+      "linesVi": "Nam: Su-jin, nghe nói dạo này chị học đại học à? Nữ: Vâng, tôi đang học quản trị kinh doanh ở đại học từ xa. Nam: Vừa đi làm vừa học không vất vả sao? Nữ: Tan làm tôi về nhà học trực tuyến nên ổn.",
+      "q": "들은 내용과 같은 것을 고르십시오.",
+      "options": [
+        "여자는 퇴근 후에 온라인으로 공부합니다.",
+        "여자는 회사를 그만두었습니다.",
+        "남자는 사이버 대학교에 다닙니다.",
+        "여자는 주말마다 학교에 갑니다."
+      ],
+      "explain": "퇴근하고 집에서 온라인으로 수업을 들어요."
+    },
+    {
+      "type": "dialog",
+      "lines": [
+        [
+          "여자",
+          "우리 아이가 수학을 너무 어려워해서 학원에 보낼까 해요."
+        ],
+        [
+          "남자",
+          "그 학원은 수업료가 비싼 데다가 숙제도 많대요."
+        ],
+        [
+          "여자",
+          "그래요? 그럼 바로 등록하지 말고 이번 주에 학원에 가서 상담부터 받아 봐야겠어요."
+        ],
+        [
+          "남자",
+          "네, 그게 좋겠어요."
+        ]
+      ],
+      "linesVi": "Nữ: Con tôi thấy môn toán khó quá nên tôi định cho nó đi học thêm. Nam: Nghe nói trung tâm đó học phí đã đắt lại còn nhiều bài tập. Nữ: Thế à? Vậy tôi không đăng ký ngay mà tuần này phải đến trung tâm nghe tư vấn trước đã. Nam: Vâng, như thế là tốt nhất.",
+      "q": "여자가 할 행동으로 알맞은 것을 고르십시오.",
+      "options": [
+        "학원에 상담을 받으러 갑니다.",
+        "아이를 학원에 등록시킵니다.",
+        "아이 선생님께 전화합니다.",
+        "온라인 수업을 신청합니다."
+      ],
+      "explain": "이번 주에 학원에 가서 상담부터 받아 봐야겠어요."
+    }
+  ],
+  "fillWriting": [
+    {
+      "text": "제목: 방과 후 수업 신청 안내\n다음 달부터 학교에서 방과 후 수업을 ( ㉠ ). 영어, 미술, 축구 등 다양한 수업이 있습니다. 수업을 듣고 싶은 학생은 이번 주 금요일까지 담임 선생님께 신청서를 ( ㉡ ).",
+      "textVi": "Tiêu đề: Hướng dẫn đăng ký lớp sau giờ học. Từ tháng sau nhà trường ( ㉠ ) lớp học sau giờ học. Có nhiều lớp như tiếng Anh, mỹ thuật, bóng đá. Học sinh muốn học xin ( ㉡ ) đơn đăng ký cho giáo viên chủ nhiệm trước thứ Sáu tuần này.",
+      "blanks": [
+        {
+          "mark": "㉠",
+          "answers": [
+            "실시합니다",
+            "운영합니다"
+          ]
+        },
+        {
+          "mark": "㉡",
+          "answers": [
+            "제출해 주시기 바랍니다",
+            "내 주십시오"
+          ]
+        }
+      ],
+      "tips": "㉠ thông báo việc nhà trường làm → 실시합니다 / 운영합니다. ㉡ lời đề nghị trang trọng cuối thông báo: -아/어 주시기 바랍니다."
+    },
+    {
+      "text": "요즘 아이들은 학교가 끝나면 바로 학원에 갑니다. 학원에서 늦게까지 공부하는 데다가 숙제도 많아서 ( ㉠ ). 그래서 아이들은 친구와 놀거나 운동할 시간이 거의 없습니다. 아이들이 건강하게 자랄 수 있도록 부모와 학교가 함께 ( ㉡ ).",
+      "textVi": "Ngày nay trẻ em vừa tan trường là đến ngay trung tâm học thêm. Ở trung tâm đã học đến muộn lại còn nhiều bài tập nên ( ㉠ ). Vì vậy trẻ hầu như không có thời gian chơi với bạn hay vận động. Để trẻ lớn lên khỏe mạnh, cha mẹ và nhà trường cần cùng ( ㉡ ).",
+      "blanks": [
+        {
+          "mark": "㉠",
+          "answers": [
+            "쉴 시간이 없습니다",
+            "잠이 부족합니다"
+          ]
+        },
+        {
+          "mark": "㉡",
+          "answers": [
+            "노력해야 합니다",
+            "방법을 찾아야 합니다"
+          ]
+        }
+      ],
+      "tips": "㉠ hậu quả của “đã học muộn lại còn nhiều bài tập”, câu sau nói thiếu thời gian → 쉴 시간이 없습니다. ㉡ -도록 + nghĩa vụ chung: -아/어야 합니다."
+    }
+  ]
+}
