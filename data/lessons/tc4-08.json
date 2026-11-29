@@ -1,0 +1,866 @@
+{
+  "id": "tc4-08",
+  "title": "Thời gian rảnh",
+  "ko": "여가 생활",
+  "goal": "Nói về hoạt động giải trí, câu lạc bộ, phát triển bản thân; dùng “thấy rằng…”, “chính … mới là” và “đáng để …”.",
+  "vocab": [
+    {
+      "group": "Hoạt động giải trí",
+      "words": [
+        [
+          "레포츠",
+          "thể thao giải trí (leisure sports)"
+        ],
+        [
+          "체험",
+          "sự trải nghiệm"
+        ],
+        [
+          "사회 활동",
+          "hoạt động xã hội"
+        ],
+        [
+          "관람",
+          "sự xem, thưởng lãm (phim, triển lãm…)"
+        ],
+        [
+          "휴식",
+          "sự nghỉ ngơi"
+        ],
+        [
+          "취미 활동을 하다",
+          "làm hoạt động sở thích"
+        ],
+        [
+          "문화생활을 하다",
+          "tham gia hoạt động văn hóa"
+        ]
+      ]
+    },
+    {
+      "group": "Thời gian rảnh",
+      "words": [
+        [
+          "여가 시설",
+          "cơ sở vui chơi giải trí"
+        ],
+        [
+          "여가 문화",
+          "văn hóa giải trí"
+        ],
+        [
+          "여가를 즐기다",
+          "tận hưởng thời gian rảnh"
+        ],
+        [
+          "시간을 내다",
+          "dành (sắp xếp) thời gian"
+        ],
+        [
+          "투자하다",
+          "đầu tư"
+        ],
+        [
+          "알차다",
+          "bổ ích, đầy ý nghĩa"
+        ],
+        [
+          "활용하다",
+          "tận dụng, sử dụng"
+        ]
+      ]
+    },
+    {
+      "group": "Lợi ích",
+      "words": [
+        [
+          "창의적",
+          "có óc sáng tạo"
+        ],
+        [
+          "정신적",
+          "về mặt tinh thần"
+        ],
+        [
+          "활기차다",
+          "tràn đầy sức sống"
+        ],
+        [
+          "재충전하다",
+          "nạp lại năng lượng"
+        ],
+        [
+          "활력소가 되다",
+          "trở thành nguồn sinh lực"
+        ],
+        [
+          "자기 계발",
+          "phát triển bản thân"
+        ],
+        [
+          "체력을 키우다",
+          "rèn luyện thể lực"
+        ]
+      ]
+    },
+    {
+      "group": "Từ mới trong bài",
+      "words": [
+        [
+          "가야금",
+          "đàn gayageum (đàn tranh Hàn)"
+        ],
+        [
+          "경쟁력",
+          "sức cạnh tranh"
+        ],
+        [
+          "고소공포증",
+          "chứng sợ độ cao"
+        ],
+        [
+          "구체화하다",
+          "cụ thể hóa"
+        ],
+        [
+          "귀찮다",
+          "phiền, lười làm"
+        ],
+        [
+          "다도",
+          "trà đạo"
+        ],
+        [
+          "더욱",
+          "càng, hơn nữa"
+        ],
+        [
+          "던지다",
+          "ném, quăng"
+        ],
+        [
+          "돌아보다",
+          "nhìn lại"
+        ],
+        [
+          "마련하다",
+          "chuẩn bị, sắp xếp sẵn"
+        ],
+        [
+          "막상",
+          "đến khi thực sự (làm)"
+        ],
+        [
+          "명상",
+          "thiền định"
+        ],
+        [
+          "물음",
+          "câu hỏi"
+        ],
+        [
+          "방안",
+          "phương án"
+        ],
+        [
+          "상류층",
+          "tầng lớp thượng lưu"
+        ],
+        [
+          "생산적",
+          "mang tính sản xuất, hiệu quả"
+        ],
+        [
+          "실시하다",
+          "thực thi, tiến hành"
+        ],
+        [
+          "암벽등반",
+          "leo vách đá"
+        ],
+        [
+          "에너지",
+          "năng lượng"
+        ],
+        [
+          "운영하다",
+          "vận hành, điều hành"
+        ],
+        [
+          "일부",
+          "một phần"
+        ],
+        [
+          "일석이조",
+          "một công đôi việc"
+        ],
+        [
+          "장비",
+          "trang thiết bị"
+        ],
+        [
+          "재즈댄스",
+          "nhảy jazz"
+        ],
+        [
+          "전부",
+          "toàn bộ, tất cả"
+        ],
+        [
+          "조화",
+          "sự hài hòa"
+        ],
+        [
+          "지속적",
+          "liên tục, bền vững"
+        ],
+        [
+          "지원",
+          "sự hỗ trợ, tài trợ"
+        ],
+        [
+          "패러글라이딩",
+          "dù lượn"
+        ],
+        [
+          "헬스",
+          "tập thể hình (gym)"
+        ],
+        [
+          "형편",
+          "hoàn cảnh, điều kiện"
+        ]
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "A/V -더라고(요)",
+      "title": "thấy rằng…, hóa ra… (kể điều mình đã trải qua)",
+      "note": [
+        "Người nói kể lại điều chính mình đã thấy, nghe, cảm nhận trong quá khứ.",
+        "Gắn vào thân: 재미있더라고요, 많더라고요; danh từ: N(이)더라고요; việc đã xong trước lúc thấy: -았/었더라고요.",
+        "Thường không dùng cho hành động của chính mình; với cảm xúc của bản thân thì dùng được (힘들더라고요)."
+      ],
+      "examples": [
+        [
+          "요즘 등산 동호회에 가입하는 사람이 많더라고요.",
+          "Dạo này thấy nhiều người tham gia câu lạc bộ leo núi lắm."
+        ],
+        [
+          "어제 처음 요가를 해 봤는데 생각보다 힘들더라고요.",
+          "Hôm qua lần đầu tập yoga, thấy mệt hơn tôi tưởng."
+        ],
+        [
+          "그 공연장은 주차장이 아주 넓더라고요.",
+          "Nhà hát đó bãi đỗ xe rộng lắm."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "어제 그 영화를 봤는데 정말 ___.",
+          "options": [
+            "재미있더라고요",
+            "재미있을 거예요",
+            "재미있었으면 좋겠어요",
+            "재미있기 쉬워요"
+          ],
+          "explain": "Đã xem và kể lại cảm nhận → -더라고요."
+        },
+        {
+          "q": "A: 새로 생긴 볼링장에 가 봤어요? B: 네, 시설이 아주 ___.",
+          "options": [
+            "깨끗하더라고요",
+            "깨끗할 만해요",
+            "깨끗하곤 해요",
+            "깨끗하려면요"
+          ],
+          "explain": "Đã đến và thấy → -더라고요."
+        },
+        {
+          "q": "A: 민수 씨 봤어요? B: 아까 보니까 도서관에서 ___.",
+          "options": [
+            "공부하더라고요",
+            "공부했으면 좋겠어요",
+            "공부할 만해요",
+            "공부하기 바라요"
+          ],
+          "explain": "Tận mắt thấy người khác đang làm → -더라고요."
+        },
+        {
+          "q": "Câu nào ĐÚNG?",
+          "options": [
+            "제주도는 바람이 많이 불더라고요.",
+            "제주도는 바람이 많이 부더라고요.",
+            "제주도는 바람이 많이 불던라고요.",
+            "제주도는 바람이 많이 불더고라요."
+          ],
+          "explain": "불다 + 더라고요 → 불더라고요 (ㄹ không rơi trước ㄷ)."
+        },
+        {
+          "q": "Nghĩa của \"직접 해 보니까 암벽등반이 생각보다 어렵지 않더라고요.\"",
+          "options": [
+            "Tự làm thử thì thấy leo vách đá không khó như tôi nghĩ.",
+            "Tôi nghĩ leo vách đá sẽ không khó.",
+            "Nghe nói leo vách đá không khó.",
+            "Tôi chưa từng thử leo vách đá."
+          ],
+          "explain": "-더라고요 = kể điều tự mình trải qua."
+        }
+      ]
+    },
+    {
+      "pattern": "N(이)야말로",
+      "title": "chính N mới là…",
+      "note": [
+        "Nhấn mạnh, khẳng định N đúng là cái nhất, đáng nói nhất.",
+        "Danh từ có phụ âm cuối + 이야말로, nguyên âm + 야말로: 등산이야말로, 요가야말로.",
+        "Đáp lời cảm ơn/xin lỗi: 저야말로 감사합니다 (chính tôi mới phải cảm ơn)."
+      ],
+      "examples": [
+        [
+          "등산이야말로 돈이 적게 드는 좋은 여가 활동이에요.",
+          "Leo núi mới chính là hoạt động giải trí tốt mà tốn ít tiền."
+        ],
+        [
+          "이번 여행이야말로 제 인생 최고의 여행이었어요.",
+          "Chính chuyến đi lần này là chuyến đi tuyệt nhất đời tôi."
+        ],
+        [
+          "건강이야말로 가장 소중한 재산이에요.",
+          "Sức khỏe mới chính là tài sản quý giá nhất."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "운동___ 스트레스를 푸는 가장 좋은 방법이에요.",
+          "options": [
+            "이야말로",
+            "야말로",
+            "이나마",
+            "조차"
+          ],
+          "explain": "운동 có phụ âm cuối → 이야말로."
+        },
+        {
+          "q": "A: 한국을 대표하는 음식이 뭐예요? B: 김치___ 한국을 대표하는 음식이지요.",
+          "options": [
+            "야말로",
+            "이야말로",
+            "마저",
+            "밖에"
+          ],
+          "explain": "김치 kết thúc bằng nguyên âm → 야말로."
+        },
+        {
+          "q": "A: 도와주셔서 정말 감사합니다. B: 아니에요. 저___ 감사합니다.",
+          "options": [
+            "야말로",
+            "이야말로",
+            "까지",
+            "부터"
+          ],
+          "explain": "Đáp lời cảm ơn → 저야말로 (chính tôi mới phải cảm ơn)."
+        },
+        {
+          "q": "Câu nào ĐÚNG?",
+          "options": [
+            "요가야말로 집에서도 쉽게 할 수 있는 운동이에요.",
+            "요가이야말로 집에서도 쉽게 할 수 있는 운동이에요.",
+            "요가야말로서 집에서도 쉽게 할 수 있는 운동이에요.",
+            "요가말로야 집에서도 쉽게 할 수 있는 운동이에요."
+          ],
+          "explain": "요가 (nguyên âm) + 야말로."
+        },
+        {
+          "q": "Nghĩa của \"자기 계발이야말로 가장 좋은 투자예요.\"",
+          "options": [
+            "Chính phát triển bản thân mới là khoản đầu tư tốt nhất.",
+            "Phát triển bản thân cũng là một khoản đầu tư.",
+            "Đầu tư tốt nhất không phải là phát triển bản thân.",
+            "Phát triển bản thân tốn nhiều tiền đầu tư."
+          ],
+          "explain": "(이)야말로 = chính … mới là."
+        }
+      ]
+    },
+    {
+      "pattern": "V -(으)ㄹ 만하다",
+      "title": "đáng để …, … cũng được",
+      "note": [
+        "Diễn tả việc có giá trị để làm: 볼 만한 영화 (phim đáng xem).",
+        "Còn có nghĩa “ở mức chấp nhận được”: 처음엔 힘들었는데 이제 할 만해요.",
+        "Thân có phụ âm cuối + -을 만하다, nguyên âm/ㄹ + -ㄹ 만하다: 읽을 만하다, 볼 만하다, 살 만하다."
+      ],
+      "examples": [
+        [
+          "이 공연은 한번 볼 만해요.",
+          "Buổi biểu diễn này đáng xem một lần."
+        ],
+        [
+          "서울에서 가 볼 만한 곳 좀 추천해 주세요.",
+          "Giới thiệu giúp tôi vài nơi đáng đến ở Seoul."
+        ],
+        [
+          "처음에는 힘들었는데 이제는 할 만해요.",
+          "Lúc đầu thì vất vả nhưng giờ thì làm được rồi."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "그 영화는 정말 ___ 만해요. 꼭 보세요.",
+          "options": [
+            "볼",
+            "보는",
+            "본",
+            "보고"
+          ],
+          "explain": "V + -(으)ㄹ 만하다 → 볼 만하다."
+        },
+        {
+          "q": "A: 이 근처에 ___ 만한 식당이 있어요? B: 저 식당이 괜찮아요.",
+          "options": [
+            "갈",
+            "가는",
+            "간",
+            "가던"
+          ],
+          "explain": "가다 → 갈 만한 + N."
+        },
+        {
+          "q": "A: 새로 시작한 일은 어때요? B: 처음엔 힘들었는데 지금은 ___.",
+          "options": [
+            "할 만해요",
+            "할 뻔해요",
+            "하곤 했어요",
+            "하기 바라요"
+          ],
+          "explain": "Ở mức làm được → 할 만하다."
+        },
+        {
+          "q": "Câu nào ĐÚNG?",
+          "options": [
+            "이 책은 읽을 만해요.",
+            "이 책은 읽는 만해요.",
+            "이 책은 읽만해요.",
+            "이 책은 읽을 만해해요."
+          ],
+          "explain": "읽다 (phụ âm cuối) → 읽을 만하다."
+        },
+        {
+          "q": "Nghĩa của \"주말에 가 볼 만한 곳이 있으면 알려 주세요.\"",
+          "options": [
+            "Nếu có chỗ nào đáng đi cuối tuần thì chỉ cho tôi nhé.",
+            "Cuối tuần tôi đã đi một chỗ rất hay.",
+            "Cuối tuần đừng đi đâu cả.",
+            "Tôi muốn ở nhà vào cuối tuần."
+          ],
+          "explain": "-(으)ㄹ 만하다 = đáng để làm."
+        }
+      ]
+    }
+  ],
+  "usage": [
+    {
+      "q": "바빠도 일주일에 한 번은 ___을 내서 운동을 해요.",
+      "options": [
+        "시간",
+        "장비",
+        "물음",
+        "형편"
+      ],
+      "explain": "Dành thời gian → 시간을 내다."
+    },
+    {
+      "q": "같은 취미를 가진 사람들끼리 모인 ___에 가입했어요.",
+      "options": [
+        "동호회",
+        "사찰",
+        "분야",
+        "방안"
+      ],
+      "explain": "Câu lạc bộ cùng sở thích → 동호회."
+    },
+    {
+      "q": "주말에 푹 쉬면서 몸과 마음을 ___ 월요일에 힘이 나요.",
+      "options": [
+        "재충전해서",
+        "구체화해서",
+        "실시해서",
+        "포함돼서"
+      ],
+      "explain": "Nạp lại năng lượng → 재충전하다."
+    },
+    {
+      "q": "높은 곳에 올라가면 너무 무서워요. ___이 있거든요.",
+      "options": [
+        "고소공포증",
+        "경쟁력",
+        "상류층",
+        "일석이조"
+      ],
+      "explain": "Sợ độ cao → 고소공포증."
+    },
+    {
+      "q": "운동도 하고 친구도 사귈 수 있으니까 ___예요.",
+      "options": [
+        "일석이조",
+        "고소공포증",
+        "다도",
+        "명상"
+      ],
+      "explain": "Một công đôi việc → 일석이조."
+    },
+    {
+      "q": "등산을 시작하려면 먼저 등산화 같은 ___를 준비해야 해요.",
+      "options": [
+        "장비",
+        "물음",
+        "조화",
+        "지원"
+      ],
+      "explain": "Đồ dùng, thiết bị → 장비."
+    },
+    {
+      "q": "바쁜 직장인에게 취미 생활은 생활의 ___가 돼요.",
+      "options": [
+        "활력소",
+        "고소공포증",
+        "상류층",
+        "경쟁력"
+      ],
+      "explain": "Nguồn sinh lực → 활력소가 되다."
+    },
+    {
+      "q": "이번 방학을 ___ 보내려고 계획을 세웠어요.",
+      "options": [
+        "알차게",
+        "귀찮게",
+        "곱게",
+        "마땅하게"
+      ],
+      "explain": "Trải qua một cách bổ ích → 알차게 보내다."
+    },
+    {
+      "q": "여행을 가고 싶었는데 ___ 떠나려고 하니까 귀찮아졌어요.",
+      "options": [
+        "막상",
+        "더욱",
+        "전부",
+        "일부"
+      ],
+      "explain": "Đến khi thực sự làm → 막상."
+    }
+  ],
+  "listening": [
+    {
+      "listen": "가: 요즘 퇴근 후에 뭐 해요? 나: 요가를 배우고 있어요. 해 보니까 생각보다 어렵더라고요.",
+      "q": "Người thứ hai thấy yoga thế nào?",
+      "options": [
+        "Khó hơn mình nghĩ",
+        "Dễ hơn mình nghĩ",
+        "Không thú vị",
+        "Học phí rất đắt"
+      ],
+      "explain": "생각보다 어렵더라고요."
+    },
+    {
+      "listen": "가: 이번 주말에 볼 만한 공연이 있어요? 나: 시청 앞에서 하는 재즈 공연이 볼 만하대요. 무료래요.",
+      "q": "Cuối tuần có buổi biểu diễn nào đáng xem?",
+      "options": [
+        "Biểu diễn jazz miễn phí trước tòa thị chính",
+        "Phim mới ở rạp chiếu",
+        "Biểu diễn gayageum ở chùa",
+        "Triển lãm tranh có thu phí"
+      ],
+      "explain": "시청 앞에서 하는 재즈 공연 … 무료래요."
+    },
+    {
+      "listen": "가: 패러글라이딩 해 봤어요? 나: 아니요, 저는 고소공포증이 있어서 못 해요.",
+      "q": "Vì sao người thứ hai không chơi dù lượn?",
+      "options": [
+        "Vì sợ độ cao",
+        "Vì đắt quá",
+        "Vì không có thời gian",
+        "Vì đang bị thương"
+      ],
+      "explain": "고소공포증이 있어서 못 해요."
+    },
+    {
+      "listen": "가: 스트레스 풀 때 뭐가 제일 좋아요? 나: 저는 명상이야말로 최고의 방법이라고 생각해요.",
+      "q": "Theo người thứ hai, cách giải tỏa căng thẳng tốt nhất là gì?",
+      "options": [
+        "Thiền",
+        "Leo núi",
+        "Chạy marathon",
+        "Chơi bowling"
+      ],
+      "explain": "명상이야말로 최고의 방법."
+    },
+    {
+      "listen": "가: 마라톤 동호회에 가입했다면서요? 나: 네, 체력도 키우고 친구도 사귈 수 있어서 일석이조예요.",
+      "q": "Người thứ hai nói gì về câu lạc bộ marathon?",
+      "options": [
+        "Vừa rèn thể lực vừa có thêm bạn",
+        "Rất tốn tiền",
+        "Sắp rời câu lạc bộ",
+        "Toàn chạy một mình"
+      ],
+      "explain": "체력도 키우고 친구도 사귈 수 있어서 일석이조."
+    }
+  ],
+  "reading": {
+    "passage": "요즘 직장인들 사이에서 퇴근 후나 주말에 자기 계발을 하는 사람이 늘고 있습니다. 예전에는 여가 시간에 주로 집에서 쉬거나 텔레비전을 봤지만 요즘은 외국어나 악기를 배우고, 운동 동호회에 가입하는 사람이 많습니다. 기타를 배우기 시작한 회사원 김 씨는 \"처음에는 귀찮았는데 막상 해 보니까 스트레스도 풀리고 생활에 활력이 생기더라고요.\"라고 말했습니다. 여가 시간을 알차게 보내는 것이야말로 자신을 위한 가장 좋은 투자일 것입니다.",
+    "passageVi": "Gần đây trong giới nhân viên văn phòng, số người phát triển bản thân sau giờ làm hoặc cuối tuần đang tăng lên. Trước đây thời gian rảnh người ta chủ yếu nghỉ ở nhà hoặc xem tivi, nhưng giờ nhiều người học ngoại ngữ, nhạc cụ, tham gia câu lạc bộ thể thao. Anh Kim, nhân viên văn phòng mới bắt đầu học guitar, nói: “Lúc đầu thấy lười, nhưng đến khi học thật thì thấy giải tỏa được căng thẳng, cuộc sống có thêm sinh lực.” Dùng thời gian rảnh một cách bổ ích có lẽ chính là khoản đầu tư tốt nhất cho bản thân.",
+    "questions": [
+      {
+        "q": "Anh Kim cảm thấy thế nào sau khi học guitar?",
+        "options": [
+          "Giải tỏa căng thẳng, cuộc sống có thêm sinh lực",
+          "Mệt hơn vì phải học sau giờ làm",
+          "Muốn bỏ ngay vì khó",
+          "Không còn thời gian nghỉ ngơi"
+        ],
+        "explain": "스트레스도 풀리고 생활에 활력이 생기더라고요."
+      },
+      {
+        "q": "Theo bài, trước đây người ta thường dùng thời gian rảnh thế nào?",
+        "options": [
+          "Nghỉ ở nhà hoặc xem tivi",
+          "Học ngoại ngữ",
+          "Tham gia câu lạc bộ thể thao",
+          "Học nhạc cụ"
+        ],
+        "explain": "예전에는 … 집에서 쉬거나 텔레비전을 봤지만."
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "Viết 3–4 câu về hoạt động giải trí bạn thích. Dùng -더라고요, (이)야말로 và -(으)ㄹ 만하다.",
+    "samples": [
+      [
+        "저는 지난달부터 수영을 배우고 있어요.",
+        "Tôi học bơi từ tháng trước."
+      ],
+      [
+        "처음에는 무서웠는데 배워 보니까 생각보다 재미있더라고요.",
+        "Lúc đầu thấy sợ nhưng học rồi mới thấy vui hơn tôi nghĩ."
+      ],
+      [
+        "수영이야말로 온몸을 쓰는 운동이라서 건강에 좋아요.",
+        "Chính bơi lội là môn vận động toàn thân nên rất tốt cho sức khỏe."
+      ],
+      [
+        "동네 수영장은 시설도 깨끗하고 값도 싸서 다닐 만해요.",
+        "Bể bơi gần nhà sạch sẽ lại rẻ nên rất đáng để đi."
+      ]
+    ],
+    "tips": "-더라고요: kể điều mình trải qua. (이)야말로: nhấn mạnh “chính … mới là”. -(으)ㄹ 만하다: đáng làm / làm được."
+  },
+  "topik": [
+    {
+      "type": "blank",
+      "q": "어제 처음 볼링을 쳐 봤는데 생각보다 (    ).",
+      "options": [
+        "재미있더라고요",
+        "재미있을 만해요",
+        "재미있곤 해요",
+        "재미있었으면 해요"
+      ],
+      "explain": "Đã thử và kể lại cảm nhận → -더라고요."
+    },
+    {
+      "type": "blank",
+      "q": "이 박물관은 한국 역사를 배울 수 있어서 한번 (    ).",
+      "options": [
+        "가 볼 만해요",
+        "가 보곤 했어요",
+        "가 봤더라고요",
+        "가 볼 뻔했어요"
+      ],
+      "explain": "Đáng để đến → -(으)ㄹ 만하다."
+    },
+    {
+      "type": "blank",
+      "q": "규칙적인 운동(    ) 건강을 지키는 가장 좋은 방법입니다.",
+      "options": [
+        "이야말로",
+        "처럼",
+        "이든지",
+        "에다가"
+      ],
+      "explain": "Nhấn mạnh “chính … mới là” → 운동이야말로."
+    },
+    {
+      "type": "similar",
+      "q": "직접 가 보니까 경치가 __아름답더라고요__.",
+      "options": [
+        "아름다웠어요",
+        "아름다울 거예요",
+        "아름답다고 들었어요",
+        "아름답지 않았어요"
+      ],
+      "explain": "-더라고요 = tự mình thấy (quá khứ) → 아름다웠어요."
+    },
+    {
+      "type": "similar",
+      "q": "이 식당 음식은 값에 비해 __먹을 만해요__.",
+      "options": [
+        "먹기에 괜찮아요",
+        "먹을 수 없어요",
+        "먹어야 해요",
+        "먹은 적이 없어요"
+      ],
+      "explain": "-(으)ㄹ 만하다 ≈ 괜찮다, đáng để làm."
+    },
+    {
+      "type": "notice",
+      "passage": "🧗 구민 여가 프로그램 수강생 모집\n· 과목: 요가(월·수), 재즈댄스(화·목), 암벽등반(토)\n· 시간: 저녁 7시~9시 (암벽등반은 오전 10시)\n· 수강료: 한 달 3만 원 (암벽등반은 장비 대여료 별도)\n· 신청: 구민회관 1층 안내 데스크\n※ 처음 하시는 분도 환영합니다.",
+      "passageVi": "Tuyển học viên chương trình giải trí của quận. Môn: yoga (thứ 2, 4), nhảy jazz (thứ 3, 5), leo vách đá (thứ 7). Giờ học: 7–9 giờ tối (leo vách đá 10 giờ sáng). Học phí: 30.000 won/tháng (leo vách đá trả riêng phí thuê dụng cụ). Đăng ký: quầy hướng dẫn tầng 1 nhà văn hóa quận. Người mới bắt đầu cũng được chào đón.",
+      "q": "이 글의 내용과 같은 것을 고르십시오.",
+      "options": [
+        "암벽등반은 장비 대여료를 따로 내야 합니다.",
+        "모든 수업은 저녁에 합니다.",
+        "인터넷으로 신청합니다.",
+        "경험이 있는 사람만 신청할 수 있습니다."
+      ],
+      "explain": "수강료 … (암벽등반은 장비 대여료 별도)."
+    },
+    {
+      "type": "order",
+      "passage": "(가) 그때 친구가 운동을 한번 해 보라고 추천해 주었습니다.\n(나) 저는 회사 일 때문에 스트레스가 많이 쌓였습니다.\n(다) 그래서 동네 탁구 동호회에 가입했습니다.\n(라) 지금은 퇴근 후에 운동하는 시간이 제 생활의 활력소가 되었습니다.",
+      "passageVi": "(나) Tôi bị căng thẳng dồn nén vì công việc. (가) Lúc đó bạn tôi khuyên thử tập thể thao. (다) Vì vậy tôi vào câu lạc bộ bóng bàn trong khu. (라) Giờ thì thời gian tập sau giờ làm đã thành nguồn sinh lực của cuộc sống tôi.",
+      "q": "다음을 순서대로 맞게 배열한 것을 고르십시오.",
+      "options": [
+        "(나)-(가)-(다)-(라)",
+        "(나)-(다)-(가)-(라)",
+        "(가)-(나)-(다)-(라)",
+        "(나)-(가)-(라)-(다)"
+      ],
+      "explain": "(나) căng thẳng vì công việc → (가) 그때 bạn khuyên tập thể thao → (다) 그래서 vào câu lạc bộ → (라) 지금 thành nguồn sinh lực."
+    },
+    {
+      "type": "main",
+      "passage": "여가 시간에 아무것도 하지 않고 쉬는 것도 필요합니다. 하지만 여가를 잘 활용하면 체력을 키우고 새로운 사람도 만날 수 있습니다. 그러므로 여가 시간을 그냥 흘려보내지 말고 자신에게 맞는 활동을 찾아서 알차게 보내는 것이 좋습니다.",
+      "passageVi": "Thời gian rảnh không làm gì mà chỉ nghỉ cũng cần thiết. Nhưng nếu tận dụng tốt thời gian rảnh thì có thể rèn thể lực và gặp gỡ người mới. Vì vậy đừng để thời gian rảnh trôi qua vô ích mà nên tìm hoạt động hợp với mình để sống bổ ích.",
+      "q": "다음 글의 중심 생각으로 알맞은 것을 고르십시오.",
+      "options": [
+        "여가 시간을 알차게 활용하는 것이 좋습니다.",
+        "여가 시간에는 집에서 푹 쉬어야 합니다.",
+        "여가 활동은 돈이 많이 듭니다.",
+        "새로운 사람을 만나는 것은 어렵습니다."
+      ],
+      "explain": "Câu cuối (그러므로 …) là ý chính."
+    },
+    {
+      "type": "dialog",
+      "lines": [
+        [
+          "여자",
+          "민수 씨, 주말에 뭐 했어요?"
+        ],
+        [
+          "남자",
+          "친구들하고 처음으로 암벽등반을 했어요."
+        ],
+        [
+          "여자",
+          "무섭지 않았어요?"
+        ],
+        [
+          "남자",
+          "처음엔 무서웠는데 막상 해 보니까 할 만하더라고요. 다음 달에 또 가기로 했어요."
+        ]
+      ],
+      "linesVi": "Nữ: Min-su, cuối tuần anh làm gì? Nam: Tôi đi leo vách đá lần đầu với bạn bè. Nữ: Không sợ à? Nam: Lúc đầu thì sợ nhưng đến khi leo thật thì thấy cũng được. Tháng sau chúng tôi hẹn đi tiếp.",
+      "q": "들은 내용과 같은 것을 고르십시오.",
+      "options": [
+        "남자는 다음 달에 암벽등반을 또 합니다.",
+        "남자는 암벽등반을 여러 번 해 봤습니다.",
+        "여자는 남자와 같이 암벽등반을 했습니다.",
+        "남자는 끝까지 무서웠습니다."
+      ],
+      "explain": "다음 달에 또 가기로 했어요."
+    },
+    {
+      "type": "dialog",
+      "lines": [
+        [
+          "남자",
+          "요즘 스트레스가 너무 쌓여서 뭔가 배워 보고 싶어요."
+        ],
+        [
+          "여자",
+          "그럼 다도를 배워 보는 게 어때요? 마음이 편해지더라고요."
+        ],
+        [
+          "남자",
+          "좋네요. 어디에서 배울 수 있어요?"
+        ],
+        [
+          "여자",
+          "우리 동네 문화센터에 수업이 있어요. 홈페이지에서 신청하면 돼요."
+        ],
+        [
+          "남자",
+          "그럼 지금 바로 신청해야겠어요."
+        ]
+      ],
+      "linesVi": "Nam: Dạo này căng thẳng quá, tôi muốn học thử cái gì đó. Nữ: Thế học trà đạo thử xem? Tôi thấy tâm trạng thoải mái hẳn. Nam: Hay đấy. Học ở đâu được? Nữ: Trung tâm văn hóa khu mình có lớp. Đăng ký trên trang web là được. Nam: Vậy tôi phải đăng ký ngay thôi.",
+      "q": "남자가 할 행동으로 알맞은 것을 고르십시오.",
+      "options": [
+        "문화센터 홈페이지에서 수업을 신청합니다.",
+        "문화센터에 직접 찾아갑니다.",
+        "여자와 같이 차를 마십니다.",
+        "다른 취미를 찾아봅니다."
+      ],
+      "explain": "홈페이지에서 신청하면 돼요 → 그럼 지금 바로 신청해야겠어요."
+    }
+  ],
+  "fillWriting": [
+    {
+      "text": "제목: 등산 동호회 회원 모집\n저희 '주말 산행' 동호회에서 함께 등산할 새 회원을 ( ㉠ ). 매달 둘째 주 토요일에 서울 근처의 산에 갑니다. 등산을 처음 하시는 분도 ( ㉡ ). 관심 있는 분은 아래 번호로 연락 주세요.",
+      "textVi": "Tiêu đề: Tuyển thành viên câu lạc bộ leo núi. Câu lạc bộ “Leo núi cuối tuần” ( ㉠ ) thành viên mới cùng leo núi. Thứ Bảy tuần thứ hai mỗi tháng chúng tôi leo các ngọn núi gần Seoul. Người mới leo núi lần đầu cũng ( ㉡ ). Ai quan tâm xin liên hệ số bên dưới.",
+      "blanks": [
+        {
+          "mark": "㉠",
+          "answers": [
+            "모집합니다",
+            "찾고 있습니다"
+          ]
+        },
+        {
+          "mark": "㉡",
+          "answers": [
+            "환영합니다",
+            "참가하실 수 있습니다",
+            "가입하실 수 있습니다"
+          ]
+        }
+      ],
+      "tips": "㉠ tiêu đề 회원 모집 → 모집합니다 / 찾고 있습니다. ㉡ “người mới cũng …” → 환영합니다 / -(으)실 수 있습니다."
+    },
+    {
+      "text": "요즘 많은 사람들이 여가 시간에 운동을 합니다. 운동을 하면 체력도 키우고 스트레스도 풀 수 있기 때문입니다. 저도 작년부터 마라톤을 시작했는데 직접 해 보니까 생각보다 ( ㉠ ). 그래서 저는 운동이야말로 ( ㉡ ) 생각합니다.",
+      "textVi": "Gần đây nhiều người tập thể thao lúc rảnh, vì tập luyện vừa rèn thể lực vừa giải tỏa căng thẳng. Tôi cũng bắt đầu chạy marathon từ năm ngoái, tự chạy thử thì thấy ( ㉠ ) hơn tôi nghĩ. Vì vậy tôi cho rằng chính thể thao mới là ( ㉡ ).",
+      "blanks": [
+        {
+          "mark": "㉠",
+          "answers": [
+            "재미있었습니다",
+            "할 만했습니다",
+            "재미있더라고요"
+          ]
+        },
+        {
+          "mark": "㉡",
+          "answers": [
+            "가장 좋은 여가 활동이라고",
+            "최고의 여가 활동이라고"
+          ]
+        }
+      ],
+      "tips": "㉠ 생각보다 + cảm nhận khi tự làm → 재미있었습니다 / 할 만했습니다. ㉡ trước 생각합니다 cần dẫn gián tiếp: N(이)라고."
+    }
+  ]
+}
