@@ -1,0 +1,877 @@
+{
+  "id": "tc4-01",
+  "title": "Thời trang, xu hướng",
+  "ko": "유행",
+  "goal": "Nói về thời trang, làm đẹp và trào lưu; đoán qua điều nhìn thấy bằng “hình như…”, hỏi lại khi ngạc nhiên bằng “bạn nói là… á?” và nói “tùy theo…”.",
+  "vocab": [
+    {
+      "group": "Thời trang",
+      "words": [
+        [
+          "멋쟁이",
+          "người ăn mặc sành điệu"
+        ],
+        [
+          "브랜드",
+          "nhãn hiệu, thương hiệu"
+        ],
+        [
+          "액세서리",
+          "đồ trang sức, phụ kiện"
+        ],
+        [
+          "패션 감각",
+          "gu thời trang"
+        ],
+        [
+          "신상품",
+          "hàng mới ra"
+        ],
+        [
+          "의상",
+          "y phục, trang phục (biểu diễn, sự kiện)"
+        ],
+        [
+          "복장",
+          "cách ăn mặc, trang phục (theo quy định)"
+        ],
+        [
+          "패션 소품",
+          "món đồ phụ trợ thời trang (túi, mũ, khăn…)"
+        ],
+        [
+          "옷맵시",
+          "dáng mặc đồ, vẻ ngoài khi mặc"
+        ],
+        [
+          "스타일",
+          "phong cách, kiểu"
+        ],
+        [
+          "개성",
+          "cá tính"
+        ],
+        [
+          "복고풍",
+          "phong cách hoài cổ (retro)"
+        ]
+      ]
+    },
+    {
+      "group": "Làm đẹp",
+      "words": [
+        [
+          "머리를 하다",
+          "làm tóc"
+        ],
+        [
+          "염색을 하다",
+          "nhuộm tóc"
+        ],
+        [
+          "파마",
+          "uốn tóc"
+        ],
+        [
+          "피부 관리",
+          "chăm sóc da"
+        ],
+        [
+          "마사지를 하다",
+          "mát-xa"
+        ],
+        [
+          "화장법",
+          "cách trang điểm"
+        ],
+        [
+          "메이크업",
+          "lớp trang điểm (make-up)"
+        ],
+        [
+          "손톱 관리",
+          "chăm sóc móng tay"
+        ],
+        [
+          "성형수술",
+          "phẫu thuật thẩm mỹ"
+        ]
+      ]
+    },
+    {
+      "group": "Mốt, trào lưu",
+      "words": [
+        [
+          "유행을 이끌다",
+          "dẫn dắt trào lưu, tạo mốt"
+        ],
+        [
+          "유행에 민감하다",
+          "nhạy với mốt"
+        ],
+        [
+          "유행을 앞서가다",
+          "đi trước mốt"
+        ],
+        [
+          "유행을 따르다",
+          "chạy theo mốt"
+        ],
+        [
+          "유행에 뒤처지다",
+          "lỗi mốt, tụt hậu so với mốt"
+        ],
+        [
+          "최신 유행",
+          "mốt mới nhất"
+        ],
+        [
+          "대유행",
+          "cơn sốt lớn, trào lưu rầm rộ"
+        ],
+        [
+          "유행어",
+          "từ ngữ thịnh hành"
+        ]
+      ]
+    },
+    {
+      "group": "Nhận xét cách ăn mặc",
+      "words": [
+        [
+          "세련되다",
+          "tinh tế, sang, hợp thời"
+        ],
+        [
+          "촌스럽다",
+          "quê mùa"
+        ],
+        [
+          "단정하다",
+          "gọn gàng, đứng đắn"
+        ],
+        [
+          "차려입다",
+          "diện đồ chỉnh tề"
+        ],
+        [
+          "감각이 있다",
+          "có khiếu, có gu"
+        ],
+        [
+          "깔끔하다",
+          "sạch sẽ, gọn gàng"
+        ],
+        [
+          "멋지다",
+          "đẹp, ngầu, tuyệt"
+        ],
+        [
+          "개성이 강하다",
+          "cá tính mạnh"
+        ]
+      ]
+    },
+    {
+      "group": "Từ mới trong bài",
+      "words": [
+        [
+          "괴이하다",
+          "kỳ quặc, quái dị"
+        ],
+        [
+          "널리",
+          "một cách rộng rãi"
+        ],
+        [
+          "등장시키다",
+          "cho xuất hiện, đưa ra"
+        ],
+        [
+          "민소매",
+          "áo không tay"
+        ],
+        [
+          "볼거리",
+          "thứ đáng xem"
+        ],
+        [
+          "비정상적",
+          "bất thường, không bình thường"
+        ],
+        [
+          "색깔별",
+          "theo từng màu"
+        ],
+        [
+          "색동 한복",
+          "hanbok sọc nhiều màu"
+        ],
+        [
+          "속도",
+          "tốc độ"
+        ],
+        [
+          "왕관",
+          "vương miện"
+        ],
+        [
+          "열풍",
+          "cơn sốt (trào lưu)"
+        ],
+        [
+          "장례식",
+          "đám tang"
+        ],
+        [
+          "철저하다",
+          "kỹ lưỡng, triệt để"
+        ],
+        [
+          "패션 리더",
+          "người dẫn đầu thời trang"
+        ],
+        [
+          "퍼지다",
+          "lan ra, lan rộng"
+        ],
+        [
+          "핫팬츠",
+          "quần đùi ngắn (hot pants)"
+        ],
+        [
+          "효율",
+          "hiệu suất, hiệu quả"
+        ]
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "V-나 보다 / A-(으)ㄴ가 보다 / N인가 보다",
+      "title": "hình như…, có vẻ… (đoán qua điều nhìn thấy)",
+      "note": [
+        "Đoán một việc dựa trên điều mình vừa thấy, nghe: 우산을 들고 있네요. 비가 오나 봐요.",
+        "Động từ và 있다/없다 + -나 보다; tính từ + -(으)ㄴ가 보다; danh từ + 인가 보다. Quá khứ: -았/었나 보다.",
+        "Không dùng để đoán về chính mình, và không dùng khi chỉ suy nghĩ chủ quan, không có căn cứ (khi đó dùng -(으)ㄹ 것 같다)."
+      ],
+      "examples": [
+        [
+          "가게 앞에 줄이 길어요. 세일을 하나 봐요.",
+          "Trước cửa hàng xếp hàng dài. Hình như đang giảm giá."
+        ],
+        [
+          "민수 씨가 하품을 계속하네요. 많이 피곤한가 봐요.",
+          "Min-su ngáp liên tục. Có vẻ mệt lắm."
+        ],
+        [
+          "머리 색이 바뀌었네요. 염색했나 봐요.",
+          "Màu tóc đổi rồi. Hình như đã nhuộm."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "민수 씨가 오늘 정장을 입었네요. 중요한 약속이 ___.",
+          "options": [
+            "있나 봐요",
+            "있은가 봐요",
+            "있을까 봐요",
+            "있다고요"
+          ],
+          "explain": "있다 + -나 보다 → 있나 봐요 (đoán qua việc thấy mặc vest)."
+        },
+        {
+          "q": "저 가게 앞에 사람이 정말 많아요. 옷값이 ___.",
+          "options": [
+            "싼가 봐요",
+            "싼다고요",
+            "쌀 뻔했어요",
+            "싸기로 했어요"
+          ],
+          "explain": "Tính từ 싸다 + -(으)ㄴ가 보다 → 싼가 봐요."
+        },
+        {
+          "q": "A: 지수 씨 눈이 빨개요. B: 어젯밤에 잠을 못 ___.",
+          "options": [
+            "잤나 봐요",
+            "자나 봐요",
+            "잘까 봐요",
+            "잔다고요"
+          ],
+          "explain": "Đoán việc đã xảy ra (어젯밤) → -았/었나 보다."
+        },
+        {
+          "q": "Câu nào ĐÚNG?",
+          "options": [
+            "요즘 짧은 치마가 유행인가 봐요.",
+            "요즘 짧은 치마가 유행는가 봐요.",
+            "요즘 짧은 치마가 유행했나 봤어요.",
+            "요즘 짧은 치마가 유행이라 봐요."
+          ],
+          "explain": "Danh từ + 인가 보다; đuôi 보다 giữ ở hiện tại (봐요)."
+        },
+        {
+          "q": "Nghĩa của \"밖에 비가 오나 봐요. 사람들이 우산을 쓰고 들어와요.\"",
+          "options": [
+            "Hình như bên ngoài đang mưa. Mọi người che ô đi vào.",
+            "Ngoài trời sắp mưa nên hãy mang ô.",
+            "Tôi đã thử ra ngoài lúc trời mưa.",
+            "Mọi người không mang ô dù trời mưa."
+          ],
+          "explain": "-나 보다 = hình như (đoán qua việc thấy người ta che ô)."
+        }
+      ]
+    },
+    {
+      "pattern": "A/V-다고요? / V-ㄴ/는다고요? / N(이)라고요?",
+      "title": "bạn nói là… á? (hỏi lại khi ngạc nhiên), tôi đã nói là… mà",
+      "note": [
+        "Nhắc lại lời người kia để hỏi lại khi ngạc nhiên hoặc nghe chưa rõ: 300만 원이라고요?",
+        "Cũng dùng để nhắc lại lời của chính mình, nhấn mạnh khi người kia hỏi lại: 너무 크다고요.",
+        "Theo câu gốc: trần thuật -다고요 (động từ -ㄴ/는다고요, danh từ (이)라고요), câu hỏi -냐고요, rủ rê -자고요, mệnh lệnh -(으)라고요."
+      ],
+      "examples": [
+        [
+          "A: 이 가방 300만 원이에요. B: 네? 300만 원이라고요?",
+          "A: Túi này 3 triệu won. B: Hả? 3 triệu won á?"
+        ],
+        [
+          "A: 저 다음 달에 결혼해요. B: 정말요? 다음 달에 결혼한다고요?",
+          "A: Tháng sau tôi cưới. B: Thật à? Bạn nói tháng sau cưới á?"
+        ],
+        [
+          "A: 뭐라고요? B: 이 바지가 저한테 너무 길다고요.",
+          "A: Gì cơ? B: Tôi nói là cái quần này quá dài với tôi."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "A: 이 가방이 300만 원이에요. B: 네? 300만 원___?",
+          "options": [
+            "이라고요",
+            "다고요",
+            "냐고요",
+            "자고요"
+          ],
+          "explain": "Danh từ + (이)라고요? để hỏi lại khi ngạc nhiên."
+        },
+        {
+          "q": "A: 저 다음 달에 결혼해요. B: 정말요? 다음 달에 ___?",
+          "options": [
+            "결혼한다고요",
+            "결혼하다고요",
+            "결혼했다고요",
+            "결혼하자고요"
+          ],
+          "explain": "Động từ hiện tại → -ㄴ/는다고요 (결혼한다고요)."
+        },
+        {
+          "q": "A: 뭐라고 했어요? 잘 못 들었어요. B: 이 옷이 저한테 너무 ___.",
+          "options": [
+            "크다고요",
+            "큰다고요",
+            "크라고요",
+            "크냐고요"
+          ],
+          "explain": "Tính từ → -다고요 (nhắc lại lời mình)."
+        },
+        {
+          "q": "A: 이번 주말에 같이 쇼핑 가요. B: 뭐라고요? A: 주말에 같이 쇼핑 ___.",
+          "options": [
+            "가자고요",
+            "간다고요",
+            "가냐고요",
+            "가라고요"
+          ],
+          "explain": "Câu gốc là lời rủ → -자고요."
+        },
+        {
+          "q": "Nghĩa của \"요즘 이 노래가 유행이라고요? 처음 들어 봐요.\"",
+          "options": [
+            "Bạn nói dạo này bài hát này đang thịnh á? Tôi mới nghe lần đầu.",
+            "Hình như bài hát này đang thịnh.",
+            "Bài hát này từng thịnh trước đây.",
+            "Hãy nghe thử bài hát đang thịnh này."
+          ],
+          "explain": "-(이)라고요? = bạn nói là… á? (ngạc nhiên)."
+        }
+      ]
+    },
+    {
+      "pattern": "N에 따라(서)",
+      "title": "tùy theo…, theo…",
+      "note": [
+        "Diễn tả kết quả thay đổi, khác nhau tùy theo N: 나라에 따라 인사법이 달라요.",
+        "Hay đi với 다르다, 달라지다, 바뀌다, 정하다. Viết tách: 에 따라.",
+        "Phân biệt: 에 따르면 = theo (nguồn tin) (일기 예보에 따르면…), sẽ học ở bài sau."
+      ],
+      "examples": [
+        [
+          "나라에 따라 인사하는 방법이 달라요.",
+          "Cách chào khác nhau tùy theo đất nước."
+        ],
+        [
+          "유행은 시대에 따라 계속 바뀌어요.",
+          "Mốt liên tục thay đổi theo thời đại."
+        ],
+        [
+          "날씨에 따라서 옷을 골라 입어요.",
+          "Tôi chọn đồ mặc tùy theo thời tiết."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "나라___ 인사하는 방법이 달라요.",
+          "options": [
+            "에 따라",
+            "에 대해",
+            "에 비해",
+            "에다가"
+          ],
+          "explain": "Khác nhau tùy theo nước → 에 따라."
+        },
+        {
+          "q": "유행은 시대에 따라 ___.",
+          "options": [
+            "달라져요",
+            "똑같아요",
+            "변하지 않아요",
+            "같아요"
+          ],
+          "explain": "에 따라 thường đi với vị ngữ chỉ sự thay đổi, khác biệt."
+        },
+        {
+          "q": "사람의 취향은 나이___ 다를 수 있어요.",
+          "options": [
+            "에 따라서",
+            "처럼",
+            "만큼",
+            "부터"
+          ],
+          "explain": "Khác nhau tùy theo tuổi → 에 따라서."
+        },
+        {
+          "q": "Câu nào ĐÚNG?",
+          "options": [
+            "계절에 따라 유행하는 색이 달라요.",
+            "계절에 따른 유행하는 색이 달라요.",
+            "계절에 따라도 유행하는 색이 달라요.",
+            "계절이 따라 유행하는 색이 달라요."
+          ],
+          "explain": "N에 따라 + vị ngữ (달라요)."
+        },
+        {
+          "q": "Nghĩa của \"가격은 크기에 따라 달라요.\"",
+          "options": [
+            "Giá khác nhau tùy theo kích cỡ.",
+            "Giá đắt hơn so với kích cỡ.",
+            "Kích cỡ không ảnh hưởng tới giá.",
+            "Theo như nói thì giá đã thay đổi."
+          ],
+          "explain": "크기에 따라 = tùy theo kích cỡ."
+        }
+      ]
+    }
+  ],
+  "usage": [
+    {
+      "q": "그 가수는 늘 새로운 스타일을 먼저 보여 줘서 유행을 ___ 사람으로 유명해요.",
+      "options": [
+        "이끄는",
+        "따르는",
+        "뒤처지는",
+        "차려입는"
+      ],
+      "explain": "Người tạo ra mốt → 유행을 이끌다."
+    },
+    {
+      "q": "저는 유행에 ___ 편이라서 신상품이 나오면 바로 사요.",
+      "options": [
+        "민감한",
+        "뒤처진",
+        "촌스러운",
+        "단정한"
+      ],
+      "explain": "Nhạy với mốt → 유행에 민감하다."
+    },
+    {
+      "q": "면접을 볼 때는 화려한 옷보다 ___ 옷차림이 좋아요.",
+      "options": [
+        "단정한",
+        "괴이한",
+        "비정상적인",
+        "촌스러운"
+      ],
+      "explain": "Phỏng vấn nên ăn mặc gọn gàng, đứng đắn → 단정하다."
+    },
+    {
+      "q": "요즘 80년대 스타일이 다시 인기를 끌면서 ___ 패션이 유행이에요.",
+      "options": [
+        "복고풍",
+        "신상품",
+        "유행어",
+        "왕관"
+      ],
+      "explain": "Phong cách xưa quay lại → 복고풍."
+    },
+    {
+      "q": "오늘 친구 결혼식이라서 정장을 멋있게 ___.",
+      "options": [
+        "차려입었어요",
+        "염색했어요",
+        "퍼졌어요",
+        "등장시켰어요"
+      ],
+      "explain": "Diện đồ chỉnh tề → 차려입다."
+    },
+    {
+      "q": "이 옷은 지난주에 나온 ___이라서 아직 할인을 안 해요.",
+      "options": [
+        "신상품",
+        "복고풍",
+        "장례식",
+        "볼거리"
+      ],
+      "explain": "Hàng mới ra → 신상품."
+    },
+    {
+      "q": "그 드라마가 인기를 끌면서 주인공의 말투가 ___가 되었어요.",
+      "options": [
+        "유행어",
+        "액세서리",
+        "패션 소품",
+        "속도"
+      ],
+      "explain": "Câu nói ai cũng bắt chước → 유행어."
+    },
+    {
+      "q": "그 소문은 인터넷을 통해 순식간에 전국으로 ___.",
+      "options": [
+        "퍼졌어요",
+        "차려입었어요",
+        "단정했어요",
+        "철저했어요"
+      ],
+      "explain": "Lan ra → 퍼지다."
+    },
+    {
+      "q": "작년에 유행했던 옷인데 지금 입으면 유행에 ___ 보여요.",
+      "options": [
+        "뒤처져",
+        "민감해",
+        "앞서가",
+        "이끌어"
+      ],
+      "explain": "Lỗi mốt → 유행에 뒤처지다."
+    }
+  ],
+  "listening": [
+    {
+      "listen": "가: 수진 씨가 요즘 운동을 열심히 하네요. 나: 다음 달에 결혼식이 있나 봐요.",
+      "q": "Người thứ hai đoán gì?",
+      "options": [
+        "Có lẽ tháng sau Su-jin có đám cưới",
+        "Su-jin đã cưới tháng trước",
+        "Su-jin không thích tập thể dục",
+        "Su-jin rủ mọi người tập thể dục"
+      ],
+      "explain": "결혼식이 있나 봐요 = hình như có đám cưới."
+    },
+    {
+      "listen": "가: 저 이 바지 사려고요. 나: 네? 그 바지를 산다고요? 그건 유행이 좀 지난 것 같아요.",
+      "q": "Người thứ hai thấy chiếc quần thế nào?",
+      "options": [
+        "Hơi lỗi mốt",
+        "Đang rất thịnh",
+        "Quá đắt",
+        "Quá dài"
+      ],
+      "explain": "유행이 좀 지난 것 같아요."
+    },
+    {
+      "listen": "가: 머리 모양이 바뀌었네요. 나: 네, 어제 미용실에서 파마하고 염색도 했어요.",
+      "q": "Hôm qua người thứ hai đã làm gì?",
+      "options": [
+        "Uốn và nhuộm tóc",
+        "Chỉ cắt tóc",
+        "Mua quần áo mới",
+        "Đi chăm sóc da"
+      ],
+      "explain": "파마하고 염색도 했어요."
+    },
+    {
+      "listen": "가: 옷은 어떻게 입고 가면 돼요? 나: 행사에 따라 다르지만 이번에는 단정하게 입고 오세요.",
+      "q": "Lần này nên mặc thế nào?",
+      "options": [
+        "Gọn gàng, đứng đắn",
+        "Thật rực rỡ",
+        "Theo phong cách hoài cổ",
+        "Tùy thích"
+      ],
+      "explain": "단정하게 입고 오세요."
+    },
+    {
+      "listen": "가: 이 화장품이 요즘 대유행이에요. 나: 그래서 가게마다 다 팔렸나 봐요.",
+      "q": "Vì sao các cửa hàng hết hàng?",
+      "options": [
+        "Vì mỹ phẩm này đang cực kỳ thịnh hành",
+        "Vì cửa hàng nhập ít",
+        "Vì mỹ phẩm đang giảm giá",
+        "Vì mỹ phẩm có vấn đề"
+      ],
+      "explain": "대유행 → 다 팔렸나 봐요."
+    }
+  ],
+  "reading": {
+    "passage": "요즘은 유행이 바뀌는 속도가 아주 빠릅니다. 인터넷과 SNS 덕분에 새로운 스타일이 며칠 만에 전 세계로 퍼지기도 합니다. 그런데 유행을 무조건 따르다 보면 돈도 많이 들고 자신에게 어울리지 않는 옷을 입게 될 수도 있습니다. 또 유행은 나이나 직업에 따라 받아들이는 방법도 다릅니다. 그러므로 유행을 따르기보다 자신의 개성을 살리는 것이 더 중요합니다.",
+    "passageVi": "Ngày nay mốt thay đổi rất nhanh. Nhờ Internet và mạng xã hội, một phong cách mới có khi chỉ vài ngày đã lan ra khắp thế giới. Nhưng nếu cứ chạy theo mốt bất kể thế nào thì vừa tốn nhiều tiền, vừa có thể phải mặc đồ không hợp với mình. Hơn nữa, cách đón nhận mốt cũng khác nhau tùy theo tuổi tác hay nghề nghiệp. Vì vậy, phát huy cá tính của bản thân quan trọng hơn chạy theo mốt.",
+    "questions": [
+      {
+        "q": "Theo đoạn văn, vì sao phong cách mới lan ra nhanh?",
+        "options": [
+          "Nhờ Internet và mạng xã hội",
+          "Nhờ tivi và báo giấy",
+          "Vì quần áo rẻ hơn",
+          "Vì người nổi tiếng mặc"
+        ],
+        "explain": "인터넷과 SNS 덕분에 … 퍼지기도 합니다."
+      },
+      {
+        "q": "Người viết cho rằng điều gì quan trọng hơn?",
+        "options": [
+          "Phát huy cá tính của bản thân",
+          "Mua thật nhiều hàng mới",
+          "Lúc nào cũng chạy theo mốt",
+          "Mặc giống mọi người"
+        ],
+        "explain": "자신의 개성을 살리는 것이 더 중요합니다."
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "Viết 3–4 câu về một trào lưu thời trang đang thịnh hoặc phong cách của bạn. Dùng -나 보다/-(으)ㄴ가 보다, 에 따라 và -다고요?",
+    "samples": [
+      [
+        "요즘 길에 통이 넓은 바지를 입은 사람이 많아요.",
+        "Dạo này trên đường nhiều người mặc quần ống rộng."
+      ],
+      [
+        "넓은 바지가 유행인가 봐요.",
+        "Hình như quần ống rộng đang là mốt."
+      ],
+      [
+        "그런데 저는 유행보다 그날 기분에 따라 옷을 골라요.",
+        "Nhưng tôi chọn đồ theo tâm trạng hôm đó hơn là theo mốt."
+      ],
+      [
+        "친구가 제 옷이 촌스럽다고 해서 \"촌스럽다고요?\" 하고 웃었어요.",
+        "Bạn bảo đồ tôi quê mùa nên tôi cười: “Quê mùa á?”"
+      ]
+    ],
+    "tips": "-나 보다/-(으)ㄴ가 보다: đoán qua điều thấy. N에 따라: tùy theo. -다고요?: hỏi lại khi ngạc nhiên (danh từ (이)라고요?)."
+  },
+  "topik": [
+    {
+      "type": "blank",
+      "q": "사람들이 모두 우산을 들고 들어오는 걸 보니 밖에 비가 (    ).",
+      "options": [
+        "오나 봐요",
+        "올까 봐요",
+        "온다고요",
+        "오기로 해요"
+      ],
+      "explain": "Đoán qua việc thấy người ta cầm ô → -나 보다."
+    },
+    {
+      "type": "blank",
+      "q": "같은 옷이라도 입는 사람에 (    ) 느낌이 많이 달라요.",
+      "options": [
+        "따라",
+        "대해",
+        "비해",
+        "의해"
+      ],
+      "explain": "Khác nhau tùy theo người mặc → 에 따라."
+    },
+    {
+      "type": "blank",
+      "q": "A: 이 원피스는 오늘까지 반값이에요. B: 반값(    )? 그럼 지금 사야겠네요.",
+      "options": [
+        "이라고요",
+        "이냐고요",
+        "이자고요",
+        "인가 봐요"
+      ],
+      "explain": "Ngạc nhiên hỏi lại → (이)라고요?"
+    },
+    {
+      "type": "similar",
+      "q": "그 사람은 늘 __유행을 앞서가는__ 옷을 입어요.",
+      "options": [
+        "남보다 먼저 새 유행을 따르는",
+        "유행이 이미 지난",
+        "값이 아주 비싼",
+        "평범하고 단순한"
+      ],
+      "explain": "유행을 앞서가다 = đi trước mốt, theo mốt mới trước người khác."
+    },
+    {
+      "type": "similar",
+      "q": "가게 앞에 사람이 많은 걸 보니 __맛집인가 봐요__.",
+      "options": [
+        "맛집인 것 같아요",
+        "맛집이 아니에요",
+        "맛집이었으면 좋겠어요",
+        "맛집이라고 했어요"
+      ],
+      "explain": "N인가 보다 ≈ N인 것 같다 (đoán)."
+    },
+    {
+      "type": "notice",
+      "passage": "👗 하나 패션 봄 신상품 할인 행사\n· 기간: 3월 1일(금) ~ 3월 10일(일)\n· 봄 신상품 전 품목 20% 할인\n· 10만 원 이상 구매 시 액세서리 증정\n· 할인 상품은 교환만 가능하며 환불은 되지 않습니다.",
+      "passageVi": "Chương trình giảm giá hàng mới mùa xuân của cửa hàng thời trang Hana. Thời gian: 1/3 (thứ Sáu) – 10/3 (Chủ nhật). Giảm 20% mọi mặt hàng mới mùa xuân. Mua từ 100.000 won tặng phụ kiện. Hàng giảm giá chỉ được đổi, không được trả lại tiền.",
+      "q": "이 글의 내용과 같은 것을 고르십시오.",
+      "options": [
+        "10만 원 이상 사면 액세서리를 받을 수 있습니다.",
+        "행사는 2주 동안 합니다.",
+        "할인 상품은 환불할 수 있습니다.",
+        "겨울 옷을 20% 할인합니다."
+      ],
+      "explain": "10만 원 이상 구매 시 액세서리 증정."
+    },
+    {
+      "type": "order",
+      "passage": "(가) 그래서 요즘 젊은이들 사이에서 부모님 세대의 옷이 다시 인기를 끌고 있습니다.\n(나) 유행은 돌고 돈다는 말이 있습니다.\n(다) 이처럼 옛날 스타일이 다시 유행하는 것을 복고풍이라고 합니다.\n(라) 실제로 20~30년 전에 유행했던 스타일이 다시 돌아오는 경우가 많습니다.",
+      "passageVi": "(나) Có câu nói “mốt cứ xoay vòng”. (라) Thực tế nhiều phong cách thịnh hành 20–30 năm trước đã quay trở lại. (가) Vì vậy dạo này quần áo thời bố mẹ lại được giới trẻ ưa chuộng. (다) Việc phong cách xưa thịnh hành trở lại như thế gọi là phong cách hoài cổ.",
+      "q": "다음을 순서대로 맞게 배열한 것을 고르십시오.",
+      "options": [
+        "(나)-(라)-(가)-(다)",
+        "(나)-(가)-(라)-(다)",
+        "(라)-(나)-(다)-(가)",
+        "(나)-(다)-(가)-(라)"
+      ],
+      "explain": "Mở đầu (나) câu nói chung → (라) 실제로 dẫn chứng → (가) 그래서 hiện nay → (다) 이처럼 kết luận khái niệm."
+    },
+    {
+      "type": "main",
+      "passage": "옷차림은 그 사람의 첫인상을 결정합니다. 하지만 비싼 옷이나 유행하는 옷을 입어야만 좋은 인상을 주는 것은 아닙니다. 상황에 따라 알맞게, 깔끔하고 단정하게 입는 것이 더 중요합니다.",
+      "passageVi": "Cách ăn mặc quyết định ấn tượng đầu tiên về một người. Nhưng không phải cứ mặc đồ đắt hay đồ hợp mốt mới tạo ấn tượng tốt. Mặc phù hợp với hoàn cảnh, sạch sẽ và gọn gàng mới quan trọng hơn.",
+      "q": "다음 글의 중심 생각으로 알맞은 것을 고르십시오.",
+      "options": [
+        "상황에 맞게 깔끔하고 단정하게 입는 것이 중요하다.",
+        "비싼 옷을 입어야 좋은 인상을 준다.",
+        "유행하는 옷을 꼭 입어야 한다.",
+        "첫인상은 옷차림과 관계가 없다."
+      ],
+      "explain": "Câu cuối nêu ý chính: mặc phù hợp hoàn cảnh, gọn gàng mới quan trọng."
+    },
+    {
+      "type": "dialog",
+      "lines": [
+        [
+          "남자",
+          "지수 씨, 머리 모양이 바뀌었네요."
+        ],
+        [
+          "여자",
+          "네, 어제 짧게 자르고 염색도 했어요. 어때요?"
+        ],
+        [
+          "남자",
+          "잘 어울려요. 요즘 그런 색이 유행인가 봐요. 길에서 많이 봤어요."
+        ],
+        [
+          "여자",
+          "맞아요. 미용실에서도 요즘 제일 인기 있는 색이라고 했어요."
+        ]
+      ],
+      "linesVi": "Nam: Ji-su, kiểu tóc đổi rồi nhỉ. Nữ: Vâng, hôm qua tôi cắt ngắn và nhuộm luôn. Thấy sao? Nam: Hợp lắm. Hình như dạo này màu đó đang mốt. Tôi thấy nhiều trên đường. Nữ: Đúng vậy. Tiệm làm tóc cũng bảo dạo này đó là màu được chuộng nhất.",
+      "q": "들은 내용과 같은 것을 고르십시오.",
+      "options": [
+        "여자는 어제 머리를 자르고 염색했습니다.",
+        "남자는 여자의 머리가 어울리지 않는다고 생각합니다.",
+        "여자는 어제 파마를 했습니다.",
+        "그 머리 색은 요즘 인기가 없습니다."
+      ],
+      "explain": "어제 짧게 자르고 염색도 했어요."
+    },
+    {
+      "type": "dialog",
+      "lines": [
+        [
+          "여자",
+          "이 원피스 어때요? 친구 결혼식에 입고 가려고요."
+        ],
+        [
+          "남자",
+          "예쁘긴 한데 결혼식에 입기에는 좀 화려한 것 같아요."
+        ],
+        [
+          "여자",
+          "그래요? 그럼 좀 더 단정한 걸로 골라 볼까요?"
+        ],
+        [
+          "남자",
+          "네, 저쪽에 있는 하늘색 원피스가 괜찮아 보여요."
+        ],
+        [
+          "여자",
+          "좋아요. 그럼 그걸 한번 입어 볼게요."
+        ]
+      ],
+      "linesVi": "Nữ: Cái váy liền này thế nào? Tôi định mặc đi đám cưới bạn. Nam: Đẹp thì đẹp nhưng mặc đi đám cưới thì hơi rực rỡ. Nữ: Vậy à? Thế chọn cái nào đứng đắn hơn nhé? Nam: Ừ, cái váy màu xanh da trời đằng kia trông được đấy. Nữ: Được. Vậy tôi mặc thử cái đó.",
+      "q": "여자가 할 행동으로 알맞은 것을 고르십시오.",
+      "options": [
+        "하늘색 원피스를 입어 봅니다.",
+        "화려한 원피스를 삽니다.",
+        "결혼식에 가지 않습니다.",
+        "다른 가게에 갑니다."
+      ],
+      "explain": "그럼 그걸 한번 입어 볼게요."
+    }
+  ],
+  "fillWriting": [
+    {
+      "text": "제목: 옷 수선 안내\n저희 가게에서는 바지 길이 줄이기, 단추 달기 등 옷 수선을 해 드립니다. 수선 기간은 옷의 종류에 ( ㉠ ) 2~3일이 걸릴 수 있습니다. 급하신 분은 맡기실 때 미리 ( ㉡ ).",
+      "textVi": "Tiêu đề: Hướng dẫn sửa quần áo. Cửa hàng chúng tôi nhận sửa quần áo như lên gấu quần, đính cúc… Thời gian sửa ( ㉠ ) loại quần áo, có thể mất 2–3 ngày. Ai cần gấp xin ( ㉡ ) trước khi gửi.",
+      "blanks": [
+        {
+          "mark": "㉠",
+          "answers": [
+            "따라",
+            "따라서"
+          ]
+        },
+        {
+          "mark": "㉡",
+          "answers": [
+            "말씀해 주시기 바랍니다",
+            "말씀해 주십시오"
+          ]
+        }
+      ],
+      "tips": "㉠ “tùy theo loại quần áo” → N에 따라(서). ㉡ lời đề nghị lịch sự cuối thông báo: -아/어 주시기 바랍니다 / -아/어 주십시오."
+    },
+    {
+      "text": "요즘 거리를 보면 비슷한 옷을 입은 사람이 아주 많습니다. 그만큼 사람들이 유행에 ( ㉠ ). 하지만 유행만 따르다 보면 자기만의 개성을 잃기 쉽습니다. 그러므로 유행하는 옷이라도 자신에게 ( ㉡ ) 옷을 고르는 것이 좋습니다.",
+      "textVi": "Dạo này nhìn ra đường thấy rất nhiều người mặc đồ giống nhau. Điều đó cho thấy người ta ( ㉠ ) với mốt. Nhưng nếu chỉ chạy theo mốt thì dễ đánh mất cá tính riêng. Vì vậy, dù là đồ đang mốt cũng nên chọn đồ ( ㉡ ) với mình.",
+      "blanks": [
+        {
+          "mark": "㉠",
+          "answers": [
+            "민감한가 봅니다",
+            "민감한 것 같습니다"
+          ]
+        },
+        {
+          "mark": "㉡",
+          "answers": [
+            "어울리는",
+            "잘 맞는"
+          ]
+        }
+      ],
+      "tips": "㉠ đoán từ điều quan sát được (nhiều người mặc giống nhau) → -(으)ㄴ가 봅니다 (văn viết của -(으)ㄴ가 보다). ㉡ định ngữ trước 옷: 어울리는 / 잘 맞는."
+    }
+  ]
+}

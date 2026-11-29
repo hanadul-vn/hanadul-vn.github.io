@@ -205,6 +205,8 @@ button { font: inherit; color: inherit; }
 @media (max-width: 480px) {
   .level-jump { gap: 6px; }
   .level-jump a { flex: 1 1 0; min-width: 0; justify-content: center; padding: 9px 6px; font-size: .86rem; }
+  /* 4 cấp trở lên: chữ nhỏ lại, cho phép xuống 2 dòng trong ô để cả hàng tab vẫn vừa màn hình 375px. */
+  .level-jump.many a { padding: 7px 4px; font-size: .8rem; line-height: 1.2; white-space: normal; text-align: center; border-radius: 14px; }
   .level-jump a > span { display: none; }
 }
 .level { scroll-margin-top: 80px; }

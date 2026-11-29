@@ -1,0 +1,890 @@
+{
+  "id": "tc4-03",
+  "title": "Cảm xúc",
+  "ko": "감정",
+  "goal": "Gọi tên và biểu lộ cảm xúc, kể lại kỷ niệm; dùng “đã từng … (nay không còn)”, định ngữ hồi tưởng -던 / -았/었던 và -아/어하다 để nói cảm xúc của người khác.",
+  "vocab": [
+    {
+      "group": "Cảm xúc",
+      "words": [
+        [
+          "흐뭇하다",
+          "mãn nguyện, hài lòng ấm áp"
+        ],
+        [
+          "괴롭다",
+          "khổ sở, day dứt"
+        ],
+        [
+          "우울하다",
+          "u uất, trầm buồn"
+        ],
+        [
+          "떨리다",
+          "run, hồi hộp"
+        ],
+        [
+          "불쾌하다",
+          "khó chịu, bực mình"
+        ],
+        [
+          "아쉽다",
+          "tiếc, nuối tiếc"
+        ],
+        [
+          "불만스럽다",
+          "bất mãn, không hài lòng"
+        ],
+        [
+          "화가 나다",
+          "nổi giận, tức giận"
+        ],
+        [
+          "짜증이 나다",
+          "bực bội, cáu"
+        ],
+        [
+          "서운하다",
+          "tủi thân, chạnh lòng"
+        ],
+        [
+          "속상하다",
+          "buồn lòng, phiền muộn"
+        ],
+        [
+          "설레다",
+          "bồi hồi, háo hức"
+        ],
+        [
+          "후회하다",
+          "hối hận"
+        ],
+        [
+          "답답하다",
+          "bức bối, ngột ngạt"
+        ],
+        [
+          "억울하다",
+          "oan ức"
+        ],
+        [
+          "당황하다",
+          "bối rối, luống cuống"
+        ],
+        [
+          "실망하다",
+          "thất vọng"
+        ],
+        [
+          "뿌듯하다",
+          "tự hào, mãn nguyện vì việc mình làm"
+        ]
+      ]
+    },
+    {
+      "group": "Biểu lộ cảm xúc",
+      "words": [
+        [
+          "감정이 드러나다",
+          "cảm xúc lộ ra"
+        ],
+        [
+          "감정을 숨기다",
+          "che giấu cảm xúc"
+        ],
+        [
+          "감정을 표현하다",
+          "thể hiện cảm xúc"
+        ],
+        [
+          "감정을 드러내다",
+          "bộc lộ cảm xúc"
+        ],
+        [
+          "감정을 억누르다",
+          "kìm nén cảm xúc"
+        ],
+        [
+          "화를 내다",
+          "nổi cáu (với ai)"
+        ],
+        [
+          "화를 풀다",
+          "nguôi giận"
+        ],
+        [
+          "눈물이 나다",
+          "rơi nước mắt"
+        ],
+        [
+          "감정을 조절하다",
+          "điều chỉnh cảm xúc"
+        ]
+      ]
+    },
+    {
+      "group": "Từ mới trong bài",
+      "words": [
+        [
+          "공손하다",
+          "lễ phép, khiêm tốn"
+        ],
+        [
+          "긍정적",
+          "tích cực"
+        ],
+        [
+          "기분 전환",
+          "thay đổi tâm trạng, xả stress"
+        ],
+        [
+          "다스리다",
+          "kiềm chế, điều khiển (cảm xúc)"
+        ],
+        [
+          "만화가",
+          "họa sĩ truyện tranh"
+        ],
+        [
+          "분명하다",
+          "rõ ràng"
+        ],
+        [
+          "사망률",
+          "tỷ lệ tử vong"
+        ],
+        [
+          "사은품",
+          "quà tặng khuyến mãi"
+        ],
+        [
+          "심장병",
+          "bệnh tim"
+        ],
+        [
+          "안내 창구",
+          "quầy hướng dẫn"
+        ],
+        [
+          "용기",
+          "lòng dũng cảm"
+        ],
+        [
+          "이모티콘",
+          "biểu tượng cảm xúc (emoticon)"
+        ],
+        [
+          "입장",
+          "lập trường, vị trí"
+        ],
+        [
+          "최대한",
+          "tối đa, hết sức"
+        ]
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "A/V-았/었었-",
+      "title": "đã từng … (nhưng nay không còn như vậy)",
+      "note": [
+        "Nói việc, trạng thái trong quá khứ mà nay đã thay đổi hoặc không còn, nhấn mạnh sự đối lập với hiện tại: 어렸을 때는 키가 작았었어요 (giờ thì cao).",
+        "Thân có ㅏ/ㅗ + -았었-, còn lại + -었었-, 하다 → 했었-.",
+        "Chỉ -았/었- thì kể việc đã xảy ra; -았/었었- thêm ý “nay đã khác”."
+      ],
+      "examples": [
+        [
+          "어렸을 때는 키가 작았었는데 지금은 큰 편이에요.",
+          "Hồi nhỏ tôi từng thấp, nhưng giờ thì thuộc loại cao."
+        ],
+        [
+          "작년에 이 식당에 한 번 왔었어요. 그런데 지금은 문을 닫았네요.",
+          "Năm ngoái tôi từng đến nhà hàng này một lần. Vậy mà giờ đóng cửa rồi."
+        ],
+        [
+          "예전에는 그 가수를 아주 좋아했었지만 지금은 관심이 없어요.",
+          "Trước kia tôi từng rất thích ca sĩ đó nhưng giờ không quan tâm nữa."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "어렸을 때는 키가 ___ 지금은 큰 편이에요.",
+          "options": [
+            "작았었는데",
+            "작겠는데",
+            "작을 텐데",
+            "작자마자"
+          ],
+          "explain": "Trạng thái quá khứ nay đã khác → -았/었었-."
+        },
+        {
+          "q": "작년에 이 식당에 한 번 ___. 그런데 지금은 문을 닫았네요.",
+          "options": [
+            "왔었어요",
+            "오겠어요",
+            "올 거예요",
+            "오고 있어요"
+          ],
+          "explain": "Từng đến (nay quán đã đóng) → 왔었어요."
+        },
+        {
+          "q": "예전에는 그 가수를 아주 ___ 지금은 관심이 없어요.",
+          "options": [
+            "좋아했었지만",
+            "좋아하겠지만",
+            "좋아하자마자",
+            "좋아하나 봐서"
+          ],
+          "explain": "Trước từng thích, nay không → 좋아했었지만."
+        },
+        {
+          "q": "Câu nào ĐÚNG?",
+          "options": [
+            "고등학교 때 안경을 썼었는데 지금은 렌즈를 껴요.",
+            "고등학교 때 안경을 쓰었었는데 지금은 렌즈를 껴요.",
+            "다음 주에 안경을 썼었어요.",
+            "고등학교 때 안경을 쓸었는데 지금은 렌즈를 껴요."
+          ],
+          "explain": "쓰다 → 썼었다; -았/었었- chỉ dùng cho quá khứ."
+        },
+        {
+          "q": "Nghĩa của \"이 공원에 큰 나무가 있었었는데 없어졌네요.\"",
+          "options": [
+            "Công viên này trước đây từng có cây to, vậy mà giờ mất rồi.",
+            "Công viên này sắp trồng một cây to.",
+            "Hình như công viên này có cây to.",
+            "Công viên này vẫn còn cây to."
+          ],
+          "explain": "-았/었었- = đã từng (nay không còn)."
+        }
+      ]
+    },
+    {
+      "pattern": "V-던 / A-던 + N",
+      "title": "… (đã từng/đang dở) — định ngữ hồi tưởng",
+      "note": [
+        "Định ngữ hồi tưởng việc lặp lại nhiều lần hoặc còn dang dở trong quá khứ: 자주 가던 카페 (quán hay đến), 마시던 커피 (cà phê đang uống dở).",
+        "Với tính từ: trạng thái trước kia, nay có thể đã khác: 조용하던 동네가 시끄러워졌어요.",
+        "So với -(으)ㄴ: 마신 커피 = đã uống xong; 마시던 커피 = uống dở."
+      ],
+      "examples": [
+        [
+          "이건 제가 어렸을 때 자주 듣던 노래예요.",
+          "Đây là bài hát hồi nhỏ tôi hay nghe."
+        ],
+        [
+          "읽던 책을 책상 위에 두고 나갔어요.",
+          "Tôi để quyển sách đang đọc dở trên bàn rồi ra ngoài."
+        ],
+        [
+          "조용하던 동네가 요즘 많이 시끄러워졌어요.",
+          "Khu phố vốn yên tĩnh dạo này ồn hẳn lên."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "이건 제가 어렸을 때 자주 ___ 노래예요.",
+          "options": [
+            "듣던",
+            "들을",
+            "듣는다는",
+            "듣자마자"
+          ],
+          "explain": "Việc lặp lại trong quá khứ (자주) → -던."
+        },
+        {
+          "q": "아까 ___ 커피가 어디 갔지? 아직 반이나 남았는데.",
+          "options": [
+            "마시던",
+            "마실",
+            "마시자마자",
+            "마시잖은"
+          ],
+          "explain": "Đang uống dở (còn một nửa) → 마시던."
+        },
+        {
+          "q": "고등학교 때 늘 ___ 친구를 10년 만에 만났어요.",
+          "options": [
+            "붙어 다니던",
+            "붙어 다닐",
+            "붙어 다니자마자",
+            "붙어 다닌다는"
+          ],
+          "explain": "Người bạn hồi đó lúc nào cũng đi cùng (lặp lại trong quá khứ) → -던."
+        },
+        {
+          "q": "Câu nào ĐÚNG?",
+          "options": [
+            "여기는 제가 대학생 때 자주 가던 카페예요.",
+            "여기는 제가 대학생 때 자주 갈던 카페예요.",
+            "여기는 제가 대학생 때 자주 가던다 카페예요.",
+            "여기는 제가 대학생 때 자주 가는던 카페예요."
+          ],
+          "explain": "Gốc động từ + -던 + danh từ."
+        },
+        {
+          "q": "Nghĩa của \"하던 일을 끝내고 나서 쉬세요.\"",
+          "options": [
+            "Làm xong việc đang làm dở rồi hãy nghỉ.",
+            "Hãy nghỉ trước rồi mới làm việc.",
+            "Việc đã làm xong rồi nên nghỉ đi.",
+            "Hãy làm việc sẽ làm sau khi nghỉ."
+          ],
+          "explain": "하던 일 = việc đang làm dở."
+        }
+      ]
+    },
+    {
+      "pattern": "A/V-았/었던 + N",
+      "title": "… đã (từng) … — định ngữ hồi tưởng việc đã kết thúc",
+      "note": [
+        "Định ngữ hồi tưởng việc đã xảy ra và kết thúc trong quá khứ, thường chỉ một lần hoặc mang tính kỷ niệm: 작년에 갔던 바다.",
+        "So với -던: 가던 곳 (nơi hay đến, lặp lại) / 갔던 곳 (nơi đã từng đến, kết thúc).",
+        "Với tính từ, -았/었던 và -던 gần nghĩa: 행복했던 시절 ≈ 행복하던 시절."
+      ],
+      "examples": [
+        [
+          "작년 여름에 한 번 갔던 바닷가가 아직도 생각나요.",
+          "Tôi vẫn nhớ bãi biển đã đến một lần hè năm ngoái."
+        ],
+        [
+          "처음 무대에 섰을 때 떨렸던 기억은 잊을 수 없어요.",
+          "Không thể quên ký ức hồi hộp lần đầu đứng trên sân khấu."
+        ],
+        [
+          "10년 전에 살았던 동네에 다시 가 봤어요.",
+          "Tôi đã thử quay lại khu phố mình từng sống 10 năm trước."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "작년 여름에 한 번 ___ 바닷가가 아직도 생각나요.",
+          "options": [
+            "갔던",
+            "가던",
+            "간다던",
+            "가자마자"
+          ],
+          "explain": "Việc đã xảy ra một lần, đã kết thúc → -았/었던."
+        },
+        {
+          "q": "처음 무대에 섰을 때 ___ 기억은 잊을 수 없어요.",
+          "options": [
+            "떨렸던",
+            "떨릴",
+            "떨린다는",
+            "떨리자마자"
+          ],
+          "explain": "Ký ức đã qua → 떨렸던."
+        },
+        {
+          "q": "어제 끝까지 다 ___ 영화는 정말 감동적이었어요.",
+          "options": [
+            "봤던",
+            "볼",
+            "보자마자",
+            "보나 본"
+          ],
+          "explain": "Đã xem xong hết → 봤던."
+        },
+        {
+          "q": "Câu nào ĐÚNG?",
+          "options": [
+            "그때 화가 났던 이유를 이제 말해 줄게요.",
+            "그때 화가 날던 이유를 이제 말해 줄게요.",
+            "그때 화가 났는던 이유를 이제 말해 줄게요.",
+            "그때 화가 났을던 이유를 이제 말해 줄게요."
+          ],
+          "explain": "나다 → 났던."
+        },
+        {
+          "q": "Nghĩa của \"우리가 처음 만났던 날을 기억해요?\"",
+          "options": [
+            "Anh có nhớ ngày chúng ta gặp nhau lần đầu không?",
+            "Anh có nhớ ngày chúng ta sẽ gặp không?",
+            "Hôm nay chúng ta gặp lần đầu phải không?",
+            "Anh có hay gặp tôi không?"
+          ],
+          "explain": "만났던 날 = ngày đã gặp."
+        }
+      ]
+    },
+    {
+      "pattern": "A-아/어하다",
+      "title": "(ai đó) thấy… — biến tính từ cảm xúc thành động từ",
+      "note": [
+        "Gắn vào tính từ chỉ cảm xúc, cảm giác (기쁘다, 슬프다, 무섭다, 외롭다…) để nói cảm xúc của người khác (ngôi thứ 3) như một hành động thể hiện ra bên ngoài: 동생이 무서워해요.",
+        "Đối tượng của cảm xúc đi với 을/를: 강아지를 무서워해요. Thân có ㅏ/ㅗ + -아하다, còn lại + -어하다, -하다 → -해하다 (속상해하다).",
+        "Với bản thân, ở câu trần thuật dùng tính từ: 저는 무서워요. -고 싶다 → -고 싶어하다 khi nói về người khác."
+      ],
+      "examples": [
+        [
+          "동생은 무서운 영화를 싫어해요. 귀신을 무서워해요.",
+          "Em tôi ghét phim kinh dị. Nó sợ ma."
+        ],
+        [
+          "친구가 시험에 떨어져서 많이 속상해해요.",
+          "Bạn tôi thi trượt nên rất buồn."
+        ],
+        [
+          "할머니께서 손자를 무척 귀여워하세요.",
+          "Bà rất cưng đứa cháu."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "동생은 높은 곳을 ___.",
+          "options": [
+            "무서워해요",
+            "무서워요",
+            "무섭게 해요",
+            "무서웠었던"
+          ],
+          "explain": "Cảm xúc của người khác + tân ngữ 을 → 무서워하다."
+        },
+        {
+          "q": "친구가 시험에 떨어져서 많이 ___.",
+          "options": [
+            "속상해해요",
+            "속상해요",
+            "속상하게 해요",
+            "속상하던"
+          ],
+          "explain": "Nói cảm xúc của bạn (ngôi 3) → 속상해하다."
+        },
+        {
+          "q": "아이가 생일 선물을 받고 아주 ___.",
+          "options": [
+            "기뻐했어요",
+            "기뻤어요",
+            "기쁘게 했어요",
+            "기쁘자마자"
+          ],
+          "explain": "Ngôi 3 + biểu hiện ra ngoài → 기뻐하다."
+        },
+        {
+          "q": "Câu nào ĐÚNG?",
+          "options": [
+            "민수 씨는 혼자 사는 것을 외로워해요.",
+            "민수 씨는 혼자 사는 것이 외로워해요.",
+            "민수 씨는 혼자 사는 것을 외로워요.",
+            "민수 씨는 혼자 사는 것을 외롭해요."
+          ],
+          "explain": "N을/를 + 외로워하다 (ngôi 3)."
+        },
+        {
+          "q": "Nghĩa của \"아이들이 숙제를 귀찮아해요.\"",
+          "options": [
+            "Bọn trẻ thấy bài tập phiền.",
+            "Bài tập làm bọn trẻ vui.",
+            "Bọn trẻ đã làm xong bài tập.",
+            "Tôi thấy bọn trẻ phiền."
+          ],
+          "explain": "귀찮다 → 귀찮아하다 (người khác thấy phiền)."
+        }
+      ]
+    }
+  ],
+  "usage": [
+    {
+      "q": "중요한 발표를 앞두고 너무 ___ 목소리가 작게 나왔어요.",
+      "options": [
+        "떨려서",
+        "흐뭇해서",
+        "뿌듯해서",
+        "공손해서"
+      ],
+      "explain": "Hồi hộp, run → 떨리다."
+    },
+    {
+      "q": "아이가 상을 받는 모습을 보니 부모로서 정말 ___.",
+      "options": [
+        "흐뭇했어요",
+        "불쾌했어요",
+        "억울했어요",
+        "괴로웠어요"
+      ],
+      "explain": "Hài lòng ấm áp khi thấy con giỏi → 흐뭇하다."
+    },
+    {
+      "q": "하지도 않은 일 때문에 혼나서 너무 ___.",
+      "options": [
+        "억울했어요",
+        "설렜어요",
+        "뿌듯했어요",
+        "흐뭇했어요"
+      ],
+      "explain": "Bị oan → 억울하다."
+    },
+    {
+      "q": "친한 친구가 제 생일을 잊어버려서 좀 ___.",
+      "options": [
+        "서운했어요",
+        "설렜어요",
+        "공손했어요",
+        "뿌듯했어요"
+      ],
+      "explain": "Chạnh lòng vì người thân quên → 서운하다."
+    },
+    {
+      "q": "그 사람은 화가 나도 감정을 잘 ___ 아무도 몰라요.",
+      "options": [
+        "숨겨서",
+        "드러내서",
+        "표현해서",
+        "풀어서"
+      ],
+      "explain": "Không ai biết → che giấu → 감정을 숨기다."
+    },
+    {
+      "q": "기분이 안 좋을 때는 산책을 하면서 기분 ___을 해요.",
+      "options": [
+        "전환",
+        "충격",
+        "용기",
+        "입장"
+      ],
+      "explain": "Đổi tâm trạng → 기분 전환."
+    },
+    {
+      "q": "내일 첫 데이트가 있어서 가슴이 ___.",
+      "options": [
+        "설레요",
+        "우울해요",
+        "불쾌해요",
+        "억울해요"
+      ],
+      "explain": "Háo hức, bồi hồi → 설레다."
+    },
+    {
+      "q": "어른께는 ___ 말투로 이야기해야 해요.",
+      "options": [
+        "공손한",
+        "불만스러운",
+        "답답한",
+        "짜증 나는"
+      ],
+      "explain": "Lễ phép → 공손하다."
+    },
+    {
+      "q": "모르는 사람에게 먼저 말을 거는 데는 ___가 필요해요.",
+      "options": [
+        "용기",
+        "사은품",
+        "사망률",
+        "입장"
+      ],
+      "explain": "Cần dũng khí → 용기가 필요하다."
+    }
+  ],
+  "listening": [
+    {
+      "listen": "가: 표정이 왜 그래요? 나: 열심히 준비했는데 시험에 떨어져서 너무 속상해요.",
+      "q": "Vì sao người thứ hai buồn?",
+      "options": [
+        "Vì thi trượt dù đã chuẩn bị chăm chỉ",
+        "Vì bị bạn trách",
+        "Vì mất đồ",
+        "Vì chưa ôn bài"
+      ],
+      "explain": "시험에 떨어져서 너무 속상해요."
+    },
+    {
+      "listen": "가: 이 사진 속 아이가 누구예요? 나: 저예요. 어렸을 때는 정말 뚱뚱했었어요.",
+      "q": "Người thứ hai nói gì về bản thân?",
+      "options": [
+        "Hồi nhỏ từng mập, giờ thì không",
+        "Bây giờ đang mập",
+        "Hồi nhỏ rất gầy",
+        "Không thích chụp ảnh"
+      ],
+      "explain": "-았/었었- = từng (nay đã khác)."
+    },
+    {
+      "listen": "가: 이 식당 알아요? 나: 그럼요. 대학교 때 친구들하고 자주 오던 곳이에요.",
+      "q": "Nhà hàng này là nơi thế nào với người thứ hai?",
+      "options": [
+        "Nơi hồi đại học hay đến cùng bạn",
+        "Nơi mới đến lần đầu",
+        "Nơi từng làm thêm",
+        "Nơi từng hẹn hò"
+      ],
+      "explain": "자주 오던 곳 = nơi hay đến."
+    },
+    {
+      "listen": "가: 동생이 강아지를 좋아해요? 나: 아니요, 동생은 강아지를 아주 무서워해요.",
+      "q": "Em của người thứ hai thế nào với chó?",
+      "options": [
+        "Rất sợ chó",
+        "Rất thích chó",
+        "Đang nuôi chó",
+        "Từng bị chó cắn"
+      ],
+      "explain": "강아지를 무서워해요."
+    },
+    {
+      "listen": "가: 화가 날 때 어떻게 해요? 나: 저는 바로 화를 내지 않고 잠깐 밖에 나가서 걸어요.",
+      "q": "Khi giận, người thứ hai làm gì?",
+      "options": [
+        "Ra ngoài đi bộ một lát",
+        "Nổi cáu ngay",
+        "Đi ngủ một giấc",
+        "Ăn đồ ngọt"
+      ],
+      "explain": "밖에 나가서 걸어요."
+    }
+  ],
+  "reading": {
+    "passage": "감정을 표현하는 방법은 사람에 따라 다릅니다. 어떤 사람은 기쁘거나 슬플 때 감정을 그대로 드러내지만, 어떤 사람은 감정을 잘 숨깁니다. 그런데 화나 슬픔 같은 감정을 오랫동안 억누르면 스트레스가 쌓여서 건강에 좋지 않다고 합니다. 실제로 화를 자주 참는 사람은 심장병에 걸릴 위험이 더 높다는 연구도 있습니다. 그러므로 자신의 감정을 적절히 표현하는 것이 중요합니다.",
+    "passageVi": "Cách thể hiện cảm xúc khác nhau tùy người. Có người khi vui hay buồn thì để lộ nguyên cảm xúc, có người lại giỏi che giấu. Nhưng người ta nói nếu kìm nén lâu những cảm xúc như giận dữ hay buồn bã thì căng thẳng sẽ tích tụ, không tốt cho sức khỏe. Thực tế cũng có nghiên cứu cho thấy người hay nén giận có nguy cơ mắc bệnh tim cao hơn. Vì vậy, thể hiện cảm xúc của mình một cách phù hợp là điều quan trọng.",
+    "questions": [
+      {
+        "q": "Theo đoạn văn, kìm nén cảm xúc lâu ngày thì sao?",
+        "options": [
+          "Căng thẳng tích tụ, không tốt cho sức khỏe",
+          "Giúp sống lâu hơn",
+          "Làm người khác vui hơn",
+          "Không ảnh hưởng gì"
+        ],
+        "explain": "오랫동안 억누르면 스트레스가 쌓여서 건강에 좋지 않다."
+      },
+      {
+        "q": "Câu nào đúng với đoạn văn?",
+        "options": [
+          "Cách biểu lộ cảm xúc khác nhau tùy người",
+          "Ai cũng giỏi che giấu cảm xúc",
+          "Người hay nén giận thì tim khỏe hơn",
+          "Không nên biểu lộ cảm xúc"
+        ],
+        "explain": "감정을 표현하는 방법은 사람에 따라 다릅니다."
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "Viết 3–4 câu kể một kỷ niệm làm bạn rất xúc động (vui, buồn hay hồi hộp). Dùng -았/었었-, -던 hoặc -았/었던 và -아/어하다.",
+    "samples": [
+      [
+        "어렸을 때 저는 사람들 앞에 서는 것을 무서워했어요.",
+        "Hồi nhỏ tôi sợ đứng trước đám đông."
+      ],
+      [
+        "초등학교 때 처음 발표를 했던 날이 아직도 생각나요.",
+        "Tôi vẫn nhớ ngày lần đầu thuyết trình hồi tiểu học."
+      ],
+      [
+        "그때는 너무 떨려서 목소리가 작았었는데 지금은 발표를 잘해요.",
+        "Lúc đó run quá nên giọng từng rất nhỏ, nhưng giờ tôi thuyết trình tốt."
+      ],
+      [
+        "그날 저를 응원해 주시던 선생님이 보고 싶어요.",
+        "Tôi nhớ cô giáo đã cổ vũ tôi hôm đó."
+      ]
+    ],
+    "tips": "-았/었었-: đã từng (nay khác). -던: hồi tưởng việc lặp lại/dang dở; -았/었던: việc đã kết thúc. -아/어하다: cảm xúc của người khác (hoặc của mình khi kể như hành động, đi với 을/를)."
+  },
+  "topik": [
+    {
+      "type": "blank",
+      "q": "동생은 어릴 때 채소를 아주 (    ) 지금은 잘 먹어요.",
+      "options": [
+        "싫어했었는데",
+        "싫었었는데",
+        "싫어하자마자",
+        "싫어하나 봐서"
+      ],
+      "explain": "Ngôi 3 + từng (nay khác) → 싫어했었는데."
+    },
+    {
+      "type": "blank",
+      "q": "이 사진은 제가 고등학교 때 친구들과 자주 (    ) 공원에서 찍은 거예요.",
+      "options": [
+        "가던",
+        "갈",
+        "가자마자",
+        "가잖은"
+      ],
+      "explain": "Nơi hay đến (lặp lại) → -던."
+    },
+    {
+      "type": "blank",
+      "q": "남자 친구가 기념일을 잊어버려서 여자 친구가 많이 (    ).",
+      "options": [
+        "서운해했어요",
+        "서운하게 했어요",
+        "서운해지자마자요",
+        "서운하던 거예요"
+      ],
+      "explain": "Cảm xúc của người khác → 서운해하다."
+    },
+    {
+      "type": "similar",
+      "q": "그 소식을 듣고 너무 놀라서 __충격을 받았어요__.",
+      "options": [
+        "크게 놀랐어요",
+        "기분이 좋았어요",
+        "화를 풀었어요",
+        "용기를 냈어요"
+      ],
+      "explain": "충격을 받다 ≈ rất sốc, bàng hoàng."
+    },
+    {
+      "type": "similar",
+      "q": "그는 슬퍼도 다른 사람 앞에서 __감정을 숨기는__ 편이에요.",
+      "options": [
+        "감정을 드러내지 않는",
+        "감정을 잘 표현하는",
+        "눈물을 자주 흘리는",
+        "화를 잘 내는"
+      ],
+      "explain": "감정을 숨기다 ≈ không để lộ cảm xúc."
+    },
+    {
+      "type": "notice",
+      "passage": "💬 마음 상담 센터\n· 스트레스, 우울함, 대인 관계 고민 상담\n· 상담 시간: 평일 오전 10시 ~ 오후 7시\n· 첫 상담은 무료입니다.\n· 예약은 전화나 홈페이지로 해 주십시오.",
+      "passageVi": "Trung tâm tư vấn tâm lý. Tư vấn căng thẳng, trầm buồn, rắc rối trong quan hệ. Giờ tư vấn: ngày thường 10 giờ sáng – 7 giờ tối. Buổi tư vấn đầu tiên miễn phí. Xin đặt lịch qua điện thoại hoặc trang web.",
+      "q": "이 글의 내용과 같은 것을 고르십시오.",
+      "options": [
+        "처음 상담받을 때는 돈을 내지 않습니다.",
+        "주말에도 상담을 받을 수 있습니다.",
+        "예약 없이 가면 됩니다.",
+        "공부 방법만 상담해 줍니다."
+      ],
+      "explain": "첫 상담은 무료입니다."
+    },
+    {
+      "type": "order",
+      "passage": "(가) 그 뒤로 저는 화가 나면 바로 말하지 않고 잠시 기다립니다.\n(나) 예전에 저는 화가 나면 참지 못하고 바로 화를 냈습니다.\n(다) 그런데 화를 내고 나면 늘 후회가 되었습니다.\n(라) 그래서 친구에게 물어보니 딱 10초만 참아 보라고 했습니다.",
+      "passageVi": "(나) Trước đây hễ giận là tôi không nhịn được, nổi cáu ngay. (다) Nhưng nổi cáu xong lúc nào cũng hối hận. (라) Vì thế tôi hỏi bạn, bạn bảo thử nhịn đúng 10 giây. (가) Từ đó, khi giận tôi không nói ngay mà chờ một chút.",
+      "q": "다음을 순서대로 맞게 배열한 것을 고르십시오.",
+      "options": [
+        "(나)-(다)-(라)-(가)",
+        "(나)-(라)-(다)-(가)",
+        "(다)-(나)-(가)-(라)",
+        "(나)-(가)-(라)-(다)"
+      ],
+      "explain": "(나) trước đây hay nổi cáu → (다) 그런데 hối hận → (라) 그래서 hỏi bạn → (가) 그 뒤로 thay đổi."
+    },
+    {
+      "type": "main",
+      "passage": "슬플 때 우는 것을 부끄러워하는 사람이 많습니다. 하지만 울고 나면 마음이 편해지고 스트레스도 줄어듭니다. 그러므로 슬플 때는 참지 말고 우는 것이 건강에 좋습니다.",
+      "passageVi": "Nhiều người thấy xấu hổ khi khóc lúc buồn. Nhưng khóc xong lòng nhẹ nhõm hơn và căng thẳng cũng giảm. Vì vậy, khi buồn đừng nén mà hãy khóc, như vậy tốt cho sức khỏe.",
+      "q": "다음 글의 중심 생각으로 알맞은 것을 고르십시오.",
+      "options": [
+        "슬플 때는 참지 말고 우는 것이 좋다.",
+        "우는 것은 부끄러운 일이다.",
+        "울면 스트레스가 늘어난다.",
+        "다른 사람 앞에서 울면 안 된다."
+      ],
+      "explain": "Câu cuối nêu ý chính: buồn thì đừng nhịn, khóc tốt cho sức khỏe."
+    },
+    {
+      "type": "dialog",
+      "lines": [
+        [
+          "남자",
+          "수진 씨, 무슨 일 있어요? 기분이 안 좋아 보여요."
+        ],
+        [
+          "여자",
+          "보고서 때문에 팀장님께 혼났어요. 제 실수가 아니었는데 좀 억울해요."
+        ],
+        [
+          "남자",
+          "그랬군요. 그럼 오늘 퇴근하고 맛있는 거 먹으면서 기분 전환해요."
+        ],
+        [
+          "여자",
+          "고마워요. 그래요, 같이 가요."
+        ]
+      ],
+      "linesVi": "Nam: Su-jin, có chuyện gì à? Trông chị không vui. Nữ: Tôi bị trưởng nhóm mắng vì bản báo cáo. Không phải lỗi của tôi nên thấy hơi oan. Nam: Ra vậy. Thế tối nay tan làm mình đi ăn món gì ngon cho đổi tâm trạng nhé. Nữ: Cảm ơn anh. Được, cùng đi.",
+      "q": "들은 내용과 같은 것을 고르십시오.",
+      "options": [
+        "여자는 오늘 남자와 저녁을 먹을 것입니다.",
+        "여자는 자기 실수 때문에 혼났습니다.",
+        "남자는 팀장님께 혼났습니다.",
+        "여자는 지금 기분이 아주 좋습니다."
+      ],
+      "explain": "오늘 퇴근하고 … 같이 가요."
+    },
+    {
+      "type": "dialog",
+      "lines": [
+        [
+          "여자",
+          "내일 면접인데 너무 떨려서 잠이 안 올 것 같아요."
+        ],
+        [
+          "남자",
+          "누구나 떨리잖아요. 긍정적으로 생각하세요."
+        ],
+        [
+          "여자",
+          "그래도 불안해요. 뭘 하면 좋을까요?"
+        ],
+        [
+          "남자",
+          "오늘 밤에 거울 앞에서 대답을 몇 번 연습해 보세요. 자신감이 생길 거예요."
+        ],
+        [
+          "여자",
+          "좋은 생각이네요. 그렇게 해 볼게요."
+        ]
+      ],
+      "linesVi": "Nữ: Mai phỏng vấn mà tôi run quá, chắc không ngủ được. Nam: Ai mà chẳng run. Nghĩ tích cực lên. Nữ: Nhưng vẫn bất an. Làm gì thì tốt nhỉ? Nam: Tối nay đứng trước gương tập trả lời vài lần xem. Sẽ tự tin hơn đấy. Nữ: Ý hay đấy. Tôi sẽ làm thế.",
+      "q": "여자가 할 행동으로 알맞은 것을 고르십시오.",
+      "options": [
+        "거울 앞에서 면접 대답을 연습합니다.",
+        "면접을 취소합니다.",
+        "일찍 잠을 잡니다.",
+        "친구에게 전화합니다."
+      ],
+      "explain": "그렇게 해 볼게요 (luyện trước gương)."
+    }
+  ],
+  "fillWriting": [
+    {
+      "text": "제목: 지갑을 찾아 주신 분께\n지난주 금요일에 학생 식당에서 지갑을 잃어버려서 많이 ( ㉠ ). 그런데 그 지갑을 안내 창구에 맡겨 주신 분이 계셨습니다. 정말 감사합니다. 그분께 꼭 직접 감사 인사를 ( ㉡ ).",
+      "textVi": "Tiêu đề: Gửi người đã tìm giúp ví. Thứ Sáu tuần trước tôi đánh rơi ví ở căng tin nên rất ( ㉠ ). Nhưng đã có người gửi chiếc ví đó ở quầy hướng dẫn. Thật sự cảm ơn. Tôi nhất định ( ㉡ ) trực tiếp nói lời cảm ơn với người đó.",
+      "blanks": [
+        {
+          "mark": "㉠",
+          "answers": [
+            "당황했습니다",
+            "속상했습니다"
+          ]
+        },
+        {
+          "mark": "㉡",
+          "answers": [
+            "드리고 싶습니다",
+            "드리고 싶으니 연락 부탁드립니다"
+          ]
+        }
+      ],
+      "tips": "㉠ cảm xúc của chính người viết khi mất ví (quá khứ) → 당황했습니다 / 속상했습니다. ㉡ mong muốn lịch sự → 감사 인사를 드리고 싶습니다."
+    },
+    {
+      "text": "어린아이들은 감정을 그대로 드러냅니다. 기쁘면 웃고 슬프면 웁니다. 하지만 어른이 되면 다른 사람의 눈을 의식해서 감정을 ( ㉠ ) 경우가 많습니다. 감정을 너무 숨기면 오히려 마음의 병이 생길 수 있으므로 자신의 감정을 적절히 ( ㉡ ).",
+      "textVi": "Trẻ nhỏ thể hiện cảm xúc y nguyên. Vui thì cười, buồn thì khóc. Nhưng khi thành người lớn, vì để ý ánh mắt người khác nên nhiều khi ( ㉠ ) cảm xúc. Giấu cảm xúc quá nhiều có khi lại sinh bệnh tâm lý, vì vậy ( ㉡ ) cảm xúc của mình một cách phù hợp.",
+      "blanks": [
+        {
+          "mark": "㉠",
+          "answers": [
+            "숨기는",
+            "억누르는"
+          ]
+        },
+        {
+          "mark": "㉡",
+          "answers": [
+            "표현하는 것이 좋습니다",
+            "표현해야 합니다"
+          ]
+        }
+      ],
+      "tips": "㉠ định ngữ trước 경우 và đối lập với 드러내다 → 숨기는 / 억누르는. ㉡ kết luận lời khuyên → -는 것이 좋습니다 / -아/어야 합니다."
+    }
+  ]
+}
