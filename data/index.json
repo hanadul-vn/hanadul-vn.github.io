@@ -396,6 +396,40 @@
           "icon": "🙇"
         }
       ]
+    },
+    {
+      "id": "tc4",
+      "name": "Trung cấp 4",
+      "icon": "🌲",
+      "prefix": true,
+      "subtitle": "Ngữ pháp trung cấp nâng cao, luyện thêm dạng đề TOPIK II",
+      "status": "Đang mở 3 bài",
+      "lessons": [
+        {
+          "id": "tc4-07",
+          "no": "7",
+          "title": "Ngày lễ truyền thống",
+          "ko": "명절",
+          "summary": "얼마나 -(으)ㄴ지/는지 모르다 · -곤 하다 · 에다가",
+          "icon": "🏮"
+        },
+        {
+          "id": "tc4-08",
+          "no": "8",
+          "title": "Thời gian rảnh",
+          "ko": "여가 생활",
+          "summary": "-더라고(요) · (이)야말로 · -(으)ㄹ 만하다",
+          "icon": "🧗"
+        },
+        {
+          "id": "tc4-09",
+          "no": "9",
+          "title": "Nơi làm việc",
+          "ko": "직장",
+          "summary": "-(으)ㄹ 뿐만 아니라 · -든지 -든지 · -아/어 가지고",
+          "icon": "💼"
+        }
+      ]
     }
   ]
 }

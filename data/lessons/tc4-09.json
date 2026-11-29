@@ -1,0 +1,923 @@
+{
+  "id": "tc4-09",
+  "title": "Nơi làm việc",
+  "ko": "직장",
+  "goal": "Nói về đời sống công sở, phòng ban, chức vụ, căng thẳng khi đi làm; dùng “không những … mà còn”, “… hay … cũng được” và “-아/어 가지고”.",
+  "vocab": [
+    {
+      "group": "Đời sống công sở",
+      "words": [
+        [
+          "입사",
+          "sự vào làm ở công ty"
+        ],
+        [
+          "퇴사",
+          "sự nghỉ việc, rời công ty"
+        ],
+        [
+          "승진",
+          "sự thăng chức"
+        ],
+        [
+          "출장",
+          "chuyến công tác"
+        ],
+        [
+          "전근",
+          "sự chuyển nơi làm (trong cùng công ty)"
+        ],
+        [
+          "이직",
+          "sự chuyển việc sang công ty khác"
+        ],
+        [
+          "정년퇴직",
+          "nghỉ hưu khi đến tuổi"
+        ],
+        [
+          "사직서",
+          "đơn xin thôi việc"
+        ],
+        [
+          "퇴직금",
+          "tiền trợ cấp thôi việc"
+        ],
+        [
+          "출근",
+          "sự đi làm"
+        ],
+        [
+          "퇴근",
+          "sự tan làm"
+        ],
+        [
+          "외근",
+          "sự làm việc bên ngoài công ty"
+        ],
+        [
+          "조퇴",
+          "sự về sớm"
+        ],
+        [
+          "야근",
+          "sự làm đêm, làm thêm buổi tối"
+        ],
+        [
+          "근무 시간",
+          "giờ làm việc"
+        ],
+        [
+          "지각",
+          "sự đi muộn"
+        ],
+        [
+          "부하 직원",
+          "nhân viên cấp dưới"
+        ],
+        [
+          "동료",
+          "đồng nghiệp"
+        ],
+        [
+          "연봉",
+          "lương năm"
+        ],
+        [
+          "월급",
+          "lương tháng"
+        ],
+        [
+          "수당",
+          "phụ cấp"
+        ],
+        [
+          "보너스",
+          "tiền thưởng"
+        ]
+      ]
+    },
+    {
+      "group": "Loại hình công ty",
+      "words": [
+        [
+          "중소기업",
+          "doanh nghiệp vừa và nhỏ"
+        ],
+        [
+          "자동차 회사",
+          "công ty ô tô"
+        ],
+        [
+          "증권 회사",
+          "công ty chứng khoán"
+        ],
+        [
+          "보험 회사",
+          "công ty bảo hiểm"
+        ],
+        [
+          "IT 회사",
+          "công ty công nghệ thông tin"
+        ],
+        [
+          "가전제품 회사",
+          "công ty đồ điện gia dụng"
+        ]
+      ]
+    },
+    {
+      "group": "Phòng ban",
+      "words": [
+        [
+          "총무부",
+          "phòng hành chính tổng hợp"
+        ],
+        [
+          "경리부",
+          "phòng kế toán"
+        ],
+        [
+          "인사부",
+          "phòng nhân sự"
+        ],
+        [
+          "업무부",
+          "phòng nghiệp vụ"
+        ],
+        [
+          "영업부",
+          "phòng kinh doanh"
+        ],
+        [
+          "생산부",
+          "phòng sản xuất"
+        ],
+        [
+          "무역부",
+          "phòng xuất nhập khẩu"
+        ],
+        [
+          "품질관리부",
+          "phòng quản lý chất lượng"
+        ]
+      ]
+    },
+    {
+      "group": "Chức vụ",
+      "words": [
+        [
+          "회장",
+          "chủ tịch"
+        ],
+        [
+          "사장",
+          "giám đốc"
+        ],
+        [
+          "부사장",
+          "phó giám đốc"
+        ],
+        [
+          "전무",
+          "giám đốc điều hành"
+        ],
+        [
+          "상무",
+          "giám đốc thường vụ"
+        ],
+        [
+          "부장",
+          "trưởng phòng"
+        ],
+        [
+          "차장",
+          "phó phòng"
+        ],
+        [
+          "과장",
+          "trưởng nhóm, trưởng ban"
+        ],
+        [
+          "대리",
+          "phó ban, chủ quản"
+        ],
+        [
+          "사원",
+          "nhân viên"
+        ]
+      ]
+    },
+    {
+      "group": "Căng thẳng",
+      "words": [
+        [
+          "스트레스를 주다",
+          "gây căng thẳng cho người khác"
+        ]
+      ]
+    },
+    {
+      "group": "Từ mới trong bài",
+      "words": [
+        [
+          "경의를 표하다",
+          "bày tỏ lòng kính trọng"
+        ],
+        [
+          "구내식당",
+          "nhà ăn trong công ty"
+        ],
+        [
+          "굽히다",
+          "cúi, gập (người)"
+        ],
+        [
+          "까다롭다",
+          "khó tính, khắt khe"
+        ],
+        [
+          "능률",
+          "năng suất"
+        ],
+        [
+          "뒤처지다",
+          "tụt hậu, bị bỏ lại phía sau"
+        ],
+        [
+          "또래",
+          "người cùng trang lứa"
+        ],
+        [
+          "또박또박",
+          "rành rọt, rõ ràng từng chữ"
+        ],
+        [
+          "비뚤어지다",
+          "bị lệch, cong vẹo"
+        ],
+        [
+          "소용없다",
+          "vô ích, không có tác dụng"
+        ],
+        [
+          "스테이플러",
+          "cái dập ghim"
+        ],
+        [
+          "스트레칭",
+          "động tác giãn cơ"
+        ],
+        [
+          "전공을 살리다",
+          "phát huy chuyên ngành đã học"
+        ],
+        [
+          "정성을 다하다",
+          "dốc hết lòng"
+        ],
+        [
+          "회사를 차리다",
+          "mở công ty riêng"
+        ],
+        [
+          "첫인상",
+          "ấn tượng đầu tiên"
+        ],
+        [
+          "확대되다",
+          "được mở rộng"
+        ],
+        [
+          "효율적이다",
+          "hiệu quả"
+        ]
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "A/V -(으)ㄹ 뿐만 아니라 / N뿐만 아니라",
+      "title": "không những … mà còn …",
+      "note": [
+        "Nối hai ý cùng chiều, ý sau bổ sung thêm cho ý trước; vế sau thường có 도.",
+        "Thân có phụ âm cuối + -을 뿐만 아니라, nguyên âm/ㄹ + -ㄹ 뿐만 아니라; quá khứ -았/었을 뿐만 아니라.",
+        "Danh từ: N뿐만 아니라 (영어뿐만 아니라 중국어도); N이다 → N일 뿐만 아니라."
+      ],
+      "examples": [
+        [
+          "우리 회사는 월급이 많을 뿐만 아니라 복지도 좋아요.",
+          "Công ty tôi không những lương cao mà phúc lợi cũng tốt."
+        ],
+        [
+          "김 대리는 일을 잘할 뿐만 아니라 성격도 좋아요.",
+          "Anh Kim không những làm việc giỏi mà tính cách cũng tốt."
+        ],
+        [
+          "이 일은 영어뿐만 아니라 중국어도 필요해요.",
+          "Công việc này không chỉ cần tiếng Anh mà còn cần cả tiếng Trung."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "새 사무실은 ___ 뿐만 아니라 교통도 편리해요.",
+          "options": [
+            "넓을",
+            "넓은",
+            "넓는",
+            "넓어서"
+          ],
+          "explain": "넓다 → 넓을 뿐만 아니라."
+        },
+        {
+          "q": "그 회사는 연봉이 ___ 뿐만 아니라 야근도 거의 없대요.",
+          "options": [
+            "높을",
+            "높은",
+            "높고",
+            "높게"
+          ],
+          "explain": "높다 → 높을 뿐만 아니라."
+        },
+        {
+          "q": "A: 박 과장님은 어떤 분이세요? B: 일을 잘하실 뿐만 아니라 부하 직원들___ 잘 챙겨 주세요.",
+          "options": [
+            "도",
+            "만",
+            "밖에",
+            "까지만"
+          ],
+          "explain": "Vế sau bổ sung → thường đi với 도."
+        },
+        {
+          "q": "Câu nào ĐÚNG?",
+          "options": [
+            "그 사람은 회사원일 뿐만 아니라 작가이기도 해요.",
+            "그 사람은 회사원인 뿐만 아니라 작가이기도 해요.",
+            "그 사람은 회사원 뿐만 아니라서 작가이기도 해요.",
+            "그 사람은 회사원일 뿐만이 작가이기도 해요."
+          ],
+          "explain": "N이다 → N일 뿐만 아니라."
+        },
+        {
+          "q": "Nghĩa của \"이번 일은 시간이 많이 걸렸을 뿐만 아니라 비용도 많이 들었어요.\"",
+          "options": [
+            "Việc lần này không những tốn nhiều thời gian mà còn tốn nhiều chi phí.",
+            "Việc lần này tốn thời gian nhưng không tốn chi phí.",
+            "Việc lần này chỉ tốn thời gian thôi.",
+            "Việc lần này không tốn thời gian lẫn chi phí."
+          ],
+          "explain": "-(으)ㄹ 뿐만 아니라 … 도 = không những … mà còn."
+        }
+      ]
+    },
+    {
+      "pattern": "V -든지 V -든지",
+      "title": "… hay … (cũng được), hoặc … hoặc …",
+      "note": [
+        "Đưa ra hai (hoặc nhiều) lựa chọn, chọn cái nào cũng được; cuối câu thường là 하다: -든지 -든지 하세요.",
+        "-든지 말든지: làm hay không làm (tùy).",
+        "Danh từ: N(이)든지 (커피든지 차든지). Có thể rút gọn thành -든."
+      ],
+      "examples": [
+        [
+          "점심은 구내식당에서 먹든지 밖에서 먹든지 마음대로 하세요.",
+          "Bữa trưa ăn ở nhà ăn công ty hay ra ngoài ăn tùy bạn."
+        ],
+        [
+          "회의 자료는 이메일로 보내든지 직접 가져오든지 하세요.",
+          "Tài liệu họp thì gửi email hay mang trực tiếp đến đều được."
+        ],
+        [
+          "사직서를 내든지 말든지 잘 생각해 보세요.",
+          "Nộp đơn thôi việc hay không thì suy nghĩ kỹ đi."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "주말에는 집에서 ___ 등산을 하든지 할 거예요.",
+          "options": [
+            "쉬든지",
+            "쉬고",
+            "쉬어서",
+            "쉬면서"
+          ],
+          "explain": "Hai lựa chọn → -든지 -든지 하다."
+        },
+        {
+          "q": "A: 이 서류를 어떻게 보낼까요? B: 팩스로 ___ 이메일로 보내든지 편한 대로 하세요.",
+          "options": [
+            "보내든지",
+            "보내도록",
+            "보내서",
+            "보내는데"
+          ],
+          "explain": "Chọn một trong hai cách → 보내든지 … 보내든지."
+        },
+        {
+          "q": "회사를 옮길지 말지, 가든지 ___ 빨리 결정하세요.",
+          "options": [
+            "말든지",
+            "말고",
+            "마세요",
+            "말면"
+          ],
+          "explain": "Làm hay không → -든지 말든지."
+        },
+        {
+          "q": "Câu nào ĐÚNG?",
+          "options": [
+            "퇴근 후에 운동을 하든지 책을 읽든지 해요.",
+            "퇴근 후에 운동을 하든지 책을 읽든지예요.",
+            "퇴근 후에 운동을 하든지 책을 읽은지 해요.",
+            "퇴근 후에 운동을 하든지가 책을 읽든지 해요."
+          ],
+          "explain": "V-든지 V-든지 하다."
+        },
+        {
+          "q": "Nghĩa của \"이직을 하든지 계속 다니든지 네가 결정해.\"",
+          "options": [
+            "Chuyển việc hay tiếp tục làm thì cậu tự quyết định.",
+            "Cậu đừng chuyển việc nữa.",
+            "Cậu phải chuyển việc ngay.",
+            "Tôi đã quyết định chuyển việc."
+          ],
+          "explain": "-든지 -든지 = hoặc … hoặc …, tùy chọn."
+        }
+      ]
+    },
+    {
+      "pattern": "A/V -아/어 가지고",
+      "title": "… nên …; … rồi (giữ kết quả đó) … (văn nói)",
+      "note": [
+        "Văn nói. (1) Lý do, nguyên nhân giống -아/어서: 늦게 일어나 가지고 지각했어요.",
+        "(2) Làm xong việc trước rồi dùng kết quả đó cho việc sau: 돈을 모아 가지고 차를 샀어요.",
+        "Thân có ㅏ/ㅗ + -아 가지고, còn lại + -어 가지고, 하다 → 해 가지고."
+      ],
+      "examples": [
+        [
+          "어제 야근을 해 가지고 너무 피곤해요.",
+          "Hôm qua làm đêm nên mệt quá."
+        ],
+        [
+          "회의 자료를 복사해 가지고 회의실로 가져오세요.",
+          "Photo tài liệu họp rồi mang vào phòng họp nhé."
+        ],
+        [
+          "월급을 모아 가지고 부모님께 선물을 사 드렸어요.",
+          "Tôi dành dụm lương rồi mua quà biếu bố mẹ."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "아침에 버스를 놓쳐 ___ 회사에 지각했어요.",
+          "options": [
+            "가지고",
+            "가면서",
+            "가도",
+            "가려고"
+          ],
+          "explain": "Lý do (lỡ xe buýt) → -아/어 가지고."
+        },
+        {
+          "q": "A: 왜 그렇게 피곤해 보여요? B: 어제 늦게까지 ___ 가지고 잠을 못 잤어요.",
+          "options": [
+            "야근을 해",
+            "야근을 하고",
+            "야근을 한",
+            "야근을 할"
+          ],
+          "explain": "하다 → 해 가지고."
+        },
+        {
+          "q": "보너스를 ___ 가지고 가족 여행을 가려고 해요.",
+          "options": [
+            "받아",
+            "받고",
+            "받은",
+            "받는"
+          ],
+          "explain": "Nhận thưởng rồi dùng số tiền đó → 받아 가지고."
+        },
+        {
+          "q": "Câu nào ĐÚNG?",
+          "options": [
+            "점심을 사 가지고 사무실에서 먹었어요.",
+            "점심을 사고 가지고 사무실에서 먹었어요.",
+            "점심을 살 가지고 사무실에서 먹었어요.",
+            "점심을 사 가지고서요 사무실에서 먹었어요."
+          ],
+          "explain": "사다 → 사 가지고 (mua rồi mang về)."
+        },
+        {
+          "q": "Nghĩa của \"깜빡해 가지고 자료를 집에 두고 왔어요.\"",
+          "options": [
+            "Tôi quên mất nên để tài liệu ở nhà.",
+            "Tôi cố ý để tài liệu ở nhà.",
+            "Tôi mang tài liệu từ nhà đến.",
+            "Tôi sẽ để tài liệu ở nhà."
+          ],
+          "explain": "-아/어 가지고 = vì … nên."
+        }
+      ]
+    }
+  ],
+  "usage": [
+    {
+      "q": "회사를 그만두려면 먼저 ___를 내야 해요.",
+      "options": [
+        "사직서",
+        "자격증",
+        "첫인상",
+        "퇴직금"
+      ],
+      "explain": "Đơn xin thôi việc → 사직서를 내다."
+    },
+    {
+      "q": "아버지는 30년 동안 일하시고 올해 ___을 하셨어요.",
+      "options": [
+        "정년퇴직",
+        "입사",
+        "이직",
+        "전근"
+      ],
+      "explain": "Nghỉ hưu khi đến tuổi → 정년퇴직."
+    },
+    {
+      "q": "몸이 안 좋아서 오늘은 일찍 ___를 했어요.",
+      "options": [
+        "조퇴",
+        "출장",
+        "야근",
+        "외근"
+      ],
+      "explain": "Về sớm → 조퇴하다."
+    },
+    {
+      "q": "면접에서는 ___이 중요하니까 옷을 깔끔하게 입으세요.",
+      "options": [
+        "첫인상",
+        "능률",
+        "또래",
+        "악수"
+      ],
+      "explain": "Ấn tượng đầu tiên → 첫인상."
+    },
+    {
+      "q": "이 일을 하려면 컴퓨터 관련 ___이 있어야 해요.",
+      "options": [
+        "자격증",
+        "사직서",
+        "구내식당",
+        "스테이플러"
+      ],
+      "explain": "Chứng chỉ → 자격증."
+    },
+    {
+      "q": "점심은 보통 회사 안에 있는 ___에서 먹어요.",
+      "options": [
+        "구내식당",
+        "영업부",
+        "경리부",
+        "중소기업"
+      ],
+      "explain": "Nhà ăn trong công ty → 구내식당."
+    },
+    {
+      "q": "오래 앉아서 일하면 몸이 굳으니까 가끔 ___을 하세요.",
+      "options": [
+        "스트레칭",
+        "악수",
+        "야근",
+        "결근"
+      ],
+      "explain": "Giãn cơ → 스트레칭."
+    },
+    {
+      "q": "우리 부장님은 너무 ___ 보고서를 여러 번 고쳐야 해요.",
+      "options": [
+        "까다로우셔서",
+        "다양하셔서",
+        "효율적이셔서",
+        "소용없으셔서"
+      ],
+      "explain": "Khó tính → 까다롭다."
+    },
+    {
+      "q": "대학에서 디자인을 공부해서 ___ 광고 회사에 취직했어요.",
+      "options": [
+        "전공을 살려",
+        "정성을 다해",
+        "경의를 표해",
+        "허리를 굽혀"
+      ],
+      "explain": "Phát huy chuyên ngành → 전공을 살리다."
+    }
+  ],
+  "listening": [
+    {
+      "listen": "가: 김 대리 오늘 안 왔어요? 나: 네, 감기에 걸려 가지고 결근했대요.",
+      "q": "Vì sao anh Kim không đến công ty?",
+      "options": [
+        "Bị cảm nên nghỉ làm",
+        "Đi công tác",
+        "Đi làm muộn",
+        "Đã về sớm"
+      ],
+      "explain": "감기에 걸려 가지고 결근했대요."
+    },
+    {
+      "listen": "가: 새 회사는 어때요? 나: 연봉이 높을 뿐만 아니라 동료들도 친절해요.",
+      "q": "Người thứ hai nói gì về công ty mới?",
+      "options": [
+        "Lương cao, đồng nghiệp lại tốt bụng",
+        "Lương thấp nhưng đồng nghiệp tốt",
+        "Hay phải làm đêm",
+        "Ở xa nhà"
+      ],
+      "explain": "연봉이 높을 뿐만 아니라 동료들도 친절해요."
+    },
+    {
+      "listen": "가: 회의 자료는 어떻게 할까요? 나: 이메일로 보내든지 출력해 오든지 편한 대로 하세요.",
+      "q": "Tài liệu họp phải làm thế nào?",
+      "options": [
+        "Gửi email hay in ra mang đến đều được",
+        "Bắt buộc gửi email",
+        "Bắt buộc in ra",
+        "Không cần tài liệu"
+      ],
+      "explain": "보내든지 출력해 오든지 편한 대로 하세요."
+    },
+    {
+      "listen": "가: 다음 주에 부산으로 출장 가세요? 나: 네, 3일 동안 거래처를 만나고 올 거예요.",
+      "q": "Tuần sau người thứ hai làm gì?",
+      "options": [
+        "Đi công tác Busan 3 ngày",
+        "Chuyển công tác hẳn về Busan",
+        "Đi du lịch Busan",
+        "Nghỉ phép 3 ngày"
+      ],
+      "explain": "부산으로 출장 … 3일 동안."
+    },
+    {
+      "listen": "가: 이번에 과장으로 승진하셨다면서요? 축하드려요. 나: 고마워요. 다 동료들 덕분이에요.",
+      "q": "Chuyện gì đã xảy ra với người thứ hai?",
+      "options": [
+        "Được thăng chức",
+        "Chuyển sang công ty khác",
+        "Nghỉ hưu",
+        "Mở công ty riêng"
+      ],
+      "explain": "과장으로 승진하셨다면서요?"
+    }
+  ],
+  "reading": {
+    "passage": "직장 생활에서 첫인상은 매우 중요합니다. 처음 입사하면 상사와 동료들에게 밝게 인사하고, 악수를 할 때는 상대방의 눈을 보는 것이 좋습니다. 또 회의 시간이나 출근 시간에 늦지 않아야 합니다. 일을 잘할 뿐만 아니라 기본 예절도 잘 지키는 사람이 동료들에게 신뢰를 받습니다. 그리고 모르는 것이 있으면 혼자 고민하지 말고 선배에게 물어보는 것이 좋습니다.",
+    "passageVi": "Trong đời sống công sở, ấn tượng đầu tiên rất quan trọng. Mới vào công ty thì nên chào cấp trên và đồng nghiệp thật vui vẻ, khi bắt tay nên nhìn vào mắt đối phương. Ngoài ra không được đến muộn giờ họp hay giờ làm. Người không những làm việc giỏi mà còn giữ tốt phép lịch sự cơ bản sẽ được đồng nghiệp tin tưởng. Và nếu có gì không biết thì đừng trăn trở một mình mà nên hỏi người đi trước.",
+    "questions": [
+      {
+        "q": "Khi bắt tay nên làm gì?",
+        "options": [
+          "Nhìn vào mắt đối phương",
+          "Cúi người thật thấp",
+          "Bắt bằng cả hai tay",
+          "Nói to tên mình"
+        ],
+        "explain": "악수를 할 때는 상대방의 눈을 보는 것이 좋습니다."
+      },
+      {
+        "q": "Theo bài, người như thế nào được đồng nghiệp tin tưởng?",
+        "options": [
+          "Người làm giỏi và giữ phép lịch sự cơ bản",
+          "Người làm thêm giờ nhiều nhất",
+          "Người có nhiều chứng chỉ",
+          "Người ít nói"
+        ],
+        "explain": "일을 잘할 뿐만 아니라 기본 예절도 잘 지키는 사람."
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "Viết 3–4 câu về công việc mơ ước hoặc nơi bạn đang làm. Dùng -(으)ㄹ 뿐만 아니라, -든지 -든지 và -아/어 가지고.",
+    "samples": [
+      [
+        "저는 무역 회사에서 일하고 싶어요.",
+        "Tôi muốn làm ở công ty thương mại."
+      ],
+      [
+        "무역 회사에서는 외국어를 활용할 수 있을 뿐만 아니라 출장도 자주 갈 수 있어요.",
+        "Ở công ty thương mại không những dùng được ngoại ngữ mà còn hay được đi công tác."
+      ],
+      [
+        "그래서 요즘 퇴근 후에 학원에 다니든지 인터넷 강의를 듣든지 하면서 중국어를 공부해요.",
+        "Vì thế dạo này sau giờ làm tôi đi học ở trung tâm hoặc nghe giảng online để học tiếng Trung."
+      ],
+      [
+        "열심히 공부해 가지고 내년에는 꼭 자격증을 딸 거예요.",
+        "Tôi sẽ học chăm rồi năm sau nhất định lấy được chứng chỉ."
+      ]
+    ],
+    "tips": "-(으)ㄹ 뿐만 아니라 … 도: bổ sung ý. -든지 -든지 하다: nêu lựa chọn. -아/어 가지고: lý do hoặc làm xong rồi dùng kết quả (văn nói)."
+  },
+  "topik": [
+    {
+      "type": "blank",
+      "q": "이 회사는 월급이 (    ) 복지도 좋아서 인기가 많아요.",
+      "options": [
+        "많을 뿐만 아니라",
+        "많든지",
+        "많아 가지고는",
+        "많을 만해서"
+      ],
+      "explain": "Bổ sung ý cùng chiều + 도 → -(으)ㄹ 뿐만 아니라."
+    },
+    {
+      "type": "blank",
+      "q": "회의 자료는 오늘 이메일로 (    ) 내일 직접 가져오든지 하세요.",
+      "options": [
+        "보내든지",
+        "보낼 뿐만 아니라",
+        "보내 가지고",
+        "보내더라고"
+      ],
+      "explain": "Hai lựa chọn → -든지 -든지 하다."
+    },
+    {
+      "type": "blank",
+      "q": "어젯밤에 늦게까지 야근을 (    ) 오늘 너무 피곤해요.",
+      "options": [
+        "해 가지고",
+        "하든지",
+        "할 뿐만 아니라",
+        "하곤 해서"
+      ],
+      "explain": "Lý do (làm đêm) → 해 가지고."
+    },
+    {
+      "type": "similar",
+      "q": "길이 너무 __막혀 가지고__ 회의에 늦었어요.",
+      "options": [
+        "막혀서",
+        "막히면",
+        "막히지만",
+        "막히는데도"
+      ],
+      "explain": "-아/어 가지고 (lý do) ≈ -아/어서."
+    },
+    {
+      "type": "similar",
+      "q": "김 과장님은 일을 __잘하실 뿐만 아니라__ 성격도 좋으세요.",
+      "options": [
+        "잘하시고",
+        "잘하시지만",
+        "잘하시면",
+        "잘하시려고"
+      ],
+      "explain": "-(으)ㄹ 뿐만 아니라 … 도 ≈ -고 … 도 (thêm ý)."
+    },
+    {
+      "type": "notice",
+      "passage": "📢 사내 공지: 구내식당 운영 시간 변경\n· 변경일: 3월 4일(월)부터\n· 점심: 11시 30분~13시 30분 (기존보다 30분 연장)\n· 저녁: 18시~19시 (야근하는 직원만 이용 가능)\n· 문의: 총무부 (내선 1234)",
+      "passageVi": "Thông báo nội bộ: thay đổi giờ mở cửa nhà ăn công ty. Từ thứ Hai 4/3. Bữa trưa: 11:30–13:30 (kéo dài thêm 30 phút so với trước). Bữa tối: 18:00–19:00 (chỉ dành cho nhân viên làm đêm). Liên hệ: phòng hành chính tổng hợp (máy lẻ 1234).",
+      "q": "이 글의 내용과 같은 것을 고르십시오.",
+      "options": [
+        "점심 운영 시간이 30분 늘어납니다.",
+        "저녁은 모든 직원이 이용할 수 있습니다.",
+        "변경 내용은 인사부에 물어봐야 합니다.",
+        "3월 4일부터 구내식당이 문을 닫습니다."
+      ],
+      "explain": "점심: … (기존보다 30분 연장)."
+    },
+    {
+      "type": "order",
+      "passage": "(가) 그 후 열심히 일해서 입사 3년 만에 대리로 승진했습니다.\n(나) 저는 대학교 전공을 살려서 IT 회사에 입사했습니다.\n(다) 처음에는 일이 까다로워서 동료들보다 뒤처질 것 같아 걱정했습니다.\n(라) 하지만 선배들이 많이 도와준 덕분에 빨리 적응할 수 있었습니다.",
+      "passageVi": "(나) Tôi phát huy chuyên ngành đại học và vào làm ở một công ty IT. (다) Lúc đầu công việc khó nên tôi lo sẽ tụt lại sau đồng nghiệp. (라) Nhưng nhờ các tiền bối giúp đỡ nhiều nên tôi thích nghi nhanh. (가) Sau đó tôi làm việc chăm chỉ và được thăng chức sau 3 năm vào công ty.",
+      "q": "다음을 순서대로 맞게 배열한 것을 고르십시오.",
+      "options": [
+        "(나)-(다)-(라)-(가)",
+        "(나)-(라)-(다)-(가)",
+        "(다)-(나)-(라)-(가)",
+        "(나)-(가)-(다)-(라)"
+      ],
+      "explain": "(나) vào công ty → (다) lúc đầu lo → (라) 하지만 được giúp → (가) 그 후 thăng chức."
+    },
+    {
+      "type": "main",
+      "passage": "오랜 시간 책상에 앉아 일한다고 해서 능률이 오르는 것은 아닙니다. 한두 시간마다 잠깐씩 쉬면서 스트레칭을 하면 피로가 풀리고 집중력이 높아집니다. 일을 잘하려면 오래 일하는 것보다 효율적으로 일하는 것이 중요합니다.",
+      "passageVi": "Ngồi bàn làm việc nhiều giờ không có nghĩa là năng suất tăng. Cứ một hai tiếng nghỉ một chút và giãn cơ thì đỡ mệt, tập trung tốt hơn. Muốn làm tốt thì làm việc hiệu quả quan trọng hơn làm việc lâu.",
+      "q": "다음 글의 중심 생각으로 알맞은 것을 고르십시오.",
+      "options": [
+        "오래 일하는 것보다 효율적으로 일하는 것이 중요합니다.",
+        "일을 잘하려면 야근을 해야 합니다.",
+        "스트레칭은 퇴근 후에 하는 것이 좋습니다.",
+        "쉬는 시간이 많으면 능률이 떨어집니다."
+      ],
+      "explain": "Câu cuối nêu ý chính: làm hiệu quả quan trọng hơn làm lâu."
+    },
+    {
+      "type": "dialog",
+      "lines": [
+        [
+          "남자",
+          "수진 씨, 이번 주 금요일에 신입 사원 환영회가 있는 거 알지요?"
+        ],
+        [
+          "여자",
+          "네, 그런데 장소가 어디예요?"
+        ],
+        [
+          "남자",
+          "회사 근처 한식당이에요. 7시까지 거기로 오든지 회사에서 같이 출발하든지 하면 돼요."
+        ],
+        [
+          "여자",
+          "그럼 저는 일 끝나고 같이 갈게요."
+        ]
+      ],
+      "linesVi": "Nam: Su-jin, chị biết thứ Sáu tuần này có tiệc chào mừng nhân viên mới chứ? Nữ: Vâng, nhưng ở đâu ạ? Nam: Ở nhà hàng Hàn gần công ty. Chị đến đó trước 7 giờ hay đi cùng từ công ty đều được. Nữ: Vậy làm xong tôi đi cùng mọi người.",
+      "q": "들은 내용과 같은 것을 고르십시오.",
+      "options": [
+        "여자는 회사에서 남자와 같이 출발할 것입니다.",
+        "환영회는 회사 안에서 합니다.",
+        "여자는 환영회에 가지 않습니다.",
+        "환영회는 이번 주 토요일입니다."
+      ],
+      "explain": "저는 일 끝나고 같이 갈게요."
+    },
+    {
+      "type": "dialog",
+      "lines": [
+        [
+          "여자",
+          "부장님, 보고서 다 됐는데 어떻게 드릴까요?"
+        ],
+        [
+          "남자",
+          "출력해 가지고 스테이플러로 찍어서 가져와요."
+        ],
+        [
+          "여자",
+          "네, 몇 부 필요하세요?"
+        ],
+        [
+          "남자",
+          "회의 때 쓸 거니까 다섯 부 준비해 줘요."
+        ]
+      ],
+      "linesVi": "Nữ: Trưởng phòng ơi, báo cáo xong rồi, em nộp thế nào ạ? Nam: In ra rồi dập ghim mang đến cho tôi. Nữ: Vâng, cần mấy bản ạ? Nam: Dùng cho cuộc họp nên chuẩn bị 5 bản nhé.",
+      "q": "여자가 할 행동으로 알맞은 것을 고르십시오.",
+      "options": [
+        "보고서를 다섯 부 출력합니다.",
+        "보고서를 이메일로 보냅니다.",
+        "회의실을 예약합니다.",
+        "스테이플러를 사러 갑니다."
+      ],
+      "explain": "출력해 가지고 … 다섯 부 준비해 줘요."
+    }
+  ],
+  "fillWriting": [
+    {
+      "text": "제목: 오늘 결근합니다\n부장님, 영업부 이민수입니다. 어젯밤부터 열이 많이 나서 오늘은 출근을 ( ㉠ ). 병원에 다녀온 후에 오후에 다시 연락을 드리겠습니다. 갑자기 결근하게 되어서 ( ㉡ ).",
+      "textVi": "Tiêu đề: Hôm nay tôi xin nghỉ làm. Thưa trưởng phòng, tôi là Lee Min-su phòng kinh doanh. Từ tối qua tôi sốt cao nên hôm nay ( ㉠ ) đi làm. Đi khám xong tôi sẽ liên lạc lại vào buổi chiều. Đột ngột nghỉ làm thế này ( ㉡ ).",
+      "blanks": [
+        {
+          "mark": "㉠",
+          "answers": [
+            "못 하게 되었습니다",
+            "할 수 없습니다",
+            "하기 어렵습니다"
+          ]
+        },
+        {
+          "mark": "㉡",
+          "answers": [
+            "죄송합니다",
+            "정말 죄송합니다"
+          ]
+        }
+      ],
+      "tips": "㉠ tiêu đề 결근합니다 + lý do sốt → không thể đi làm: 못 하게 되었습니다 / 할 수 없습니다. ㉡ gây phiền cho cấp trên → lời xin lỗi trang trọng."
+    },
+    {
+      "text": "요즘 회사를 옮기는 사람들이 많아졌습니다. 예전에는 한 회사에서 정년퇴직할 때까지 일하는 사람이 많았지만 요즘은 연봉( ㉠ ) 자기 계발을 위해서 이직을 하기도 합니다. 하지만 이직을 너무 자주 하면 회사에서 좋게 보지 않을 수도 있으므로 ( ㉡ ).",
+      "textVi": "Gần đây số người chuyển công ty tăng lên. Trước đây nhiều người làm ở một công ty đến tuổi nghỉ hưu, nhưng giờ người ta chuyển việc không chỉ vì lương ( ㉠ ) vì phát triển bản thân. Nhưng chuyển việc quá thường xuyên có thể bị công ty đánh giá không tốt nên ( ㉡ ).",
+      "blanks": [
+        {
+          "mark": "㉠",
+          "answers": [
+            "뿐만 아니라",
+            "때문만이 아니라"
+          ]
+        },
+        {
+          "mark": "㉡",
+          "answers": [
+            "신중하게 결정해야 합니다",
+            "잘 생각해서 결정해야 합니다"
+          ]
+        }
+      ],
+      "tips": "㉠ N + 뿐만 아니라 (không những N mà còn). ㉡ -(으)므로 (vì vậy) → lời khuyên: -아/어야 합니다."
+    }
+  ]
+}
