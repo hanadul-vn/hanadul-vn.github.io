@@ -217,6 +217,9 @@ button { font: inherit; color: inherit; }
 .level-tc3 .level-badge { background: var(--sky-soft); color: var(--text); }
 .level-tc3 .ring { --ring: var(--sky); }
 .level-tc3 .node.done .ring { --ring: var(--ok); }
+.level-tc4 .level-badge { background: var(--sun-soft); color: var(--text); }
+.level-tc4 .ring { --ring: var(--sun); }
+.level-tc4 .node.done .ring { --ring: var(--ok); }
 
 .path { list-style: none; margin: 0; padding: 0; position: relative; }
 .path::before { content: ""; position: absolute; left: 35px; top: 30px; bottom: 30px; width: 4px; border-radius: 4px; background: repeating-linear-gradient(to bottom, var(--line) 0 10px, transparent 10px 18px); }

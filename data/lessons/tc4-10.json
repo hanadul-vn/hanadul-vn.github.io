@@ -1,0 +1,975 @@
+{
+  "id": "tc4-10",
+  "title": "Tiết kiệm",
+  "ko": "절약",
+  "goal": "Nói về thói quen chi tiêu và cách tiết kiệm; diễn đạt “càng… càng…”, đoán “có vẻ như…” và nêu lý do “vì mải… nên…”.",
+  "vocab": [
+    {
+      "group": "Tiết kiệm",
+      "words": [
+        [
+          "절약하다",
+          "tiết kiệm (tiền, sức, thời gian)"
+        ],
+        [
+          "모으다",
+          "gom góp, dồn lại"
+        ],
+        [
+          "저축",
+          "việc để dành tiền"
+        ],
+        [
+          "적금",
+          "sổ tiết kiệm gửi góp hằng tháng"
+        ],
+        [
+          "목돈",
+          "khoản tiền lớn gom được"
+        ],
+        [
+          "푼돈",
+          "tiền lẻ, món tiền nhỏ"
+        ],
+        [
+          "중고품",
+          "đồ đã qua sử dụng"
+        ],
+        [
+          "헌책방",
+          "hiệu sách cũ"
+        ],
+        [
+          "재활용품 센터",
+          "trung tâm đồ tái sử dụng"
+        ],
+        [
+          "구두쇠",
+          "người keo kiệt"
+        ],
+        [
+          "검소하다",
+          "giản dị, không phô trương"
+        ],
+        [
+          "알뜰하다",
+          "chi tiêu chắt chiu, khéo vun vén"
+        ],
+        [
+          "에너지 절약",
+          "tiết kiệm năng lượng"
+        ],
+        [
+          "자원 절약",
+          "tiết kiệm tài nguyên"
+        ],
+        [
+          "시간 절약",
+          "tiết kiệm thời gian"
+        ],
+        [
+          "소비 절약",
+          "cắt giảm tiêu dùng"
+        ],
+        [
+          "절약 정신",
+          "tinh thần tiết kiệm"
+        ]
+      ]
+    },
+    {
+      "group": "Tiêu dùng",
+      "words": [
+        [
+          "돈을 쓰다",
+          "tiêu tiền"
+        ],
+        [
+          "소비하다",
+          "tiêu dùng, tiêu thụ"
+        ],
+        [
+          "낭비하다",
+          "lãng phí"
+        ],
+        [
+          "과소비",
+          "tiêu xài quá mức"
+        ],
+        [
+          "충동구매",
+          "mua sắm theo cảm hứng nhất thời"
+        ],
+        [
+          "돈을 펑펑 쓰다",
+          "vung tiền, tiêu tiền thả cửa"
+        ],
+        [
+          "돈을 물 쓰듯 하다",
+          "tiêu tiền như nước"
+        ],
+        [
+          "밑 빠진 독에 물 붓기",
+          "đổ nước vào chum thủng (công cốc)"
+        ]
+      ]
+    },
+    {
+      "group": "Chi phí sinh hoạt",
+      "words": [
+        [
+          "식비",
+          "tiền ăn"
+        ],
+        [
+          "외식비",
+          "tiền ăn ở ngoài"
+        ],
+        [
+          "문화·레저비",
+          "chi phí văn hóa, giải trí"
+        ],
+        [
+          "육아·교육비",
+          "chi phí nuôi dạy con"
+        ],
+        [
+          "경조사비",
+          "tiền mừng cưới, phúng viếng"
+        ],
+        [
+          "세금",
+          "tiền thuế"
+        ],
+        [
+          "의료비",
+          "chi phí khám chữa bệnh"
+        ],
+        [
+          "가계부",
+          "sổ thu chi gia đình"
+        ],
+        [
+          "잔액",
+          "số dư, tiền còn lại"
+        ]
+      ]
+    },
+    {
+      "group": "Thẻ tín dụng",
+      "words": [
+        [
+          "무이자 할부",
+          "trả góp không lãi"
+        ],
+        [
+          "결제하다",
+          "thanh toán"
+        ],
+        [
+          "결제 대금",
+          "số tiền phải thanh toán kỳ này"
+        ],
+        [
+          "한도 초과",
+          "vượt hạn mức"
+        ]
+      ]
+    },
+    {
+      "group": "Từ mới trong bài",
+      "words": [
+        [
+          "굴비",
+          "cá đù vàng phơi khô"
+        ],
+        [
+          "기름",
+          "dầu, mỡ"
+        ],
+        [
+          "닳다",
+          "mòn, sờn"
+        ],
+        [
+          "덩어리",
+          "cục, khối"
+        ],
+        [
+          "뒷짐을 지다",
+          "chắp tay sau lưng"
+        ],
+        [
+          "리모컨",
+          "cái điều khiển từ xa"
+        ],
+        [
+          "매달다",
+          "treo, móc lên"
+        ],
+        [
+          "멀티탭",
+          "ổ cắm nhiều lỗ"
+        ],
+        [
+          "명세서",
+          "bảng kê chi tiết, hóa đơn chi tiết"
+        ],
+        [
+          "물자",
+          "vật tư, hàng hóa"
+        ],
+        [
+          "발전시키다",
+          "làm cho phát triển"
+        ],
+        [
+          "부채",
+          "cái quạt tay"
+        ],
+        [
+          "비유하다",
+          "ví von, so sánh"
+        ],
+        [
+          "빼다",
+          "trừ ra, rút ra"
+        ],
+        [
+          "사항",
+          "điều mục, nội dung cần lưu ý"
+        ],
+        [
+          "세기",
+          "thế kỷ"
+        ],
+        [
+          "세대",
+          "thế hệ"
+        ],
+        [
+          "센터",
+          "trung tâm"
+        ],
+        [
+          "소용없다",
+          "vô ích"
+        ],
+        [
+          "시기",
+          "thời kỳ, thời điểm"
+        ],
+        [
+          "시청",
+          "tòa thị chính"
+        ],
+        [
+          "시청자",
+          "khán giả truyền hình"
+        ],
+        [
+          "알뜰살뜰",
+          "chắt chiu từng chút"
+        ],
+        [
+          "운동",
+          "phong trào, cuộc vận động"
+        ],
+        [
+          "원격 조정",
+          "điều khiển từ xa (việc điều khiển)"
+        ],
+        [
+          "이루어지다",
+          "được thực hiện, thành hiện thực"
+        ],
+        [
+          "이면지",
+          "giấy đã dùng một mặt"
+        ],
+        [
+          "전기가 나가다",
+          "mất điện"
+        ],
+        [
+          "전력",
+          "điện năng"
+        ],
+        [
+          "전원",
+          "nguồn điện"
+        ],
+        [
+          "절다",
+          "ngấm muối, bị mặn"
+        ],
+        [
+          "제사",
+          "lễ cúng giỗ"
+        ],
+        [
+          "진정하다",
+          "chân chính, thật sự"
+        ],
+        [
+          "천장",
+          "trần nhà"
+        ],
+        [
+          "체온",
+          "thân nhiệt"
+        ],
+        [
+          "쳐다보다",
+          "nhìn chằm chằm, ngước nhìn"
+        ],
+        [
+          "충전",
+          "việc sạc điện"
+        ],
+        [
+          "태우다",
+          "đốt cháy"
+        ],
+        [
+          "통하다",
+          "thông qua; hiểu nhau"
+        ],
+        [
+          "티끌",
+          "hạt bụi"
+        ],
+        [
+          "플러그",
+          "phích cắm điện"
+        ],
+        [
+          "형식",
+          "hình thức"
+        ],
+        [
+          "횟수",
+          "số lần"
+        ]
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "A/V -(으)ㄹ수록",
+      "title": "càng… càng…",
+      "note": [
+        "Mức độ của vế trước tăng thì vế sau cũng thay đổi theo: 돈은 모을수록 더 모으고 싶어요.",
+        "Thân có patchim + -을수록, không patchim/ㄹ + -ㄹ수록 (먹을수록, 쓸수록, 알수록 — ㄹ không thêm 으). N이다 → N일수록.",
+        "Hay nhấn mạnh bằng -(으)면 -(으)ㄹ수록: 쓰면 쓸수록, 생각하면 생각할수록. Vế trước không chia thì quá khứ."
+      ],
+      "examples": [
+        [
+          "물건은 쌀수록 잘 팔려요.",
+          "Đồ càng rẻ càng bán chạy."
+        ],
+        [
+          "가계부를 쓰면 쓸수록 돈이 어디로 가는지 잘 보여요.",
+          "Càng ghi sổ thu chi thì càng thấy rõ tiền đi đâu."
+        ],
+        [
+          "바쁠수록 아침을 꼭 챙겨 먹어야 해요.",
+          "Càng bận càng phải ăn sáng đầy đủ."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "이 책은 ___ 재미있어요.",
+          "options": [
+            "읽을수록",
+            "읽수록",
+            "읽은수록",
+            "읽으면서록"
+          ],
+          "explain": "Thân có patchim + -을수록."
+        },
+        {
+          "q": "휴대폰은 오래 ___ 배터리가 빨리 닳아요.",
+          "options": [
+            "쓸수록",
+            "쓰을수록",
+            "썼을수록",
+            "쓰는수록"
+          ],
+          "explain": "Không patchim + -ㄹ수록; vế trước không chia quá khứ."
+        },
+        {
+          "q": "한국 생활은 ___ 더 편해져요.",
+          "options": [
+            "살수록",
+            "살을수록",
+            "사을수록",
+            "살면수록"
+          ],
+          "explain": "Thân ㄹ: 살다 → 살수록 (không thêm 으)."
+        },
+        {
+          "q": "Câu nào ĐÚNG?",
+          "options": [
+            "푼돈이라도 모으면 모을수록 목돈이 돼요.",
+            "푼돈이라도 모았을수록 목돈이 돼요.",
+            "푼돈이라도 모으면 모으수록 목돈이 돼요.",
+            "푼돈이라도 모을수록에 목돈이 돼요."
+          ],
+          "explain": "Mẫu nhấn mạnh -(으)면 -(으)ㄹ수록."
+        },
+        {
+          "q": "Nghĩa của \"물건이 많을수록 정리하기가 어려워요.\"",
+          "options": [
+            "Đồ càng nhiều thì càng khó sắp xếp.",
+            "Vì đồ nhiều nên đã sắp xếp xong.",
+            "Dù đồ nhiều nhưng sắp xếp dễ.",
+            "Đồ nhiều đến mức không sắp xếp được."
+          ],
+          "explain": "-(으)ㄹ수록 = càng… càng…"
+        }
+      ]
+    },
+    {
+      "pattern": "A/V -(으)ㄴ/는 모양이다",
+      "title": "có vẻ là…, hình như…",
+      "note": [
+        "Đoán dựa trên điều mình nhìn thấy, nghe thấy (có căn cứ): 불이 꺼진 걸 보니 아무도 없는 모양이에요.",
+        "Động từ hiện tại -는 모양이다, quá khứ -(으)ㄴ 모양이다; tính từ -(으)ㄴ 모양이다; N인 모양이다; tương lai/dự đoán -(으)ㄹ 모양이다.",
+        "Thường đi kèm căn cứ -(으)ㄴ/는 걸 보니(까). Không dùng để đoán về chính bản thân người nói."
+      ],
+      "examples": [
+        [
+          "민수 씨가 요즘 점심을 도시락으로 먹는 걸 보니 돈을 모으는 모양이에요.",
+          "Thấy dạo này Min-su ăn cơm hộp buổi trưa, hình như cậu ấy đang gom tiền."
+        ],
+        [
+          "카드가 안 되는 걸 보니 한도가 초과된 모양이에요.",
+          "Thẻ không dùng được, có vẻ đã vượt hạn mức."
+        ],
+        [
+          "가게 앞에 줄이 긴 걸 보니 오늘 세일인 모양이에요.",
+          "Thấy trước cửa hàng xếp hàng dài, hình như hôm nay giảm giá."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "지수 씨가 하품을 계속하는 걸 보니 어젯밤에 잠을 못 ___.",
+          "options": [
+            "잔 모양이에요",
+            "자는 모양이에요",
+            "잘 모양이었어요",
+            "잤는 모양이에요"
+          ],
+          "explain": "Đoán việc đã xảy ra (động từ) → -(으)ㄴ 모양이다."
+        },
+        {
+          "q": "옆집에서 계속 웃음소리가 나는 걸 보니 손님이 ___.",
+          "options": [
+            "온 모양이에요",
+            "오는 모양이었어요",
+            "올 모양이었어요",
+            "왔은 모양이에요"
+          ],
+          "explain": "Khách đã tới (kết quả đang thấy) → 온 모양이에요."
+        },
+        {
+          "q": "가방이 아주 무거운 걸 보니 책이 ___.",
+          "options": [
+            "많은 모양이에요",
+            "많는 모양이에요",
+            "많을 모양이었어요",
+            "많인 모양이에요"
+          ],
+          "explain": "Tính từ (많다) → -(으)ㄴ 모양이다."
+        },
+        {
+          "q": "Câu nào ĐÚNG?",
+          "options": [
+            "하늘이 흐린 걸 보니 비가 올 모양이에요.",
+            "하늘이 흐린 걸 보니 비가 오는 모양이었다고요.",
+            "제가 배가 고픈 모양이에요.",
+            "하늘이 흐린 걸 보니 비가 올 모양해요."
+          ],
+          "explain": "Dự đoán việc sắp xảy ra → -(으)ㄹ 모양이다; không dùng cho bản thân."
+        },
+        {
+          "q": "Nghĩa của \"요즘 전기 요금이 많이 나온 걸 보니 에어컨을 자주 켠 모양이에요.\"",
+          "options": [
+            "Dạo này tiền điện cao, có vẻ đã hay bật điều hòa.",
+            "Dạo này phải bật điều hòa nhiều nên tiền điện cao.",
+            "Dạo này đừng bật điều hòa vì tiền điện cao.",
+            "Tôi định bật điều hòa ít đi để giảm tiền điện."
+          ],
+          "explain": "-(으)ㄴ 모양이다: suy đoán từ căn cứ."
+        }
+      ]
+    },
+    {
+      "pattern": "V -느라고",
+      "title": "vì mải…, vì bận… (nên)",
+      "note": [
+        "Hành động ở vế trước chiếm thời gian/công sức nên dẫn đến kết quả (thường tiêu cực) ở vế sau: 게임하느라고 숙제를 못 했어요.",
+        "Chỉ gắn vào động từ, không chia thì: 공부하느라고 (không nói 공부했느라고). Chủ ngữ hai vế phải là một.",
+        "Vế sau không dùng mệnh lệnh, rủ rê. Hay đi với 못 하다, 늦다, 바쁘다, 힘들다, 돈이 들다."
+      ],
+      "examples": [
+        [
+          "이사하느라고 돈이 많이 들었어요.",
+          "Vì chuyển nhà nên tốn khá nhiều tiền."
+        ],
+        [
+          "드라마를 보느라고 잠을 못 잤어요.",
+          "Mải xem phim truyền hình nên không ngủ được."
+        ],
+        [
+          "점심을 먹느라고 전화를 못 받았어요.",
+          "Đang bận ăn trưa nên không nghe điện thoại được."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "어제는 보고서를 ___ 밤을 새웠어요.",
+          "options": [
+            "쓰느라고",
+            "썼느라고",
+            "쓰니까",
+            "쓰려고"
+          ],
+          "explain": "Lý do do bận làm việc gì → -느라고, không chia quá khứ."
+        },
+        {
+          "q": "쇼핑을 ___ 돈을 다 써 버렸어요.",
+          "options": [
+            "하느라고",
+            "했느라고",
+            "하도록",
+            "한다고"
+          ],
+          "explain": "Mải mua sắm nên tiêu hết tiền."
+        },
+        {
+          "q": "늦어서 죄송해요. 길을 ___ 시간이 걸렸어요.",
+          "options": [
+            "찾느라고",
+            "찾느라",
+            "찾아서라고",
+            "찾을수록"
+          ],
+          "explain": "찾다 + -느라고."
+        },
+        {
+          "q": "Câu nào ĐÚNG?",
+          "options": [
+            "친구를 기다리느라고 버스를 놓쳤어요.",
+            "날씨가 춥느라고 집에 있었어요.",
+            "친구가 전화하느라고 제가 못 잤어요.",
+            "공부하느라고 같이 놀러 갑시다."
+          ],
+          "explain": "-느라고: chỉ động từ, cùng chủ ngữ, vế sau không là lời rủ."
+        },
+        {
+          "q": "Nghĩa của \"아이를 키우느라고 저축할 여유가 없어요.\"",
+          "options": [
+            "Vì bận nuôi con nên không có dư để tiết kiệm.",
+            "Càng nuôi con càng tiết kiệm được.",
+            "Có vẻ như nuôi con không tốn tiền.",
+            "Tôi định nuôi con và tiết kiệm."
+          ],
+          "explain": "-느라고 = vì mải/bận…"
+        }
+      ]
+    }
+  ],
+  "usage": [
+    {
+      "q": "매달 월급의 30%를 ___에 넣어서 3년 후에 목돈을 만들 거예요.",
+      "options": [
+        "적금",
+        "부채",
+        "천장",
+        "굴비"
+      ],
+      "explain": "Gửi góp hằng tháng → 적금."
+    },
+    {
+      "q": "필요하지 않은데 세일이라서 샀어요. 또 ___를 했네요.",
+      "options": [
+        "충동구매",
+        "절약 정신",
+        "이면지",
+        "체온"
+      ],
+      "explain": "Mua theo cảm hứng → 충동구매."
+    },
+    {
+      "q": "한 달 동안 쓴 돈을 ___에 꼼꼼히 적어요.",
+      "options": [
+        "가계부",
+        "멀티탭",
+        "리모컨",
+        "덩어리"
+      ],
+      "explain": "Sổ thu chi → 가계부."
+    },
+    {
+      "q": "인쇄할 때는 한 면만 쓴 ___를 다시 사용해요.",
+      "options": [
+        "이면지",
+        "명세서",
+        "플러그",
+        "횟수"
+      ],
+      "explain": "Giấy đã dùng một mặt → 이면지."
+    },
+    {
+      "q": "안 쓰는 전자 제품은 ___를 뽑아 두면 전기를 아낄 수 있어요.",
+      "options": [
+        "플러그",
+        "세대",
+        "형식",
+        "티끌"
+      ],
+      "explain": "Rút phích cắm → 플러그를 뽑다."
+    },
+    {
+      "q": "이번 달 카드 사용 ___를 보니까 외식비가 제일 많았어요.",
+      "options": [
+        "명세서",
+        "중고품",
+        "저축",
+        "시청자"
+      ],
+      "explain": "Bảng kê chi tiết → 명세서."
+    },
+    {
+      "q": "그 사람은 친구에게 커피 한 잔도 안 사는 ___예요.",
+      "options": [
+        "구두쇠",
+        "센터",
+        "시청",
+        "전력"
+      ],
+      "explain": "Người keo kiệt → 구두쇠."
+    },
+    {
+      "q": "‘___ 모아 태산’이라는 말처럼 작은 돈도 모으면 큰돈이 돼요.",
+      "options": [
+        "티끌",
+        "기름",
+        "부채",
+        "천장"
+      ],
+      "explain": "Tục ngữ: góp gió thành bão (티끌 모아 태산)."
+    }
+  ],
+  "listening": [
+    {
+      "listen": "가: 이번 달에 왜 이렇게 돈을 많이 썼어요? 나: 친구 결혼식이 세 번이나 있어서 경조사비가 많이 들었어요.",
+      "q": "Vì sao người thứ hai tiêu nhiều tiền?",
+      "options": [
+        "Phải đi mừng cưới nhiều lần",
+        "Đi du lịch nước ngoài",
+        "Mua điện thoại mới",
+        "Chi phí khám bệnh"
+      ],
+      "explain": "결혼식이 세 번이나 있어서 경조사비가 많이 들었어요."
+    },
+    {
+      "listen": "가: 이 노트북 새 거예요? 나: 아니요, 중고품 가게에서 샀어요. 새것의 반 가격이었어요.",
+      "q": "Điều nào đúng về chiếc laptop?",
+      "options": [
+        "Là đồ cũ, giá bằng nửa đồ mới",
+        "Là đồ mới mua giá đắt",
+        "Được bạn tặng",
+        "Mua trả góp"
+      ],
+      "explain": "중고품 가게에서 샀어요. 새것의 반 가격…"
+    },
+    {
+      "listen": "가: 카드로 결제할게요. 나: 죄송합니다, 손님. 한도가 초과돼서 결제가 안 되는 모양이에요.",
+      "q": "Vấn đề là gì?",
+      "options": [
+        "Thẻ đã vượt hạn mức",
+        "Cửa hàng không nhận thẻ",
+        "Thẻ bị mất",
+        "Khách quên mật khẩu"
+      ],
+      "explain": "한도가 초과돼서 결제가 안 되는 모양이에요."
+    },
+    {
+      "listen": "가: 어제 왜 모임에 안 왔어요? 나: 이사 준비를 하느라고 너무 바빴어요.",
+      "q": "Vì sao người thứ hai không đến buổi gặp?",
+      "options": [
+        "Bận chuẩn bị chuyển nhà",
+        "Bị ốm",
+        "Quên mất",
+        "Phải đi làm thêm"
+      ],
+      "explain": "이사 준비를 하느라고 너무 바빴어요."
+    },
+    {
+      "listen": "가: 전기 요금을 줄이는 방법이 있을까요? 나: 안 쓰는 플러그를 뽑고, 에어컨 온도를 1도만 올려도 많이 줄어요.",
+      "q": "Người thứ hai khuyên gì?",
+      "options": [
+        "Rút phích cắm không dùng và tăng nhiệt độ điều hòa",
+        "Mua điều hòa mới",
+        "Tắt tủ lạnh",
+        "Chuyển sang nhà khác"
+      ],
+      "explain": "안 쓰는 플러그를 뽑고, 에어컨 온도를 1도만 올려도…"
+    }
+  ],
+  "reading": {
+    "passage": "요즘 젊은 사람들 사이에서 ‘무지출 챌린지’가 유행하고 있습니다. 일주일 중에 하루나 이틀은 돈을 한 푼도 쓰지 않는 것입니다. 점심은 집에서 싸 온 도시락으로 먹고, 커피 대신 물을 마십니다. 처음에는 힘들지만 하면 할수록 꼭 필요하지 않은 소비가 많았다는 것을 알게 된다고 합니다. 참가자들은 아낀 돈을 적금에 넣어 목돈을 만드는 재미도 크다고 말합니다.",
+    "passageVi": "Dạo này trong giới trẻ đang thịnh hành ‘thử thách không chi tiêu’. Tức là trong tuần có một hai ngày không tiêu một đồng nào. Bữa trưa ăn cơm hộp mang từ nhà, uống nước thay cà phê. Lúc đầu thì vất vả nhưng nghe nói càng làm càng nhận ra có nhiều khoản tiêu dùng không thật sự cần thiết. Người tham gia nói việc bỏ số tiền tiết kiệm được vào sổ góp để tạo khoản tiền lớn cũng rất thú vị.",
+    "questions": [
+      {
+        "q": "‘Thử thách không chi tiêu’ là gì?",
+        "options": [
+          "Một hai ngày trong tuần không tiêu tiền",
+          "Không dùng thẻ tín dụng cả tháng",
+          "Chỉ mua đồ cũ",
+          "Không ăn ở ngoài trong một năm"
+        ],
+        "explain": "일주일 중에 하루나 이틀은 돈을 한 푼도 쓰지 않는 것입니다."
+      },
+      {
+        "q": "Người tham gia nhận ra điều gì?",
+        "options": [
+          "Có nhiều khoản chi không thật sự cần",
+          "Cà phê rẻ hơn nước",
+          "Cơm hộp tốn tiền hơn",
+          "Sổ tiết kiệm không có lãi"
+        ],
+        "explain": "하면 할수록 꼭 필요하지 않은 소비가 많았다는 것을 알게 된다고 합니다."
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "Viết 3–4 câu về thói quen chi tiêu và cách tiết kiệm của bạn. Dùng -(으)ㄹ수록, -느라고 và -(으)ㄴ/는 모양이다.",
+    "samples": [
+      [
+        "지난달에는 친구 생일 선물을 사느라고 돈을 많이 썼어요.",
+        "Tháng trước vì mua quà sinh nhật bạn nên tôi tiêu nhiều tiền."
+      ],
+      [
+        "그래서 요즘은 가계부를 쓰는데 쓰면 쓸수록 외식비가 많다는 걸 알게 됐어요.",
+        "Vì thế dạo này tôi ghi sổ thu chi, càng ghi càng thấy tiền ăn ngoài nhiều."
+      ],
+      [
+        "동생도 요즘 도시락을 싸 가는 걸 보니 돈을 모으는 모양이에요.",
+        "Thấy em tôi dạo này cũng mang cơm hộp, có vẻ đang gom tiền."
+      ],
+      [
+        "저도 이번 달부터 적금을 들까 해요.",
+        "Tôi cũng định từ tháng này gửi tiết kiệm góp."
+      ]
+    ],
+    "tips": "Càng… càng: -(으)면 -(으)ㄹ수록. Lý do do bận việc: V-느라고 (không chia quá khứ). Đoán có căn cứ: -는 걸 보니 -(으)ㄴ/는 모양이에요."
+  },
+  "topik": [
+    {
+      "type": "blank",
+      "q": "물건은 (    ) 오래 쓸 수 있게 아껴서 사용해야 해요.",
+      "options": [
+        "비쌀수록",
+        "비싸느라고",
+        "비싼 모양이라서",
+        "비싸려고"
+      ],
+      "explain": "Càng đắt càng phải giữ gìn → -(으)ㄹ수록."
+    },
+    {
+      "type": "blank",
+      "q": "요즘 아르바이트를 (    ) 친구들을 자주 못 만나요.",
+      "options": [
+        "하느라고",
+        "할수록",
+        "한 모양이라",
+        "하더니"
+      ],
+      "explain": "Vì bận làm thêm → -느라고."
+    },
+    {
+      "type": "blank",
+      "q": "통장 잔액이 거의 없는 걸 보니 이번 달에 돈을 많이 (    ).",
+      "options": [
+        "쓴 모양이에요",
+        "쓰느라고요",
+        "쓸수록이에요",
+        "쓸까 해요"
+      ],
+      "explain": "Đoán từ căn cứ → -(으)ㄴ 모양이다."
+    },
+    {
+      "type": "similar",
+      "q": "민지 씨가 요즘 계속 택시를 안 타는 걸 보니 __돈을 아끼는 것 같아요__.",
+      "options": [
+        "돈을 아끼는 모양이에요",
+        "돈을 아끼느라고 해요",
+        "돈을 아낄수록 좋아요",
+        "돈을 아끼기로 했어요"
+      ],
+      "explain": "-는 것 같다 ≈ -는 모양이다 (suy đoán)."
+    },
+    {
+      "type": "similar",
+      "q": "__운동을 하면 할수록__ 몸이 가벼워지는 것 같아요.",
+      "options": [
+        "운동을 많이 할수록",
+        "운동을 하느라고",
+        "운동을 하는 모양이라",
+        "운동을 하기 전에"
+      ],
+      "explain": "-(으)면 -(으)ㄹ수록 = -(으)ㄹ수록 (nhấn mạnh)."
+    },
+    {
+      "type": "notice",
+      "passage": "♻️ 우리 동네 나눔 장터\n· 일시: 매월 둘째 주 토요일 오전 10시~오후 2시\n· 장소: 구청 앞 광장 (비가 오면 재활용품 센터 2층)\n· 판매 물품: 집에서 쓰지 않는 중고품 (음식, 화장품은 판매 불가)\n· 판매 수익의 10%는 이웃 돕기에 사용됩니다.",
+      "passageVi": "Chợ chia sẻ khu phố. Thời gian: thứ Bảy tuần thứ hai mỗi tháng, 10 giờ sáng–2 giờ chiều. Địa điểm: quảng trường trước ủy ban quận (nếu mưa thì tầng 2 trung tâm đồ tái sử dụng). Hàng bán: đồ cũ không dùng trong nhà (không bán đồ ăn, mỹ phẩm). 10% tiền bán được dùng để giúp hàng xóm.",
+      "q": "이 글의 내용과 같은 것을 고르십시오.",
+      "options": [
+        "비가 오면 재활용품 센터에서 장터가 열립니다.",
+        "장터는 매주 토요일에 열립니다.",
+        "음식도 판매할 수 있습니다.",
+        "판매 수익은 모두 판매자가 가집니다."
+      ],
+      "explain": "비가 오면 재활용품 센터 2층."
+    },
+    {
+      "type": "order",
+      "passage": "(가) 그래서 이번 달부터 가계부를 쓰기 시작했습니다.\n(나) 저는 월급을 받으면 며칠 안 돼서 돈이 다 없어지곤 했습니다.\n(다) 가계부를 써 보니 외식비와 택시비가 너무 많다는 것을 알게 되었습니다.\n(라) 어디에 돈을 쓰는지 몰라서 답답했습니다.",
+      "passageVi": "(나) Tôi cứ nhận lương được vài ngày là hết sạch tiền. (라) Tôi bực vì không biết mình tiêu tiền vào đâu. (가) Vì vậy từ tháng này tôi bắt đầu ghi sổ thu chi. (다) Ghi thử thì tôi nhận ra tiền ăn ngoài và tiền taxi quá nhiều.",
+      "q": "다음을 순서대로 맞게 배열한 것을 고르십시오.",
+      "options": [
+        "(나)-(라)-(가)-(다)",
+        "(나)-(가)-(라)-(다)",
+        "(라)-(나)-(다)-(가)",
+        "(가)-(나)-(라)-(다)"
+      ],
+      "explain": "Vấn đề (나) → không biết tiền đi đâu (라) → 그래서 bắt đầu ghi sổ (가) → phát hiện (다)."
+    },
+    {
+      "type": "main",
+      "passage": "절약이라고 하면 무조건 돈을 안 쓰는 것이라고 생각하는 사람이 많습니다. 그러나 싼 물건만 사다가 금방 고장 나서 다시 사면 오히려 돈이 더 듭니다. 진정한 절약은 꼭 필요한 곳에 돈을 쓰고, 산 물건을 오래 아껴 쓰는 것입니다.",
+      "passageVi": "Nhiều người nghĩ tiết kiệm là nhất định không tiêu tiền. Nhưng nếu chỉ mua đồ rẻ rồi nhanh hỏng lại phải mua lại thì ngược lại còn tốn hơn. Tiết kiệm thật sự là tiêu tiền vào chỗ thật cần và dùng đồ đã mua một cách giữ gìn, lâu dài.",
+      "q": "다음 글의 중심 생각으로 알맞은 것을 고르십시오.",
+      "options": [
+        "진정한 절약은 필요한 곳에 쓰고 물건을 오래 쓰는 것입니다.",
+        "절약하려면 돈을 전혀 쓰지 않아야 합니다.",
+        "싼 물건을 사는 것이 가장 좋은 절약입니다.",
+        "고장 난 물건은 바로 새로 사야 합니다."
+      ],
+      "explain": "Câu cuối nêu ý chính: tiết kiệm thật sự là chi đúng chỗ và dùng đồ lâu."
+    },
+    {
+      "type": "dialog",
+      "lines": [
+        [
+          "남자",
+          "지난 토요일에 제 생일 파티에 왜 안 왔어요?"
+        ],
+        [
+          "여자",
+          "미안해요. 이사 준비하느라고 정신이 없었어요."
+        ],
+        [
+          "남자",
+          "아, 이사했군요. 비용이 많이 들었지요?"
+        ],
+        [
+          "여자",
+          "네, 생각보다 많이 들어서 이번 달은 아껴 써야 해요."
+        ]
+      ],
+      "linesVi": "Nam: Thứ Bảy tuần trước sao chị không đến tiệc sinh nhật tôi? Nữ: Xin lỗi. Tôi bận chuẩn bị chuyển nhà nên rối tung. Nam: À, chị chuyển nhà rồi à. Tốn nhiều tiền lắm nhỉ? Nữ: Vâng, tốn hơn tôi nghĩ nên tháng này phải tiêu dè sẻn.",
+      "q": "들은 내용과 같은 것을 고르십시오.",
+      "options": [
+        "여자는 이사 준비 때문에 바빴습니다.",
+        "여자는 남자의 생일 파티에 갔습니다.",
+        "남자는 이사를 했습니다.",
+        "여자는 이사 비용이 적게 들었습니다."
+      ],
+      "explain": "이사 준비하느라고 정신이 없었어요."
+    },
+    {
+      "type": "dialog",
+      "lines": [
+        [
+          "여자",
+          "이번 달 카드 결제 대금이 왜 이렇게 많이 나왔지?"
+        ],
+        [
+          "남자",
+          "무이자 할부로 산 물건이 있는 모양이에요. 명세서를 보면 알 수 있을 거예요."
+        ],
+        [
+          "여자",
+          "아, 노트북을 할부로 샀어요. 다른 것도 있는지 모르겠네요."
+        ],
+        [
+          "남자",
+          "그럼 한번 자세히 보세요."
+        ],
+        [
+          "여자",
+          "네, 지금 바로 명세서를 확인해 봐야겠어요."
+        ]
+      ],
+      "linesVi": "Nữ: Sao tháng này tiền thanh toán thẻ nhiều thế nhỉ? Nam: Hình như có món đồ mua trả góp không lãi. Xem bảng kê chi tiết là biết. Nữ: À, tôi mua laptop trả góp. Không biết còn khoản khác không. Nam: Vậy xem kỹ thử đi. Nữ: Vâng, tôi phải kiểm tra bảng kê ngay bây giờ.",
+      "q": "여자가 할 행동으로 알맞은 것을 고르십시오.",
+      "options": [
+        "카드 사용 명세서를 확인합니다.",
+        "카드를 새로 만듭니다.",
+        "은행에 전화해서 적금을 듭니다.",
+        "중고품 가게에 갑니다."
+      ],
+      "explain": "Nữ: 지금 바로 명세서를 확인해 봐야겠어요."
+    }
+  ],
+  "fillWriting": [
+    {
+      "text": "제목: 아파트 에너지 절약 안내\n주민 여러분, 여름에는 에어컨 사용이 많아서 전기 요금이 많이 나옵니다. 에어컨 온도를 낮게 ( ㉠ ) 전기를 많이 쓰게 됩니다. 실내 온도는 26도로 맞추고, 사용하지 않는 전자 제품은 ( ㉡ ).",
+      "textVi": "Tiêu đề: Hướng dẫn tiết kiệm năng lượng trong chung cư. Thưa cư dân, mùa hè dùng điều hòa nhiều nên tiền điện cao. Đặt nhiệt độ điều hòa ( ㉠ ) thấp thì càng tốn điện. Hãy để nhiệt độ trong nhà 26 độ, và các thiết bị điện không dùng thì ( ㉡ ).",
+      "blanks": [
+        {
+          "mark": "㉠",
+          "answers": [
+            "할수록",
+            "맞출수록"
+          ]
+        },
+        {
+          "mark": "㉡",
+          "answers": [
+            "플러그를 뽑아 주시기 바랍니다",
+            "전원을 꺼 주십시오"
+          ]
+        }
+      ],
+      "tips": "㉠ càng… càng… → -(으)ㄹ수록. ㉡ lời đề nghị trang trọng trong thông báo: -아/어 주시기 바랍니다 / -(으)십시오."
+    },
+    {
+      "text": "저는 대학생 때 돈을 모으는 것이 쉽지 않았습니다. 수업 듣고 아르바이트를 ( ㉠ ) 가계부를 쓸 시간도 없었습니다. 그런데 졸업 후에 적금을 들고 나서 생각이 바뀌었습니다. 작은 돈이라도 꾸준히 모으면 ( ㉡ ).",
+      "textVi": "Hồi sinh viên, việc gom tiền với tôi không dễ. Vì ( ㉠ ) đi học và làm thêm nên không có cả thời gian ghi sổ thu chi. Nhưng sau khi ra trường gửi tiết kiệm góp thì suy nghĩ của tôi đã thay đổi. Dù là tiền nhỏ nếu đều đặn gom góp thì ( ㉡ ).",
+      "blanks": [
+        {
+          "mark": "㉠",
+          "answers": [
+            "하느라고",
+            "하느라"
+          ]
+        },
+        {
+          "mark": "㉡",
+          "answers": [
+            "목돈이 된다는 것을 알게 되었습니다",
+            "큰돈을 만들 수 있습니다"
+          ]
+        }
+      ],
+      "tips": "㉠ lý do do bận việc → V-느라고. ㉡ kết luận ở cuối đoạn: -다는 것을 알게 되었습니다 / -(으)ㄹ 수 있습니다."
+    }
+  ]
+}
