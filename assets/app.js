@@ -373,7 +373,7 @@
       idx.levels.forEach(function (lv) { if (jump === 'lo-trinh-' + lv.id) active = lv.id; });
       if (window.HDSearch) h += HDSearch.html();
       if (tabs) {
-        h += '<div id="lo-trinh" class="level-jump" role="tablist" aria-label="Chọn cấp độ">' + idx.levels.map(function (lv) {
+        h += '<div id="lo-trinh" class="level-jump' + (idx.levels.length > 3 ? ' many' : '') + '" role="tablist" aria-label="Chọn cấp độ">' + idx.levels.map(function (lv) {
           var on = lv.id === active;
           return '<a href="#lo-trinh-' + esc(lv.id) + '" role="tab" id="tab-' + esc(lv.id) + '" data-level="' + esc(lv.id) + '" aria-controls="lo-trinh-' + esc(lv.id) + '"' +
             ' aria-selected="' + on + '" tabindex="' + (on ? 0 : -1) + '"' + (on ? ' class="active"' : '') + '><span>' + esc(lv.icon || '📘') + '</span>' + esc(lv.name) + '</a>';
