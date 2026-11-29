@@ -1,0 +1,912 @@
+{
+  "id": "tc4-05",
+  "title": "Xin việc",
+  "ko": "취업",
+  "goal": "Đọc thông tin tuyển dụng, nói về hồ sơ và thủ tục xin việc; dùng “phải… thì mới…”, “làm sẵn…” và “biết/không biết là…”.",
+  "vocab": [
+    {
+      "group": "Thông tin tuyển dụng",
+      "words": [
+        [
+          "공고문",
+          "bản thông báo (tuyển dụng)"
+        ],
+        [
+          "채용 정보",
+          "thông tin tuyển dụng"
+        ],
+        [
+          "전형 일정",
+          "lịch các vòng tuyển chọn"
+        ],
+        [
+          "직종",
+          "loại nghề, loại công việc"
+        ],
+        [
+          "정규 사원",
+          "nhân viên chính thức"
+        ],
+        [
+          "신입 사원",
+          "nhân viên mới (chưa có kinh nghiệm)"
+        ],
+        [
+          "경력 사원",
+          "nhân viên có kinh nghiệm"
+        ],
+        [
+          "사무직",
+          "công việc văn phòng"
+        ],
+        [
+          "전문직",
+          "công việc chuyên môn"
+        ],
+        [
+          "기능직",
+          "công việc kỹ thuật, tay nghề"
+        ],
+        [
+          "영업직",
+          "công việc kinh doanh, bán hàng"
+        ],
+        [
+          "취업",
+          "việc đi làm, có việc làm"
+        ],
+        [
+          "입사",
+          "việc vào công ty"
+        ],
+        [
+          "문서 작성",
+          "soạn thảo văn bản"
+        ],
+        [
+          "업무 보조",
+          "trợ lý công việc"
+        ]
+      ]
+    },
+    {
+      "group": "Chuẩn bị hồ sơ",
+      "words": [
+        [
+          "이력서",
+          "sơ yếu lý lịch, CV"
+        ],
+        [
+          "지원서",
+          "đơn ứng tuyển"
+        ],
+        [
+          "졸업 증명서",
+          "giấy chứng nhận tốt nghiệp"
+        ],
+        [
+          "성적 증명서",
+          "bảng điểm"
+        ],
+        [
+          "경력 증명서",
+          "giấy xác nhận kinh nghiệm làm việc"
+        ],
+        [
+          "자기소개서",
+          "bài tự giới thiệu bản thân"
+        ],
+        [
+          "추천서",
+          "thư giới thiệu, thư tiến cử"
+        ],
+        [
+          "학력",
+          "trình độ học vấn"
+        ],
+        [
+          "경력",
+          "kinh nghiệm làm việc"
+        ],
+        [
+          "적성",
+          "năng khiếu, sở trường"
+        ],
+        [
+          "지원 동기",
+          "lý do ứng tuyển"
+        ],
+        [
+          "자격증을 따다",
+          "lấy được chứng chỉ"
+        ]
+      ]
+    },
+    {
+      "group": "Thủ tục ứng tuyển",
+      "words": [
+        [
+          "인터넷 접수",
+          "nộp hồ sơ qua mạng"
+        ],
+        [
+          "방문 접수",
+          "nộp hồ sơ trực tiếp"
+        ],
+        [
+          "우편 접수",
+          "nộp hồ sơ qua bưu điện"
+        ],
+        [
+          "합격자 발표",
+          "công bố người trúng tuyển"
+        ],
+        [
+          "제출 서류",
+          "hồ sơ cần nộp"
+        ],
+        [
+          "서류 마감",
+          "hạn chót nộp hồ sơ"
+        ],
+        [
+          "지원서를 쓰다",
+          "viết đơn ứng tuyển"
+        ],
+        [
+          "서류를 접수하다",
+          "tiếp nhận hồ sơ"
+        ],
+        [
+          "필기시험을 보다",
+          "thi viết"
+        ],
+        [
+          "면접시험을 보다",
+          "thi phỏng vấn"
+        ]
+      ]
+    },
+    {
+      "group": "Từ mới trong bài",
+      "words": [
+        [
+          "가산점",
+          "điểm cộng thêm"
+        ],
+        [
+          "경기가 좋다",
+          "kinh tế khởi sắc"
+        ],
+        [
+          "경기가 나쁘다",
+          "kinh tế suy thoái"
+        ],
+        [
+          "공공 기관",
+          "cơ quan công"
+        ],
+        [
+          "공모전",
+          "cuộc thi tuyển chọn ý tưởng, tác phẩm"
+        ],
+        [
+          "공인 점수",
+          "điểm thi được công nhận chính thức"
+        ],
+        [
+          "교원",
+          "giáo viên, nhà giáo"
+        ],
+        [
+          "구직자",
+          "người tìm việc"
+        ],
+        [
+          "대처",
+          "sự đối phó, ứng phó"
+        ],
+        [
+          "말투",
+          "cách nói, giọng điệu"
+        ],
+        [
+          "사본",
+          "bản sao"
+        ],
+        [
+          "사원 모집",
+          "tuyển nhân viên"
+        ],
+        [
+          "시범 강의",
+          "giờ giảng thử, giảng mẫu"
+        ],
+        [
+          "시선",
+          "ánh nhìn, sự chú ý"
+        ],
+        [
+          "유망 직종",
+          "ngành nghề có triển vọng"
+        ],
+        [
+          "인사 담당자",
+          "người phụ trách nhân sự"
+        ],
+        [
+          "인증",
+          "sự chứng nhận"
+        ],
+        [
+          "일반 상식",
+          "kiến thức phổ thông"
+        ],
+        [
+          "재학 증명서",
+          "giấy xác nhận đang theo học"
+        ],
+        [
+          "점차",
+          "dần dần"
+        ],
+        [
+          "제출 일자",
+          "ngày nộp"
+        ],
+        [
+          "진급하다",
+          "thăng chức, lên cấp"
+        ],
+        [
+          "창업",
+          "khởi nghiệp, mở doanh nghiệp"
+        ],
+        [
+          "청년층",
+          "tầng lớp thanh niên"
+        ],
+        [
+          "취업난",
+          "nạn khó tìm việc"
+        ],
+        [
+          "특기 사항",
+          "điểm đặc biệt cần lưu ý"
+        ],
+        [
+          "현황",
+          "tình hình hiện tại"
+        ],
+        [
+          "홍보하다",
+          "quảng bá, quảng cáo"
+        ]
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "A/V -아/어야, N(이)어야/여야",
+      "title": "phải… thì mới…",
+      "note": [
+        "Vế trước là điều kiện bắt buộc để vế sau xảy ra: 경력이 있어야 지원할 수 있어요.",
+        "Thân có ㅏ/ㅗ + -아야, còn lại + -어야, 하다 → 해야. Danh từ: 이어야 (phụ âm cuối), 여야 (nguyên âm).",
+        "Vế sau không dùng mệnh lệnh, rủ rê. -아/어야 하다/되다: phải làm gì."
+      ],
+      "examples": [
+        [
+          "경력이 있어야 이 회사에 지원할 수 있어요.",
+          "Phải có kinh nghiệm mới ứng tuyển công ty này được."
+        ],
+        [
+          "졸업 증명서가 있어야 서류를 접수할 수 있대요.",
+          "Nghe nói phải có giấy tốt nghiệp mới nộp hồ sơ được."
+        ],
+        [
+          "꾸준히 노력해야 원하는 회사에 입사할 수 있어요.",
+          "Phải nỗ lực đều đặn mới vào được công ty mong muốn."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "이 회사는 자격증이 ___ 지원할 수 있어요.",
+          "options": [
+            "있어야",
+            "있으면서",
+            "있다가",
+            "있느라고"
+          ],
+          "explain": "Điều kiện bắt buộc → -아/어야."
+        },
+        {
+          "q": "면접에서 좋은 인상을 ___ 합격할 수 있어요.",
+          "options": [
+            "줘야",
+            "주다가",
+            "주려고",
+            "주는데"
+          ],
+          "explain": "주다 → 줘야."
+        },
+        {
+          "q": "신입 사원은 3개월 동안 교육을 ___ 정규 사원이 돼요.",
+          "options": [
+            "받아야",
+            "받으니까",
+            "받는지",
+            "받아 놓고"
+          ],
+          "explain": "Phải được đào tạo xong thì mới thành nhân viên chính thức."
+        },
+        {
+          "q": "이 자리는 경력 사원___ 지원할 수 있대요.",
+          "options": [
+            "이어야",
+            "이라서야",
+            "에야",
+            "이야말로"
+          ],
+          "explain": "Danh từ có phụ âm cuối + 이어야."
+        },
+        {
+          "q": "오늘이 서류 마감이라서 6시 전까지 ___ 해요.",
+          "options": [
+            "제출해야",
+            "제출하든지",
+            "제출하느라고",
+            "제출하자마자"
+          ],
+          "explain": "-아/어야 하다: phải làm."
+        }
+      ]
+    },
+    {
+      "pattern": "V -아/어 놓다/두다",
+      "title": "làm sẵn…, làm rồi để đó",
+      "note": [
+        "Làm xong một việc và giữ nguyên kết quả đó, thường để chuẩn bị cho sau này.",
+        "Thân có ㅏ/ㅗ + -아 놓다, còn lại + -어 놓다, 하다 → 해 놓다. -아/어 두다 nghĩa gần giống, nhấn mạnh giữ lâu.",
+        "Khi nói thường rút gọn: 써 놨어요, 해 놨어요."
+      ],
+      "examples": [
+        [
+          "면접 전에 예상 질문에 대한 대답을 준비해 놓았어요.",
+          "Trước buổi phỏng vấn tôi đã chuẩn bị sẵn câu trả lời cho câu hỏi dự kiến."
+        ],
+        [
+          "더워서 창문을 열어 놓고 나왔어요.",
+          "Trời nóng nên tôi để cửa sổ mở rồi ra ngoài."
+        ],
+        [
+          "필요한 서류는 미리 복사해 두세요.",
+          "Hãy phô-tô sẵn các giấy tờ cần thiết."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "내일 면접이라서 정장을 미리 ___.",
+          "options": [
+            "다려 놓았어요",
+            "다려 가요",
+            "다리게 돼요",
+            "다리는 길이에요"
+          ],
+          "explain": "Chuẩn bị sẵn → -아/어 놓다."
+        },
+        {
+          "q": "손님이 오기 전에 음식을 미리 만들어 ___.",
+          "options": [
+            "놓으세요",
+            "가세요",
+            "보이세요",
+            "대세요"
+          ],
+          "explain": "Làm sẵn → 만들어 놓다."
+        },
+        {
+          "q": "너무 더워서 창문을 ___ 놓고 잤어요.",
+          "options": [
+            "열어",
+            "열고",
+            "열면",
+            "열어서야"
+          ],
+          "explain": "열다 → 열어 놓다."
+        },
+        {
+          "q": "서류 마감 전에 필요한 서류를 다 ___ 두었어요.",
+          "options": [
+            "복사해",
+            "복사하고",
+            "복사하면",
+            "복사하러"
+          ],
+          "explain": "복사하다 → 복사해 두다."
+        },
+        {
+          "q": "회의실 예약은 제가 ___ 놓았으니까 걱정하지 마세요.",
+          "options": [
+            "해",
+            "하고",
+            "하려고",
+            "하는데"
+          ],
+          "explain": "하다 → 해 놓다."
+        }
+      ]
+    },
+    {
+      "pattern": "A/V -(으)ㄴ/는지 알다/모르다",
+      "title": "biết / không biết (là)…",
+      "note": [
+        "Dùng khi nói biết hay không biết một thông tin, thường đi với từ để hỏi (언제, 어디, 누가, 얼마나, 무엇).",
+        "Động từ: -는지 (하는지); tính từ: -(으)ㄴ지 (힘든지, 좋은지); danh từ: 인지 (언제인지).",
+        "Quá khứ: -았/었는지; tương lai, phỏng đoán: -(으)ㄹ지."
+      ],
+      "examples": [
+        [
+          "합격자 발표가 언제인지 알아요?",
+          "Bạn có biết khi nào công bố người trúng tuyển không?"
+        ],
+        [
+          "이 회사가 어떤 사람을 뽑는지 잘 모르겠어요.",
+          "Tôi không rõ công ty này tuyển người như thế nào."
+        ],
+        [
+          "면접 장소가 어디인지 미리 확인해 보세요.",
+          "Hãy kiểm tra trước địa điểm phỏng vấn ở đâu."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "서류를 어디에 ___ 알아요?",
+          "options": [
+            "제출하는지",
+            "제출한지",
+            "제출하은지",
+            "제출하려면"
+          ],
+          "explain": "Động từ, hiện tại → -는지."
+        },
+        {
+          "q": "이 일이 얼마나 ___ 몰랐어요.",
+          "options": [
+            "힘든지",
+            "힘드는지",
+            "힘들은지",
+            "힘들어야"
+          ],
+          "explain": "Tính từ 힘들다 → 힘든지 (ㄹ rơi)."
+        },
+        {
+          "q": "면접 날짜가 ___ 아직 몰라요.",
+          "options": [
+            "언제인지",
+            "언제는지",
+            "언제은지",
+            "언제여야"
+          ],
+          "explain": "Danh từ/từ để hỏi + 인지."
+        },
+        {
+          "q": "어제 회의에서 무슨 이야기를 ___ 알려 주세요.",
+          "options": [
+            "했는지",
+            "한지",
+            "했은지",
+            "할 줄"
+          ],
+          "explain": "Việc đã qua → -았/었는지."
+        },
+        {
+          "q": "다음 주 날씨가 ___ 모르겠어요.",
+          "options": [
+            "어떨지",
+            "어떻는지",
+            "어땠어야",
+            "어떨려고"
+          ],
+          "explain": "Tương lai, phỏng đoán → -(으)ㄹ지."
+        }
+      ]
+    }
+  ],
+  "usage": [
+    {
+      "q": "신문에서 ___를 보고 그 회사에 지원했어요.",
+      "options": [
+        "채용 정보",
+        "취업난",
+        "말투",
+        "시선"
+      ],
+      "explain": "Thông tin tuyển dụng → 채용 정보."
+    },
+    {
+      "q": "이 회사는 토익 ___가 800점 이상이어야 지원할 수 있어요.",
+      "options": [
+        "공인 점수",
+        "가산점",
+        "학력",
+        "현황"
+      ],
+      "explain": "Điểm thi được công nhận → 공인 점수."
+    },
+    {
+      "q": "자격증이 있으면 서류 심사에서 ___을 받을 수 있어요.",
+      "options": [
+        "가산점",
+        "사본",
+        "재학 증명서",
+        "공고문"
+      ],
+      "explain": "Điểm cộng thêm → 가산점."
+    },
+    {
+      "q": "아직 졸업 전이라서 졸업 증명서 대신 ___를 냈어요.",
+      "options": [
+        "재학 증명서",
+        "경력 증명서",
+        "합격자 발표",
+        "지원 동기"
+      ],
+      "explain": "Đang học → 재학 증명서."
+    },
+    {
+      "q": "요즘 경기가 나빠서 대학생들이 ___ 때문에 걱정이 많아요.",
+      "options": [
+        "취업난",
+        "창업",
+        "입사",
+        "홍보"
+      ],
+      "explain": "Khó tìm việc → 취업난."
+    },
+    {
+      "q": "회사를 그만두고 작은 카페를 ___했어요.",
+      "options": [
+        "창업",
+        "진급",
+        "대처",
+        "인증"
+      ],
+      "explain": "Mở cơ sở kinh doanh → 창업하다."
+    },
+    {
+      "q": "면접관이 “왜 우리 회사에 지원했어요?” 하고 ___를 물어봤어요.",
+      "options": [
+        "지원 동기",
+        "특기 사항",
+        "일반 상식",
+        "전형 일정"
+      ],
+      "explain": "Lý do ứng tuyển → 지원 동기."
+    },
+    {
+      "q": "열심히 일해서 올해 과장으로 ___.",
+      "options": [
+        "진급했어요",
+        "홍보했어요",
+        "구직했어요",
+        "대처했어요"
+      ],
+      "explain": "Lên chức → 진급하다."
+    },
+    {
+      "q": "서류 전형에 합격하면 그다음 단계로 ___을 봐요.",
+      "options": [
+        "필기시험",
+        "공모전",
+        "청년층",
+        "사원 모집"
+      ],
+      "explain": "Vòng tiếp theo → 필기시험을 보다."
+    }
+  ],
+  "listening": [
+    {
+      "listen": "가: 이 회사는 경력이 있어야 지원할 수 있대요. 나: 그래요? 그럼 저는 신입 사원 모집을 기다려야겠네요.",
+      "q": "Người thứ hai sẽ làm gì?",
+      "options": [
+        "Chờ đợt tuyển nhân viên mới",
+        "Nộp hồ sơ ngay",
+        "Xin giấy xác nhận kinh nghiệm",
+        "Nghỉ việc ở công ty hiện tại"
+      ],
+      "explain": "신입 사원 모집을 기다려야겠네요."
+    },
+    {
+      "listen": "가: 면접 준비는 다 했어요? 나: 네, 예상 질문에 대한 대답을 미리 써 놓았어요.",
+      "q": "Người thứ hai đã chuẩn bị gì?",
+      "options": [
+        "Viết sẵn câu trả lời cho câu hỏi dự kiến",
+        "Mua sẵn bộ vest",
+        "Xin thư giới thiệu",
+        "Thi viết thử"
+      ],
+      "explain": "대답을 미리 써 놓았어요."
+    },
+    {
+      "listen": "가: 합격자 발표가 언제인지 알아요? 나: 다음 주 금요일이래요. 홈페이지에서 확인하래요.",
+      "q": "Khi nào công bố người trúng tuyển?",
+      "options": [
+        "Thứ Sáu tuần sau",
+        "Thứ Sáu tuần này",
+        "Thứ Hai tuần sau",
+        "Chưa có lịch"
+      ],
+      "explain": "다음 주 금요일이래요."
+    },
+    {
+      "listen": "가: 서류는 방문 접수만 돼요? 나: 아니요, 인터넷 접수도 되고 우편 접수도 돼요.",
+      "q": "Có thể nộp hồ sơ thế nào?",
+      "options": [
+        "Trực tiếp, qua mạng hay qua bưu điện đều được",
+        "Chỉ nộp trực tiếp",
+        "Chỉ nộp qua mạng",
+        "Chỉ gửi qua bưu điện"
+      ],
+      "explain": "인터넷 접수도 되고 우편 접수도 돼요."
+    },
+    {
+      "listen": "가: 왜 영업직에 지원했어요? 나: 사람들을 만나는 일이 제 적성에 맞는 것 같아서요.",
+      "q": "Vì sao người thứ hai ứng tuyển vị trí kinh doanh?",
+      "options": [
+        "Thấy việc gặp gỡ mọi người hợp với mình",
+        "Vì lương cao",
+        "Vì đã có chứng chỉ",
+        "Vì được bạn giới thiệu"
+      ],
+      "explain": "제 적성에 맞는 것 같아서요."
+    }
+  ],
+  "reading": {
+    "passage": "저는 올해 2월에 대학교를 졸업하고 지금 취업을 준비하고 있습니다. 요즘은 경기가 나빠서 취업하기가 정말 어렵습니다. 그래서 매일 아침 채용 정보를 확인하고 자격증 공부도 하고 있습니다. 제가 가고 싶은 공공 기관은 영어 공인 점수가 있어야 지원할 수 있어서 지난달에 시험을 봤습니다. 이번 주에는 이력서와 자기소개서를 미리 써 놓으려고 합니다. 원하는 회사의 공고가 언제 나올지 모르기 때문입니다.",
+    "passageVi": "Tôi tốt nghiệp đại học tháng 2 năm nay và đang chuẩn bị xin việc. Dạo này kinh tế khó khăn nên xin việc thật sự rất khó. Vì vậy sáng nào tôi cũng xem thông tin tuyển dụng và học thêm để lấy chứng chỉ. Cơ quan công tôi muốn vào phải có điểm tiếng Anh chính thức mới ứng tuyển được nên tháng trước tôi đã đi thi. Tuần này tôi định viết sẵn CV và bài tự giới thiệu, vì không biết khi nào công ty mình muốn sẽ đăng tuyển.",
+    "questions": [
+      {
+        "q": "Câu nào đúng với đoạn văn?",
+        "options": [
+          "Tháng trước người viết đã đi thi tiếng Anh",
+          "Người viết đã có việc làm",
+          "Dạo này kinh tế tốt nên dễ xin việc",
+          "Người viết đã viết xong và nộp bài tự giới thiệu"
+        ],
+        "explain": "지난달에 시험을 봤습니다."
+      },
+      {
+        "q": "Vì sao người viết định viết sẵn CV?",
+        "options": [
+          "Vì không biết khi nào công ty mong muốn đăng tuyển",
+          "Vì hôm nay là hạn chót nộp hồ sơ",
+          "Vì đàn anh bảo viết sẵn",
+          "Vì tuần sau có phỏng vấn"
+        ],
+        "explain": "공고가 언제 나올지 모르기 때문입니다."
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "Viết 3–4 câu về việc chuẩn bị xin việc (của bạn hoặc một người bạn biết). Dùng -아/어야, -아/어 놓다 và -(으)ㄴ/는지 알다/모르다.",
+    "samples": [
+      [
+        "저는 졸업 후에 무역 회사에 입사하고 싶어요.",
+        "Sau khi tốt nghiệp tôi muốn vào công ty thương mại."
+      ],
+      [
+        "그 회사는 한국어 자격증이 있어야 지원할 수 있대요.",
+        "Nghe nói công ty đó phải có chứng chỉ tiếng Hàn mới ứng tuyển được."
+      ],
+      [
+        "그래서 요즘 시험 준비를 하면서 이력서도 미리 써 놓았어요.",
+        "Nên dạo này tôi vừa ôn thi vừa viết sẵn CV."
+      ],
+      [
+        "그런데 올해 신입 사원을 언제 뽑는지 아직 몰라서 걱정이에요.",
+        "Nhưng tôi chưa biết năm nay khi nào tuyển nhân viên mới nên lo lắm."
+      ]
+    ],
+    "tips": "-아/어야: phải… thì mới. -아/어 놓다/두다: làm sẵn. V-는지 / A-(으)ㄴ지 / N인지 + 알다/모르다; tương lai -(으)ㄹ지."
+  },
+  "topik": [
+    {
+      "type": "blank",
+      "q": "회사 근처로 이사를 (    ) 출퇴근 시간이 줄어들 거예요.",
+      "options": [
+        "해야",
+        "하느라고",
+        "하는지",
+        "하다가"
+      ],
+      "explain": "Điều kiện bắt buộc → -아/어야."
+    },
+    {
+      "type": "blank",
+      "q": "내일 아침 일찍 면접이 있어서 알람을 (    ).",
+      "options": [
+        "맞춰 놓았어요",
+        "맞춘 척했어요",
+        "맞출 뻔했어요",
+        "맞추느라고요"
+      ],
+      "explain": "Chuẩn bị sẵn → -아/어 놓다."
+    },
+    {
+      "type": "blank",
+      "q": "이 일이 제 적성에 (    ) 한번 해 봐야 알 것 같아요.",
+      "options": [
+        "맞는지",
+        "맞아야",
+        "맞게",
+        "맞도록"
+      ],
+      "explain": "Chưa biết có hợp không → -는지."
+    },
+    {
+      "type": "similar",
+      "q": "서류는 이번 주 금요일까지 __내야 합니다__.",
+      "options": [
+        "제출해야 합니다",
+        "접수하려고 합니다",
+        "발급해 놓았습니다",
+        "작성하는지 모릅니다"
+      ],
+      "explain": "내다 (hồ sơ) ≈ 제출하다."
+    },
+    {
+      "type": "similar",
+      "q": "면접 장소가 __어디인지 모르겠어요__.",
+      "options": [
+        "어디에 있는지 몰라요",
+        "어디에 있는지 알아요",
+        "어디로 가야 해요",
+        "어디에 가 봤어요"
+      ],
+      "explain": "어디인지 모르다 ≈ 어디에 있는지 모르다."
+    },
+    {
+      "type": "notice",
+      "passage": "📢 ○○도서관 직원 모집\n· 직종: 사무직(업무 보조) 1명\n· 자격: 관련 자격증이 있는 분 (경력자 우대)\n· 접수: 3월 2일 ~ 3월 9일, 이메일 접수만 가능\n· 제출 서류: 이력서, 자기소개서, 자격증 사본",
+      "passageVi": "Thư viện ○○ tuyển nhân viên. Loại việc: văn phòng (trợ lý công việc) 1 người. Điều kiện: có chứng chỉ liên quan (ưu tiên người có kinh nghiệm). Nhận hồ sơ: 2/3 – 9/3, chỉ nhận qua email. Hồ sơ: CV, bài tự giới thiệu, bản sao chứng chỉ.",
+      "q": "이 글의 내용과 같은 것을 고르십시오.",
+      "options": [
+        "자격증 사본을 내야 합니다.",
+        "방문해서 서류를 낼 수 있습니다.",
+        "경력이 있어야만 지원할 수 있습니다.",
+        "정규 사원을 두 명 뽑습니다."
+      ],
+      "explain": "제출 서류: … 자격증 사본."
+    },
+    {
+      "type": "order",
+      "passage": "(가) 그래서 면접 전에 회사 홈페이지를 꼼꼼히 읽어 놓았다.\n(나) 지난주에 처음으로 회사 면접을 봤다.\n(다) 그 덕분에 회사에 대한 질문에 잘 대답할 수 있었다.\n(라) 선배가 회사에 대해 잘 알아야 면접을 잘 볼 수 있다고 했다.",
+      "passageVi": "(나) Tuần trước tôi đi phỏng vấn xin việc lần đầu. (라) Đàn anh bảo phải hiểu rõ về công ty thì mới phỏng vấn tốt. (가) Vì vậy trước buổi phỏng vấn tôi đã đọc kỹ trang web của công ty. (다) Nhờ đó tôi trả lời tốt các câu hỏi về công ty.",
+      "q": "다음을 순서대로 맞게 배열한 것을 고르십시오.",
+      "options": [
+        "(나)-(라)-(가)-(다)",
+        "(나)-(가)-(라)-(다)",
+        "(라)-(나)-(다)-(가)",
+        "(나)-(다)-(가)-(라)"
+      ],
+      "explain": "(나) phỏng vấn lần đầu → (라) đàn anh khuyên → 그래서 đọc kỹ trước (가) → 그 덕분에 trả lời tốt (다)."
+    },
+    {
+      "type": "main",
+      "passage": "취업을 준비할 때 많은 사람들이 자격증을 따거나 점수를 높이는 데에만 시간을 쓴다. 물론 이것도 중요하다. 그러나 회사는 지원자가 그 일에 적성이 맞는지, 함께 일하기 좋은 사람인지도 중요하게 본다. 그러므로 취업 준비를 시작하기 전에 자신이 어떤 일을 좋아하고 잘하는지 먼저 생각해 보아야 한다.",
+      "passageVi": "Khi chuẩn bị xin việc, nhiều người chỉ dành thời gian lấy chứng chỉ hay nâng điểm. Tất nhiên điều đó cũng quan trọng. Nhưng công ty còn coi trọng việc ứng viên có hợp với công việc không, có phải người dễ cùng làm việc không. Vì vậy trước khi bắt đầu chuẩn bị xin việc, hãy nghĩ trước xem mình thích và giỏi việc gì.",
+      "q": "다음 글의 중심 생각으로 알맞은 것을 고르십시오.",
+      "options": [
+        "취업 준비 전에 자신의 적성을 먼저 생각해야 한다.",
+        "자격증이 많아야 취업할 수 있다.",
+        "회사는 점수만 보고 사원을 뽑는다.",
+        "취업 준비는 혼자 하는 것이 좋다."
+      ],
+      "explain": "Câu cuối: 자신이 어떤 일을 좋아하고 잘하는지 먼저 생각해 보아야 한다."
+    },
+    {
+      "type": "dialog",
+      "lines": [
+        [
+          "남자",
+          "지원서 다 썼어요?"
+        ],
+        [
+          "여자",
+          "네, 그런데 졸업 증명서를 아직 못 뗐어요."
+        ],
+        [
+          "남자",
+          "마감이 내일인데 어떡해요?"
+        ],
+        [
+          "여자",
+          "내일 아침에 학교에 가서 발급받아야겠어요."
+        ]
+      ],
+      "linesVi": "Nam: Viết xong đơn ứng tuyển chưa? Nữ: Rồi, nhưng tôi chưa lấy được giấy tốt nghiệp. Nam: Hạn chót là ngày mai, làm sao đây? Nữ: Sáng mai tôi phải lên trường xin cấp thôi.",
+      "q": "들은 내용과 같은 것을 고르십시오.",
+      "options": [
+        "여자는 졸업 증명서를 아직 발급받지 않았습니다.",
+        "서류 마감은 오늘입니다.",
+        "남자가 졸업 증명서를 대신 떼어 주었습니다.",
+        "여자는 지원서를 아직 쓰지 못했습니다."
+      ],
+      "explain": "졸업 증명서를 아직 못 뗐어요."
+    },
+    {
+      "type": "dialog",
+      "lines": [
+        [
+          "남자",
+          "다음 주 면접 준비는 잘 되고 있어요?"
+        ],
+        [
+          "여자",
+          "예상 질문은 준비해 놓았는데 말투가 너무 딱딱한 것 같아요."
+        ],
+        [
+          "남자",
+          "그럼 저랑 연습해 볼래요? 제가 면접관을 해 줄게요."
+        ],
+        [
+          "여자",
+          "좋아요. 그럼 오늘 저녁에 같이 연습해요."
+        ]
+      ],
+      "linesVi": "Nam: Chuẩn bị phỏng vấn tuần sau ổn chứ? Nữ: Câu hỏi dự kiến thì chuẩn bị sẵn rồi, nhưng hình như cách nói của tôi cứng quá. Nam: Vậy luyện với tôi không? Tôi đóng vai người phỏng vấn cho. Nữ: Được đấy. Vậy tối nay cùng luyện nhé.",
+      "q": "여자가 할 행동으로 알맞은 것을 고르십시오.",
+      "options": [
+        "남자와 면접 연습을 합니다.",
+        "예상 질문을 준비합니다.",
+        "면접 날짜를 바꿉니다.",
+        "말하기 수업을 신청합니다."
+      ],
+      "explain": "오늘 저녁에 같이 연습해요."
+    }
+  ],
+  "fillWriting": [
+    {
+      "text": "제목: 신입 사원 모집\n저희 회사에서 함께 일할 신입 사원을 모집합니다. 지원하실 분은 이력서와 자기소개서를 이번 달 20일까지 이메일로 ( ㉠ ). 서류 전형에 ( ㉡ ) 면접을 보실 수 있습니다.",
+      "textVi": "Tiêu đề: Tuyển nhân viên mới. Công ty chúng tôi tuyển nhân viên mới cùng làm việc. Ai muốn ứng tuyển xin ( ㉠ ) CV và bài tự giới thiệu qua email trước ngày 20 tháng này. ( ㉡ ) vòng hồ sơ thì mới được phỏng vấn.",
+      "blanks": [
+        {
+          "mark": "㉠",
+          "answers": [
+            "보내 주십시오",
+            "보내 주시기 바랍니다"
+          ]
+        },
+        {
+          "mark": "㉡",
+          "answers": [
+            "합격하셔야",
+            "통과하셔야"
+          ]
+        }
+      ],
+      "tips": "㉠ yêu cầu trong thông báo: -아/어 주십시오. ㉡ điều kiện bắt buộc: -(으)셔야 (kính ngữ + -아/어야)."
+    },
+    {
+      "text": "면접을 잘 보려면 미리 준비하는 것이 중요하다. 먼저 회사에 대해 알아보고 예상 질문에 대한 대답을 ( ㉠ ). 그리고 면접 장소까지 시간이 얼마나 ( ㉡ ) 미리 확인해 두면 좋다.",
+      "textVi": "Muốn phỏng vấn tốt thì chuẩn bị trước rất quan trọng. Trước hết tìm hiểu về công ty và ( ㉠ ) câu trả lời cho câu hỏi dự kiến. Ngoài ra nên kiểm tra trước đến chỗ phỏng vấn ( ㉡ ) bao lâu.",
+      "blanks": [
+        {
+          "mark": "㉠",
+          "answers": [
+            "써 놓아야 한다",
+            "준비해 두어야 한다"
+          ]
+        },
+        {
+          "mark": "㉡",
+          "answers": [
+            "걸리는지",
+            "걸릴지"
+          ]
+        }
+      ],
+      "tips": "㉠ chuẩn bị sẵn + nghĩa vụ: -아/어 놓아야 한다. ㉡ 얼마나 + -는지/-(으)ㄹ지 + 확인하다."
+    }
+  ]
+}

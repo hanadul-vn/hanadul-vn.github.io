@@ -1,0 +1,905 @@
+{
+  "id": "tc4-06",
+  "title": "Hỏng hóc và sửa chữa",
+  "ko": "고장",
+  "goal": "Nói về đồ điện, điện tử bị hỏng, gọi bảo hành và sửa chữa; dùng động từ bị động, -아/어지다 và “khi đã…”.",
+  "vocab": [
+    {
+      "group": "Đồ điện, điện tử",
+      "words": [
+        [
+          "전원",
+          "nguồn điện"
+        ],
+        [
+          "버튼",
+          "nút bấm"
+        ],
+        [
+          "스위치",
+          "công tắc"
+        ],
+        [
+          "부품",
+          "linh kiện, phụ tùng"
+        ],
+        [
+          "건전지",
+          "pin (pin khô)"
+        ],
+        [
+          "배터리",
+          "pin sạc, ắc quy"
+        ],
+        [
+          "콘센트",
+          "ổ cắm điện"
+        ],
+        [
+          "플러그",
+          "phích cắm"
+        ],
+        [
+          "리모컨",
+          "điều khiển từ xa"
+        ],
+        [
+          "화면",
+          "màn hình"
+        ],
+        [
+          "안테나",
+          "ăng-ten"
+        ]
+      ]
+    },
+    {
+      "group": "Hỏng hóc",
+      "words": [
+        [
+          "휴대전화가 꺼지다",
+          "điện thoại tự tắt"
+        ],
+        [
+          "불이 안 켜지다",
+          "đèn không sáng"
+        ],
+        [
+          "버튼이 안 눌러지다",
+          "nút không bấm được"
+        ],
+        [
+          "창문이 깨지다",
+          "cửa sổ bị vỡ"
+        ],
+        [
+          "전기가 끊기다",
+          "bị cắt điện"
+        ],
+        [
+          "문이 안 잠기다",
+          "cửa không khóa được"
+        ],
+        [
+          "부품을 바꾸다",
+          "đổi linh kiện"
+        ],
+        [
+          "화면이 흔들리다",
+          "màn hình bị rung, nhòe"
+        ],
+        [
+          "못이 빠지다",
+          "đinh bị tuột ra"
+        ],
+        [
+          "배터리가 다 되다",
+          "hết pin"
+        ],
+        [
+          "나사가 풀리다",
+          "ốc vít bị lỏng"
+        ],
+        [
+          "안테나가 부러지다",
+          "ăng-ten bị gãy"
+        ],
+        [
+          "전원이 나가다",
+          "mất nguồn"
+        ],
+        [
+          "전원이 들어오다",
+          "có nguồn trở lại"
+        ]
+      ]
+    },
+    {
+      "group": "Sửa chữa",
+      "words": [
+        [
+          "맡기다",
+          "giao (cho ai làm), gửi sửa"
+        ],
+        [
+          "수리하다",
+          "sửa chữa"
+        ],
+        [
+          "갈다",
+          "thay (cái cũ bằng cái mới)"
+        ],
+        [
+          "갈아 끼우다",
+          "thay rồi lắp vào"
+        ],
+        [
+          "작동하다",
+          "hoạt động, vận hành"
+        ]
+      ]
+    },
+    {
+      "group": "Bảo hành (A/S)",
+      "words": [
+        [
+          "A/S 센터",
+          "trung tâm bảo hành"
+        ],
+        [
+          "A/S를 받다",
+          "được bảo hành, sửa chữa"
+        ],
+        [
+          "제품 설명서",
+          "sách hướng dẫn sử dụng"
+        ],
+        [
+          "품질보증서",
+          "phiếu bảo hành"
+        ],
+        [
+          "상담원",
+          "nhân viên tư vấn"
+        ],
+        [
+          "수리 기사",
+          "thợ sửa chữa"
+        ],
+        [
+          "무상 수리",
+          "sửa chữa miễn phí"
+        ],
+        [
+          "출장 수리",
+          "sửa chữa tại nhà"
+        ],
+        [
+          "수리비",
+          "phí sửa chữa"
+        ],
+        [
+          "모델명",
+          "tên mẫu sản phẩm"
+        ]
+      ]
+    },
+    {
+      "group": "Từ mới trong bài",
+      "words": [
+        [
+          "가스레인지",
+          "bếp ga"
+        ],
+        [
+          "교체하다",
+          "thay thế (thiết bị, linh kiện)"
+        ],
+        [
+          "망가지다",
+          "hỏng, hư"
+        ],
+        [
+          "멈추다",
+          "dừng lại, ngừng chạy"
+        ],
+        [
+          "메모리 카드",
+          "thẻ nhớ"
+        ],
+        [
+          "반지하",
+          "tầng bán hầm"
+        ],
+        [
+          "벽지",
+          "giấy dán tường"
+        ],
+        [
+          "설정하다",
+          "cài đặt, thiết lập"
+        ],
+        [
+          "소비자 상담실",
+          "phòng tư vấn khách hàng"
+        ],
+        [
+          "싱크대",
+          "bồn rửa bát"
+        ],
+        [
+          "음량",
+          "âm lượng"
+        ],
+        [
+          "장판",
+          "tấm lót sàn"
+        ],
+        [
+          "정을 나누다",
+          "chia sẻ tình cảm"
+        ],
+        [
+          "충분하다",
+          "đủ, đầy đủ"
+        ],
+        [
+          "충전기",
+          "bộ sạc"
+        ],
+        [
+          "타일",
+          "gạch men, gạch lát"
+        ],
+        [
+          "품질",
+          "chất lượng"
+        ],
+        [
+          "필터",
+          "bộ lọc"
+        ],
+        [
+          "회전날개",
+          "cánh quạt"
+        ],
+        [
+          "흘리다",
+          "làm chảy, làm đổ (chất lỏng)"
+        ],
+        [
+          "흡수하다",
+          "hấp thụ, thấm hút"
+        ]
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "피동사 (-이/히/리/기-)",
+      "title": "bị…, được… (động từ bị động)",
+      "note": [
+        "Chủ ngữ là đối tượng chịu tác động, không phải người làm: 문을 닫다 → 문이 닫히다.",
+        "-이-: 보다→보이다, 쓰다→쓰이다, 놓다→놓이다 · -히-: 닫다→닫히다, 막다→막히다, 잡다→잡히다 · -리-: 열다→열리다, 팔다→팔리다, 걸다→걸리다 · -기-: 끊다→끊기다, 잠그다→잠기다, 안다→안기다.",
+        "Người/vật gây ra tác động đi với 에/에게: 모기에게 물렸어요."
+      ],
+      "examples": [
+        [
+          "바람 때문에 문이 저절로 닫혔어요.",
+          "Vì gió nên cửa tự đóng lại."
+        ],
+        [
+          "갑자기 전기가 끊겨서 엘리베이터가 멈췄어요.",
+          "Đột nhiên bị cắt điện nên thang máy dừng lại."
+        ],
+        [
+          "이 청소기는 요즘 아주 잘 팔려요.",
+          "Máy hút bụi này dạo này bán rất chạy."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "길이 너무 ___ 약속에 늦었어요.",
+          "options": [
+            "막혀서",
+            "막아서",
+            "막게",
+            "막느라고"
+          ],
+          "explain": "Đường bị tắc → 막히다."
+        },
+        {
+          "q": "창문을 열었더니 멀리 산이 ___.",
+          "options": [
+            "보여요",
+            "봐요",
+            "보여 줘요",
+            "보일래요"
+          ],
+          "explain": "Núi hiện ra trong tầm mắt → 보이다."
+        },
+        {
+          "q": "통화하는 중에 갑자기 전화가 ___.",
+          "options": [
+            "끊겼어요",
+            "끊었어요",
+            "끊어 놓았어요",
+            "끊기 바랐어요"
+          ],
+          "explain": "Điện thoại bị ngắt → 끊기다."
+        },
+        {
+          "q": "바람이 불어서 문이 저절로 ___.",
+          "options": [
+            "열렸어요",
+            "열었어요",
+            "열어 놓았어요",
+            "열기로 했어요"
+          ],
+          "explain": "Cửa tự mở → 열리다."
+        },
+        {
+          "q": "우리 가게에서는 이 모델이 제일 많이 ___.",
+          "options": [
+            "팔려요",
+            "팔아요",
+            "파세요",
+            "팔래요"
+          ],
+          "explain": "Hàng bán chạy → 팔리다."
+        }
+      ]
+    },
+    {
+      "pattern": "V -아/어지다",
+      "title": "được…, bị… (bị động với -아/어지다)",
+      "note": [
+        "Gắn vào động từ để chuyển sang nghĩa bị động, nhất là động từ không có dạng 피동사: 켜다 → 켜지다, 만들다 → 만들어지다.",
+        "Thân có ㅏ/ㅗ + -아지다, còn lại + -어지다, 하다 → 해지다 (정해지다).",
+        "Khác với A-아/어지다 (trở nên…: 추워지다) đã học: ở đây gắn vào động từ."
+      ],
+      "examples": [
+        [
+          "버튼을 누르니까 불이 켜졌어요.",
+          "Bấm nút thì đèn bật sáng."
+        ],
+        [
+          "이 다리는 100년 전에 만들어졌어요.",
+          "Cây cầu này được xây từ 100 năm trước."
+        ],
+        [
+          "물을 쏟았는데 휴지에 금방 닦아졌어요.",
+          "Làm đổ nước nhưng lau bằng giấy là sạch ngay."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "아무리 눌러도 버튼이 안 ___.",
+          "options": [
+            "눌러져요",
+            "눌러요",
+            "누르게 해요",
+            "누르곤 해요"
+          ],
+          "explain": "Nút không bấm xuống được → 눌러지다."
+        },
+        {
+          "q": "갑자기 휴대전화가 ___ 통화를 못 했어요.",
+          "options": [
+            "꺼져서",
+            "꺼서",
+            "끄게",
+            "끄느라고"
+          ],
+          "explain": "Điện thoại tự tắt → 꺼지다."
+        },
+        {
+          "q": "이 한복은 손으로 직접 ___ 옷이에요.",
+          "options": [
+            "만들어진",
+            "만들은",
+            "만들어 놓을",
+            "만드는지"
+          ],
+          "explain": "Áo được làm bằng tay → 만들어지다."
+        },
+        {
+          "q": "물로 씻었더니 얼룩이 깨끗하게 ___.",
+          "options": [
+            "지워졌어요",
+            "지웠어요",
+            "지우게 됐어요",
+            "지워 놓았어요"
+          ],
+          "explain": "Vết bẩn được tẩy sạch → 지워지다."
+        },
+        {
+          "q": "회의 날짜가 다음 주 월요일로 ___.",
+          "options": [
+            "정해졌어요",
+            "정했어요",
+            "정하게 했어요",
+            "정하곤 했어요"
+          ],
+          "explain": "Ngày được quyết định → 정해지다."
+        }
+      ]
+    },
+    {
+      "pattern": "A/V -았/었을 때, N이었을 때/였을 때",
+      "title": "khi (đã)…, lúc…",
+      "note": [
+        "Diễn tả thời điểm một việc đã xảy ra xong hoặc một trạng thái trong quá khứ.",
+        "So sánh: -(으)ㄹ 때 là lúc việc đang/sắp diễn ra; -았/었을 때 là lúc việc đã hoàn tất (집에 도착했을 때 = khi đã về đến nhà).",
+        "Danh từ: 이었을 때 (phụ âm cuối), 였을 때 (nguyên âm)."
+      ],
+      "examples": [
+        [
+          "휴대전화를 물에 빠뜨렸을 때 정말 당황했어요.",
+          "Khi làm rơi điện thoại xuống nước tôi thật sự hoảng."
+        ],
+        [
+          "처음 한국에 왔을 때 A/S 센터가 어디에 있는지 몰랐어요.",
+          "Khi mới đến Hàn tôi không biết trung tâm bảo hành ở đâu."
+        ],
+        [
+          "집에 들어갔을 때 이미 전원이 나가 있었어요.",
+          "Lúc tôi vào nhà thì đã mất nguồn rồi."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "어제 집에 ___ 이미 전기가 나가 있었어요.",
+          "options": [
+            "들어갔을 때",
+            "들어가는 동안",
+            "들어가려면",
+            "들어가 놓고"
+          ],
+          "explain": "Thời điểm đã vào nhà → -았/었을 때."
+        },
+        {
+          "q": "처음 이 휴대전화를 ___ 배터리가 하루 종일 갔어요.",
+          "options": [
+            "샀을 때",
+            "사느라고",
+            "사도록",
+            "사야"
+          ],
+          "explain": "Lúc mới mua → 샀을 때."
+        },
+        {
+          "q": "노트북이 갑자기 ___ 정말 당황했어요.",
+          "options": [
+            "멈췄을 때",
+            "멈추자고",
+            "멈추는지",
+            "멈춰야"
+          ],
+          "explain": "Lúc máy dừng → 멈췄을 때."
+        },
+        {
+          "q": "고등학생___ 키가 작았어요.",
+          "options": [
+            "이었을 때",
+            "이었는지",
+            "이어야",
+            "이니까요"
+          ],
+          "explain": "Danh từ có phụ âm cuối + 이었을 때."
+        },
+        {
+          "q": "지난번에 수리 기사님이 ___ 필터도 같이 갈아 주셨어요.",
+          "options": [
+            "오셨을 때",
+            "오시려면",
+            "오시느라고",
+            "오셔야"
+          ],
+          "explain": "Lần trước khi thợ đến → 오셨을 때."
+        }
+      ]
+    }
+  ],
+  "usage": [
+    {
+      "q": "리모컨이 작동하지 않아서 ___를 새것으로 갈았어요.",
+      "options": [
+        "건전지",
+        "안테나",
+        "콘센트",
+        "벽지"
+      ],
+      "explain": "Điều khiển hết pin → thay 건전지."
+    },
+    {
+      "q": "___를 꽂았는데 휴대전화가 충전이 안 돼요.",
+      "options": [
+        "충전기",
+        "회전날개",
+        "장판",
+        "싱크대"
+      ],
+      "explain": "Cắm bộ sạc → 충전기."
+    },
+    {
+      "q": "텔레비전 소리가 너무 작아서 ___을 높였어요.",
+      "options": [
+        "음량",
+        "품질",
+        "모델명",
+        "부품"
+      ],
+      "explain": "Tăng âm lượng → 음량."
+    },
+    {
+      "q": "산 지 1년이 안 돼서 ___로 고쳐 준대요.",
+      "options": [
+        "무상 수리",
+        "출장 수리",
+        "수리비",
+        "반지하"
+      ],
+      "explain": "Còn bảo hành → sửa miễn phí, 무상 수리."
+    },
+    {
+      "q": "세탁기가 너무 무거워서 기사님이 집으로 오는 ___를 신청했어요.",
+      "options": [
+        "출장 수리",
+        "소비자 상담실",
+        "품질보증서",
+        "메모리 카드"
+      ],
+      "explain": "Thợ đến nhà sửa → 출장 수리."
+    },
+    {
+      "q": "고장 신고를 하려고 하니까 상담원이 제품의 ___을 알려 달래요.",
+      "options": [
+        "모델명",
+        "음량",
+        "타일",
+        "벽지"
+      ],
+      "explain": "Tên mẫu sản phẩm → 모델명."
+    },
+    {
+      "q": "사진을 너무 많이 찍어서 ___를 새로 샀어요.",
+      "options": [
+        "메모리 카드",
+        "가스레인지",
+        "플러그",
+        "필터"
+      ],
+      "explain": "Lưu ảnh → 메모리 카드."
+    },
+    {
+      "q": "비가 많이 와서 ___ 집에 물이 들어왔어요.",
+      "options": [
+        "반지하",
+        "회전날개",
+        "상담원",
+        "리모컨"
+      ],
+      "explain": "Nhà nửa chìm dưới đất dễ ngập → 반지하."
+    },
+    {
+      "q": "노트북을 산 가게에 수리를 ___.",
+      "options": [
+        "맡겼어요",
+        "흡수했어요",
+        "흘렸어요",
+        "설정했어요"
+      ],
+      "explain": "Gửi sửa → 수리를 맡기다."
+    }
+  ],
+  "listening": [
+    {
+      "listen": "가: 텔레비전이 왜 안 켜져요? 나: 전원 플러그가 콘센트에서 빠져 있었네요.",
+      "q": "Vì sao TV không bật?",
+      "options": [
+        "Phích cắm bị tuột khỏi ổ điện",
+        "Điều khiển hết pin",
+        "Màn hình bị vỡ",
+        "Ăng-ten bị gãy"
+      ],
+      "explain": "플러그가 콘센트에서 빠져 있었네요."
+    },
+    {
+      "listen": "가: 노트북 수리비가 얼마나 나왔어요? 나: 품질보증 기간이라서 무상으로 고쳐 줬어요.",
+      "q": "Phí sửa laptop là bao nhiêu?",
+      "options": [
+        "Miễn phí vì còn hạn bảo hành",
+        "Rất đắt",
+        "Phải trả một nửa",
+        "Chưa biết"
+      ],
+      "explain": "무상으로 고쳐 줬어요."
+    },
+    {
+      "listen": "가: 세탁기가 갑자기 멈췄어요. 나: 그럼 A/S 센터에 전화해서 출장 수리를 신청해 보세요.",
+      "q": "Người thứ hai khuyên gì?",
+      "options": [
+        "Gọi trung tâm bảo hành xin thợ đến nhà sửa",
+        "Mua máy giặt mới",
+        "Tự thay linh kiện",
+        "Đọc sách hướng dẫn"
+      ],
+      "explain": "출장 수리를 신청해 보세요."
+    },
+    {
+      "listen": "가: 휴대전화를 물에 빠뜨렸을 때 어떻게 해야 돼요? 나: 바로 전원을 끄고 절대 충전하지 마세요.",
+      "q": "Khi làm rơi điện thoại xuống nước nên làm gì?",
+      "options": [
+        "Tắt nguồn ngay và không sạc",
+        "Sạc pin ngay",
+        "Bật máy lên kiểm tra",
+        "Gửi tin nhắn cho trung tâm"
+      ],
+      "explain": "바로 전원을 끄고 절대 충전하지 마세요."
+    },
+    {
+      "listen": "가: 현관문이 안 잠겨요. 나: 나사가 풀린 것 같아요. 제가 조여 드릴게요.",
+      "q": "Vấn đề là gì?",
+      "options": [
+        "Ốc vít lỏng nên cửa không khóa được",
+        "Bị mất chìa khóa",
+        "Cửa sổ bị vỡ",
+        "Bị mất điện"
+      ],
+      "explain": "나사가 풀린 것 같아요."
+    }
+  ],
+  "reading": {
+    "passage": "지난주 토요일에 갑자기 냉장고가 멈췄습니다. 전원 버튼을 눌러 봐도 불이 켜지지 않았습니다. 소비자 상담실에 전화했을 때 상담원이 먼저 플러그가 잘 꽂혀 있는지 확인해 보래요. 플러그에는 문제가 없어서 출장 수리를 신청했습니다. 다음 날 수리 기사님이 오셔서 부품 하나를 갈아 끼우니까 냉장고가 다시 작동했습니다. 산 지 1년이 안 돼서 수리비도 내지 않았습니다.",
+    "passageVi": "Thứ Bảy tuần trước tủ lạnh đột nhiên ngừng chạy. Bấm nút nguồn thử cũng không thấy đèn sáng. Khi tôi gọi phòng tư vấn khách hàng, nhân viên bảo trước hết kiểm tra xem phích cắm đã cắm chắc chưa. Phích cắm không có vấn đề gì nên tôi đăng ký sửa tại nhà. Hôm sau thợ đến thay một linh kiện thì tủ lạnh chạy lại. Mua chưa đến 1 năm nên tôi cũng không phải trả phí sửa.",
+    "questions": [
+      {
+        "q": "Câu nào đúng với đoạn văn?",
+        "options": [
+          "Sửa tủ lạnh không mất tiền",
+          "Tủ lạnh dừng vì phích cắm bị tuột",
+          "Người viết tự mang tủ lạnh đến trung tâm bảo hành",
+          "Thợ đổi cho một tủ lạnh mới"
+        ],
+        "explain": "산 지 1년이 안 돼서 수리비도 내지 않았습니다."
+      },
+      {
+        "q": "Nhân viên tư vấn bảo kiểm tra gì trước?",
+        "options": [
+          "Phích cắm đã cắm chắc chưa",
+          "Tên mẫu tủ lạnh",
+          "Có phiếu bảo hành không",
+          "Đã đóng tiền điện chưa"
+        ],
+        "explain": "플러그가 잘 꽂혀 있는지 확인해 보래요."
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "Viết 3–4 câu kể về một lần đồ dùng của bạn bị hỏng và bạn đã xử lý thế nào. Dùng động từ bị động (피동사 hoặc -아/어지다) và -았/었을 때.",
+    "samples": [
+      [
+        "지난달에 노트북을 쓰다가 커피를 쏟았을 때 정말 놀랐어요.",
+        "Tháng trước đang dùng laptop thì làm đổ cà phê, tôi giật mình thật sự."
+      ],
+      [
+        "갑자기 화면이 꺼지고 전원도 안 켜졌어요.",
+        "Màn hình đột nhiên tắt, nguồn cũng không bật lên được."
+      ],
+      [
+        "그래서 바로 A/S 센터에 수리를 맡겼어요.",
+        "Vì thế tôi gửi ngay trung tâm bảo hành sửa."
+      ],
+      [
+        "다행히 부품 하나만 갈아서 수리비가 많이 나오지 않았어요.",
+        "May là chỉ thay một linh kiện nên phí sửa không nhiều."
+      ]
+    ],
+    "tips": "피동사: 보이다, 닫히다, 열리다, 끊기다… V-아/어지다: 켜지다, 꺼지다, 만들어지다. -았/었을 때: khi việc đã xảy ra xong."
+  },
+  "topik": [
+    {
+      "type": "blank",
+      "q": "날씨가 너무 추워서 그런지 자동차 문이 잘 안 (    ).",
+      "options": [
+        "열려요",
+        "열어요",
+        "열게 해요",
+        "열고 싶어요"
+      ],
+      "explain": "Cửa (chủ ngữ) không mở ra được → 열리다."
+    },
+    {
+      "type": "blank",
+      "q": "작년에 이 집으로 (    ) 벽지와 장판을 모두 새로 했어요.",
+      "options": [
+        "이사 왔을 때",
+        "이사 올수록",
+        "이사 오느라고",
+        "이사 오는지"
+      ],
+      "explain": "Thời điểm đã chuyển đến → -았/었을 때."
+    },
+    {
+      "type": "blank",
+      "q": "휴대전화 화면이 너무 어두워서 밝기를 다시 (    ).",
+      "options": [
+        "설정했어요",
+        "흡수했어요",
+        "흘렸어요",
+        "망가졌어요"
+      ],
+      "explain": "Chỉnh lại độ sáng → 설정하다."
+    },
+    {
+      "type": "similar",
+      "q": "아침에 일어나 보니까 보일러가 __고장 나 있었어요__.",
+      "options": [
+        "망가져 있었어요",
+        "고쳐져 있었어요",
+        "교체돼 있었어요",
+        "설정돼 있었어요"
+      ],
+      "explain": "고장 나다 ≈ 망가지다."
+    },
+    {
+      "type": "similar",
+      "q": "배터리를 __갈아 끼웠더니__ 리모컨이 다시 작동했어요.",
+      "options": [
+        "교체했더니",
+        "충전했더니",
+        "빼놓았더니",
+        "떨어뜨렸더니"
+      ],
+      "explain": "갈아 끼우다 ≈ 교체하다."
+    },
+    {
+      "type": "notice",
+      "passage": "🔧 A/S 안내\n· 구입 후 1년 동안은 무상 수리를 해 드립니다.\n· 1년이 지나면 부품비와 수리비를 받습니다.\n· 출장 수리를 원하시면 소비자 상담실로 전화해 주십시오.\n· 품질보증서를 꼭 보관해 주십시오.",
+      "passageVi": "Hướng dẫn bảo hành. Trong 1 năm kể từ khi mua, chúng tôi sửa miễn phí. Sau 1 năm sẽ thu phí linh kiện và phí sửa. Nếu muốn sửa tại nhà, xin gọi phòng tư vấn khách hàng. Xin nhất định giữ lại phiếu bảo hành.",
+      "q": "이 글의 내용과 같은 것을 고르십시오.",
+      "options": [
+        "산 지 1년 안에는 수리비를 내지 않습니다.",
+        "출장 수리는 인터넷으로만 신청할 수 있습니다.",
+        "1년이 지나도 부품비는 무료입니다.",
+        "품질보증서는 버려도 됩니다."
+      ],
+      "explain": "구입 후 1년 동안은 무상 수리."
+    },
+    {
+      "type": "order",
+      "passage": "(가) 그래서 서비스 센터에 가서 수리를 맡겼다.\n(나) 어제 휴대전화를 바닥에 떨어뜨렸다.\n(다) 다행히 화면만 갈아서 오늘 다시 찾았다.\n(라) 그때부터 화면이 흔들리고 버튼도 잘 안 눌러졌다.",
+      "passageVi": "(나) Hôm qua tôi làm rơi điện thoại xuống sàn. (라) Từ lúc đó màn hình bị rung và nút cũng khó bấm. (가) Vì thế tôi mang đến trung tâm dịch vụ gửi sửa. (다) May là chỉ thay màn hình nên hôm nay đã lấy lại được.",
+      "q": "다음을 순서대로 맞게 배열한 것을 고르십시오.",
+      "options": [
+        "(나)-(라)-(가)-(다)",
+        "(나)-(가)-(라)-(다)",
+        "(라)-(나)-(다)-(가)",
+        "(나)-(다)-(라)-(가)"
+      ],
+      "explain": "(나) làm rơi điện thoại → 그때부터 hỏng (라) → 그래서 gửi sửa (가) → 다행히 hôm nay lấy lại (다)."
+    },
+    {
+      "type": "main",
+      "passage": "물건이 고장 나면 많은 사람들이 바로 새것을 산다. 하지만 간단한 고장은 조금만 손보면 다시 쓸 수 있는 경우가 많다. 고장 난 물건을 고쳐 쓰면 돈도 아끼고 쓰레기도 줄일 수 있다. 그러므로 물건이 고장 났을 때 버리기 전에 먼저 고칠 수 있는지 알아보는 것이 좋다.",
+      "passageVi": "Khi đồ bị hỏng, nhiều người mua ngay cái mới. Nhưng hỏng nhẹ thì thường chỉ cần sửa một chút là dùng lại được. Sửa đồ hỏng để dùng vừa tiết kiệm tiền vừa giảm rác. Vì vậy khi đồ bị hỏng, trước khi vứt hãy tìm hiểu xem có sửa được không.",
+      "q": "다음 글의 중심 생각으로 알맞은 것을 고르십시오.",
+      "options": [
+        "고장 난 물건은 버리기 전에 고칠 수 있는지 알아보는 것이 좋다.",
+        "고장 난 물건은 바로 새것으로 바꿔야 한다.",
+        "물건을 고치는 데 돈이 너무 많이 든다.",
+        "쓰레기를 줄이려면 물건을 사지 말아야 한다."
+      ],
+      "explain": "Câu cuối nêu ý chính."
+    },
+    {
+      "type": "dialog",
+      "lines": [
+        [
+          "여자",
+          "여보세요, 서비스 센터지요? 청소기가 갑자기 멈췄어요."
+        ],
+        [
+          "남자",
+          "모델명이 어떻게 되세요?"
+        ],
+        [
+          "여자",
+          "HC-200이에요. 산 지 6개월 됐어요."
+        ],
+        [
+          "남자",
+          "그럼 무상 수리가 됩니다. 내일 오후에 기사님이 방문하실 거예요."
+        ]
+      ],
+      "linesVi": "Nữ: Alô, trung tâm dịch vụ phải không? Máy hút bụi nhà tôi đột nhiên ngừng chạy. Nam: Tên mẫu là gì ạ? Nữ: HC-200. Mua được 6 tháng rồi. Nam: Vậy được sửa miễn phí. Chiều mai thợ sẽ đến nhà chị.",
+      "q": "들은 내용과 같은 것을 고르십시오.",
+      "options": [
+        "기사가 내일 오후에 여자의 집에 옵니다.",
+        "여자는 청소기를 1년 전에 샀습니다.",
+        "여자는 수리비를 내야 합니다.",
+        "여자가 서비스 센터에 청소기를 가져갑니다."
+      ],
+      "explain": "내일 오후에 기사님이 방문하실 거예요."
+    },
+    {
+      "type": "dialog",
+      "lines": [
+        [
+          "남자",
+          "어? 노트북 화면이 갑자기 꺼졌어요."
+        ],
+        [
+          "여자",
+          "배터리가 다 된 거 아니에요?"
+        ],
+        [
+          "남자",
+          "아, 그런가 봐요. 충전기를 집에 두고 왔는데……"
+        ],
+        [
+          "여자",
+          "제 충전기 빌려줄게요. 모델이 같으니까 쓸 수 있을 거예요."
+        ],
+        [
+          "남자",
+          "고마워요. 그럼 잠깐만 빌릴게요."
+        ]
+      ],
+      "linesVi": "Nam: Ơ? Màn hình laptop đột nhiên tắt. Nữ: Không phải hết pin à? Nam: À, chắc vậy. Tôi để quên sạc ở nhà mất rồi… Nữ: Tôi cho mượn sạc. Cùng mẫu nên chắc dùng được. Nam: Cảm ơn. Vậy cho tôi mượn một lát.",
+      "q": "남자가 할 행동으로 알맞은 것을 고르십시오.",
+      "options": [
+        "여자의 충전기로 노트북을 충전합니다.",
+        "집에 충전기를 가지러 갑니다.",
+        "노트북을 서비스 센터에 맡깁니다.",
+        "새 배터리를 삽니다."
+      ],
+      "explain": "제 충전기 빌려줄게요 … 잠깐만 빌릴게요."
+    }
+  ],
+  "fillWriting": [
+    {
+      "text": "제목: 엘리베이터 점검 안내\n내일 오전 10시부터 12시까지 엘리베이터를 점검합니다. 점검 시간에는 엘리베이터가 ( ㉠ ). 불편하시더라도 계단을 이용해 주시기 바랍니다. 점검이 끝나면 다시 ( ㉡ ).",
+      "textVi": "Tiêu đề: Thông báo bảo trì thang máy. Từ 10 giờ đến 12 giờ sáng mai sẽ bảo trì thang máy. Trong thời gian bảo trì, thang máy ( ㉠ ). Dù bất tiện, xin dùng cầu thang bộ. Bảo trì xong thì ( ㉡ ) lại.",
+      "blanks": [
+        {
+          "mark": "㉠",
+          "answers": [
+            "작동하지 않습니다",
+            "운행되지 않습니다"
+          ]
+        },
+        {
+          "mark": "㉡",
+          "answers": [
+            "이용하실 수 있습니다",
+            "사용하실 수 있습니다"
+          ]
+        }
+      ],
+      "tips": "㉠ thông báo tình trạng: -지 않습니다. ㉡ khả năng, lịch sự: -(으)실 수 있습니다."
+    },
+    {
+      "text": "어제 친구 집에 갔을 때 불이 안 켜져서 깜짝 놀랐다. 처음에는 전구가 ( ㉠ ) 생각했다. 그런데 알고 보니 집 전체에 전기가 ( ㉡ ). 30분 후에 전기가 다시 들어와서 다행이었다.",
+      "textVi": "Hôm qua khi đến nhà bạn, đèn không sáng nên tôi giật mình. Lúc đầu tôi nghĩ bóng đèn ( ㉠ ). Nhưng hóa ra cả nhà đều ( ㉡ ) điện. 30 phút sau có điện lại, thật may.",
+      "blanks": [
+        {
+          "mark": "㉠",
+          "answers": [
+            "고장 났다고",
+            "나갔다고"
+          ]
+        },
+        {
+          "mark": "㉡",
+          "answers": [
+            "끊겨 있었다",
+            "나가 있었다"
+          ]
+        }
+      ],
+      "tips": "㉠ nội dung suy nghĩ: -았/었다고 생각하다. ㉡ bị động + trạng thái kéo dài: 끊기다 → 끊겨 있었다."
+    }
+  ]
+}
