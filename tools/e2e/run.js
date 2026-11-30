@@ -11,7 +11,7 @@ const idx = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/index.json'), 'utf8
 const LESSONS = idx.levels.flatMap((lv) => lv.lessons);
 const DATA = {};
 LESSONS.forEach((l) => { DATA[l.id] = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/lessons', l.id + '.json'), 'utf8')); });
-const NEW = process.env.NEW ? process.env.NEW.split(',') : ['tc4-10', 'tc4-11', 'tc4-12']; // NEW=tc3-07,tc3-08,tc3-09 để kiểm lại một đợt cũ
+const NEW = process.env.NEW ? process.env.NEW.split(',') : ['tc4-13', 'tc4-14', 'tc4-15']; // NEW=tc3-07,tc3-08,tc3-09 để kiểm lại một đợt cũ
 const NEWR = (+NEW[0].slice(-2)) + '–' + (+NEW[NEW.length - 1].slice(-2)); // vd "7–9"
 const SC2 = idx.levels.find((lv) => lv.id === 'sc2').lessons.map((l) => l.id);
 const TC3 = idx.levels.find((lv) => lv.id === 'tc3').lessons.map((l) => l.id);

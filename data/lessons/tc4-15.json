@@ -1,0 +1,876 @@
+{
+  "id": "tc4-15",
+  "title": "Truyện xưa",
+  "ko": "옛날 이야기",
+  "goal": "Kể và tóm tắt truyện cổ tích, truyền thuyết, nói về nhân vật và bài học; dùng “vừa… thì”, “cứ… rồi thì” và “giả vờ…”.",
+  "vocab": [
+    {
+      "group": "Thể loại truyện",
+      "words": [
+        [
+          "설화",
+          "truyện kể dân gian (nói chung)"
+        ],
+        [
+          "신화",
+          "thần thoại"
+        ],
+        [
+          "전설",
+          "truyền thuyết"
+        ],
+        [
+          "민담",
+          "truyện dân gian đời thường"
+        ],
+        [
+          "우화",
+          "truyện ngụ ngôn"
+        ],
+        [
+          "동화",
+          "truyện cổ tích, truyện thiếu nhi"
+        ],
+        [
+          "고전소설",
+          "tiểu thuyết cổ điển"
+        ],
+        [
+          "비극",
+          "bi kịch"
+        ],
+        [
+          "희극",
+          "hài kịch"
+        ],
+        [
+          "영웅담",
+          "truyện anh hùng"
+        ],
+        [
+          "지혜담",
+          "truyện về trí khôn"
+        ]
+      ]
+    },
+    {
+      "group": "Nhân vật",
+      "words": [
+        [
+          "등장인물",
+          "nhân vật xuất hiện trong truyện"
+        ],
+        [
+          "효녀",
+          "người con gái hiếu thảo"
+        ],
+        [
+          "영웅",
+          "anh hùng"
+        ],
+        [
+          "열녀",
+          "liệt nữ, người phụ nữ tiết hạnh"
+        ],
+        [
+          "바보",
+          "kẻ ngốc"
+        ],
+        [
+          "장군",
+          "tướng quân"
+        ],
+        [
+          "양반",
+          "quý tộc (thời Joseon)"
+        ],
+        [
+          "서민",
+          "thường dân"
+        ],
+        [
+          "오누이",
+          "anh em trai gái (anh và em gái, chị và em trai)"
+        ],
+        [
+          "새어머니",
+          "mẹ kế"
+        ],
+        [
+          "도깨비",
+          "con yêu tinh (dokkaebi)"
+        ],
+        [
+          "처녀",
+          "thiếu nữ, cô gái chưa chồng"
+        ],
+        [
+          "총각",
+          "chàng trai chưa vợ"
+        ]
+      ]
+    },
+    {
+      "group": "Nội dung, bài học",
+      "words": [
+        [
+          "주제",
+          "chủ đề"
+        ],
+        [
+          "소재",
+          "chất liệu, đề tài (để viết truyện)"
+        ],
+        [
+          "결말",
+          "kết thúc (của truyện)"
+        ],
+        [
+          "풍자",
+          "sự châm biếm"
+        ],
+        [
+          "교훈",
+          "bài học, lời răn"
+        ],
+        [
+          "권선징악",
+          "khuyến thiện trừng ác"
+        ],
+        [
+          "가치관",
+          "giá trị quan, quan niệm giá trị"
+        ],
+        [
+          "사고방식",
+          "cách suy nghĩ"
+        ],
+        [
+          "운명",
+          "số phận"
+        ],
+        [
+          "소문",
+          "lời đồn"
+        ]
+      ]
+    },
+    {
+      "group": "Từ mới trong bài",
+      "words": [
+        [
+          "감옥에 갇히다",
+          "bị nhốt vào ngục"
+        ],
+        [
+          "벌을 받다",
+          "bị trừng phạt"
+        ],
+        [
+          "괴롭히다",
+          "hành hạ, bắt nạt"
+        ],
+        [
+          "고백",
+          "sự thổ lộ, tỏ tình"
+        ],
+        [
+          "숨기다",
+          "giấu, che giấu"
+        ],
+        [
+          "부러뜨리다",
+          "bẻ gãy"
+        ],
+        [
+          "부임하다",
+          "nhậm chức, đến nhận nhiệm sở"
+        ],
+        [
+          "말을 시키다",
+          "bắt chuyện, bảo nói"
+        ],
+        [
+          "목소리를 내다",
+          "cất tiếng, lên tiếng"
+        ],
+        [
+          "생각이 떠오르다",
+          "nảy ra ý nghĩ"
+        ],
+        [
+          "망각",
+          "sự lãng quên"
+        ],
+        [
+          "지혜롭다",
+          "khôn ngoan, sáng suốt"
+        ],
+        [
+          "진정한",
+          "thực sự, chân chính"
+        ],
+        [
+          "못되다",
+          "xấu tính, hư hỏng"
+        ],
+        [
+          "성대하다",
+          "linh đình, hoành tráng"
+        ],
+        [
+          "몰라보게",
+          "đến mức không nhận ra"
+        ],
+        [
+          "억지로",
+          "một cách miễn cưỡng, gượng ép"
+        ],
+        [
+          "일부러",
+          "cố ý, cố tình"
+        ],
+        [
+          "게다가",
+          "hơn nữa, thêm vào đó"
+        ],
+        [
+          "불과",
+          "chỉ, vỏn vẹn (không hơn)"
+        ],
+        [
+          "더하다",
+          "cộng thêm, thêm vào"
+        ],
+        [
+          "계모",
+          "kế mẫu"
+        ]
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "V -자",
+      "title": "vừa… thì (liền)…",
+      "note": [
+        "Hành động ở vế trước vừa xảy ra thì việc ở vế sau xảy ra ngay, thường do vế trước gây ra.",
+        "Hay dùng trong văn kể chuyện, vế sau thường ở quá khứ; không dùng mệnh lệnh, rủ rê ở vế sau.",
+        "Gần với -자마자 (Bài 2) nhưng -자 nhấn mạnh quan hệ nguyên nhân – kết quả."
+      ],
+      "examples": [
+        [
+          "수업이 끝나자 학생들이 모두 교실 밖으로 나갔다.",
+          "Giờ học vừa kết thúc, học sinh liền ra hết khỏi lớp."
+        ],
+        [
+          "엄마가 자장가를 불러 주자 아기가 울음을 그쳤다.",
+          "Mẹ vừa hát ru, em bé liền nín khóc."
+        ],
+        [
+          "봄이 오자 꽃이 피기 시작했다.",
+          "Xuân vừa đến, hoa bắt đầu nở."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "닭이 ___ 도깨비들이 모두 사라졌어요.",
+          "options": [
+            "울자",
+            "우는 척하자",
+            "울다 보니까",
+            "울며"
+          ],
+          "explain": "Gà vừa gáy → yêu tinh liền biến mất: 울자."
+        },
+        {
+          "q": "영화가 ___ 사람들이 박수를 쳤어요.",
+          "options": [
+            "끝나자",
+            "끝난 척하자",
+            "끝나다 보니까",
+            "끝나도록"
+          ],
+          "explain": "Phim vừa hết thì vỗ tay → -자."
+        },
+        {
+          "q": "창문을 ___ 시원한 바람이 들어왔다.",
+          "options": [
+            "열자",
+            "연 척하자",
+            "열다 보니까",
+            "여도록"
+          ],
+          "explain": "Vừa mở cửa sổ → 열자 (ㄹ giữ nguyên)."
+        },
+        {
+          "q": "Câu nào ĐÚNG?",
+          "options": [
+            "비가 그치자 아이들이 밖으로 뛰어나갔다.",
+            "비가 그치자 밖으로 뛰어나가자.",
+            "비가 그쳤자 아이들이 밖으로 뛰어나갔다.",
+            "비가 그치자 밖으로 뛰어나가세요."
+          ],
+          "explain": "Vế sau không dùng rủ rê/mệnh lệnh; vế trước không chia quá khứ."
+        },
+        {
+          "q": "Nghĩa của \"선생님이 들어오시자 교실이 조용해졌다.\"",
+          "options": [
+            "Thầy giáo vừa bước vào, lớp liền im lặng.",
+            "Lớp im lặng để thầy giáo vào.",
+            "Thầy giáo vào dù lớp ồn ào.",
+            "Thầy giáo giả vờ vào lớp."
+          ],
+          "explain": "-자 = vừa… thì liền…"
+        }
+      ]
+    },
+    {
+      "pattern": "V -다 보니(까)",
+      "title": "cứ… rồi thì (nhận ra, thành ra)…",
+      "note": [
+        "Trong quá trình làm một việc liên tục, người nói nhận ra điều mới hoặc chuyển sang trạng thái khác.",
+        "Vế sau là kết quả, phát hiện, thường ở quá khứ hoặc hiện tại; nhấn mạnh hơn có thể dùng -다가 보니까.",
+        "Khác -다(가) 보면 (TC3 Bài 11): -다 보면 là giả định “nếu cứ… thì sẽ”, còn -다 보니까 là kết quả đã thấy."
+      ],
+      "examples": [
+        [
+          "한국 동화를 읽다 보니까 한국어 공부가 더 재미있어졌어요.",
+          "Cứ đọc truyện cổ tích Hàn thì việc học tiếng Hàn thành ra thú vị hơn."
+        ],
+        [
+          "일기를 계속 쓰다 보니 쓰기 실력이 늘었어요.",
+          "Cứ viết nhật ký đều thì kỹ năng viết đã tiến bộ."
+        ],
+        [
+          "드라마를 보다 보니까 시간이 이렇게 지났네요.",
+          "Cứ xem phim truyền hình thế là thời gian trôi đến giờ này."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "매일 김치를 ___ 이제는 김치 없으면 밥을 못 먹어요.",
+          "options": [
+            "먹다 보니까",
+            "먹자",
+            "먹는 척하니까",
+            "먹도록"
+          ],
+          "explain": "Cứ ăn đều → giờ thành quen: -다 보니까."
+        },
+        {
+          "q": "이야기를 ___ 벌써 밤 12시가 됐어요.",
+          "options": [
+            "나누다 보니",
+            "나누자",
+            "나눈 척하니",
+            "나누도록"
+          ],
+          "explain": "Cứ trò chuyện rồi nhận ra đã nửa đêm."
+        },
+        {
+          "q": "처음엔 싫었는데 자주 ___ 그 친구가 좋아졌어요.",
+          "options": [
+            "만나다 보니까",
+            "만나자",
+            "만난 척하니까",
+            "만났다 보니까"
+          ],
+          "explain": "Gặp nhiều → dần thích: -다 보니까 (không chia quá khứ trước -다)."
+        },
+        {
+          "q": "Câu nào ĐÚNG?",
+          "options": [
+            "계속 연습하다 보니까 익숙해졌어요.",
+            "계속 연습하다 보니까 익숙해질 거예요.",
+            "계속 연습했다 보니까 익숙해졌어요.",
+            "계속 연습하다 보니까 익숙해지세요."
+          ],
+          "explain": "Vế sau là kết quả đã xảy ra; tương lai dùng -다 보면."
+        },
+        {
+          "q": "Nghĩa của \"혼자 살다 보니까 요리 실력이 늘었어요.\"",
+          "options": [
+            "Sống một mình rồi thì tài nấu ăn tiến bộ hẳn.",
+            "Nếu sống một mình thì sẽ nấu ăn giỏi.",
+            "Vì nấu giỏi nên sống một mình.",
+            "Sống một mình nhưng không biết nấu."
+          ],
+          "explain": "-다 보니까 = cứ… rồi (kết quả đã thấy)."
+        }
+      ]
+    },
+    {
+      "pattern": "A/V -(으)ㄴ/는 척하다",
+      "title": "giả vờ…",
+      "note": [
+        "Giả vờ như có trạng thái hay hành động mà thực tế không phải vậy.",
+        "Động từ hiện tại -는 척하다; tính từ và quá khứ -(으)ㄴ 척하다; danh từ N인 척하다.",
+        "Cũng nói -(으)ㄴ/는 체하다 với nghĩa giống hệt."
+      ],
+      "examples": [
+        [
+          "형은 내 말을 못 들은 척했어요.",
+          "Anh tôi giả vờ không nghe thấy lời tôi."
+        ],
+        [
+          "동생은 엄마가 들어오자 공부하는 척했어요.",
+          "Mẹ vừa vào, em tôi liền giả vờ học bài."
+        ],
+        [
+          "바보는 사실 똑똑했지만 바보인 척하며 살았다.",
+          "Chàng ngốc thực ra thông minh nhưng sống giả vờ là kẻ ngốc."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "피곤해서 친구의 전화를 받지 않고 ___ 척했어요.",
+          "options": [
+            "자는",
+            "잘",
+            "자자",
+            "자다 보니"
+          ],
+          "explain": "Đang ngủ (hiện tại) → 자는 척하다."
+        },
+        {
+          "q": "사실은 잘 모르면서 다 ___ 척하지 마세요.",
+          "options": [
+            "아는",
+            "알은",
+            "알",
+            "알자"
+          ],
+          "explain": "알다 → 아는 척하다 (ㄹ rụng)."
+        },
+        {
+          "q": "그 사람은 부자가 아니면서 ___ 척해요.",
+          "options": [
+            "부자인",
+            "부자는",
+            "부자일",
+            "부자자"
+          ],
+          "explain": "Danh từ → N인 척하다."
+        },
+        {
+          "q": "Câu nào ĐÚNG?",
+          "options": [
+            "아이는 배가 아픈 척하고 학교에 안 갔어요.",
+            "아이는 배가 아프는 척하고 학교에 안 갔어요.",
+            "아이는 배가 아플 척하고 학교에 안 갔어요.",
+            "아이는 배가 아프자 척하고 학교에 안 갔어요."
+          ],
+          "explain": "Tính từ → -(으)ㄴ 척하다: 아픈 척."
+        },
+        {
+          "q": "Nghĩa của \"도깨비는 사람을 속이려고 착한 척했다.\"",
+          "options": [
+            "Con yêu tinh giả vờ hiền lành để lừa người.",
+            "Con yêu tinh thực sự hiền lành.",
+            "Con yêu tinh bị người lừa.",
+            "Con yêu tinh cố gắng trở nên hiền lành."
+          ],
+          "explain": "-(으)ㄴ 척하다 = giả vờ."
+        }
+      ]
+    }
+  ],
+  "usage": [
+    {
+      "q": "「토끼와 거북이」처럼 동물이 나와서 교훈을 주는 이야기를 ___라고 해요.",
+      "options": [
+        "우화",
+        "신화",
+        "비극",
+        "희극"
+      ],
+      "explain": "Truyện có con vật và bài học → 우화."
+    },
+    {
+      "q": "한국의 옛날이야기에는 착한 사람은 복을 받고 나쁜 사람은 벌을 받는 ___ 이야기가 많아요.",
+      "options": [
+        "권선징악",
+        "가치관",
+        "사고방식",
+        "망각"
+      ],
+      "explain": "Thiện được thưởng, ác bị phạt → 권선징악."
+    },
+    {
+      "q": "「흥부와 놀부」에서 놀부는 동생을 ___ 못된 형이에요.",
+      "options": [
+        "괴롭히는",
+        "부임하는",
+        "고백하는",
+        "성대한"
+      ],
+      "explain": "Hành hạ em → 괴롭히다."
+    },
+    {
+      "q": "이 이야기의 ___은 슬프지만 오래 기억에 남아요.",
+      "options": [
+        "결말",
+        "소문",
+        "효녀",
+        "서민"
+      ],
+      "explain": "Phần kết của truyện → 결말."
+    },
+    {
+      "q": "옛날이야기에는 그 시대 사람들의 ___이 담겨 있어요.",
+      "options": [
+        "가치관",
+        "총각",
+        "장군",
+        "희극"
+      ],
+      "explain": "Quan niệm giá trị thời đại → 가치관."
+    },
+    {
+      "q": "마을에 이상한 ___이 돌아서 사람들이 무서워했어요.",
+      "options": [
+        "소문",
+        "교훈",
+        "주제",
+        "풍자"
+      ],
+      "explain": "Lời đồn lan ra → 소문이 돌다."
+    },
+    {
+      "q": "그 이야기는 양반들의 잘못된 행동을 ___한 작품이에요.",
+      "options": [
+        "풍자",
+        "결말",
+        "망각",
+        "고백"
+      ],
+      "explain": "Chế giễu tầng lớp quý tộc → 풍자하다."
+    },
+    {
+      "q": "10년 만에 만난 친구가 ___ 달라져서 깜짝 놀랐어요.",
+      "options": [
+        "몰라보게",
+        "억지로",
+        "일부러",
+        "불과"
+      ],
+      "explain": "Thay đổi đến mức không nhận ra → 몰라보게."
+    },
+    {
+      "q": "아이가 먹기 싫어하는 음식을 ___ 먹이면 안 돼요.",
+      "options": [
+        "억지로",
+        "몰라보게",
+        "진정한",
+        "지혜롭게"
+      ],
+      "explain": "Ép buộc → 억지로."
+    }
+  ],
+  "listening": [
+    {
+      "listen": "가: 어젯밤에 왜 내 전화 안 받았어? 나: 미안, 너무 피곤해서 못 들은 척했어.",
+      "q": "Người thứ hai đã làm gì?",
+      "options": [
+        "Giả vờ không nghe thấy điện thoại",
+        "Đã ngủ say thật",
+        "Điện thoại bị hỏng",
+        "Đi ra ngoài không mang điện thoại"
+      ],
+      "explain": "못 들은 척했어 = giả vờ không nghe thấy."
+    },
+    {
+      "listen": "가: 한국 동화를 읽으니까 어때요? 나: 계속 읽다 보니까 한국 문화를 더 잘 이해하게 됐어요.",
+      "q": "Người thứ hai nhận ra điều gì?",
+      "options": [
+        "Hiểu văn hóa Hàn hơn sau khi đọc nhiều",
+        "Truyện cổ tích quá khó",
+        "Không có thời gian đọc",
+        "Thích truyện phương Tây hơn"
+      ],
+      "explain": "계속 읽다 보니까 한국 문화를 더 잘 이해하게 됐어요."
+    },
+    {
+      "listen": "가: 공연은 어땠어요? 나: 배우가 무대에 나오자 사람들이 모두 박수를 쳤어요.",
+      "q": "Chuyện gì xảy ra khi diễn viên ra sân khấu?",
+      "options": [
+        "Mọi người liền vỗ tay",
+        "Mọi người ra về",
+        "Khán phòng tắt đèn",
+        "Diễn viên bị ngã"
+      ],
+      "explain": "나오자 사람들이 모두 박수를 쳤어요."
+    },
+    {
+      "listen": "가: 이 이야기의 주제가 뭐예요? 나: 부모님께 효도해야 한다는 거예요. 주인공이 효녀거든요.",
+      "q": "Chủ đề của câu chuyện là gì?",
+      "options": [
+        "Phải hiếu thảo với cha mẹ",
+        "Phải chăm học",
+        "Không được nói dối",
+        "Phải giúp đỡ hàng xóm"
+      ],
+      "explain": "부모님께 효도해야 한다는 거예요."
+    },
+    {
+      "listen": "가: 할머니, 옛날이야기 하나 해 주세요. 나: 그럼 호랑이와 오누이 이야기를 해 줄게.",
+      "q": "Bà sẽ kể truyện gì?",
+      "options": [
+        "Truyện con hổ và hai anh em",
+        "Truyện yêu tinh",
+        "Truyện tướng quân",
+        "Truyện chàng ngốc"
+      ],
+      "explain": "호랑이와 오누이 이야기를 해 줄게."
+    }
+  ],
+  "reading": {
+    "passage": "옛날 어느 마을에 마음씨 착한 나무꾼이 살았습니다. 어느 날 산에서 나무를 하다 보니 날이 어두워져서 빈집에 들어가 쉬게 되었습니다. 그런데 밤이 되자 도깨비들이 나타나 노래를 부르며 놀기 시작했습니다. 나무꾼은 무서웠지만 자는 척하며 가만히 있었습니다. 새벽에 닭이 울자 도깨비들은 금은보화를 두고 모두 도망갔고, 나무꾼은 부자가 되었습니다.",
+    "passageVi": "Ngày xưa ở một ngôi làng có một chàng tiều phu tốt bụng. Một hôm, cứ mải đốn củi trên núi thì trời tối, nên anh vào một căn nhà bỏ hoang nghỉ. Nhưng trời vừa tối, lũ yêu tinh xuất hiện, vừa hát vừa bắt đầu vui chơi. Chàng tiều phu sợ nhưng giả vờ ngủ và nằm im. Rạng sáng gà vừa gáy, lũ yêu tinh bỏ lại vàng bạc châu báu rồi chạy hết, và chàng tiều phu trở nên giàu có.",
+    "questions": [
+      {
+        "q": "Vì sao chàng tiều phu vào căn nhà bỏ hoang?",
+        "options": [
+          "Vì mải đốn củi đến khi trời tối",
+          "Vì muốn gặp yêu tinh",
+          "Vì nhà anh bị cháy",
+          "Vì trời mưa to"
+        ],
+        "explain": "나무를 하다 보니 날이 어두워져서…"
+      },
+      {
+        "q": "Chuyện gì xảy ra khi gà gáy?",
+        "options": [
+          "Yêu tinh bỏ lại của cải và chạy mất",
+          "Chàng tiều phu thức dậy về nhà",
+          "Yêu tinh bắt chàng tiều phu",
+          "Yêu tinh bắt đầu hát"
+        ],
+        "explain": "닭이 울자 도깨비들은 금은보화를 두고 모두 도망갔고…"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "Kể ngắn 3–4 câu một truyện cổ tích bạn biết. Dùng -자, -다 보니(까) và -(으)ㄴ/는 척하다.",
+    "samples": [
+      [
+        "옛날에 마음씨 착한 소녀와 못된 새어머니가 살았어요.",
+        "Ngày xưa có một cô bé tốt bụng và bà mẹ kế độc ác."
+      ],
+      [
+        "새어머니는 소녀 앞에서는 친절한 척했지만 사실은 계속 괴롭혔어요.",
+        "Mẹ kế trước mặt cô bé thì giả vờ tử tế nhưng thực ra liên tục hành hạ cô."
+      ],
+      [
+        "소녀가 매일 열심히 일하다 보니 마을 사람들이 모두 소녀를 좋아하게 됐어요.",
+        "Cô bé ngày nào cũng chăm chỉ làm việc nên cả làng dần quý cô."
+      ],
+      [
+        "왕자가 소녀를 찾아오자 새어머니는 깜짝 놀랐어요.",
+        "Hoàng tử vừa tìm đến cô bé, mẹ kế liền giật mình."
+      ]
+    ],
+    "tips": "-자: vừa… thì liền (văn kể). -다 보니(까): cứ… rồi thành ra. -(으)ㄴ/는 척하다: giả vờ. Truyện kể thường dùng quá khứ -았/었어요 hoặc -았/었다."
+  },
+  "topik": [
+    {
+      "type": "blank",
+      "q": "버스에서 할머니가 타시자 그 학생은 (    ).",
+      "options": [
+        "자는 척했어요",
+        "자다 보니까요",
+        "자도록 했어요",
+        "잘 정도예요"
+      ],
+      "explain": "Giả vờ ngủ (để không nhường ghế) → -는 척했어요."
+    },
+    {
+      "type": "blank",
+      "q": "도서관에서 책을 (    ) 시간 가는 줄 몰랐어요.",
+      "options": [
+        "읽다 보니까",
+        "읽자",
+        "읽는 척하니까",
+        "읽도록"
+      ],
+      "explain": "Cứ đọc rồi không biết thời gian trôi → -다 보니까."
+    },
+    {
+      "type": "blank",
+      "q": "그가 무대에 (    ) 사람들이 환호하기 시작했다.",
+      "options": [
+        "오르자",
+        "오르는 척하자",
+        "오르다 보니",
+        "오를 정도로"
+      ],
+      "explain": "Vừa lên sân khấu thì liền… → -자."
+    },
+    {
+      "type": "similar",
+      "q": "엄마가 방에 __들어오자__ 아이는 게임을 껐어요.",
+      "options": [
+        "들어오자마자",
+        "들어오다 보니",
+        "들어온 척하자",
+        "들어오려고"
+      ],
+      "explain": "-자 ≈ -자마자."
+    },
+    {
+      "type": "similar",
+      "q": "동생은 내 질문에 __모르는 척했어요__.",
+      "options": [
+        "알면서도 모르는 것처럼 행동했어요",
+        "정말 몰랐어요",
+        "알고 싶어 했어요",
+        "물어보려고 했어요"
+      ],
+      "explain": "-는 척하다 = làm như thể (thực tế không phải)."
+    },
+    {
+      "type": "notice",
+      "passage": "🎭 어린이 인형극 「호랑이와 곶감」\n· 기간: 5월 1일~5월 10일\n· 시간: 오후 2시, 5시 (하루 2회)\n· 장소: 시민회관 소극장\n· 관람료: 5,000원 (36개월 미만 무료)\n· 예매: 홈페이지에서",
+      "passageVi": "Kịch rối thiếu nhi “Con hổ và quả hồng khô”. Thời gian: 1/5–10/5. Giờ diễn: 2 giờ và 5 giờ chiều (2 suất/ngày). Địa điểm: rạp nhỏ hội trường thành phố. Vé: 5.000 won (dưới 36 tháng miễn phí). Đặt vé: trên trang web.",
+      "q": "이 글의 내용과 같은 것을 고르십시오.",
+      "options": [
+        "공연은 하루에 두 번 있습니다.",
+        "초등학생은 무료입니다.",
+        "공연은 한 달 동안 합니다.",
+        "공연은 야외에서 합니다."
+      ],
+      "explain": "오후 2시, 5시 → hai suất mỗi ngày."
+    },
+    {
+      "type": "order",
+      "passage": "(가) 그런데 어느 날 여우는 배고픈 호랑이를 만났습니다.\n(나) 결국 호랑이는 여우의 꾀에 속아서 도망가 버렸습니다.\n(다) 그러자 여우는 자기가 숲의 왕인 척하며 호랑이 앞을 당당하게 걸었습니다.\n(라) 옛날 어느 숲에 지혜로운 여우 한 마리가 살았습니다.",
+      "passageVi": "(라) Ngày xưa trong một khu rừng có một con cáo khôn ngoan. (가) Thế rồi một hôm cáo gặp một con hổ đói. (다) Lập tức cáo giả vờ mình là chúa rừng và đi đường hoàng trước mặt hổ. (나) Cuối cùng hổ bị mưu của cáo lừa và bỏ chạy mất.",
+      "q": "다음을 순서대로 맞게 배열한 것을 고르십시오.",
+      "options": [
+        "(라)-(가)-(다)-(나)",
+        "(라)-(다)-(가)-(나)",
+        "(가)-(라)-(다)-(나)",
+        "(라)-(가)-(나)-(다)"
+      ],
+      "explain": "(라) mở đầu nhân vật → (가) 그런데 tình huống → (다) 그러자 phản ứng → (나) kết cục."
+    },
+    {
+      "type": "main",
+      "passage": "옛날이야기는 단순히 재미있는 이야기가 아닙니다. 착한 사람이 복을 받고 나쁜 사람이 벌을 받는 이야기에는 정직하게 살아야 한다는 교훈이 있습니다. 또 양반을 풍자하는 이야기에서는 서민들의 마음을 알 수 있습니다. 이처럼 옛날이야기에는 그 시대 사람들의 가치관과 생각이 담겨 있습니다.",
+      "passageVi": "Truyện xưa không đơn giản chỉ là chuyện vui. Trong truyện người tốt được phúc, kẻ xấu bị phạt có bài học phải sống ngay thẳng. Ngoài ra qua truyện châm biếm quý tộc có thể hiểu lòng người dân thường. Như vậy, truyện xưa chứa đựng giá trị quan và suy nghĩ của người thời đó.",
+      "q": "다음 글의 중심 생각으로 알맞은 것을 고르십시오.",
+      "options": [
+        "옛날이야기에는 그 시대 사람들의 생각이 담겨 있다.",
+        "옛날이야기는 아이들만 읽어야 한다.",
+        "옛날이야기는 대부분 슬픈 결말이다.",
+        "옛날이야기는 사실을 기록한 것이다."
+      ],
+      "explain": "Câu cuối nêu ý chính: truyện xưa chứa đựng suy nghĩ của người thời đó."
+    },
+    {
+      "type": "dialog",
+      "lines": [
+        [
+          "여자",
+          "마이클 씨, 한국어가 정말 많이 늘었네요."
+        ],
+        [
+          "남자",
+          "고마워요. 요즘 자기 전에 한국 동화를 한 편씩 읽어요."
+        ],
+        [
+          "여자",
+          "동화요? 쉽고 재미있지요?"
+        ],
+        [
+          "남자",
+          "네, 계속 읽다 보니까 한국어 실력이 많이 늘었어요."
+        ]
+      ],
+      "linesVi": "Nữ: Michael, tiếng Hàn của anh tiến bộ nhiều thật đấy. Nam: Cảm ơn chị. Dạo này trước khi ngủ tôi đọc mỗi tối một truyện cổ tích Hàn. Nữ: Truyện cổ tích à? Dễ mà vui nhỉ? Nam: Vâng, cứ đọc đều thế thì tiếng Hàn của tôi tiến bộ nhiều.",
+      "q": "들은 내용과 같은 것을 고르십시오.",
+      "options": [
+        "남자는 동화를 읽다가 한국어 실력이 늘었습니다.",
+        "남자는 한국 동화를 읽어 본 적이 없습니다.",
+        "여자는 남자에게 동화책을 선물했습니다.",
+        "남자는 어려운 소설만 읽습니다."
+      ],
+      "explain": "동화를 계속 읽다 보니까 한국어 실력이 많이 늘었어요."
+    },
+    {
+      "type": "dialog",
+      "lines": [
+        [
+          "여자",
+          "여보, 아이가 아직도 안 자요. 자는 척하다가 또 일어났어요."
+        ],
+        [
+          "남자",
+          "그래요? 무슨 일 있대요?"
+        ],
+        [
+          "여자",
+          "아빠가 옛날이야기를 해 주면 자겠대요."
+        ],
+        [
+          "남자",
+          "그럼 오늘은 내가 동화책을 읽어 줘야겠다."
+        ]
+      ],
+      "linesVi": "Nữ: Anh ơi, con vẫn chưa ngủ. Nó giả vờ ngủ rồi lại dậy. Nam: Vậy à? Có chuyện gì thế? Nữ: Nó bảo bố kể chuyện ngày xưa thì nó mới ngủ. Nam: Vậy hôm nay anh phải đọc truyện cổ tích cho con thôi.",
+      "q": "남자가 할 행동으로 알맞은 것을 고르십시오.",
+      "options": [
+        "아이에게 동화책을 읽어 줍니다.",
+        "아이를 재우지 않고 놀아 줍니다.",
+        "서점에 책을 사러 갑니다.",
+        "아이에게 텔레비전을 보여 줍니다."
+      ],
+      "explain": "그럼 오늘은 내가 동화책을 읽어 줘야겠다."
+    }
+  ],
+  "fillWriting": [
+    {
+      "text": "제목: 옛날이야기 들려주기 봉사자 모집\n우리 도서관에서는 매주 토요일 아이들에게 옛날이야기를 ( ㉠ ) 봉사자를 찾고 있습니다. 이야기를 재미있게 들려줄 수 있는 분이면 누구나 환영합니다. 참여를 원하시는 분은 도서관 안내 데스크로 ( ㉡ ).",
+      "textVi": "Tiêu đề: Tuyển tình nguyện viên kể chuyện xưa. Thư viện chúng tôi đang tìm tình nguyện viên ( ㉠ ) truyện xưa cho trẻ em vào thứ Bảy hằng tuần. Hoan nghênh bất kỳ ai có thể kể chuyện hấp dẫn. Ai muốn tham gia xin ( ㉡ ) quầy hướng dẫn của thư viện.",
+      "blanks": [
+        {
+          "mark": "㉠",
+          "answers": [
+            "들려줄",
+            "읽어 줄"
+          ]
+        },
+        {
+          "mark": "㉡",
+          "answers": [
+            "연락해 주시기 바랍니다",
+            "신청해 주십시오"
+          ]
+        }
+      ],
+      "tips": "㉠ định ngữ bổ nghĩa cho 봉사자, việc sẽ làm → -(으)ㄹ: 들려줄. ㉡ lời đề nghị cuối thông báo: -아/어 주시기 바랍니다."
+    },
+    {
+      "text": "옛날 어느 마을에 욕심 많은 부자가 살았습니다. 부자는 가난한 사람들이 도움을 청하면 늘 ( ㉠ ). 그러던 어느 날 한 노인이 찾아와 물을 달라고 하자 부자는 노인을 쫓아냈습니다. 사실 그 노인은 신이었고, 결국 부자는 모든 재산을 잃는 ( ㉡ ).",
+      "textVi": "Ngày xưa ở một ngôi làng có một phú ông tham lam. Mỗi khi người nghèo xin giúp đỡ, phú ông luôn ( ㉠ ). Rồi một hôm, một ông lão tìm đến xin nước, phú ông liền đuổi ông lão đi. Thực ra ông lão là thần, và cuối cùng phú ông ( ㉡ ) mất hết của cải.",
+      "blanks": [
+        {
+          "mark": "㉠",
+          "answers": [
+            "못 들은 척했습니다",
+            "모르는 척했습니다"
+          ]
+        },
+        {
+          "mark": "㉡",
+          "answers": [
+            "벌을 받았습니다",
+            "벌을 받게 되었습니다"
+          ]
+        }
+      ],
+      "tips": "㉠ phú ông tham lam lờ đi lời xin → -(으)ㄴ/는 척했습니다. ㉡ kết truyện khuyến thiện trừng ác → 벌을 받다."
+    }
+  ]
+}
