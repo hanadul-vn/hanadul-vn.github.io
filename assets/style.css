@@ -534,6 +534,12 @@ button { font: inherit; color: inherit; }
 .exam-list .tag, .exam-item .tag { flex: none; font-size: .78rem; font-weight: 700; padding: 3px 9px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); white-space: nowrap; }
 .exam-item .tag.ok { color: var(--text); border-color: var(--ok); background: var(--ok-soft); }
 .exam-item .tag.doing { color: var(--text); border-color: var(--sun); background: var(--sun-soft); }
+.exam-group { margin-top: 22px; }
+.exam-group h2 { font-size: 1.15rem; margin: 0; }
+.exam-group h2 .small { font-size: .82rem; font-weight: 600; margin-left: 4px; }
+.exam-group .exam-list { margin-top: 10px; }
+.exam-official { margin-top: 22px; text-align: left; }
+.exam-official h2 { font-size: 1.1rem; margin: 0 0 8px; }
 .exam-intro { margin-top: 16px; text-align: left; }
 .exam-rules { padding-left: 4px; list-style: none; margin: 8px 0 14px; }
 .exam-rules li { margin: 8px 0; }

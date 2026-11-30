@@ -171,11 +171,12 @@ const waitPlayed = (page, n) => page.waitForFunction((k) => window.__played.leng
       const check = () => spawnSync('python3', [path.join(tmp, 'tools/check_data.py')], { encoding: 'utf8' });
       let r = py([]);
       assert.notStrictEqual(r.status, 0); assert.ok(/Thiếu GOOGLE_TTS_API_KEY/.test(r.stderr + r.stdout));
-      r = py(['--dry-run']);
+      // Repo có nhiều đề Nghe (nghe-02, t1-nghe-01…): test này chỉ kiểm quy trình trên nghe-01.
+      r = py(['--dry-run', '--exams', 'nghe-01']);
       assert.strictEqual(r.status, 0, r.stderr);
       const chars = NG.sets.reduce((a, s) => a + s.lines.reduce((b, l) => b + l[1].length, 0), 0) + '안녕하세요. 듣기 시험을 시작하겠습니다.'.length;
       assert.ok(r.stdout.includes('sẽ gửi Google: ' + chars), r.stdout);
-      r = py(['--fake']);
+      r = py(['--fake', '--exams', 'nghe-01']);
       assert.strictEqual(r.status, 0, r.stderr);
       const j = JSON.parse(fs.readFileSync(ex, 'utf8'));
       const dir = path.join(tmp, 'data/audio/nghe-01');
@@ -190,7 +191,7 @@ const waitPlayed = (page, n) => page.waitForFunction((k) => window.__played.leng
       fs.writeFileSync(ex, JSON.stringify(j, null, 1) + '\n');
       r = check(); assert.notStrictEqual(r.status, 0); assert.ok(/không khớp lời thoại/.test(r.stdout + r.stderr), r.stdout);
       const old3 = j.audio.files[2];
-      r = py(['--fake']);
+      r = py(['--fake', '--exams', 'nghe-01']);
       assert.ok(/tạo 1 file/.test(r.stdout) && /xóa file cũ/.test(r.stdout), r.stdout);
       assert.ok(!fs.existsSync(path.join(dir, old3)));
       r = check(); assert.strictEqual(r.status, 0, r.stdout + r.stderr);

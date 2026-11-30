@@ -1,0 +1,1210 @@
+{
+ "id": "nghe-02",
+ "title": "Đề thi thử Nghe số 2",
+ "part": "nghe",
+ "topik": 2,
+ "minutes": 60,
+ "plays": 2,
+ "note": "Đề tự soạn theo cấu trúc phần Nghe TOPIK II, đủ 50 câu / 60 phút. Câu 1–3 của đề thật là chọn tranh, ở đây thay bằng dạng chọn câu nói tiếp theo. Không phải đề thi chính thức.",
+ "sets": [
+  {
+   "instruction": "다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.",
+   "instructionVi": "Nghe và chọn câu nói tiếp theo phù hợp nhất.",
+   "lines": [
+    [
+     "여자",
+     "밖에 비가 오네요. 우산 가져왔어요?"
+    ],
+    [
+     "남자",
+     "아니요, 깜빡하고 안 가져왔어요."
+    ]
+   ],
+   "linesVi": "Nữ: Ngoài trời mưa rồi. Anh có mang ô không? — Nam: Không, tôi quên mất không mang.",
+   "questions": [
+    {
+     "n": 1,
+     "options": [
+      "그럼 우산 같이 써요.",
+      "저는 비를 좋아해요.",
+      "어제도 비가 왔어요.",
+      "우산이 정말 예쁘네요."
+     ],
+     "answer": 0,
+     "explain": "Người nam quên ô mà trời mưa → người nữ rủ che chung ô."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.",
+   "instructionVi": "Nghe và chọn câu nói tiếp theo phù hợp nhất.",
+   "lines": [
+    [
+     "남자",
+     "케이크를 사러 왔는데 초콜릿 케이크 있어요?"
+    ],
+    [
+     "여자",
+     "죄송합니다. 오늘은 다 팔렸어요."
+    ]
+   ],
+   "linesVi": "Nam: Tôi đến mua bánh, có bánh sô-cô-la không? — Nữ: Xin lỗi, hôm nay bán hết rồi ạ.",
+   "questions": [
+    {
+     "n": 2,
+     "options": [
+      "오늘 정말 바빠요.",
+      "저는 벌써 먹었어요.",
+      "여기 자주 와요.",
+      "그럼 내일 다시 오세요."
+     ],
+     "answer": 3,
+     "explain": "Hôm nay hết hàng/đóng cửa → hẹn khách mai quay lại."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.",
+   "instructionVi": "Nghe và chọn câu nói tiếp theo phù hợp nhất.",
+   "lines": [
+    [
+     "남자",
+     "감기는 좀 어때요?"
+    ],
+    [
+     "여자",
+     "어제 약을 먹고 푹 잤더니 많이 좋아졌어요."
+    ]
+   ],
+   "linesVi": "Nam: Cảm cúm đỡ chưa? — Nữ: Hôm qua uống thuốc rồi ngủ một giấc nên đỡ nhiều rồi.",
+   "questions": [
+    {
+     "n": 3,
+     "options": [
+      "병원에 같이 가요.",
+      "감기에 걸리면 안 돼요.",
+      "다행이에요. 빨리 나으세요.",
+      "약을 왜 안 먹었어요?"
+     ],
+     "answer": 2,
+     "explain": "Người nữ nói uống thuốc đã đỡ nhiều → đáp lại \"may quá, mau khỏi nhé\"."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.",
+   "instructionVi": "Nghe và chọn câu nói tiếp theo phù hợp nhất.",
+   "lines": [
+    [
+     "남자",
+     "다음 회의를 목요일 오후에 하면 어때요?"
+    ],
+    [
+     "여자",
+     "목요일은 출장이 있어서 좀 어려울 것 같아요."
+    ]
+   ],
+   "linesVi": "Nam: Cuộc họp sau làm chiều thứ Năm được không? — Nữ: Thứ Năm tôi đi công tác nên chắc khó.",
+   "questions": [
+    {
+     "n": 4,
+     "options": [
+      "회의가 재미있었어요.",
+      "그럼 제가 다른 날로 바꿔 볼게요.",
+      "목요일에 만났어요.",
+      "저도 회의에 늦었어요."
+     ],
+     "answer": 1,
+     "explain": "Người nữ không được thứ Năm → người nam sẽ thử đổi sang ngày khác."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.",
+   "instructionVi": "Nghe và chọn câu nói tiếp theo phù hợp nhất.",
+   "lines": [
+    [
+     "여자",
+     "공항까지 버스로 가면 얼마나 걸려요?"
+    ],
+    [
+     "남자",
+     "지금은 퇴근 시간이라서 길이 많이 막힐 거예요."
+    ]
+   ],
+   "linesVi": "Nữ: Đi xe buýt ra sân bay mất bao lâu? — Nam: Giờ là giờ tan tầm nên chắc kẹt xe lắm.",
+   "questions": [
+    {
+     "n": 5,
+     "options": [
+      "그럼 지하철을 타는 게 낫겠어요.",
+      "버스가 정말 빠르네요.",
+      "택시를 타 본 적이 없어요.",
+      "길이 막히지 않아서 좋아요."
+     ],
+     "answer": 0,
+     "explain": "Giờ này kẹt xe → nên đi tàu điện ngầm."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.",
+   "instructionVi": "Nghe và chọn câu nói tiếp theo phù hợp nhất.",
+   "lines": [
+    [
+     "여자",
+     "경치가 정말 아름답네요. 여기서 사진을 찍고 싶은데 찍어 줄 사람이 없네요."
+    ],
+    [
+     "남자",
+     "아, 혼자 오셨어요?"
+    ]
+   ],
+   "linesVi": "Nữ: Cảnh đẹp quá. Tôi muốn chụp ảnh ở đây mà không có ai chụp giúp. — Nam: À, chị đi một mình à?",
+   "questions": [
+    {
+     "n": 6,
+     "options": [
+      "사진이 잘 나왔네요.",
+      "여기는 처음 와요.",
+      "경치가 별로네요.",
+      "그럼 제가 사진 찍어 드릴게요."
+     ],
+     "answer": 3,
+     "explain": "Người nữ muốn chụp ảnh với cảnh mà không có ai chụp → người nam đề nghị chụp giúp."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.",
+   "instructionVi": "Nghe và chọn câu nói tiếp theo phù hợp nhất.",
+   "lines": [
+    [
+     "남자",
+     "책을 빌리고 싶은데요. 처음 왔는데 어떻게 해야 돼요?"
+    ],
+    [
+     "여자",
+     "먼저 회원 카드가 있어야 해요. 신분증 있으세요?"
+    ]
+   ],
+   "linesVi": "Nam: Tôi muốn mượn sách. Lần đầu đến thì phải làm thế nào? — Nữ: Trước hết phải có thẻ thành viên. Anh có giấy tờ tùy thân không?",
+   "questions": [
+    {
+     "n": 7,
+     "options": [
+      "책이 너무 비싸요.",
+      "도서관은 9시에 문을 닫아요.",
+      "네, 제가 회원 카드를 만들어 드릴게요.",
+      "이 책은 벌써 읽었어요."
+     ],
+     "answer": 2,
+     "explain": "Muốn mượn sách lần đầu → thủ thư làm thẻ thành viên giúp."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.",
+   "instructionVi": "Nghe và chọn câu nói tiếp theo phù hợp nhất.",
+   "lines": [
+    [
+     "남자",
+     "두 명인데 자리 있어요?"
+    ],
+    [
+     "여자",
+     "죄송합니다. 오늘은 예약 손님만 받고 있어서 자리가 없어요."
+    ]
+   ],
+   "linesVi": "Nam: Hai người, còn chỗ không ạ? — Nữ: Xin lỗi, hôm nay chỉ nhận khách đặt trước nên hết chỗ.",
+   "questions": [
+    {
+     "n": 8,
+     "options": [
+      "식당이 정말 넓네요.",
+      "그럼 다음에는 미리 예약할게요.",
+      "음식이 맛있었어요.",
+      "두 명이 왔어요."
+     ],
+     "answer": 1,
+     "explain": "Hết bàn vì không đặt trước → lần sau sẽ đặt trước."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 여자가 이어서 할 행동으로 가장 알맞은 것을 고르십시오.",
+   "instructionVi": "Nghe và chọn việc người phụ nữ sẽ làm tiếp theo.",
+   "lines": [
+    [
+     "여자",
+     "부장님, 회의 자료가 아직 안 나왔어요."
+    ],
+    [
+     "남자",
+     "프린터에 종이가 없는 것 같은데요."
+    ],
+    [
+     "여자",
+     "그래요? 제가 가서 확인해 볼게요."
+    ]
+   ],
+   "linesVi": "Nữ: Trưởng phòng, tài liệu họp vẫn chưa in ra. — Nam: Hình như máy in hết giấy. — Nữ: Vậy ạ? Để tôi đi kiểm tra.",
+   "questions": [
+    {
+     "n": 9,
+     "options": [
+      "프린터를 확인한다.",
+      "자료를 다시 만든다.",
+      "회의실을 예약한다.",
+      "남자에게 전화한다."
+     ],
+     "answer": 0,
+     "explain": "Người nam nói máy in hình như hết giấy, người nữ: \"Để tôi xem thử\"."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 여자가 이어서 할 행동으로 가장 알맞은 것을 고르십시오.",
+   "instructionVi": "Nghe và chọn việc người phụ nữ sẽ làm tiếp theo.",
+   "lines": [
+    [
+     "여자",
+     "여권을 새로 만들려고 하는데요."
+    ],
+    [
+     "남자",
+     "사진은 가져오셨어요? 그럼 먼저 이 신청서를 써 주세요."
+    ],
+    [
+     "여자",
+     "네, 사진은 여기 있어요. 바로 쓸게요."
+    ]
+   ],
+   "linesVi": "Nữ: Tôi muốn làm hộ chiếu mới. — Nam: Chị mang ảnh chưa? Vậy trước hết hãy điền đơn này. — Nữ: Vâng, ảnh đây. Tôi viết ngay.",
+   "questions": [
+    {
+     "n": 10,
+     "options": [
+      "사진을 찍는다.",
+      "돈을 낸다.",
+      "집에 돌아간다.",
+      "신청서를 작성한다."
+     ],
+     "answer": 3,
+     "explain": "Người nam đưa đơn bảo điền trước, người nữ: \"Vâng, tôi viết ngay\"."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 여자가 이어서 할 행동으로 가장 알맞은 것을 고르십시오.",
+   "instructionVi": "Nghe và chọn việc người phụ nữ sẽ làm tiếp theo.",
+   "lines": [
+    [
+     "남자",
+     "열이 나고 머리가 아파요."
+    ],
+    [
+     "여자",
+     "해열제는 있어요?"
+    ],
+    [
+     "남자",
+     "아니요, 다 먹었어요."
+    ],
+    [
+     "여자",
+     "그럼 제가 얼른 약국에 가서 사 올게요."
+    ]
+   ],
+   "linesVi": "Nam: Tôi sốt và đau đầu. — Nữ: Có thuốc hạ sốt không? — Nam: Không, uống hết rồi. — Nữ: Vậy để tôi chạy ra hiệu thuốc mua.",
+   "questions": [
+    {
+     "n": 11,
+     "options": [
+      "병원에 예약한다.",
+      "남자에게 약을 준다.",
+      "약국에 간다.",
+      "집에서 쉰다."
+     ],
+     "answer": 2,
+     "explain": "Người nam sốt, người nữ nói sẽ ra hiệu thuốc mua thuốc hạ sốt."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 여자가 이어서 할 행동으로 가장 알맞은 것을 고르십시오.",
+   "instructionVi": "Nghe và chọn việc người phụ nữ sẽ làm tiếp theo.",
+   "lines": [
+    [
+     "남자",
+     "보내 주신 메일에 파일이 없던데요."
+    ],
+    [
+     "여자",
+     "어머, 제가 첨부를 안 했나 봐요."
+    ],
+    [
+     "남자",
+     "오늘 안에만 보내 주시면 돼요."
+    ],
+    [
+     "여자",
+     "지금 바로 다시 보내 드릴게요."
+    ]
+   ],
+   "linesVi": "Nam: Email chị gửi không có tệp đính kèm. — Nữ: Ôi, chắc tôi quên đính kèm. — Nam: Chỉ cần gửi trong hôm nay là được. — Nữ: Tôi gửi lại ngay bây giờ.",
+   "questions": [
+    {
+     "n": 12,
+     "options": [
+      "파일을 삭제한다.",
+      "메일을 다시 보낸다.",
+      "컴퓨터를 고친다.",
+      "남자를 만나러 간다."
+     ],
+     "answer": 1,
+     "explain": "Người nam không nhận được tệp đính kèm → người nữ gửi lại email."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+   "instructionVi": "Nghe và chọn câu đúng với nội dung đã nghe.",
+   "lines": [
+    [
+     "남자",
+     "요즘 수영을 배운다면서요?"
+    ],
+    [
+     "여자",
+     "네, 시작한 지 일주일밖에 안 됐어요. 일주일에 세 번 가요."
+    ],
+    [
+     "남자",
+     "저는 5년째 하고 있는데 처음에는 힘들지만 금방 재미있어질 거예요."
+    ]
+   ],
+   "linesVi": "Nam: Nghe nói dạo này chị học bơi à? — Nữ: Vâng, mới bắt đầu được một tuần. Một tuần đi ba lần. — Nam: Tôi bơi được 5 năm rồi, lúc đầu vất vả nhưng sẽ nhanh thấy vui thôi.",
+   "questions": [
+    {
+     "n": 13,
+     "options": [
+      "여자는 운동을 시작한 지 얼마 안 됐다.",
+      "남자는 수영을 못한다.",
+      "여자는 매일 수영장에 간다.",
+      "두 사람은 같이 운동한다."
+     ],
+     "answer": 0,
+     "explain": "Người nữ mới bắt đầu bơi được một tuần. Người nam đã bơi 5 năm. Người nữ đi 3 lần/tuần."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+   "instructionVi": "Nghe và chọn câu đúng với nội dung đã nghe.",
+   "lines": [
+    [
+     "여자",
+     "날씨를 알려 드리겠습니다. 오늘 낮에는 맑았지만 밤부터 전국에 눈이 내리겠습니다. 내일 아침에는 기온이 영하 10도까지 떨어져 매우 춥겠습니다. 주말에는 다시 맑은 날씨가 이어지겠습니다."
+    ]
+   ],
+   "linesVi": "Nữ: Xin thông báo thời tiết. Ban ngày hôm nay trời nắng nhưng từ tối sẽ có tuyết trên cả nước. Sáng mai nhiệt độ xuống âm 10 độ, rất lạnh. Cuối tuần trời nắng trở lại.",
+   "questions": [
+    {
+     "n": 14,
+     "options": [
+      "내일 아침에는 날씨가 따뜻하다.",
+      "주말에는 계속 비가 온다.",
+      "오늘 낮에는 날씨가 흐렸다.",
+      "오늘 밤에는 눈이 올 것이다."
+     ],
+     "answer": 3,
+     "explain": "Dự báo: tối nay có tuyết, sáng mai lạnh, cuối tuần nắng."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+   "instructionVi": "Nghe và chọn câu đúng với nội dung đã nghe.",
+   "lines": [
+    [
+     "남자",
+     "안내 말씀 드립니다. 현재 3층 화장실은 공사 중이어서 이용하실 수 없습니다. 공사는 오늘 오후 5시에 끝날 예정입니다. 그동안 2층이나 4층 화장실을 이용해 주시기 바랍니다."
+    ]
+   ],
+   "linesVi": "Nam: Xin thông báo. Hiện nhà vệ sinh tầng 3 đang sửa chữa nên không dùng được. Dự kiến xong lúc 5 giờ chiều nay. Trong thời gian đó, xin dùng nhà vệ sinh tầng 2 hoặc tầng 4.",
+   "questions": [
+    {
+     "n": 15,
+     "options": [
+      "화장실 공사는 다음 주에 시작한다.",
+      "화장실은 1층에만 있다.",
+      "3층 화장실은 지금 사용할 수 없다.",
+      "공사는 하루 종일 한다."
+     ],
+     "answer": 2,
+     "explain": "Thông báo: nhà vệ sinh tầng 3 đang sửa đến 5 giờ chiều nay, hãy dùng tầng 2 hoặc 4."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+   "instructionVi": "Nghe và chọn câu đúng với nội dung đã nghe.",
+   "lines": [
+    [
+     "남자",
+     "사장님, 이 가게가 인기가 많은 이유가 뭐라고 생각하세요?"
+    ],
+    [
+     "여자",
+     "20년 동안 매일 아침 7시에 문을 열고 갓 구운 빵을 내놓았어요. 손님들이 원하는 빵을 직접 골라서 계산하시는데 그게 재미있다고들 하세요."
+    ]
+   ],
+   "linesVi": "Nam: Theo bà vì sao tiệm được yêu thích? — Nữ: 20 năm nay ngày nào tôi cũng mở cửa lúc 7 giờ sáng, bày bánh vừa nướng. Khách tự chọn bánh mình muốn rồi tính tiền, mọi người bảo thế thấy vui.",
+   "questions": [
+    {
+     "n": 16,
+     "options": [
+      "이 가게는 빵을 배달해 준다.",
+      "이 가게는 손님이 직접 빵을 고른다.",
+      "여자는 빵을 만든 지 1년 됐다.",
+      "이 가게는 저녁에만 문을 연다."
+     ],
+     "answer": 1,
+     "explain": "Chủ tiệm nói khách tự chọn bánh rồi tính tiền. Làm bánh 20 năm, mở từ 7 giờ sáng."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 남자의 중심 생각으로 가장 알맞은 것을 고르십시오.",
+   "instructionVi": "Nghe và chọn suy nghĩ chính của người đàn ông.",
+   "lines": [
+    [
+     "여자",
+     "저는 바빠서 아침은 안 먹고 커피만 마셔요."
+    ],
+    [
+     "남자",
+     "그래도 조금이라도 먹는 게 좋아요. 아침을 안 먹으면 점심에 너무 많이 먹게 되고 오전에 집중도 잘 안 되거든요."
+    ]
+   ],
+   "linesVi": "Nữ: Tôi bận nên không ăn sáng, chỉ uống cà phê. — Nam: Dù vậy ăn chút ít vẫn tốt hơn. Không ăn sáng thì trưa sẽ ăn quá nhiều, buổi sáng cũng khó tập trung.",
+   "questions": [
+    {
+     "n": 17,
+     "options": [
+      "아침을 먹어야 건강에 좋다.",
+      "아침에는 운동을 해야 한다.",
+      "아침에 커피를 마시면 좋다.",
+      "바쁘면 아침을 안 먹어도 된다."
+     ],
+     "answer": 0,
+     "explain": "Người nam: dù bận cũng nên ăn sáng dù ít, vì tốt cho sức khỏe và tập trung."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 남자의 중심 생각으로 가장 알맞은 것을 고르십시오.",
+   "instructionVi": "Nghe và chọn suy nghĩ chính của người đàn ông.",
+   "lines": [
+    [
+     "여자",
+     "이 옷 인터넷으로 샀는데 좀 작네요."
+    ],
+    [
+     "남자",
+     "옷은 직접 가서 입어 보고 사는 게 나아요. 사진으로는 크기나 색을 정확히 알 수 없잖아요. 저는 조금 귀찮아도 꼭 가게에 가요."
+    ]
+   ],
+   "linesVi": "Nữ: Cái áo này tôi mua trên mạng mà hơi chật. — Nam: Quần áo thì đến tận nơi mặc thử rồi mua vẫn hơn. Nhìn ảnh đâu biết chính xác cỡ hay màu. Tôi dù hơi phiền vẫn nhất định ra cửa hàng.",
+   "questions": [
+    {
+     "n": 18,
+     "options": [
+      "인터넷 쇼핑이 더 싸다.",
+      "옷은 자주 사지 않는 것이 좋다.",
+      "옷 가게 직원이 친절해야 한다.",
+      "직접 보고 사는 것이 좋다."
+     ],
+     "answer": 3,
+     "explain": "Người nam: quần áo nên đến tận nơi mặc thử rồi mua, mua online hay bị sai cỡ."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 남자의 중심 생각으로 가장 알맞은 것을 고르십시오.",
+   "instructionVi": "Nghe và chọn suy nghĩ chính của người đàn ông.",
+   "lines": [
+    [
+     "여자",
+     "우리 아이가 신발 끈을 너무 오래 묶어서 그냥 제가 해 줘요."
+    ],
+    [
+     "남자",
+     "시간이 좀 걸려도 혼자 하게 두세요. 직접 해 봐야 실수하면서 배우고 자신감도 생기거든요."
+    ]
+   ],
+   "linesVi": "Nữ: Con tôi buộc dây giày lâu quá nên tôi làm luôn cho nó. — Nam: Dù hơi lâu cũng cứ để con tự làm. Phải tự làm thì mới học được từ sai lầm và có tự tin.",
+   "questions": [
+    {
+     "n": 19,
+     "options": [
+      "아이들은 부모 말을 잘 들어야 한다.",
+      "아이들 대신 부모가 숙제를 해야 한다.",
+      "아이들에게 스스로 해 볼 기회를 줘야 한다.",
+      "아이들은 실수하면 안 된다."
+     ],
+     "answer": 2,
+     "explain": "Người nam: để con tự làm dù chậm, sai cũng học được."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 남자의 중심 생각으로 가장 알맞은 것을 고르십시오.",
+   "instructionVi": "Nghe và chọn suy nghĩ chính của người đàn ông.",
+   "lines": [
+    [
+     "여자",
+     "올해 휴가를 하나도 못 썼어요. 일이 너무 많아서요."
+    ],
+    [
+     "남자",
+     "그러다 지쳐요. 쉴 때는 확실히 쉬어야 일도 더 잘할 수 있어요. 저는 일이 많아도 휴가는 꼭 써요."
+    ]
+   ],
+   "linesVi": "Nữ: Năm nay tôi chưa dùng ngày phép nào, việc nhiều quá. — Nam: Thế thì kiệt sức đấy. Lúc nghỉ phải nghỉ hẳn thì mới làm việc tốt hơn được. Tôi dù nhiều việc vẫn nhất định nghỉ phép.",
+   "questions": [
+    {
+     "n": 20,
+     "options": [
+      "휴가는 쓰지 않는 것이 좋다.",
+      "일과 휴식의 균형이 중요하다.",
+      "일을 많이 해야 성공한다.",
+      "주말에도 회사에 가야 한다."
+     ],
+     "answer": 1,
+     "explain": "Người nam: nghỉ ngơi đầy đủ thì làm việc mới hiệu quả, nên dùng hết ngày nghỉ."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 물음에 답하십시오.",
+   "instructionVi": "Nghe và trả lời câu hỏi.",
+   "lines": [
+    [
+     "여자",
+     "올해 신제품 발표회도 작년처럼 호텔에서 할까요?"
+    ],
+    [
+     "남자",
+     "작년에 생각보다 사람이 많이 안 왔잖아요. 이번에는 온라인으로 생중계를 같이 하면 어떨까요? 멀리 있는 고객들도 볼 수 있고요."
+    ],
+    [
+     "여자",
+     "좋은 생각이긴 한데 비용이 많이 들지 않을까요?"
+    ],
+    [
+     "남자",
+     "장비만 빌리면 되니까 생각보다 많이 안 들 거예요. 새로운 방법을 한번 시도해 봐요."
+    ]
+   ],
+   "linesVi": "Nữ: Buổi ra mắt sản phẩm năm nay cũng làm ở khách sạn như năm ngoái nhé? — Nam: Năm ngoái ít người đến hơn dự kiến mà. Lần này kết hợp phát trực tiếp online thì sao? Khách ở xa cũng xem được. — Nữ: Ý hay nhưng có tốn kém không? — Nam: Chỉ cần thuê thiết bị nên không tốn như mình nghĩ đâu. Thử cách mới một lần xem.",
+   "questions": [
+    {
+     "n": 21,
+     "q": "남자의 중심 생각으로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "새로운 방법을 시도해 볼 필요가 있다.",
+      "행사는 작년과 똑같이 해야 한다.",
+      "행사 예산을 줄여야 한다.",
+      "행사를 취소하는 것이 좋다."
+     ],
+     "answer": 0,
+     "explain": "Người nam đề nghị năm nay thử cách mới (livestream) vì năm ngoái ít người."
+    },
+    {
+     "n": 22,
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "여자는 온라인 행사에 찬성한다.",
+      "올해 행사는 이미 끝났다.",
+      "남자는 행사 준비를 하지 않는다.",
+      "작년 행사에는 사람이 많이 오지 않았다."
+     ],
+     "answer": 3,
+     "explain": "Năm ngoái ít người tham gia; người nữ còn lo về chi phí."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 물음에 답하십시오.",
+   "instructionVi": "Nghe và trả lời câu hỏi.",
+   "lines": [
+    [
+     "남자",
+     "여보세요. 아까 지하철에 가방을 두고 내렸는데요. 어떻게 찾을 수 있어요?"
+    ],
+    [
+     "여자",
+     "몇 호선 몇 시쯤 타셨어요?"
+    ],
+    [
+     "남자",
+     "2호선이고 오후 3시쯤이었어요. 검은색 가방이에요."
+    ],
+    [
+     "여자",
+     "확인해 보니 서울역 분실물 센터에 검은색 가방이 들어와 있네요. 신분증을 가지고 직접 오셔서 찾아가시면 됩니다. 주말에도 문을 엽니다."
+    ]
+   ],
+   "linesVi": "Nam: Alô, lúc nãy tôi để quên túi trên tàu điện ngầm. Làm sao để tìm lại? — Nữ: Anh đi tuyến mấy, khoảng mấy giờ? — Nam: Tuyến 2, khoảng 3 giờ chiều. Túi màu đen. — Nữ: Tôi kiểm tra thấy trung tâm đồ thất lạc ga Seoul có một túi màu đen. Anh mang giấy tờ tùy thân đến nhận trực tiếp. Cuối tuần cũng mở cửa.",
+   "questions": [
+    {
+     "n": 23,
+     "q": "남자가 무엇을 하고 있는지 고르십시오.",
+     "options": [
+      "물건을 새로 사려고 하고 있다.",
+      "기차표를 예매하고 있다.",
+      "분실물을 찾는 방법을 묻고 있다.",
+      "지하철 노선을 안내하고 있다."
+     ],
+     "answer": 2,
+     "explain": "Người nam để quên túi trên tàu, gọi hỏi cách tìm lại."
+    },
+    {
+     "n": 24,
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "가방은 이미 남자의 집으로 보냈다.",
+      "남자는 가방을 직접 찾으러 가야 한다.",
+      "남자는 지하철에 휴대폰을 두고 내렸다.",
+      "분실물 센터는 주말에 문을 닫는다."
+     ],
+     "answer": 1,
+     "explain": "Túi đã được chuyển về trung tâm đồ thất lạc ga Seoul, phải mang giấy tờ đến nhận trực tiếp. Trung tâm mở cả cuối tuần."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 물음에 답하십시오.",
+   "instructionVi": "Nghe và trả lời câu hỏi.",
+   "lines": [
+    [
+     "여자",
+     "요즘 이 시장에 젊은 손님들이 많이 늘었다고 들었습니다."
+    ],
+    [
+     "남자",
+     "네, 몇 년 전까지만 해도 손님이 줄어서 걱정이 많았어요. 그래서 상인들이 모여서 방법을 찾았지요. 모든 가게에서 카드 결제가 되게 했고 집까지 배달도 해 드려요. 주말에는 작은 공연도 열고요. 전통 시장도 시대에 맞게 바뀌어야 손님들이 찾아온다고 생각합니다."
+    ]
+   ],
+   "linesVi": "Nữ: Nghe nói dạo này khách trẻ đến chợ này tăng nhiều. — Nam: Vâng, mấy năm trước khách giảm nên lo lắm. Thế nên các tiểu thương tụ lại tìm cách. Cho tất cả các hàng nhận thẻ, giao hàng đến tận nhà. Cuối tuần còn tổ chức biểu diễn nhỏ. Tôi nghĩ chợ truyền thống cũng phải thay đổi hợp thời thì khách mới tìm đến.",
+   "questions": [
+    {
+     "n": 25,
+     "q": "남자의 중심 생각으로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "전통 시장도 변화해야 손님이 찾아온다.",
+      "전통 시장은 문을 닫아야 한다.",
+      "대형 마트가 더 편리하다.",
+      "시장 상인들은 바뀔 필요가 없다."
+     ],
+     "answer": 0,
+     "explain": "Ông chủ cho rằng chợ phải thay đổi (thẻ, giao hàng, sự kiện) thì khách mới đến."
+    },
+    {
+     "n": 26,
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "이 시장은 손님이 줄고 있다.",
+      "시장에서는 배달을 하지 않는다.",
+      "젊은 사람들은 시장에 오지 않는다.",
+      "이 시장에서는 카드로 계산할 수 있다."
+     ],
+     "answer": 3,
+     "explain": "Đã cho thanh toán thẻ, có giao hàng, khách trẻ tăng lên."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 물음에 답하십시오.",
+   "instructionVi": "Nghe và trả lời câu hỏi.",
+   "lines": [
+    [
+     "남자",
+     "수진 씨, 아직 동아리 안 들었죠? 우리 등산 동아리에 들어오는 게 어때요?"
+    ],
+    [
+     "여자",
+     "등산은 힘들 것 같은데요. 그리고 저는 처음이라서요."
+    ],
+    [
+     "남자",
+     "처음 오는 사람들을 위해서 쉬운 코스부터 가요. 2주에 한 번만 모여서 부담도 없고요. 같이 산에 오르다 보면 친구도 금방 생겨요."
+    ],
+    [
+     "여자",
+     "그래요? 그럼 한번 생각해 볼게요."
+    ]
+   ],
+   "linesVi": "Nam: Sujin, chưa vào câu lạc bộ nào phải không? Vào CLB leo núi của bọn mình thì sao? — Nữ: Leo núi chắc mệt lắm. Với lại tôi chưa leo bao giờ. — Nam: Với người mới bọn mình đi cung đường dễ trước. Hai tuần mới họp một lần nên không áp lực. Cùng leo núi là nhanh có bạn lắm. — Nữ: Vậy à? Để tôi suy nghĩ.",
+   "questions": [
+    {
+     "n": 27,
+     "q": "남자가 말하는 의도로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "동아리 회비를 받으려고",
+      "동아리를 그만두려고",
+      "동아리 활동에 참여하라고 권하려고",
+      "시험 일정을 알려 주려고"
+     ],
+     "answer": 2,
+     "explain": "Người nam kể lợi ích của câu lạc bộ, rủ người nữ tham gia."
+    },
+    {
+     "n": 28,
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "남자는 사진 동아리 회장이다.",
+      "여자는 아직 동아리에 가입하지 않았다.",
+      "동아리 모임은 매일 있다.",
+      "여자는 사진을 잘 찍는다."
+     ],
+     "answer": 1,
+     "explain": "Người nữ nói chưa vào câu lạc bộ nào. Người nam là thành viên CLB leo núi, họp 2 tuần 1 lần."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 물음에 답하십시오.",
+   "instructionVi": "Nghe và trả lời câu hỏi.",
+   "lines": [
+    [
+     "여자",
+     "이번에 만드신 로봇은 어떤 로봇인가요?"
+    ],
+    [
+     "남자",
+     "혼자 사는 노인분들을 돕는 로봇입니다. 약 먹을 시간을 알려 드리고 말벗이 되어 드리기도 하죠. 또 갑자기 넘어지시거나 하면 가족에게 바로 연락합니다. 저희 연구팀이 3년 동안 연구해서 완성했는데요, 앞으로는 더 많은 기능을 넣고 싶습니다."
+    ]
+   ],
+   "linesVi": "Nữ: Robot anh vừa làm là robot gì vậy? — Nam: Là robot giúp người già sống một mình. Nhắc giờ uống thuốc, làm bạn trò chuyện. Nếu bất ngờ bị ngã, robot liên lạc ngay với gia đình. Nhóm nghiên cứu chúng tôi mất 3 năm để hoàn thành, sắp tới tôi muốn thêm nhiều chức năng hơn.",
+   "questions": [
+    {
+     "n": 29,
+     "q": "남자가 누구인지 고르십시오.",
+     "options": [
+      "로봇을 개발하는 사람",
+      "로봇을 파는 사람",
+      "로봇을 수리하는 사람",
+      "로봇을 사용하는 사람"
+     ],
+     "answer": 0,
+     "explain": "Người nam nói \"chúng tôi đã nghiên cứu 3 năm\", \"mục tiêu tôi muốn làm\" → người phát triển robot."
+    },
+    {
+     "n": 30,
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "이 로봇은 아직 만들어지지 않았다.",
+      "이 로봇은 아이들을 위한 것이다.",
+      "이 로봇은 말을 하지 못한다.",
+      "이 로봇은 노인의 생활을 도와준다."
+     ],
+     "answer": 3,
+     "explain": "Robot nhắc người già uống thuốc, trò chuyện, báo khẩn cấp."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 물음에 답하십시오.",
+   "instructionVi": "Nghe và trả lời câu hỏi.",
+   "lines": [
+    [
+     "남자",
+     "학교 운동장을 수업이 끝난 후에 주민들에게 개방하면 좋겠습니다. 이 동네에는 운동할 곳이 부족하거든요."
+    ],
+    [
+     "여자",
+     "하지만 외부 사람이 들어오면 학생들의 안전이 걱정되고 쓰레기 문제도 생길 수 있습니다."
+    ],
+    [
+     "남자",
+     "그래서 개방 시간을 저녁 7시부터 9시로 정하고 관리하는 사람을 두면 됩니다. 이미 그렇게 해서 잘 운영하는 학교도 많습니다."
+    ]
+   ],
+   "linesVi": "Nam: Tôi mong sân trường được mở cho cư dân sau giờ học, vì khu này thiếu chỗ tập thể dục. — Nữ: Nhưng người ngoài vào thì lo an toàn của học sinh, còn có thể sinh vấn đề rác. — Nam: Vì vậy chỉ cần định giờ mở 7–9 giờ tối và bố trí người quản lý. Đã có nhiều trường làm vậy và vận hành tốt.",
+   "questions": [
+    {
+     "n": 31,
+     "q": "남자의 중심 생각으로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "학교 운동장은 학생만 써야 한다.",
+      "주민들은 공원을 이용해야 한다.",
+      "학교 운동장을 주민에게 개방해야 한다.",
+      "운동장을 새로 만들어야 한다."
+     ],
+     "answer": 2,
+     "explain": "Người nam ủng hộ mở sân trường cho dân sau giờ học."
+    },
+    {
+     "n": 32,
+     "q": "남자의 태도로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "상대의 의견에 전적으로 동의하고 있다.",
+      "상대의 걱정에 대해 해결 방법을 제시하고 있다.",
+      "자신의 의견을 포기하고 있다.",
+      "문제의 책임을 상대에게 돌리고 있다."
+     ],
+     "answer": 1,
+     "explain": "Người nữ lo an toàn và rác, người nam đưa giải pháp: giờ cố định, người quản lý."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 물음에 답하십시오.",
+   "instructionVi": "Nghe và trả lời câu hỏi.",
+   "lines": [
+    [
+     "여자",
+     "여러분, 색이 사람의 기분을 바꿀 수 있다는 것을 알고 계십니까? 빨간색은 에너지를 주고 식욕을 높이기 때문에 식당에서 많이 사용됩니다. 반대로 파란색은 마음을 차분하게 만들어서 병원이나 공부방에 잘 어울립니다. 노란색은 밝고 즐거운 느낌을 주지요. 이처럼 색을 잘 활용하면 생활을 더 편안하게 만들 수 있습니다."
+    ]
+   ],
+   "linesVi": "Nữ: Các bạn có biết màu sắc có thể thay đổi tâm trạng con người không? Màu đỏ cho năng lượng và kích thích thèm ăn nên hay dùng ở nhà hàng. Ngược lại màu xanh dương làm lòng bình tĩnh, hợp với bệnh viện hay phòng học. Màu vàng mang cảm giác tươi sáng, vui vẻ. Như vậy dùng màu khéo có thể làm cuộc sống thoải mái hơn.",
+   "questions": [
+    {
+     "n": 33,
+     "q": "무엇에 대한 내용인지 고르십시오.",
+     "options": [
+      "색이 사람의 기분에 미치는 영향",
+      "옷을 잘 고르는 방법",
+      "색을 만드는 방법",
+      "그림을 잘 그리는 방법"
+     ],
+     "answer": 0,
+     "explain": "Bài giảng về tác động của màu sắc đến tâm trạng."
+    },
+    {
+     "n": 34,
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "빨간색은 식욕을 떨어뜨린다.",
+      "노란색은 사람을 우울하게 만든다.",
+      "색은 기분과 관계가 없다.",
+      "파란색은 마음을 차분하게 해 준다."
+     ],
+     "answer": 3,
+     "explain": "Xanh dương giúp bình tĩnh; đỏ kích thích thèm ăn; vàng làm vui vẻ."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 물음에 답하십시오.",
+   "instructionVi": "Nghe và trả lời câu hỏi.",
+   "lines": [
+    [
+     "남자",
+     "오늘은 30년 동안 우리 회사와 함께하신 박영수 과장님의 마지막 출근 날입니다. 과장님은 언제나 가장 먼저 출근하셨고 신입 사원들이 어려워할 때마다 먼저 다가가 도와주셨습니다. 저도 입사했을 때 과장님께 많은 것을 배웠습니다. 과장님, 그동안 정말 감사했습니다. 앞으로 건강하시고 행복하시기를 바랍니다."
+    ]
+   ],
+   "linesVi": "Nam: Hôm nay là ngày đi làm cuối cùng của trưởng phòng Park Youngsoo, người đã gắn bó với công ty 30 năm. Anh luôn là người đến sớm nhất, mỗi khi nhân viên mới gặp khó anh đều chủ động đến giúp. Khi mới vào công ty, tôi cũng học được rất nhiều từ anh. Anh ơi, cảm ơn anh vì tất cả. Chúc anh sau này luôn khỏe mạnh và hạnh phúc.",
+   "questions": [
+    {
+     "n": 35,
+     "q": "남자가 무엇을 하고 있는지 고르십시오.",
+     "options": [
+      "신입 사원을 소개하고 있다.",
+      "회사의 새 계획을 발표하고 있다.",
+      "정년퇴직하는 동료에게 감사 인사를 하고 있다.",
+      "상을 받은 소감을 말하고 있다."
+     ],
+     "answer": 2,
+     "explain": "Người nam phát biểu tri ân đồng nghiệp nghỉ hưu sau 30 năm."
+    },
+    {
+     "n": 36,
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "박 과장님은 회사에 10년 다녔다.",
+      "박 과장님은 신입 사원들을 잘 도와주었다.",
+      "박 과장님은 다른 회사로 옮긴다.",
+      "남자는 박 과장님을 처음 만났다."
+     ],
+     "answer": 1,
+     "explain": "Ông Park làm 30 năm, luôn giúp nhân viên mới; nghỉ hưu chứ không chuyển công ty."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 물음에 답하십시오.",
+   "instructionVi": "Nghe và trả lời câu hỏi.",
+   "lines": [
+    [
+     "남자",
+     "선생님, 요즘 잠을 잘 못 자는 사람들이 많은데요. 어떻게 하면 좋을까요?"
+    ],
+    [
+     "여자",
+     "많은 분들이 먼저 약을 찾으시는데요, 그보다 생활 습관을 바꾸는 것이 중요합니다. 주말에도 같은 시간에 일어나고, 오후에는 커피를 마시지 않는 것이 좋습니다. 특히 자기 전에 휴대폰을 보면 뇌가 깨어 있게 돼서 잠들기가 어렵습니다."
+    ]
+   ],
+   "linesVi": "Nam: Thưa bác sĩ, dạo này nhiều người ngủ không ngon. Nên làm thế nào ạ? — Nữ: Nhiều người tìm thuốc trước, nhưng quan trọng hơn là thay đổi thói quen sinh hoạt. Nên dậy cùng giờ cả cuối tuần, buổi chiều không uống cà phê. Đặc biệt xem điện thoại trước khi ngủ làm não tỉnh táo nên khó ngủ.",
+   "questions": [
+    {
+     "n": 37,
+     "q": "여자의 중심 생각으로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "잠을 잘 자려면 생활 습관을 바꿔야 한다.",
+      "잠이 안 오면 약을 먹어야 한다.",
+      "낮잠을 오래 자는 것이 좋다.",
+      "잠은 적게 잘수록 좋다."
+     ],
+     "answer": 0,
+     "explain": "Bác sĩ (nữ) nhấn mạnh thay đổi thói quen sinh hoạt (giờ ngủ cố định, không dùng điện thoại)."
+    },
+    {
+     "n": 38,
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "주말에는 늦게 일어나는 것이 좋다.",
+      "불면증은 약으로만 치료할 수 있다.",
+      "커피는 잠에 도움이 된다.",
+      "잠자기 전에 휴대폰을 보면 잠들기 어렵다."
+     ],
+     "answer": 3,
+     "explain": "Xem điện thoại trước khi ngủ khó ngủ; nên dậy cùng giờ cả cuối tuần; tránh cà phê buổi chiều."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 물음에 답하십시오.",
+   "instructionVi": "Nghe và trả lời câu hỏi.",
+   "lines": [
+    [
+     "여자",
+     "말씀하신 대로 관광객들이 버리고 간 쓰레기 때문에 주민들이 많이 힘들었는데요. 그래서 어떤 방법을 쓰셨나요?"
+    ],
+    [
+     "남자",
+     "지난달부터 관광객이 자신의 쓰레기를 모아서 마을 입구의 수거함에 가져오면 지역 특산물을 선물로 드리고 있습니다. 처음에는 효과가 있을까 걱정했는데 쓰레기가 눈에 띄게 줄었습니다. 주민들도 아주 좋아하십니다."
+    ]
+   ],
+   "linesVi": "Nữ: Như anh vừa nói, dân làng đã rất khổ vì rác khách du lịch vứt lại. Vậy anh đã dùng cách gì? — Nam: Từ tháng trước, khách nào gom rác của mình mang đến thùng thu gom ở đầu làng sẽ được tặng đặc sản địa phương. Lúc đầu lo không hiệu quả nhưng rác giảm thấy rõ. Dân làng cũng rất thích.",
+   "questions": [
+    {
+     "n": 39,
+     "q": "이 대화 전의 내용으로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "마을에 관광객이 줄어들었다.",
+      "쓰레기봉투 가격이 내려갔다.",
+      "쓰레기 문제로 마을 사람들이 불편을 겪고 있었다.",
+      "마을에 새 공원이 생겼다."
+     ],
+     "answer": 2,
+     "explain": "Đoạn đầu: \"Như anh nói, rác do khách du lịch để lại gây khó chịu cho dân\" → trước đó nói về vấn đề rác."
+    },
+    {
+     "n": 40,
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "관광객은 마을에 들어올 수 없다.",
+      "관광객이 쓰레기를 가져가면 선물을 준다.",
+      "마을 주민들은 쓰레기를 줍지 않는다.",
+      "이 제도는 내년에 시작된다."
+     ],
+     "answer": 1,
+     "explain": "Khách mang rác về chỗ thu gom sẽ được tặng đặc sản. Chế độ đã bắt đầu từ tháng trước."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 물음에 답하십시오.",
+   "instructionVi": "Nghe và trả lời câu hỏi.",
+   "lines": [
+    [
+     "여자",
+     "아이들은 하루에 400번 정도 웃지만 어른들은 15번 정도밖에 웃지 않는다고 합니다. 그런데 웃음은 스트레스를 줄이고 면역력을 높이는 효과가 있습니다. 재미있는 것은 우리 뇌가 진짜 웃음과 억지로 웃는 웃음을 잘 구별하지 못한다는 것입니다. 그러니까 기분이 좋지 않을 때에도 일부러 웃어 보세요. 몸과 마음이 함께 건강해질 것입니다."
+    ]
+   ],
+   "linesVi": "Nữ: Nghe nói trẻ em cười khoảng 400 lần mỗi ngày nhưng người lớn chỉ khoảng 15 lần. Nụ cười có tác dụng giảm căng thẳng và tăng miễn dịch. Thú vị là não chúng ta không phân biệt rõ cười thật và cười gượng. Vì vậy cả khi tâm trạng không tốt, hãy cố tình cười thử. Cả cơ thể lẫn tinh thần sẽ khỏe mạnh.",
+   "questions": [
+    {
+     "n": 41,
+     "q": "이 강연의 중심 내용으로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "웃음은 몸과 마음의 건강에 도움이 된다.",
+      "웃음은 아이들에게만 필요하다.",
+      "억지로 웃는 것은 건강에 나쁘다.",
+      "사람들은 하루에 많이 웃는다."
+     ],
+     "answer": 0,
+     "explain": "Bài giảng: cười giúp giảm stress, tăng miễn dịch, kể cả cười gượng cũng có tác dụng."
+    },
+    {
+     "n": 42,
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "어른은 아이보다 많이 웃는다.",
+      "웃으면 면역력이 떨어진다.",
+      "웃음은 스트레스를 높인다.",
+      "억지로 웃어도 효과가 있다."
+     ],
+     "answer": 3,
+     "explain": "Não không phân biệt cười thật và cười gượng nên cười gượng cũng có hiệu quả. Trẻ em cười 400 lần, người lớn 15 lần."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 물음에 답하십시오.",
+   "instructionVi": "Nghe và trả lời câu hỏi.",
+   "lines": [
+    [
+     "남자",
+     "가을이 되면 바다에서 3~4년을 보낸 연어들이 자신이 태어난 강으로 돌아온다. 연어는 거센 물살을 거슬러 수백 킬로미터를 헤엄쳐 올라간다. 폭포를 뛰어오르고 곰의 공격을 피하며 힘든 여행을 계속하는 이유는 바로 알을 낳기 위해서이다. 알을 낳은 연어는 대부분 그곳에서 생을 마친다. 그리고 이듬해 봄, 그 강에서 새로운 생명이 태어난다."
+    ]
+   ],
+   "linesVi": "Nam: Đến mùa thu, những con cá hồi đã sống 3–4 năm ngoài biển trở về con sông nơi chúng sinh ra. Cá hồi bơi ngược dòng nước xiết hàng trăm cây số. Lý do chúng nhảy qua thác, tránh gấu tấn công, tiếp tục hành trình gian khổ chính là để đẻ trứng. Đẻ trứng xong, phần lớn cá hồi kết thúc cuộc đời ở đó. Rồi mùa xuân năm sau, sự sống mới ra đời trên dòng sông ấy.",
+   "questions": [
+    {
+     "n": 43,
+     "q": "무엇에 대한 내용인지 고르십시오.",
+     "options": [
+      "연어를 요리하는 방법",
+      "바다에 사는 물고기의 종류",
+      "연어가 태어난 강으로 돌아오는 과정",
+      "강이 오염되는 원인"
+     ],
+     "answer": 2,
+     "explain": "Phim tài liệu về cá hồi vượt dòng trở về sông nơi sinh ra."
+    },
+    {
+     "n": 44,
+     "q": "연어가 강을 거슬러 올라가는 이유로 맞는 것을 고르십시오.",
+     "options": [
+      "먹이를 찾기 위해서",
+      "알을 낳기 위해서",
+      "추위를 피하기 위해서",
+      "다른 물고기를 피하기 위해서"
+     ],
+     "answer": 1,
+     "explain": "Cá hồi về sông nơi sinh ra để đẻ trứng."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 물음에 답하십시오.",
+   "instructionVi": "Nghe và trả lời câu hỏi.",
+   "lines": [
+    [
+     "여자",
+     "한글은 과학적인 글자로 잘 알려져 있습니다. 한글의 자음은 소리를 낼 때의 입과 혀의 모양을 본떠 만들었습니다. 예를 들어 ‘ㄱ’은 혀의 뒷부분이 목구멍을 막는 모양이고, ‘ㅁ’은 입의 모양을 본뜬 것입니다. 모음은 하늘, 땅, 사람을 나타내는 세 가지 기본 글자를 합쳐서 만들었습니다. 그래서 몇 개의 기본 글자만 알면 누구나 쉽게 배울 수 있습니다."
+    ]
+   ],
+   "linesVi": "Nữ: Hangeul nổi tiếng là chữ viết khoa học. Phụ âm Hangeul mô phỏng hình dạng miệng và lưỡi khi phát âm. Ví dụ ㄱ là hình cuống lưỡi chặn họng, ㅁ mô phỏng hình miệng. Nguyên âm được tạo bằng cách ghép ba chữ cơ bản tượng trưng trời, đất, người. Vì vậy chỉ cần biết vài chữ cơ bản là ai cũng học dễ dàng.",
+   "questions": [
+    {
+     "n": 45,
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "한글은 소리를 내는 입 모양을 본떠 만들었다.",
+      "한글은 중국에서 만들어졌다.",
+      "한글은 배우기 어려운 글자이다.",
+      "한글의 모음은 동물의 모양을 본떴다."
+     ],
+     "answer": 0,
+     "explain": "Phụ âm mô phỏng hình miệng, lưỡi khi phát âm; nguyên âm mô phỏng trời, đất, người. Hangeul dễ học."
+    },
+    {
+     "n": 46,
+     "q": "여자의 말하는 방식으로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "다른 학자의 의견을 비판하고 있다.",
+      "한글의 문제점을 지적하고 있다.",
+      "자신의 경험을 이야기하고 있다.",
+      "예를 들어 설명하고 있다."
+     ],
+     "answer": 3,
+     "explain": "Người giảng lấy ví dụ ㄱ (hình lưỡi), ㅁ (hình miệng) để giải thích."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 물음에 답하십시오.",
+   "instructionVi": "Nghe và trả lời câu hỏi.",
+   "lines": [
+    [
+     "여자",
+     "최근 공유 경제가 주목을 받고 있는데요, 어떻게 보십니까?"
+    ],
+    [
+     "남자",
+     "네, 이제는 차나 옷, 공구까지 사지 않고 빌려 쓰는 사람이 늘고 있습니다. 필요할 때만 쓰니까 돈을 아낄 수 있고 버려지는 물건도 줄일 수 있지요. 다만 물건이 고장 났을 때 누가 책임질지 분명하지 않은 경우가 많습니다. 공유 경제가 잘 자리 잡으려면 이에 대한 규칙을 먼저 만들어야 합니다."
+    ]
+   ],
+   "linesVi": "Nữ: Gần đây kinh tế chia sẻ đang được chú ý, ông thấy thế nào? — Nam: Vâng, giờ ngày càng nhiều người không mua mà thuê dùng cả ô tô, quần áo, dụng cụ. Chỉ dùng khi cần nên tiết kiệm tiền và giảm đồ bị vứt bỏ. Tuy nhiên nhiều trường hợp không rõ ai chịu trách nhiệm khi đồ hỏng. Muốn kinh tế chia sẻ đi vào nề nếp thì trước hết phải đặt ra quy tắc về việc này.",
+   "questions": [
+    {
+     "n": 47,
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "공유 서비스는 아직 없다.",
+      "사람들은 물건을 더 많이 사고 있다.",
+      "요즘은 물건을 빌려 쓰는 사람이 늘고 있다.",
+      "남자는 공유 경제에 반대한다."
+     ],
+     "answer": 2,
+     "explain": "Người nam (chuyên gia) nói ngày càng nhiều người thuê/mượn thay vì mua."
+    },
+    {
+     "n": 48,
+     "q": "남자의 태도로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "공유 경제를 강하게 비판하고 있다.",
+      "공유 경제의 장점과 함께 과제도 제시하고 있다.",
+      "공유 경제의 미래를 걱정하고만 있다.",
+      "공유 경제에 관심이 없다."
+     ],
+     "answer": 1,
+     "explain": "Ông nêu ưu điểm (tiết kiệm, giảm rác) và việc cần làm (quy tắc về trách nhiệm khi hỏng)."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 물음에 답하십시오.",
+   "instructionVi": "Nghe và trả lời câu hỏi.",
+   "lines": [
+    [
+     "남자",
+     "조선 시대에는 ‘사관’이라는 관리가 왕의 곁에서 왕이 하는 말과 행동을 모두 기록했습니다. 이 기록을 바탕으로 만든 것이 바로 ‘조선왕조실록’입니다. 흥미로운 것은 왕이라도 실록을 볼 수 없었다는 점입니다. 왕이 자신에게 불리한 내용을 고치지 못하게 하기 위해서였지요. 이렇게 기록을 정직하게 남기려 했던 노력 덕분에 실록은 오늘날 세계적으로 귀중한 기록 유산으로 인정받고 있습니다."
+    ]
+   ],
+   "linesVi": "Nam: Thời Joseon, quan gọi là \"sử quan\" ở bên vua ghi lại mọi lời nói, việc làm của vua. Dựa trên ghi chép đó mà biên soạn nên \"Joseon Vương triều Thực lục\". Điều thú vị là kể cả vua cũng không được xem thực lục, để vua không thể sửa nội dung bất lợi cho mình. Nhờ nỗ lực lưu giữ ghi chép trung thực như vậy, thực lục ngày nay được công nhận là di sản tư liệu quý giá của thế giới.",
+   "questions": [
+    {
+     "n": 49,
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "조선 시대에는 왕의 행동을 기록하는 관리가 있었다.",
+      "왕은 실록을 마음대로 읽을 수 있었다.",
+      "실록은 왕이 직접 썼다.",
+      "실록은 지금 남아 있지 않다."
+     ],
+     "answer": 0,
+     "explain": "Sử quan ghi chép mọi lời nói, việc làm của vua; vua không được xem; thực lục vẫn còn đến nay."
+    },
+    {
+     "n": 50,
+     "q": "남자의 태도로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "조선 시대 왕들을 비판하고 있다.",
+      "실록의 내용이 틀렸다고 주장하고 있다.",
+      "역사 기록이 필요 없다고 보고 있다.",
+      "기록의 정확성을 지키려 한 노력을 높이 평가하고 있다."
+     ],
+     "answer": 3,
+     "explain": "Người giảng đánh giá cao việc giữ ghi chép chính xác (vua cũng không được xem)."
+    }
+   ]
+  }
+ ]
+}

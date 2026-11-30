@@ -1,0 +1,702 @@
+{
+ "id": "t1-doc-01",
+ "title": "Đề thi thử Đọc TOPIK I số 1",
+ "part": "doc",
+ "topik": 1,
+ "minutes": 60,
+ "note": "Đề tự soạn theo cấu trúc phần Đọc TOPIK I (câu 31–70, 40 câu, 60 phút). Không phải đề thi chính thức.",
+ "sets": [
+  {
+   "instruction": "무엇에 대한 이야기입니까? 알맞은 것을 고르십시오.",
+   "instructionVi": "Đoạn sau nói về điều gì? Chọn đáp án đúng.",
+   "questions": [
+    {
+     "n": 31,
+     "q": "저는 베트남 사람입니다. 친구는 일본 사람입니다.",
+     "options": [
+      "날씨",
+      "나라",
+      "나이",
+      "가족"
+     ],
+     "answer": 1,
+     "explain": "Tôi là người Việt Nam, bạn là người Nhật → quốc gia."
+    }
+   ]
+  },
+  {
+   "instruction": "무엇에 대한 이야기입니까? 알맞은 것을 고르십시오.",
+   "instructionVi": "Đoạn sau nói về điều gì? Chọn đáp án đúng.",
+   "questions": [
+    {
+     "n": 32,
+     "q": "시장에서 옷을 샀습니다. 백화점에서 구두도 샀습니다.",
+     "options": [
+      "쇼핑",
+      "공부",
+      "운동",
+      "여행"
+     ],
+     "answer": 0,
+     "explain": "Mua áo ở chợ, giày ở cửa hàng bách hóa → mua sắm."
+    }
+   ]
+  },
+  {
+   "instruction": "무엇에 대한 이야기입니까? 알맞은 것을 고르십시오.",
+   "instructionVi": "Đoạn sau nói về điều gì? Chọn đáp án đúng.",
+   "questions": [
+    {
+     "n": 33,
+     "q": "오늘은 월요일입니다. 내일은 화요일입니다.",
+     "options": [
+      "계절",
+      "시간",
+      "장소",
+      "요일"
+     ],
+     "answer": 3,
+     "explain": "Hôm nay thứ Hai, mai thứ Ba → thứ trong tuần."
+    }
+   ]
+  },
+  {
+   "instruction": "(    )에 들어갈 가장 알맞은 것을 고르십시오.",
+   "instructionVi": "Chọn đáp án đúng nhất điền vào (    ).",
+   "questions": [
+    {
+     "n": 34,
+     "q": "목이 마릅니다. 물(    ) 마십니다.",
+     "options": [
+      "이",
+      "에",
+      "을",
+      "와"
+     ],
+     "answer": 2,
+     "explain": "Tân ngữ của 마시다 dùng 을/를; 물 có patchim nên dùng 을."
+    }
+   ]
+  },
+  {
+   "instruction": "(    )에 들어갈 가장 알맞은 것을 고르십시오.",
+   "instructionVi": "Chọn đáp án đúng nhất điền vào (    ).",
+   "questions": [
+    {
+     "n": 35,
+     "q": "저는 도서관(    ) 공부합니다.",
+     "options": [
+      "를",
+      "에서",
+      "이",
+      "하고"
+     ],
+     "answer": 1,
+     "explain": "Nơi diễn ra hành động (học) dùng 에서."
+    }
+   ]
+  },
+  {
+   "instruction": "(    )에 들어갈 가장 알맞은 것을 고르십시오.",
+   "instructionVi": "Chọn đáp án đúng nhất điền vào (    ).",
+   "questions": [
+    {
+     "n": 36,
+     "q": "감기에 걸렸습니다. 머리가 아픕니다. (    )에 갑니다.",
+     "options": [
+      "병원",
+      "은행",
+      "극장",
+      "서점"
+     ],
+     "answer": 0,
+     "explain": "Bị cảm, đau đầu → đi bệnh viện."
+    }
+   ]
+  },
+  {
+   "instruction": "(    )에 들어갈 가장 알맞은 것을 고르십시오.",
+   "instructionVi": "Chọn đáp án đúng nhất điền vào (    ).",
+   "questions": [
+    {
+     "n": 37,
+     "q": "저는 등산을 좋아합니다. 주말에 (    ) 산에 갑니다.",
+     "options": [
+      "아까",
+      "아주",
+      "벌써",
+      "자주"
+     ],
+     "answer": 3,
+     "explain": "Thích leo núi nên \"thường xuyên\" đi."
+    }
+   ]
+  },
+  {
+   "instruction": "(    )에 들어갈 가장 알맞은 것을 고르십시오.",
+   "instructionVi": "Chọn đáp án đúng nhất điền vào (    ).",
+   "questions": [
+    {
+     "n": 38,
+     "q": "언니는 머리가 깁니다. 저는 머리가 (    ).",
+     "options": [
+      "깁니다",
+      "큽니다",
+      "짧습니다",
+      "무겁습니다"
+     ],
+     "answer": 2,
+     "explain": "Ngược với \"tóc chị dài\" là \"tóc tôi ngắn\"."
+    }
+   ]
+  },
+  {
+   "instruction": "(    )에 들어갈 가장 알맞은 것을 고르십시오.",
+   "instructionVi": "Chọn đáp án đúng nhất điền vào (    ).",
+   "questions": [
+    {
+     "n": 39,
+     "q": "밥을 먹기 전에 손을 (    ).",
+     "options": [
+      "입습니다",
+      "씻습니다",
+      "닫습니다",
+      "잡니다"
+     ],
+     "answer": 1,
+     "explain": "Trước khi ăn thì rửa tay (손을 씻다)."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 읽고 맞지 않는 것을 고르십시오.",
+   "instructionVi": "Đọc và chọn câu KHÔNG đúng với nội dung.",
+   "passage": "[가족 음악회]\n• 날짜: 12월 20일 (토)\n• 시간: 저녁 7시\n• 장소: 시민회관\n• 표 값: 어른 10,000원 / 어린이 5,000원",
+   "passageVi": "[Hòa nhạc gia đình] Ngày 20/12 (thứ Bảy). Giờ: 7 giờ tối. Địa điểm: Nhà văn hóa thành phố. Giá vé: người lớn 10.000 won, trẻ em 5.000 won.",
+   "questions": [
+    {
+     "n": 40,
+     "options": [
+      "이 공연은 일요일에 합니다.",
+      "이 공연은 토요일에 합니다.",
+      "어린이는 표 값이 더 쌉니다.",
+      "공연은 시민회관에서 합니다."
+     ],
+     "answer": 0,
+     "explain": "Buổi diễn vào thứ Bảy 20/12 (토), không phải Chủ nhật. Các câu còn lại đều đúng."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 읽고 맞지 않는 것을 고르십시오.",
+   "instructionVi": "Đọc và chọn câu KHÔNG đúng với nội dung.",
+   "passage": "[문자 메시지]\n팀장님, 마이클입니다. 오늘 몸이 아파서 병원에 갔다 왔습니다. 지금은 집에서 쉬고 있습니다. 내일은 회사에 가겠습니다. 내일 아침에 다시 전화드리겠습니다.",
+   "passageVi": "[Tin nhắn] Trưởng nhóm ơi, tôi là Michael. Hôm nay tôi ốm nên đã đi bệnh viện về. Giờ tôi đang nghỉ ở nhà. Mai tôi sẽ đi làm. Sáng mai tôi sẽ gọi lại.",
+   "questions": [
+    {
+     "n": 41,
+     "options": [
+      "마이클 씨는 내일 아침에 전화할 겁니다.",
+      "마이클 씨는 오늘 병원에 갔습니다.",
+      "마이클 씨는 내일 회사에 갑니다.",
+      "마이클 씨는 지금 회사에 있습니다."
+     ],
+     "answer": 3,
+     "explain": "Michael nói hôm nay ốm, đã đi bệnh viện và đang nghỉ ở nhà → không ở công ty."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 읽고 맞지 않는 것을 고르십시오.",
+   "instructionVi": "Đọc và chọn câu KHÔNG đúng với nội dung.",
+   "passage": "[하나 식당]\n영업시간: 오전 11시 ~ 오후 9시 (월요일 휴무)\n김치찌개 7,000원\n비빔밥 8,000원\n불고기 12,000원",
+   "passageVi": "[Quán ăn Hana] Giờ mở cửa: 11 giờ sáng – 9 giờ tối (nghỉ thứ Hai). Canh kimchi 7.000 won, bibimbap 8.000 won, bulgogi 12.000 won.",
+   "questions": [
+    {
+     "n": 42,
+     "options": [
+      "이 식당은 아침 11시에 문을 엽니다.",
+      "김치찌개가 가장 쌉니다.",
+      "이 식당은 월요일에도 문을 엽니다.",
+      "불고기가 가장 비쌉니다."
+     ],
+     "answer": 2,
+     "explain": "Thứ Hai quán nghỉ (월요일 휴무) nên câu \"thứ Hai cũng mở cửa\" sai. Mở 11 giờ sáng, canh kimchi rẻ nhất, bulgogi đắt nhất đều đúng."
+    }
+   ]
+  },
+  {
+   "instruction": "다음의 내용과 같은 것을 고르십시오.",
+   "instructionVi": "Chọn câu có nội dung giống đoạn văn.",
+   "passage": "저는 매일 아침 집 근처 공원에서 달리기를 합니다. 친구와 같이 달립니다. 운동을 하면 기분이 좋습니다.",
+   "passageVi": "Sáng nào tôi cũng chạy bộ ở công viên gần nhà. Tôi chạy cùng bạn. Tập thể dục xong tâm trạng rất tốt.",
+   "questions": [
+    {
+     "n": 43,
+     "options": [
+      "저는 혼자 운동합니다.",
+      "저는 친구와 같이 공원에서 운동합니다.",
+      "저는 저녁에 운동합니다.",
+      "공원은 집에서 멉니다."
+     ],
+     "answer": 1,
+     "explain": "Sáng nào cũng chạy ở công viên gần nhà cùng bạn."
+    }
+   ]
+  },
+  {
+   "instruction": "다음의 내용과 같은 것을 고르십시오.",
+   "instructionVi": "Chọn câu có nội dung giống đoạn văn.",
+   "passage": "제 친구는 캐나다에 삽니다. 그래서 자주 만나지 못합니다. 어제 친구에게 편지를 써서 보냈습니다.",
+   "passageVi": "Bạn tôi sống ở Canada nên không gặp thường xuyên được. Hôm qua tôi viết thư gửi cho bạn.",
+   "questions": [
+    {
+     "n": 44,
+     "options": [
+      "저는 어제 친구에게 편지를 보냈습니다.",
+      "친구는 한국에 살고 있습니다.",
+      "저는 편지를 받았습니다.",
+      "저는 친구를 자주 만납니다."
+     ],
+     "answer": 0,
+     "explain": "Bạn sống ở Canada, lâu không gặp, hôm qua tôi gửi thư cho bạn."
+    }
+   ]
+  },
+  {
+   "instruction": "다음의 내용과 같은 것을 고르십시오.",
+   "instructionVi": "Chọn câu có nội dung giống đoạn văn.",
+   "passage": "지난주에 우리 집 근처에 빵집이 새로 문을 열었습니다. 빵이 싸고 맛있습니다. 그래서 저는 자주 그 빵집에 갑니다.",
+   "passageVi": "Tuần trước gần nhà tôi có một tiệm bánh mới mở. Bánh rẻ và ngon. Vì vậy tôi hay đến tiệm đó.",
+   "questions": [
+    {
+     "n": 45,
+     "options": [
+      "빵집은 오래되었습니다.",
+      "저는 빵을 좋아하지 않습니다.",
+      "빵이 비싸서 사지 않았습니다.",
+      "우리 집 근처에 새 빵집이 생겼습니다."
+     ],
+     "answer": 3,
+     "explain": "Tuần trước có tiệm bánh mới mở gần nhà, bánh rẻ và ngon nên tôi hay mua."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 읽고 중심 생각을 고르십시오.",
+   "instructionVi": "Đọc và chọn suy nghĩ chính.",
+   "passage": "저는 한국 노래를 아주 좋아합니다. 그런데 노래 가사를 다 알아듣지 못해서 아쉽습니다. 앞으로 한국 노래를 들으면서 한국어를 공부하고 싶습니다.",
+   "passageVi": "Tôi rất thích nhạc Hàn. Nhưng tiếc là không nghe hiểu hết lời bài hát. Sau này tôi muốn vừa nghe nhạc Hàn vừa học tiếng Hàn.",
+   "questions": [
+    {
+     "n": 46,
+     "options": [
+      "저는 노래를 잘 부릅니다.",
+      "저는 한국어 수업을 듣고 있습니다.",
+      "저는 한국 노래로 한국어를 공부하고 싶습니다.",
+      "저는 가수가 되고 싶습니다."
+     ],
+     "answer": 2,
+     "explain": "Ý chính: muốn học tiếng Hàn qua bài hát (hiểu lời, hát theo)."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 읽고 중심 생각을 고르십시오.",
+   "instructionVi": "Đọc và chọn suy nghĩ chính.",
+   "passage": "저는 요즘 회사 일이 많아서 늦게 집에 들어갑니다. 아이들이 자고 있을 때가 많습니다. 주말에는 아이들과 많이 놀아 주고 싶습니다.",
+   "passageVi": "Dạo này công việc ở công ty nhiều nên tôi về nhà muộn. Thường lúc về con đã ngủ. Cuối tuần tôi muốn chơi với con thật nhiều.",
+   "questions": [
+    {
+     "n": 47,
+     "options": [
+      "저는 회사 일이 재미있습니다.",
+      "저는 가족과 시간을 더 많이 보내고 싶습니다.",
+      "저는 주말에 회사에 갑니다.",
+      "저는 아이들이 없습니다."
+     ],
+     "answer": 1,
+     "explain": "Bận việc ít thời gian với con → muốn dành nhiều thời gian hơn cho gia đình."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 읽고 중심 생각을 고르십시오.",
+   "instructionVi": "Đọc và chọn suy nghĩ chính.",
+   "passage": "저는 혼자 여행을 합니다. 혼자 가면 가고 싶은 곳에 가고 쉬고 싶을 때 쉴 수 있습니다. 그래서 혼자 하는 여행이 편하고 좋습니다.",
+   "passageVi": "Tôi đi du lịch một mình. Đi một mình thì đi nơi mình muốn, nghỉ khi muốn nghỉ. Vì vậy du lịch một mình thoải mái và thích.",
+   "questions": [
+    {
+     "n": 48,
+     "options": [
+      "저는 혼자 여행하는 것이 좋습니다.",
+      "저는 여행을 자주 가지 못합니다.",
+      "저는 친구들과 여행하고 싶습니다.",
+      "저는 여행을 좋아하지 않습니다."
+     ],
+     "answer": 0,
+     "explain": "Đi một mình được tự do đi chỗ thích, nghỉ khi muốn → thích du lịch một mình."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 읽고 물음에 답하십시오.",
+   "instructionVi": "Đọc và trả lời câu hỏi.",
+   "passage": "오늘 아침에 늦게 일어났습니다. (    ) 아침도 못 먹고 버스 정류장까지 뛰어갔습니다. 다행히 버스를 탈 수 있었습니다. 회사에 늦지 않았습니다.",
+   "passageVi": "Sáng nay tôi dậy muộn. (Vì vậy) không ăn sáng được mà chạy ra trạm xe buýt. May mà kịp lên xe. Tôi không bị muộn làm.",
+   "questions": [
+    {
+     "n": 49,
+     "q": "(    )에 들어갈 알맞은 것을 고르십시오.",
+     "options": [
+      "그렇지만",
+      "그런데",
+      "그러면",
+      "그래서"
+     ],
+     "answer": 3,
+     "explain": "Câu trước \"ngủ dậy muộn\" là nguyên nhân → 그래서 (vì vậy) chạy ra bến."
+    },
+    {
+     "n": 50,
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "저는 오늘 일찍 일어났습니다.",
+      "저는 회사에 늦게 도착했습니다.",
+      "저는 오늘 아침을 먹지 못했습니다.",
+      "저는 택시를 탔습니다."
+     ],
+     "answer": 2,
+     "explain": "Không kịp ăn sáng nhưng vẫn kịp xe buýt nên không muộn làm."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 읽고 물음에 답하십시오.",
+   "instructionVi": "Đọc và trả lời câu hỏi.",
+   "passage": "라면은 간단하게 만들 수 있는 음식입니다. 물이 끓으면 라면과 수프를 넣고 4분 동안 끓입니다. 마지막에 달걀과 파를 넣어 보십시오. 이렇게 (    ) 라면이 더 맛있어집니다.",
+   "passageVi": "Mì gói là món làm đơn giản. Nước sôi thì cho mì và gói gia vị vào nấu 4 phút. Cuối cùng hãy thử cho trứng và hành. (Nếu làm) như thế mì sẽ ngon hơn.",
+   "questions": [
+    {
+     "n": 51,
+     "q": "(    )에 들어갈 알맞은 것을 고르십시오.",
+     "options": [
+      "만들지만",
+      "만들면",
+      "만들어서",
+      "만들거나"
+     ],
+     "answer": 1,
+     "explain": "Giả định điều kiện: \"nếu làm như thế này thì…\" → -(으)면."
+    },
+    {
+     "n": 52,
+     "q": "무엇에 대한 이야기인지 맞는 것을 고르십시오.",
+     "options": [
+      "라면을 맛있게 끓이는 방법",
+      "라면의 역사",
+      "라면을 파는 곳",
+      "라면의 가격"
+     ],
+     "answer": 0,
+     "explain": "Bài hướng dẫn cách nấu mì ngon (cho trứng, hành)."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 읽고 물음에 답하십시오.",
+   "instructionVi": "Đọc và trả lời câu hỏi.",
+   "passage": "저는 1년 전에 한국에 왔습니다. 처음에는 한국어를 잘 못해서 많이 힘들었습니다. 그때 옆집에 사는 할머니께서 한국어를 친절하게 (    ). 지금은 한국어로 이야기할 수 있습니다. 할머니께 정말 감사합니다.",
+   "passageVi": "Tôi sang Hàn một năm trước. Lúc đầu tôi nói tiếng Hàn kém nên rất vất vả. Khi đó bà cụ nhà bên đã tận tình (dạy) tiếng Hàn cho tôi. Giờ tôi nói chuyện được bằng tiếng Hàn. Tôi thật biết ơn bà.",
+   "questions": [
+    {
+     "n": 53,
+     "q": "(    )에 들어갈 알맞은 것을 고르십시오.",
+     "options": [
+      "배워 주었습니다",
+      "빌려 주었습니다",
+      "찾아 주었습니다",
+      "가르쳐 주었습니다"
+     ],
+     "answer": 3,
+     "explain": "Người Hàn dạy cho tôi (가르쳐 주다); 배우다 là học, không dùng với 주다 theo nghĩa này."
+    },
+    {
+     "n": 54,
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "저는 한국에 온 지 10년이 되었습니다.",
+      "저는 이웃을 만난 적이 없습니다.",
+      "저는 처음에 한국어를 잘 못했습니다.",
+      "이웃은 중국 사람입니다."
+     ],
+     "answer": 2,
+     "explain": "Mới sang Hàn chưa nói giỏi; hàng xóm người Hàn dạy cho."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 읽고 물음에 답하십시오.",
+   "instructionVi": "Đọc và trả lời câu hỏi.",
+   "passage": "저는 화요일에 쉽니다. 주말에는 마트에 사람이 너무 많습니다. (    ) 저는 화요일 오전에 마트에 갑니다. 사람이 적어서 편하게 쇼핑할 수 있습니다.",
+   "passageVi": "Tôi nghỉ vào thứ Ba. Cuối tuần siêu thị quá đông người. (Vì vậy) tôi đi siêu thị vào sáng thứ Ba. Ít người nên mua sắm thoải mái.",
+   "questions": [
+    {
+     "n": 55,
+     "q": "(    )에 들어갈 알맞은 것을 고르십시오.",
+     "options": [
+      "하지만",
+      "그래서",
+      "그리고",
+      "그러나"
+     ],
+     "answer": 1,
+     "explain": "Đầu tuần mua sắm nhiều người, cuối tuần đông → \"vì vậy\" tôi đi buổi sáng ngày thường."
+    },
+    {
+     "n": 56,
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "저는 평일 오전에 마트에 갑니다.",
+      "마트는 주말에 사람이 적습니다.",
+      "저는 마트에 가지 않습니다.",
+      "저는 주말에만 쉽니다."
+     ],
+     "answer": 0,
+     "explain": "Cuối tuần đông nên tôi đi sáng thứ Ba (ngày nghỉ của tôi)."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 순서대로 맞게 나열한 것을 고르십시오.",
+   "instructionVi": "Chọn thứ tự sắp xếp đúng.",
+   "passage": "(가) 그래서 저는 케이크를 직접 만들었습니다.\n(나) 어제는 어머니의 생신이었습니다.\n(다) 어머니께서 아주 기뻐하셨습니다.\n(라) 저녁에 어머니와 같이 케이크를 먹었습니다.",
+   "passageVi": "(가) Vì vậy tôi tự làm bánh kem. (나) Hôm qua là sinh nhật mẹ. (다) Mẹ đã rất vui. (라) Buổi tối tôi cùng mẹ ăn bánh.",
+   "questions": [
+    {
+     "n": 57,
+     "options": [
+      "(나)-(다)-(가)-(라)",
+      "(가)-(나)-(다)-(라)",
+      "(가)-(라)-(나)-(다)",
+      "(나)-(가)-(라)-(다)"
+     ],
+     "answer": 3,
+     "explain": "(나) hôm qua sinh nhật mẹ → (가) nên tôi làm bánh → (라) mẹ ăn bánh → (다) mẹ rất vui."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 순서대로 맞게 나열한 것을 고르십시오.",
+   "instructionVi": "Chọn thứ tự sắp xếp đúng.",
+   "passage": "(가) 그런데 우리 집이 너무 작았습니다.\n(나) 지금은 강아지와 함께 즐겁게 살고 있습니다.\n(다) 저는 오래전부터 강아지를 키우고 싶었습니다.\n(라) 그래서 지난달에 마당이 있는 집으로 이사했습니다.",
+   "passageVi": "(가) Nhưng nhà tôi quá nhỏ. (나) Giờ tôi sống vui vẻ cùng chú chó. (다) Từ lâu tôi đã muốn nuôi chó. (라) Vì vậy tháng trước tôi chuyển đến nhà có sân.",
+   "questions": [
+    {
+     "n": 58,
+     "options": [
+      "(다)-(나)-(가)-(라)",
+      "(가)-(다)-(나)-(라)",
+      "(다)-(가)-(라)-(나)",
+      "(가)-(나)-(라)-(다)"
+     ],
+     "answer": 2,
+     "explain": "(다) mở đầu: muốn nuôi chó → (가) nhưng nhà nhỏ → (라) nên chuyển nhà to hơn → (나) giờ sống cùng chó."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 읽고 물음에 답하십시오.",
+   "instructionVi": "Đọc và trả lời câu hỏi.",
+   "sentence": "그렇지만 지금은 잘 탑니다.",
+   "passage": "저는 어릴 때 자전거를 못 탔습니다. ( ㉠ ) 작년에 형이 저에게 자전거 타는 방법을 가르쳐 주었습니다. ( ㉡ ) 주말마다 강을 따라 자전거를 탑니다. ( ㉢ ) 바람이 시원해서 기분이 좋습니다. ( ㉣ )",
+   "passageVi": "Hồi nhỏ tôi không biết đi xe đạp. (㉠) Năm ngoái anh trai dạy tôi cách đi xe đạp. (㉡) Cuối tuần nào tôi cũng đạp xe dọc bờ sông. (㉢) Gió mát nên tâm trạng rất tốt. (㉣) — Câu cho sẵn: Nhưng bây giờ tôi đi giỏi rồi.",
+   "questions": [
+    {
+     "n": 59,
+     "q": "다음 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "㉠",
+      "㉡",
+      "㉢",
+      "㉣"
+     ],
+     "answer": 1,
+     "explain": "Câu \"Nhưng giờ tôi đi được rồi\" phải đứng sau \"trước đây không đi xe đạp được\" và trước \"cuối tuần tôi đạp xe dọc sông\" → ㉡."
+    },
+    {
+     "n": 60,
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "저는 자전거 타는 것을 형에게 배웠습니다.",
+      "저는 어릴 때부터 자전거를 잘 탔습니다.",
+      "저는 주말에 산에 갑니다.",
+      "형은 자전거를 탈 줄 모릅니다."
+     ],
+     "answer": 0,
+     "explain": "Anh trai dạy tôi đạp xe năm ngoái."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 읽고 물음에 답하십시오.",
+   "instructionVi": "Đọc và trả lời câu hỏi.",
+   "passage": "제 취미는 사진 찍기입니다. 여행을 갈 때마다 예쁜 풍경을 (    ) 사진기를 꼭 가지고 갑니다. 찍은 사진은 친구들에게 보여 줍니다. 친구들이 사진을 보고 좋아하면 저도 기쁩니다.",
+   "passageVi": "Sở thích của tôi là chụp ảnh. Mỗi lần đi du lịch tôi đều mang máy ảnh (để chụp) phong cảnh đẹp. Ảnh chụp xong tôi cho bạn bè xem. Bạn bè xem ảnh mà thích thì tôi cũng vui.",
+   "questions": [
+    {
+     "n": 61,
+     "q": "(    )에 들어갈 알맞은 것을 고르십시오.",
+     "options": [
+      "찍어서",
+      "찍지만",
+      "찍거나",
+      "찍으려고"
+     ],
+     "answer": 3,
+     "explain": "Mục đích \"để chụp ảnh\" → -(으)려고."
+    },
+    {
+     "n": 62,
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "저는 사진을 혼자 봅니다.",
+      "저는 사진기가 없습니다.",
+      "저는 사진 찍는 것을 좋아합니다.",
+      "저는 여행을 가지 않습니다."
+     ],
+     "answer": 2,
+     "explain": "Tôi thích chụp ảnh, đi du lịch mang máy ảnh, chia ảnh cho bạn bè."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 읽고 물음에 답하십시오.",
+   "instructionVi": "Đọc và trả lời câu hỏi.",
+   "passage": "받는 사람: 한국어학당 학생들\n제목: 외국인 한국어 말하기 대회\n\n안녕하세요? 12월 10일 오후 2시에 학교 대강당에서 외국인 유학생 한국어 말하기 대회가 열립니다. 주제는 ‘한국에서 만난 사람’입니다. 대회에 나가고 싶은 학생은 11월 30일까지 이메일로 신청하십시오. 1등을 한 학생에게는 고향에 가는 비행기 표를 드립니다.",
+   "passageVi": "Người nhận: Học viên trường tiếng Hàn. Tiêu đề: Cuộc thi nói tiếng Hàn cho người nước ngoài. Xin chào. 2 giờ chiều 10/12, cuộc thi nói tiếng Hàn cho du học sinh nước ngoài tổ chức ở hội trường lớn. Chủ đề: \"Người tôi gặp ở Hàn Quốc\". Bạn nào muốn tham gia hãy đăng ký qua email trước 30/11. Người đạt giải nhất được tặng vé máy bay về quê.",
+   "questions": [
+    {
+     "n": 63,
+     "q": "왜 이 글을 썼는지 맞는 것을 고르십시오.",
+     "options": [
+      "한국어 수업 시간을 바꾸려고",
+      "한국어 말하기 대회를 안내하려고",
+      "한국어 책을 팔려고",
+      "선생님을 소개하려고"
+     ],
+     "answer": 1,
+     "explain": "Email thông báo cuộc thi nói tiếng Hàn."
+    },
+    {
+     "n": 64,
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "대회에 나가려면 미리 신청해야 합니다.",
+      "대회는 온라인으로 합니다.",
+      "대회에는 한국 사람만 나갈 수 있습니다.",
+      "대회에서 상을 받으면 돈을 내야 합니다."
+     ],
+     "answer": 0,
+     "explain": "Đăng ký đến 30/11 qua email. Đối tượng du học sinh nước ngoài, giải nhất có vé máy bay."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 읽고 물음에 답하십시오.",
+   "instructionVi": "Đọc và trả lời câu hỏi.",
+   "passage": "선인장은 키우기 쉬운 식물입니다. 물은 한 달에 한 번 정도만 주면 됩니다. 물을 너무 자주 주면 오히려 죽을 수 있습니다. 선인장은 햇빛을 좋아하기 때문에 창문 옆에 두는 것이 좋습니다. 이렇게 잘 키우면 선인장은 아주 (    ).",
+   "passageVi": "Xương rồng là cây dễ trồng. Tưới nước khoảng một tháng một lần là được. Tưới quá thường xuyên ngược lại có thể làm cây chết. Xương rồng thích ánh nắng nên đặt cạnh cửa sổ là tốt. Chăm tốt như vậy thì xương rồng (sống được rất lâu).",
+   "questions": [
+    {
+     "n": 65,
+     "q": "(    )에 들어갈 알맞은 것을 고르십시오.",
+     "options": [
+      "빨리 자랍니다",
+      "물을 많이 먹습니다",
+      "꽃이 피지 않습니다",
+      "오래 살 수 있습니다"
+     ],
+     "answer": 3,
+     "explain": "Câu trước nói chăm đúng cách; kết quả là cây \"sống lâu\"."
+    },
+    {
+     "n": 66,
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "선인장은 어두운 곳을 좋아합니다.",
+      "선인장은 키우기 어렵습니다.",
+      "선인장은 물을 자주 주지 않아도 됩니다.",
+      "선인장에는 매일 물을 줘야 합니다."
+     ],
+     "answer": 2,
+     "explain": "Xương rồng chỉ cần tưới 1 lần/tháng, thích nắng, dễ trồng."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 읽고 물음에 답하십시오.",
+   "instructionVi": "Đọc và trả lời câu hỏi.",
+   "passage": "우리 동네에서는 매달 첫째 주 토요일에 ‘나눔 시장’이 열립니다. 이 시장에서는 집에서 쓰지 않는 물건을 가지고 와서 다른 사람의 물건과 (    ). 입장료는 없습니다. 아이들 옷이나 장난감, 책이 특히 인기가 많습니다.",
+   "passageVi": "Ở khu tôi, \"chợ chia sẻ\" mở vào thứ Bảy tuần đầu mỗi tháng. Ở chợ này, mang đồ không dùng ở nhà đến (có thể đổi lấy đồ của người khác). Không mất phí vào cửa. Quần áo trẻ em, đồ chơi, sách đặc biệt được ưa chuộng.",
+   "questions": [
+    {
+     "n": 67,
+     "q": "(    )에 들어갈 알맞은 것을 고르십시오.",
+     "options": [
+      "물건을 비싸게 팝니다",
+      "물건을 바꿔 쓸 수 있습니다",
+      "새 물건만 삽니다",
+      "물건을 버립니다"
+     ],
+     "answer": 1,
+     "explain": "Chợ trao đổi đồ cũ: mang đồ không dùng đến để đổi → có thể đổi đồ cho nhau."
+    },
+    {
+     "n": 68,
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "이 시장은 한 달에 한 번 열립니다.",
+      "이 시장에서는 새 물건만 팝니다.",
+      "이 시장은 평일에 열립니다.",
+      "이 시장에 가려면 돈을 내야 합니다."
+     ],
+     "answer": 0,
+     "explain": "Chợ mở vào thứ Bảy đầu tiên mỗi tháng; vào cửa miễn phí; bán đồ cũ."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 읽고 물음에 답하십시오.",
+   "instructionVi": "Đọc và trả lời câu hỏi.",
+   "passage": "3년 전 한국에 처음 왔을 때 공항에서 길을 잃었습니다. 그때 한 한국 학생이 저를 도와주었습니다. 그 학생은 저를 기숙사까지 데려다주었습니다. 그 친구를 (    ) 저는 한국어를 거의 못했습니다. 그런데 지금은 가장 친한 친구가 되었습니다. 우리는 지금도 매주 만나서 같이 밥을 먹습니다.",
+   "passageVi": "3 năm trước, lần đầu sang Hàn tôi bị lạc ở sân bay. Lúc đó một sinh viên Hàn giúp tôi, đưa tôi về tận ký túc xá. (Khi lần đầu gặp) người bạn ấy tôi gần như không nói được tiếng Hàn. Nhưng giờ chúng tôi đã thành bạn thân nhất. Đến giờ tuần nào chúng tôi cũng gặp nhau ăn cơm.",
+   "questions": [
+    {
+     "n": 69,
+     "q": "(    )에 들어갈 알맞은 것을 고르십시오.",
+     "options": [
+      "이사를 할 때",
+      "시험을 볼 때",
+      "회사에 들어갈 때",
+      "처음 만났을 때"
+     ],
+     "answer": 3,
+     "explain": "Câu chuyện về lần đầu gặp người bạn ở sân bay → \"khi lần đầu gặp\"."
+    },
+    {
+     "n": 70,
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "저는 그 친구를 다시 만나지 못했습니다.",
+      "그 친구는 저에게 길을 물었습니다.",
+      "저는 지금도 그 친구와 자주 만납니다.",
+      "저는 공항에서 일합니다."
+     ],
+     "answer": 2,
+     "explain": "Đến giờ hai người vẫn là bạn thân, gặp nhau hằng tuần. Người bạn chỉ đường cho tôi."
+    }
+   ]
+  }
+ ]
+}
