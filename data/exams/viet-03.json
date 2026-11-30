@@ -1,0 +1,153 @@
+{
+ "id": "viet-03",
+ "title": "Đề thi thử Viết số 3",
+ "part": "viet",
+ "topik": 2,
+ "minutes": 50,
+ "note": "Đề tự soạn theo cấu trúc phần Viết TOPIK II (câu 51–54, 50 phút, 100 điểm). Hana Dul không chấm tự động bài viết: bạn so với đáp án và bài mẫu rồi tự chấm theo tiêu chí.",
+ "sets": [
+  {
+   "instruction": "다음 글의 ㉠과 ㉡에 들어갈 말을 각각 한 문장으로 쓰십시오.",
+   "instructionVi": "Viết mỗi chỗ ㉠, ㉡ một câu phù hợp.",
+   "questions": [
+    {
+     "n": 51,
+     "kind": "fill",
+     "points": 10,
+     "passage": "<동아리 회원 모집>\n저희 ‘한국 요리 동아리’에서 새 회원을 모집합니다. 요리를 처음 해 보는 사람도 괜찮습니다. 매주 금요일 저녁에 모여서 ( ㉠ ). 만든 음식은 다 같이 나누어 먹습니다. 관심이 있는 분은 ( ㉡ ). 신청은 이번 달 말까지 받습니다.",
+     "passageVi": "<Tuyển thành viên câu lạc bộ> CLB \"Nấu ăn Hàn Quốc\" tuyển thành viên mới. Người chưa nấu ăn bao giờ cũng được. Tối thứ Sáu hằng tuần chúng tôi họp và (㉠ cùng nấu món Hàn). Món làm xong cả nhóm cùng chia nhau ăn. Ai quan tâm thì (㉡ hãy gửi email/đăng ký). Nhận đăng ký đến cuối tháng này.",
+     "blanks": [
+      {
+       "mark": "㉠",
+       "answers": [
+        "한국 요리를 같이 만듭니다",
+        "함께 한국 음식을 만듭니다",
+        "한국 음식을 만듭니다",
+        "같이 한국 요리를 배웁니다",
+        "한국 요리를 함께 배웁니다"
+       ]
+      },
+      {
+       "mark": "㉡",
+       "answers": [
+        "동아리 방으로 오십시오",
+        "신청해 주십시오",
+        "신청해 주세요",
+        "이메일로 신청해 주십시오",
+        "동아리 방으로 와 주세요",
+        "연락해 주십시오"
+       ]
+      }
+     ],
+     "explain": "㉠: CLB nấu ăn, họp tối thứ Sáu + câu sau \"món làm xong cùng ăn\" → cùng nấu/học món Hàn. ㉡: \"관심이 있는 분은\" + câu sau về hạn đăng ký → hãy đăng ký/liên lạc. Dùng đuôi -(스)ㅂ니다, -(으)십시오 như thông báo."
+    }
+   ]
+  },
+  {
+   "instruction": "다음 글의 ㉠과 ㉡에 들어갈 말을 각각 한 문장으로 쓰십시오.",
+   "instructionVi": "Viết mỗi chỗ ㉠, ㉡ một câu phù hợp.",
+   "questions": [
+    {
+     "n": 52,
+     "kind": "fill",
+     "points": 10,
+     "passage": "나무는 자라면서 해마다 하나씩 나이테를 만든다. 나이테의 간격은 그해의 날씨에 따라 달라진다. 비가 많이 오고 따뜻한 해에는 나무가 잘 자라기 때문에 ( ㉠ ). 반대로 춥고 비가 적게 온 해에는 간격이 좁다. 그래서 나이테를 보면 ( ㉡ ).",
+     "passageVi": "Cây lớn lên mỗi năm tạo một vòng tuổi. Khoảng cách vòng tuổi khác nhau tùy thời tiết năm đó. Năm mưa nhiều, ấm áp cây lớn tốt nên (㉠ khoảng cách vòng tuổi rộng). Ngược lại năm lạnh, ít mưa thì khoảng cách hẹp. Vì vậy nhìn vòng tuổi (㉡ có thể biết thời tiết của các năm đã qua).",
+     "blanks": [
+      {
+       "mark": "㉠",
+       "answers": [
+        "나이테의 간격이 넓다",
+        "간격이 넓다",
+        "나이테의 간격이 넓어진다",
+        "간격이 넓어진다",
+        "나이테 사이가 넓다"
+       ]
+      },
+      {
+       "mark": "㉡",
+       "answers": [
+        "그해의 날씨를 알 수 있다",
+        "지난 날씨를 알 수 있다",
+        "과거의 날씨를 알 수 있다",
+        "그동안의 날씨를 알 수 있다",
+        "예전의 날씨를 짐작할 수 있다"
+       ]
+      }
+     ],
+     "explain": "Văn viết, đuôi -다. ㉠: đối với câu \"반대로 … 간격이 좁다\" → khoảng cách rộng. ㉡: \"그래서 나이테를 보면\" → có thể biết thời tiết các năm trước (-(으)ㄹ 수 있다)."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 참고하여 200~300자로 글을 쓰십시오. 단, 글의 제목은 쓰지 마십시오.",
+   "instructionVi": "Dựa vào thông tin sau, viết một đoạn 200–300 chữ. Không viết tiêu đề.",
+   "questions": [
+    {
+     "n": 53,
+     "kind": "chart",
+     "points": 30,
+     "minChars": 200,
+     "maxChars": 300,
+     "q": "다음은 ‘일회용 컵 사용의 변화’에 대한 조사 결과이다. 이 내용을 200~300자의 글로 쓰십시오.",
+     "data": "조사 기관: 한국환경연구원\n조사 대상: 성인 1,000명\n\n[하루 1개 이상 일회용 컵 사용]\n2020년 62% → 2026년 35%\n[개인 컵 사용]\n2020년 18% → 2026년 47%\n\n[변화 원인]\n• 카페의 개인 컵 할인 제도\n• 환경 문제에 대한 관심 증가",
+     "dataVi": "Cơ quan: Viện nghiên cứu môi trường Hàn Quốc. Đối tượng: 1.000 người trưởng thành. Dùng từ 1 cốc dùng một lần/ngày trở lên: 2020 là 62% → 2026 là 35%. Dùng cốc cá nhân: 18% → 47%. Nguyên nhân: quán cà phê giảm giá khi mang cốc riêng; quan tâm vấn đề môi trường tăng.",
+     "sample": "한국환경연구원에서 성인 1,000명을 대상으로 일회용 컵 사용에 대해 조사하였다. 하루에 일회용 컵을 한 개 이상 사용하는 사람은 2020년 62%였으나 2026년에는 35%로 줄어들었다. 반면 개인 컵을 사용하는 사람은 같은 기간 18%에서 47%로 크게 늘었다. 이러한 변화의 원인으로는 카페의 개인 컵 할인 제도와 환경 문제에 대한 관심 증가를 들 수 있다. 앞으로도 개인 컵을 사용하는 사람은 계속 늘어날 것으로 보인다.",
+     "rubric": [
+      {
+       "label": "Nội dung",
+       "points": 7,
+       "desc": "Nêu đủ: cơ quan, đối tượng; hai chỉ số và xu hướng ngược nhau (giảm/tăng); hai nguyên nhân. Có thể thêm một câu triển vọng ngắn, không thêm ý kiến cá nhân."
+      },
+      {
+       "label": "Bố cục",
+       "points": 7,
+       "desc": "Mở đầu giới thiệu khảo sát/chủ đề → trình bày số liệu, so sánh → lý do hoặc triển vọng. Có từ nối hợp lý."
+      },
+      {
+       "label": "Ngôn ngữ",
+       "points": 16,
+       "desc": "Văn viết đuôi -다 (không dùng -아요/-습니다), ngữ pháp và từ vựng đa dạng, đúng chính tả, đủ 200–300 chữ."
+      }
+     ],
+     "tips": "Mẫu câu: ~을/를 대상으로 조사하였다 · ~였으나 ~(으)로 줄어들었다 · 반면 · 같은 기간 ~에서 ~(으)로 늘었다 · ~의 원인으로는 ~을/를 들 수 있다."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 주제로 하여 자신의 생각을 600~700자로 글을 쓰십시오. 단, 문제를 그대로 옮겨 쓰지 마십시오.",
+   "instructionVi": "Viết bài nêu suy nghĩ của bạn về chủ đề sau, 600–700 chữ. Không chép lại đề bài.",
+   "questions": [
+    {
+     "n": 54,
+     "kind": "essay",
+     "points": 50,
+     "minChars": 600,
+     "maxChars": 700,
+     "q": "인공지능 기술이 빠르게 발전하고 있다. 아래의 내용을 중심으로 ‘인공지능과 우리의 생활’에 대한 자신의 생각을 쓰라.",
+     "data": "• 인공지능은 우리 생활에 어떤 도움을 주는가?\n• 인공지능 때문에 생길 수 있는 문제는 무엇인가?\n• 이러한 문제를 줄이기 위해 어떤 노력이 필요한가?",
+     "dataVi": "• Trí tuệ nhân tạo giúp ích gì cho cuộc sống? • Có thể sinh ra vấn đề gì vì trí tuệ nhân tạo? • Cần nỗ lực gì để giảm các vấn đề đó?",
+     "sample": "최근 인공지능 기술이 빠르게 발전하면서 우리 생활의 많은 부분이 달라지고 있다. 이제 인공지능은 길 안내나 번역뿐만 아니라 글쓰기, 의료, 교육 등 다양한 분야에서 활용되고 있다.\n인공지능이 주는 가장 큰 도움은 시간과 노력을 줄여 준다는 것이다. 사람이 오랫동안 해야 했던 반복적인 일을 인공지능이 대신하면서 사람은 더 창의적인 일에 집중할 수 있게 되었다. 예를 들어 회의 내용을 자동으로 정리해 주는 프로그램 덕분에 직장인들은 정리에 쓰던 시간을 아낄 수 있다. 또한 의료 분야에서는 인공지능이 사진을 분석해 질병을 일찍 발견하는 데 도움을 주기도 한다.\n그러나 문제점도 있다. 먼저 인공지능이 사람의 일자리를 빼앗을 수 있다는 걱정이 크다. 그리고 사람들이 인공지능에 지나치게 의존하면 스스로 생각하고 판단하는 능력이 약해질 수 있다. 인공지능이 틀린 정보를 사실처럼 말하는 경우도 있어서 주의가 필요하다.\n이러한 문제를 줄이려면 사회와 개인이 함께 노력해야 한다. 정부는 일자리를 잃은 사람들이 새로운 기술을 배울 수 있도록 교육 기회를 늘려야 한다. 개인은 인공지능이 준 답을 그대로 믿기보다 다시 확인하는 습관을 가져야 한다. 인공지능은 사람을 대신하는 것이 아니라 사람을 돕는 도구라는 점을 잊지 말아야 할 것이다.",
+     "rubric": [
+      {
+       "label": "Nội dung",
+       "points": 12,
+       "desc": "Trả lời đủ cả 3 câu hỏi gợi ý, mỗi ý có lý do hoặc ví dụ cụ thể, bám đúng chủ đề."
+      },
+      {
+       "label": "Bố cục",
+       "points": 12,
+       "desc": "Có mở bài – thân bài – kết bài, chia đoạn rõ, từ nối hợp lý (먼저, 또한, 그러나, 따라서)."
+      },
+      {
+       "label": "Ngôn ngữ",
+       "points": 26,
+       "desc": "Văn viết đuôi -다, ngữ pháp trung–cao cấp đa dạng, từ vựng phù hợp, ít lỗi chính tả, đủ 600–700 chữ."
+      }
+     ],
+     "tips": "Dàn ý: Mở bài (AI phát triển, có mặt nhiều lĩnh vực) → Lợi ích (2 ý + ví dụ) → Vấn đề (2–3 ý) → Nỗ lực của xã hội và cá nhân → Kết luận (AI là công cụ hỗ trợ con người)."
+    }
+   ]
+  }
+ ]
+}

@@ -1,4 +1,4 @@
-/* Đề thi thử TOPIK II (phần Đọc, phần Nghe và phần Viết 51–54): làm như thi thật, có tính giờ, nộp bài xem điểm và giải thích.
+/* Đề thi thử TOPIK I (Nghe, Đọc) và TOPIK II (Đọc, Nghe, Viết 51–54): làm như thi thật, có tính giờ, nộp bài xem điểm và giải thích.
    Miễn phí, không cần đăng nhập. Giờ đếm và chấm điểm ngay trên máy; bài đang làm lưu ở localStorage
    (tải lại trang, đóng tab vẫn đếm tiếp). Kết quả lưu vào tiến độ (hanadul:v2 → exams), đăng nhập thì đồng bộ theo.
    Phần Nghe: phát file âm thanh thu sẵn (ex.audio, giọng Google Chirp 3 HD, tạo bằng tools/tts/gen_audio.py); đề chưa có file
@@ -51,6 +51,17 @@
   }
   function isViet(ex) { return ex && ex.part === 'viet'; }
   function isNghe(ex) { return ex && ex.part === 'nghe'; }
+  // Cấp đề: trường topik (1 hoặc 2) trong file đề và index.json, thiếu thì coi là TOPIK II.
+  function lvName(ex) { return ex && ex.topik === 1 ? 'TOPIK I' : 'TOPIK II'; }
+  // Điểm phần trắc nghiệm: TOPIK II mỗi câu 2 điểm (50 câu = 100); TOPIK I quy đổi về thang 100 theo số câu đúng.
+  function mcMax(ex, total) { return ex.topik === 1 ? 100 : total * 2; }
+  function mcPts(ex, right, total) { return ex.topik === 1 ? Math.round(right * 100 / total) : right * 2; }
+  function ptsRule(ex, total) {
+    return ex.topik === 1 ? 'Điểm quy đổi về thang 100 theo số câu đúng (đề thật mỗi câu 2–4 điểm)' : 'Mỗi câu đúng 2 điểm (tối đa ' + total * 2 + ')';
+  }
+  var LIST_TITLE = 'Đề thi thử TOPIK';
+  // Trang chính thức của Viện NIIED có đề thi các kỳ trước (mục 학습자료 › 기출문제), chỉ dẫn link, không chép đề.
+  var OFFICIAL_URL = 'https://www.topik.go.kr/';
   // Phần Nghe: mỗi bộ câu có lời thoại (lines) do giọng đọc của trình duyệt phát; khi làm bài mỗi đoạn nghe tối đa ex.plays lần.
   function maxPlays(ex) { return ex.plays || 2; }
   function audioBox(ex, st, si, used, review) {
@@ -161,26 +172,34 @@
 
   function hero(title, sub, ko) {
     return '<div class="lesson-hero exam-hero" data-ko="' + esc(ko || '모의고사') + '"><div class="crumbs"><a href="#/">Trang chủ</a>' +
-      (title !== 'Đề thi thử TOPIK II' ? ' / <a href="#/thi-thu">Đề thi thử</a>' : '') + '</div>' +
+      (title !== LIST_TITLE ? ' / <a href="#/thi-thu">Đề thi thử</a>' : '') + '</div>' +
       '<h1><span class="emoji">📝</span>' + esc(title) + '</h1>' + (sub ? '<p>' + sub + '</p>' : '') + '</div>';
   }
   function store() { var s = L().readStore(); s.exams = s.exams || {}; return s; }
 
   // ---------- danh sách đề ----------
+  function examItem(e, s, run) {
+    var r = s.exams[e.id];
+    var status = run && run.id === e.id ? '<span class="tag doing">⏱ Đang làm dở</span>'
+      : r ? '<span class="tag ok">Cao nhất ' + (r.best || 0) + '/' + (e.part === 'viet' ? 100 : e.count) + '</span>' : '<span class="tag">Chưa làm</span>';
+    return '<li><a class="exam-item" href="#/thi-thu/' + esc(e.id) + '" data-exam="' + esc(e.id) + '"><span class="emoji" aria-hidden="true">' + esc(e.icon || '📖') + '</span>' +
+      '<span class="exam-item-body"><b>' + esc(e.title) + '</b><br><span class="muted">' + e.count + ' câu · ' + e.minutes + ' phút' + (e.level ? ' · ' + esc(e.level) : '') + '</span></span>' + status + '</a></li>';
+  }
   function renderList(app) {
-    document.title = 'Đề thi thử TOPIK II – Hana Dul';
+    document.title = LIST_TITLE + ' – Hana Dul';
     loadList().then(function (idx) {
       var s = store(), run = readRun();
-      var h = '<div class="container narrow">' + hero('Đề thi thử TOPIK II', 'Làm như thi thật: tính giờ, nộp bài, xem điểm và giải thích từng câu. Miễn phí, không cần đăng nhập.') +
-        '<ul class="exam-list">';
-      idx.exams.forEach(function (e) {
-        var r = s.exams[e.id];
-        var status = run && run.id === e.id ? '<span class="tag doing">⏱ Đang làm dở</span>'
-          : r ? '<span class="tag ok">Cao nhất ' + (r.best || 0) + '/' + (e.part === 'viet' ? 100 : e.count) + '</span>' : '<span class="tag">Chưa làm</span>';
-        h += '<li><a class="exam-item" href="#/thi-thu/' + esc(e.id) + '" data-exam="' + esc(e.id) + '"><span class="emoji" aria-hidden="true">' + esc(e.icon || '📖') + '</span>' +
-          '<span class="exam-item-body"><b>' + esc(e.title) + '</b><br><span class="muted">' + e.count + ' câu · ' + e.minutes + ' phút' + (e.level ? ' · ' + esc(e.level) : '') + '</span></span>' + status + '</a></li>';
+      var h = '<div class="container narrow">' + hero(LIST_TITLE, 'Làm như thi thật: tính giờ, nộp bài, xem điểm và giải thích từng câu. Miễn phí, không cần đăng nhập.');
+      [{ lv: 1, name: 'TOPIK I', sub: 'Cấp 1–2 · Nghe 30 câu, Đọc 40 câu' }, { lv: 2, name: 'TOPIK II', sub: 'Cấp 3–6 · Nghe 50 câu, Viết 4 câu, Đọc 50 câu' }].forEach(function (g) {
+        var list = idx.exams.filter(function (e) { return (e.topik || 2) === g.lv; });
+        if (!list.length) return;
+        h += '<section class="exam-group" data-topik="' + g.lv + '"><h2>' + g.name + ' <span class="muted small">' + g.sub + '</span></h2><ul class="exam-list">' +
+          list.map(function (e) { return examItem(e, s, run); }).join('') + '</ul></section>';
       });
-      h += '</ul><p class="muted small-note">Đề do Hana Dul tự soạn theo cấu trúc đề TOPIK II, không phải đề thi chính thức. Phần Viết: bạn tự chấm theo đáp án, tiêu chí và bài mẫu. Phần Nghe: âm thanh là giọng đọc AI thu sẵn, máy không tải được thì dùng giọng đọc của trình duyệt.</p></div>';
+      h += '<section class="panel exam-official" id="examOfficial"><h2>📂 Đề thi thật các kỳ trước</h2>' +
+        '<p>Viện Giáo dục Quốc tế Quốc gia Hàn Quốc (NIIED) công bố miễn phí đề thi TOPIK I, II của một số kỳ trước kèm đáp án và file nghe. Đề có bản quyền của NIIED nên Hana Dul không đăng lại, bạn tải trực tiếp ở trang chính thức: mục <span class="ko">학습자료</span> › <span class="ko">기출문제</span>.</p>' +
+        '<p><a class="btn ghost small" id="officialLink" href="' + OFFICIAL_URL + '" target="_blank" rel="noopener">Mở topik.go.kr ↗</a></p></section>';
+      h += '<p class="muted small-note">Đề do Hana Dul tự soạn theo cấu trúc đề TOPIK, không phải đề thi chính thức. Phần Viết: bạn tự chấm theo đáp án, tiêu chí và bài mẫu. Phần Nghe: âm thanh là giọng đọc AI thu sẵn, máy không tải được thì dùng giọng đọc của trình duyệt.</p></div>';
       app.innerHTML = h;
     }).catch(function (err) { failMsg(app, err); });
   }
@@ -202,7 +221,7 @@
           (ex.audio
             ? '<li>🎙️ Âm thanh là giọng đọc AI tự nhiên thu sẵn (giọng nam, giọng nữ riêng), không có tiếng động như đề thật. Mất mạng giữa chừng thì đoạn chưa tải sẽ đọc bằng giọng của trình duyệt.</li>'
             : '<li>🤖 Âm thanh là giọng đọc có sẵn của trình duyệt (miễn phí, không cần tải). Nghe sẽ hơi máy móc và không có tiếng động như đề thật; máy chưa có giọng tiếng Hàn thì hãy cài thêm (Android: Cài đặt › Chuyển văn bản thành giọng nói; iPhone: Cài đặt › Trợ năng › Nội dung được đọc).</li>') +
-          '<li>📤 Hết giờ bài tự nộp. Mỗi câu đúng 2 điểm (tối đa ' + total * 2 + '). Nộp xong xem lời thoại, bản dịch, giải thích và nghe lại thoải mái.</li>' +
+          '<li>📤 Hết giờ bài tự nộp. ' + ptsRule(ex, total) + '. Nộp xong xem lời thoại, bản dịch, giải thích và nghe lại thoải mái.</li>' +
           '<li id="ttsCheck" class="muted"></li>'
         : isViet(ex)
         ? '<li>✍️ Gõ câu trả lời vào ô (bàn phím tiếng Hàn). Gõ tới đâu tự lưu tới đó, có đếm số chữ.</li>' +
@@ -210,7 +229,7 @@
           '<li>🎯 Thang 100 điểm: câu 51, 52 mỗi câu 10 điểm (máy so với đáp án mẫu), câu 53 30 điểm, câu 54 50 điểm: bạn tự chấm theo tiêu chí và bài mẫu sau khi nộp.</li>'
         : '<li>✅ Bấm chọn ① ② ③ ④, bấm lại để bỏ chọn. Chọn xong tự lưu.</li>' +
           '<li>📤 Hết giờ bài tự nộp. Câu bỏ trống tính là sai.</li>' +
-          '<li>🎯 Mỗi câu đúng 2 điểm (tối đa ' + total * 2 + '). Nộp xong xem đáp án, giải thích và bản dịch từng đoạn.</li>') + '</ul>';
+          '<li>🎯 ' + ptsRule(ex, total) + '. Nộp xong xem đáp án, giải thích và bản dịch từng đoạn.</li>') + '</ul>';
     if (ex.note) h += '<p class="muted small-note">' + esc(ex.note) + '</p>';
     if (run && run.id === ex.id && Date.now() >= run.deadline) { location.replace('#/thi-thu/' + ex.id + '/lam'); return; }
     var other = run && run.id !== ex.id;
@@ -413,7 +432,7 @@
     if (f && f.timeUp) h += '<p class="form-msg bad" id="timeUpMsg" role="status">⏰ Hết giờ, bài đã tự động nộp.</p>';
     h += '<div class="panel exam-score"><div class="big-emoji">' + (pct >= 80 ? '🏆' : pct >= 60 ? '🎉' : '💪') + '</div>' +
       '<h2><span id="scoreRight">' + right + '</span>/' + total + ' câu đúng</h2>' +
-      '<p class="muted">Điểm: <b>' + right * 2 + '/' + total * 2 + '</b> · Thời gian làm: ' + mins(r.secs || 0) + ' / ' + ex.minutes + ' phút · Cao nhất: ' + r.best + '/' + total + '</p>' +
+      '<p class="muted">Điểm: <b id="scorePts">' + mcPts(ex, right, total) + '/' + mcMax(ex, total) + '</b> · Thời gian làm: ' + mins(r.secs || 0) + ' / ' + ex.minutes + ' phút · Cao nhất: ' + r.best + '/' + total + '</p>' +
       '<div class="result-grid"><div class="rbox acc"><b>' + right + '</b><span>✅ Đúng</span></div>' +
       '<div class="rbox fire"><b>' + wrong + '</b><span>❌ Sai</span></div>' +
       '<div class="rbox xp"><b>' + (f ? '+' + f.xp : blank) + '</b><span>' + (f ? '⭐ XP' : '⬜ Bỏ trống') + '</span></div></div>';
@@ -456,8 +475,8 @@
     });
     app.innerHTML = h + '</div></div>';
     bindShare(app, function () {
-      return { kind: 'thi-thu', emoji: pct >= 80 ? '🏆' : pct >= 60 ? '🎉' : '💪', kicker: 'Đề thi thử TOPIK II · ' + (isNghe(ex) ? 'Nghe' : 'Đọc'), title: ex.title,
-        big: right + '/' + total, bigLabel: 'câu đúng · ' + right * 2 + '/' + total * 2 + ' điểm', stats: [['⏱', mins(r.secs || 0)], ['🎯', pct + '%']] };
+      return { kind: 'thi-thu', emoji: pct >= 80 ? '🏆' : pct >= 60 ? '🎉' : '💪', kicker: 'Đề thi thử ' + lvName(ex) + ' · ' + (isNghe(ex) ? 'Nghe' : 'Đọc'), title: ex.title,
+        big: right + '/' + total, bigLabel: 'câu đúng · ' + mcPts(ex, right, total) + '/' + mcMax(ex, total) + ' điểm', stats: [['⏱', mins(r.secs || 0)], ['🎯', pct + '%']] };
     });
     app.querySelector('.exam-review').addEventListener('click', function (e) {
       var rb = e.target.closest('[data-replay]');
@@ -683,7 +702,7 @@
     bindShare(app, function () {
       var cur = store().exams[ex.id] || r;
       var sc3 = vietScore(ex, cur.texts || {}, cur.self || {});
-      return { kind: 'thi-thu', emoji: '✍️', kicker: 'Đề thi thử TOPIK II · Viết', title: ex.title,
+      return { kind: 'thi-thu', emoji: '✍️', kicker: 'Đề thi thử ' + lvName(ex) + ' · Viết', title: ex.title,
         big: sc3.pts + '/' + max, bigLabel: 'điểm' + (sc3.pending ? ' (còn ' + sc3.pending + ' mục chưa tự chấm)' : ' tự chấm'), stats: [['⏱', mins(cur.secs || 0)]] };
     });
 
@@ -730,6 +749,6 @@
         '<span><span class="label">Đề thi thử đang làm dở · còn ' + fmt(run.deadline - Date.now()) + '</span><br><span class="title">Làm tiếp</span></span><span class="go">→</span></a>';
     }
     return '<a class="continue exam-card" href="#/thi-thu"><span class="emoji">📝</span>' +
-      '<span><span class="label">Mới · miễn phí</span><br><span class="title">Đề thi thử TOPIK II có tính giờ</span></span><span class="go">→</span></a>';
+      '<span><span class="label">Mới · miễn phí</span><br><span class="title">Đề thi thử TOPIK I, II có tính giờ</span></span><span class="go">→</span></a>';
   };
 })();

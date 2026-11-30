@@ -7,13 +7,25 @@
    "icon": "📖",
    "minutes": 70,
    "count": 50,
-   "level": "TOPIK II · Đọc"
+   "level": "TOPIK II · Đọc",
+   "topik": 2
   },
   {
    "id": "doc-02",
    "title": "Đề thi thử Đọc số 2",
    "part": "doc",
    "icon": "📗",
+   "minutes": 70,
+   "count": 50,
+   "level": "TOPIK II · Đọc",
+   "topik": 2
+  },
+  {
+   "id": "doc-03",
+   "title": "Đề thi thử Đọc số 3",
+   "part": "doc",
+   "topik": 2,
+   "icon": "📘",
    "minutes": 70,
    "count": 50,
    "level": "TOPIK II · Đọc"
@@ -25,7 +37,18 @@
    "icon": "🎧",
    "minutes": 35,
    "count": 30,
-   "level": "TOPIK II · Nghe (rút gọn)"
+   "level": "TOPIK II · Nghe (rút gọn)",
+   "topik": 2
+  },
+  {
+   "id": "nghe-02",
+   "title": "Đề thi thử Nghe số 2",
+   "part": "nghe",
+   "topik": 2,
+   "icon": "🎧",
+   "minutes": 60,
+   "count": 50,
+   "level": "TOPIK II · Nghe"
   },
   {
    "id": "viet-01",
@@ -34,7 +57,48 @@
    "icon": "✍️",
    "minutes": 50,
    "count": 4,
+   "level": "TOPIK II · Viết (câu 51–54)",
+   "topik": 2
+  },
+  {
+   "id": "viet-02",
+   "title": "Đề thi thử Viết số 2",
+   "part": "viet",
+   "topik": 2,
+   "icon": "✍️",
+   "minutes": 50,
+   "count": 4,
    "level": "TOPIK II · Viết (câu 51–54)"
+  },
+  {
+   "id": "viet-03",
+   "title": "Đề thi thử Viết số 3",
+   "part": "viet",
+   "topik": 2,
+   "icon": "✍️",
+   "minutes": 50,
+   "count": 4,
+   "level": "TOPIK II · Viết (câu 51–54)"
+  },
+  {
+   "id": "t1-nghe-01",
+   "title": "Đề thi thử Nghe TOPIK I số 1",
+   "part": "nghe",
+   "topik": 1,
+   "icon": "🎧",
+   "minutes": 40,
+   "count": 30,
+   "level": "TOPIK I · Nghe"
+  },
+  {
+   "id": "t1-doc-01",
+   "title": "Đề thi thử Đọc TOPIK I số 1",
+   "part": "doc",
+   "topik": 1,
+   "icon": "📖",
+   "minutes": 60,
+   "count": 40,
+   "level": "TOPIK I · Đọc"
   }
  ]
 }

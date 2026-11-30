@@ -1,0 +1,154 @@
+{
+ "id": "viet-02",
+ "title": "Đề thi thử Viết số 2",
+ "part": "viet",
+ "topik": 2,
+ "minutes": 50,
+ "note": "Đề tự soạn theo cấu trúc phần Viết TOPIK II (câu 51–54, 50 phút, 100 điểm). Hana Dul không chấm tự động bài viết: bạn so với đáp án và bài mẫu rồi tự chấm theo tiêu chí.",
+ "sets": [
+  {
+   "instruction": "다음 글의 ㉠과 ㉡에 들어갈 말을 각각 한 문장으로 쓰십시오.",
+   "instructionVi": "Viết mỗi chỗ ㉠, ㉡ một câu phù hợp.",
+   "questions": [
+    {
+     "n": 51,
+     "kind": "fill",
+     "points": 10,
+     "passage": "<분실물을 찾습니다>\n어제 오후 3시쯤 학생 식당에서 검은색 지갑을 잃어버렸습니다. 지갑 안에는 학생증과 가족 사진이 들어 있습니다. 저에게는 아주 소중한 사진이라서 꼭 찾고 싶습니다. 혹시 지갑을 ( ㉠ ). 제 전화번호는 010-1234-5678입니다. 찾아 주시는 분께는 ( ㉡ ).",
+     "passageVi": "<Tìm đồ thất lạc> Khoảng 3 giờ chiều hôm qua tôi đánh rơi chiếc ví đen ở căng tin sinh viên. Trong ví có thẻ sinh viên và ảnh gia đình. Tấm ảnh rất quý với tôi nên tôi rất muốn tìm lại. Nếu ai (㉠ nhặt được ví thì xin liên lạc với tôi). Số điện thoại của tôi là 010-1234-5678. Ai tìm giúp tôi (㉡ tôi sẽ hậu tạ/cảm ơn).",
+     "blanks": [
+      {
+       "mark": "㉠",
+       "answers": [
+        "보신 분은 연락해 주십시오",
+        "보신 분은 연락해 주세요",
+        "주우신 분은 연락해 주십시오",
+        "주우신 분은 연락해 주세요",
+        "보신 분은 저에게 연락해 주세요",
+        "주우신 분은 저에게 연락해 주세요"
+       ]
+      },
+      {
+       "mark": "㉡",
+       "answers": [
+        "사례하겠습니다",
+        "꼭 사례하겠습니다",
+        "사례를 하겠습니다",
+        "감사의 선물을 드리겠습니다",
+        "사례금을 드리겠습니다"
+       ]
+      }
+     ],
+     "explain": "㉠: \"혹시\" + câu sau là số điện thoại → người nhặt được/nhìn thấy ví thì hãy liên lạc (-(으)신 분은 연락해 주십시오). ㉡: \"찾아 주시는 분께는\" → sẽ hậu tạ (사례하겠습니다). Thông báo dùng đuôi trang trọng -(스)ㅂ니다/-(으)십시오."
+    }
+   ]
+  },
+  {
+   "instruction": "다음 글의 ㉠과 ㉡에 들어갈 말을 각각 한 문장으로 쓰십시오.",
+   "instructionVi": "Viết mỗi chỗ ㉠, ㉡ một câu phù hợp.",
+   "questions": [
+    {
+     "n": 52,
+     "kind": "fill",
+     "points": 10,
+     "passage": "사람은 누구나 실수를 한다. 그런데 실수를 했을 때 어떤 태도를 보이느냐에 따라 결과는 크게 달라진다. 실수를 감추려고 하면 ( ㉠ ). 하지만 자신의 실수를 솔직하게 인정하면 오히려 다른 사람의 신뢰를 얻을 수 있다. 그러므로 실수를 했을 때는 ( ㉡ ).",
+     "passageVi": "Ai cũng mắc lỗi. Nhưng khi mắc lỗi, thái độ thế nào sẽ làm kết quả khác nhau rất nhiều. Nếu cố giấu lỗi thì (㉠ vấn đề có thể lớn hơn). Nhưng nếu thành thật thừa nhận lỗi thì ngược lại còn được người khác tin tưởng. Vì vậy khi mắc lỗi (㉡ nên thành thật thừa nhận).",
+     "blanks": [
+      {
+       "mark": "㉠",
+       "answers": [
+        "문제가 더 커질 수 있다",
+        "문제가 더 커질 수도 있다",
+        "더 큰 문제가 생길 수 있다",
+        "문제가 더 커지게 된다",
+        "신뢰를 잃을 수 있다",
+        "다른 사람의 신뢰를 잃게 된다"
+       ]
+      },
+      {
+       "mark": "㉡",
+       "answers": [
+        "솔직하게 인정하는 것이 좋다",
+        "솔직하게 인정해야 한다",
+        "실수를 솔직하게 인정하는 것이 좋다",
+        "실수를 솔직하게 인정해야 한다",
+        "숨기지 말고 인정해야 한다"
+       ]
+      }
+     ],
+     "explain": "Văn viết, đuôi -다. ㉠: đối lập với câu sau \"thừa nhận thì được tin tưởng\" → giấu lỗi thì vấn đề lớn thêm/mất lòng tin. ㉡: \"그러므로\" tóm kết luận → nên thành thật thừa nhận (-는 것이 좋다 / -아/어야 한다)."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 참고하여 200~300자로 글을 쓰십시오. 단, 글의 제목은 쓰지 마십시오.",
+   "instructionVi": "Dựa vào thông tin sau, viết một đoạn 200–300 chữ. Không viết tiêu đề.",
+   "questions": [
+    {
+     "n": 53,
+     "kind": "chart",
+     "points": 30,
+     "minChars": 200,
+     "maxChars": 300,
+     "q": "다음은 ‘한국을 방문한 외국인 관광객 수의 변화’에 대한 자료이다. 이 내용을 200~300자의 글로 쓰십시오.",
+     "data": "조사 기관: 한국관광공사\n\n[외국인 관광객 수]\n2016년 1,700만 명 → 2020년 250만 명 → 2025년 1,850만 명\n\n[증가 원인]\n• 한국 드라마·음악의 인기\n• 비자 발급 절차 간편화\n\n[전망] 2030년 2,500만 명 예상",
+     "dataVi": "Cơ quan: Tổng cục Du lịch Hàn Quốc. Số khách du lịch nước ngoài: 2016 là 17 triệu → 2020 là 2,5 triệu → 2025 là 18,5 triệu. Nguyên nhân tăng: phim và nhạc Hàn được yêu thích; thủ tục cấp visa đơn giản hơn. Triển vọng: năm 2030 dự kiến 25 triệu.",
+     "sample": "한국관광공사의 조사에 따르면 한국을 방문한 외국인 관광객 수는 2016년 1,700만 명에서 2020년 250만 명으로 크게 감소하였다. 그러나 이후 다시 늘어나기 시작하여 2025년에는 1,850만 명으로 2016년보다 많아졌다. 이렇게 관광객이 증가한 원인은 한국 드라마와 음악의 인기가 높아지고 비자 발급 절차가 간편해졌기 때문이다. 이러한 추세가 계속된다면 2030년에는 관광객이 2,500만 명에 이를 것으로 예상된다.",
+     "rubric": [
+      {
+       "label": "Nội dung",
+       "points": 7,
+       "desc": "Nêu đủ: cơ quan khảo sát; số liệu 3 mốc (giảm rồi tăng lại); hai nguyên nhân; dự báo 2030. Không thêm ý kiến cá nhân."
+      },
+      {
+       "label": "Bố cục",
+       "points": 7,
+       "desc": "Mở đầu giới thiệu khảo sát/chủ đề → trình bày số liệu, so sánh → lý do hoặc triển vọng. Có từ nối hợp lý."
+      },
+      {
+       "label": "Ngôn ngữ",
+       "points": 16,
+       "desc": "Văn viết đuôi -다 (không dùng -아요/-습니다), ngữ pháp và từ vựng đa dạng, đúng chính tả, đủ 200–300 chữ."
+      }
+     ],
+     "tips": "Mẫu câu: ~에 따르면 · ~에서 ~(으)로 크게 감소하였다 · 다시 늘어나기 시작하여 · ~은/는 ~기 때문이다 · ~에 이를 것으로 예상된다."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 주제로 하여 자신의 생각을 600~700자로 글을 쓰십시오. 단, 문제를 그대로 옮겨 쓰지 마십시오.",
+   "instructionVi": "Viết bài nêu suy nghĩ của bạn về chủ đề sau, 600–700 chữ. Không chép lại đề bài.",
+   "questions": [
+    {
+     "n": 54,
+     "kind": "essay",
+     "points": 50,
+     "minChars": 600,
+     "maxChars": 700,
+     "q": "요즘 SNS를 사용하는 사람들이 많다. 아래의 내용을 중심으로 ‘SNS가 우리 생활에 미치는 영향’에 대한 자신의 생각을 쓰라.",
+     "data": "• SNS가 우리 생활에 주는 긍정적인 영향은 무엇인가?\n• SNS가 우리 생활에 주는 부정적인 영향은 무엇인가?\n• SNS를 올바르게 사용하기 위해서는 어떻게 해야 하는가?",
+     "dataVi": "• Ảnh hưởng tích cực của mạng xã hội đến cuộc sống là gì? • Ảnh hưởng tiêu cực là gì? • Phải làm thế nào để dùng mạng xã hội đúng cách?",
+     "sample": "최근 많은 사람들이 SNS를 통해 일상을 공유하고 다른 사람들과 소통한다. SNS는 우리 생활에 깊이 들어와 있지만 그 영향에 대해서는 의견이 나뉜다.\nSNS의 긍정적인 영향은 먼저 거리와 시간에 상관없이 사람들과 쉽게 연결될 수 있다는 것이다. 멀리 사는 가족이나 친구의 소식을 바로 알 수 있고, 같은 관심사를 가진 사람들과 정보를 나눌 수도 있다. 또한 개인이나 작은 가게도 SNS를 활용하여 적은 비용으로 자신을 알리고 손님을 모을 수 있다.\n반면 부정적인 영향도 적지 않다. 다른 사람의 화려한 모습만 보다 보면 자신의 삶과 비교하게 되어 우울함을 느끼기 쉽다. 그리고 확인되지 않은 정보가 빠르게 퍼져서 피해를 입는 사람이 생기기도 한다. 지나치게 많은 시간을 SNS에 쓰면 실제 사람들과의 관계가 소홀해질 수도 있다.\nSNS를 올바르게 사용하기 위해서는 먼저 사용 시간을 스스로 정하는 습관이 필요하다. 또한 정보를 공유하기 전에 사실인지 확인하고, 다른 사람의 개인 정보를 함부로 올리지 않아야 한다. 무엇보다 SNS 속 모습은 삶의 일부일 뿐이라는 점을 기억해야 한다. SNS는 잘 쓰면 편리한 도구가 되지만 잘못 쓰면 우리를 힘들게 만들 수 있으므로 현명하게 사용하는 태도가 필요하다.",
+     "rubric": [
+      {
+       "label": "Nội dung",
+       "points": 12,
+       "desc": "Trả lời đủ cả 3 câu hỏi gợi ý, mỗi ý có lý do hoặc ví dụ cụ thể, bám đúng chủ đề."
+      },
+      {
+       "label": "Bố cục",
+       "points": 12,
+       "desc": "Có mở bài – thân bài – kết bài, chia đoạn rõ, từ nối hợp lý (먼저, 또한, 그러나, 따라서)."
+      },
+      {
+       "label": "Ngôn ngữ",
+       "points": 26,
+       "desc": "Văn viết đuôi -다, ngữ pháp trung–cao cấp đa dạng, từ vựng phù hợp, ít lỗi chính tả, đủ 600–700 chữ."
+      }
+     ],
+     "tips": "Dàn ý: Mở bài (mạng xã hội phổ biến, ý kiến trái chiều) → Tích cực (2 ý) → Tiêu cực (2–3 ý) → Cách dùng đúng (2–3 việc cụ thể) → Kết luận."
+    }
+   ]
+  }
+ ]
+}
