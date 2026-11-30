@@ -1,0 +1,947 @@
+{
+  "id": "tc4-11",
+  "title": "Kết hôn",
+  "ko": "결혼",
+  "goal": "Nói về quan niệm hôn nhân, lễ cưới và cuộc sống gia đình; giả định “nếu như…”, phỏng đoán “chắc là… (nên)” và lo “sợ rằng…”.",
+  "vocab": [
+    {
+      "group": "Hôn nhân",
+      "words": [
+        [
+          "결혼",
+          "kết hôn, hôn nhân"
+        ],
+        [
+          "혼인",
+          "hôn nhân (từ trang trọng)"
+        ],
+        [
+          "연애결혼",
+          "kết hôn vì yêu nhau"
+        ],
+        [
+          "중매결혼",
+          "kết hôn qua mai mối"
+        ],
+        [
+          "기혼",
+          "đã lập gia đình"
+        ],
+        [
+          "독신",
+          "sống độc thân"
+        ],
+        [
+          "이혼",
+          "ly hôn"
+        ],
+        [
+          "결혼관",
+          "quan niệm về hôn nhân"
+        ],
+        [
+          "혼수",
+          "đồ cưới, của hồi môn"
+        ]
+      ]
+    },
+    {
+      "group": "Hẹn hò",
+      "words": [
+        [
+          "이상형",
+          "mẫu người lý tưởng"
+        ],
+        [
+          "배우자",
+          "vợ/chồng, người phối ngẫu"
+        ],
+        [
+          "신랑감",
+          "người đáng làm chồng"
+        ],
+        [
+          "신붓감",
+          "người đáng làm vợ"
+        ],
+        [
+          "사귀다",
+          "quen, hẹn hò với ai"
+        ],
+        [
+          "맞선을 보다",
+          "đi xem mắt"
+        ],
+        [
+          "데이트를 하다",
+          "hẹn hò, đi chơi riêng"
+        ],
+        [
+          "사랑하다",
+          "yêu"
+        ]
+      ]
+    },
+    {
+      "group": "Lễ cưới",
+      "words": [
+        [
+          "상견례",
+          "buổi ra mắt hai bên gia đình"
+        ],
+        [
+          "예식장",
+          "nhà hàng tổ chức lễ cưới"
+        ],
+        [
+          "청첩장",
+          "thiệp mời cưới"
+        ],
+        [
+          "축의금",
+          "tiền mừng cưới"
+        ],
+        [
+          "신랑",
+          "chú rể"
+        ],
+        [
+          "신부",
+          "cô dâu"
+        ],
+        [
+          "주례",
+          "người chủ hôn"
+        ],
+        [
+          "주례사",
+          "lời phát biểu của chủ hôn"
+        ],
+        [
+          "폐백",
+          "lễ lạy chào gia đình nhà chồng"
+        ],
+        [
+          "피로연",
+          "tiệc chiêu đãi sau lễ cưới"
+        ],
+        [
+          "하객",
+          "khách dự đám cưới"
+        ]
+      ]
+    },
+    {
+      "group": "Cuộc sống hôn nhân",
+      "words": [
+        [
+          "장인",
+          "bố vợ"
+        ],
+        [
+          "장모",
+          "mẹ vợ"
+        ],
+        [
+          "시아버지",
+          "bố chồng"
+        ],
+        [
+          "시어머니",
+          "mẹ chồng"
+        ],
+        [
+          "시댁",
+          "nhà chồng"
+        ],
+        [
+          "친정",
+          "nhà bố mẹ đẻ (của người vợ)"
+        ],
+        [
+          "자녀를 양육하다",
+          "nuôi dạy con cái"
+        ],
+        [
+          "낳다",
+          "đẻ, sinh ra"
+        ],
+        [
+          "출산하다",
+          "sinh nở"
+        ]
+      ]
+    },
+    {
+      "group": "Từ mới trong bài",
+      "words": [
+        [
+          "감소하다",
+          "giảm xuống (về số lượng)"
+        ],
+        [
+          "개방되다",
+          "được mở ra, cởi mở hơn"
+        ],
+        [
+          "개최하다",
+          "tổ chức (sự kiện)"
+        ],
+        [
+          "곤란하다",
+          "khó xử, khó khăn"
+        ],
+        [
+          "공동으로",
+          "một cách chung, cùng nhau"
+        ],
+        [
+          "과학적이다",
+          "có tính khoa học"
+        ],
+        [
+          "교제",
+          "sự giao du, quen biết"
+        ],
+        [
+          "급증하다",
+          "tăng vọt"
+        ],
+        [
+          "꼽다",
+          "chọn ra, kể ra (hàng đầu)"
+        ],
+        [
+          "노동력",
+          "sức lao động"
+        ],
+        [
+          "대조",
+          "sự đối chiếu, tương phản"
+        ],
+        [
+          "밝히다",
+          "làm sáng tỏ, công bố"
+        ],
+        [
+          "부담을 갖다",
+          "cảm thấy gánh nặng"
+        ],
+        [
+          "비율",
+          "tỷ lệ"
+        ],
+        [
+          "서양식",
+          "kiểu phương Tây"
+        ],
+        [
+          "세대 차이",
+          "khoảng cách thế hệ"
+        ],
+        [
+          "수행하다",
+          "thực hiện, tiến hành"
+        ],
+        [
+          "그치다",
+          "dừng lại, chỉ ở mức"
+        ],
+        [
+          "불과하다",
+          "chỉ là, không quá"
+        ],
+        [
+          "연상",
+          "người lớn tuổi hơn (trong đôi lứa)"
+        ],
+        [
+          "연하",
+          "người nhỏ tuổi hơn (trong đôi lứa)"
+        ],
+        [
+          "자손이 번성하다",
+          "con cháu đông đúc"
+        ],
+        [
+          "자식",
+          "con cái"
+        ],
+        [
+          "적절하다",
+          "thích hợp, phù hợp"
+        ],
+        [
+          "전체적",
+          "tính tổng thể, toàn bộ"
+        ],
+        [
+          "전통 혼례",
+          "lễ cưới truyền thống"
+        ],
+        [
+          "전형적",
+          "điển hình"
+        ],
+        [
+          "절",
+          "cái lạy, lễ lạy"
+        ],
+        [
+          "절차",
+          "thủ tục, trình tự"
+        ],
+        [
+          "조건",
+          "điều kiện"
+        ],
+        [
+          "존중하다",
+          "tôn trọng"
+        ],
+        [
+          "주선하다",
+          "đứng ra sắp xếp, làm cầu nối"
+        ],
+        [
+          "중점을 두다",
+          "đặt trọng tâm"
+        ],
+        [
+          "증가하다",
+          "tăng lên"
+        ],
+        [
+          "짝사랑",
+          "yêu đơn phương"
+        ],
+        [
+          "천생연분",
+          "duyên trời định"
+        ],
+        [
+          "추세",
+          "xu thế"
+        ],
+        [
+          "축소되다",
+          "bị thu nhỏ, rút gọn"
+        ]
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "A/V -다면",
+      "title": "nếu như… (giả định)",
+      "note": [
+        "Giả định một tình huống chưa xảy ra, ít khả năng hoặc trái thực tế: 다시 태어난다면 가수가 되고 싶어요.",
+        "Động từ -ㄴ/는다면 (간다면, 먹는다면), tính từ -다면 (좋다면), N(이)라면; quá khứ -았/었다면; tương lai -(으)ㄹ 거라면.",
+        "Mang tính giả định mạnh hơn -(으)면. Hay đi với -(으)ㄹ 것 같다, -고 싶다, -(으)ㄹ 거예요 ở vế sau."
+      ],
+      "examples": [
+        [
+          "결혼한다면 어떤 사람하고 하고 싶어요?",
+          "Nếu kết hôn thì bạn muốn cưới người thế nào?"
+        ],
+        [
+          "돈이 많다면 부모님께 집을 사 드리고 싶어요.",
+          "Nếu có nhiều tiền tôi muốn mua nhà tặng bố mẹ."
+        ],
+        [
+          "그때 그 사람을 만나지 않았다면 지금 저는 독신이었을 거예요.",
+          "Nếu hồi đó không gặp người ấy thì giờ tôi vẫn độc thân."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "내가 너라면 그 사람한테 먼저 ___ 거야.",
+          "options": [
+            "고백할",
+            "고백했을",
+            "고백하느라",
+            "고백할까 봐"
+          ],
+          "explain": "Giả định 내가 너라면 → vế sau -(으)ㄹ 거야."
+        },
+        {
+          "q": "시간을 되돌릴 수 ___ 대학교 때로 돌아가고 싶어요.",
+          "options": [
+            "있다면",
+            "있는다면",
+            "있었면",
+            "있을다면"
+          ],
+          "explain": "있다 + -다면."
+        },
+        {
+          "q": "만약 복권에 ___ 뭘 하고 싶어요?",
+          "options": [
+            "당첨된다면",
+            "당첨되다면",
+            "당첨됐을면",
+            "당첨될다면"
+          ],
+          "explain": "Động từ không patchim + -ㄴ다면."
+        },
+        {
+          "q": "Câu nào ĐÚNG?",
+          "options": [
+            "그 사람이 의사라면 부모님이 좋아하실 거예요.",
+            "그 사람이 의사다면 부모님이 좋아하실 거예요.",
+            "그 사람이 의사인다면 부모님이 좋아하실 거예요.",
+            "그 사람이 의사이면서 부모님이 좋아하실 거예요."
+          ],
+          "explain": "Danh từ + (이)라면."
+        },
+        {
+          "q": "Nghĩa của \"서로 사랑한다면 나이 차이는 문제가 안 돼요.\"",
+          "options": [
+            "Nếu yêu nhau thì chênh lệch tuổi không thành vấn đề.",
+            "Vì yêu nhau nên chênh lệch tuổi là vấn đề.",
+            "Dù yêu nhau nhưng tuổi vẫn là vấn đề.",
+            "Càng yêu nhau càng ít chênh lệch tuổi."
+          ],
+          "explain": "-ㄴ/는다면 = nếu như."
+        }
+      ]
+    },
+    {
+      "pattern": "A/V -(으)ㄹ 텐데",
+      "title": "chắc là… (vậy mà/nên)",
+      "note": [
+        "Nói phỏng đoán của người nói làm nền cho vế sau: 많이 피곤할 텐데 좀 쉬세요.",
+        "Thân có patchim + -을 텐데, không patchim/ㄹ + -ㄹ 텐데; quá khứ -았/었을 텐데; N일 텐데.",
+        "Đứng cuối câu -(으)ㄹ 텐데요 thể hiện lo lắng/tiếc nuối: 그 사람이 오면 좋을 텐데요. -았/었으면 좋았을 텐데 = giá mà…"
+      ],
+      "examples": [
+        [
+          "결혼 준비하느라 바쁠 텐데 와 줘서 고마워요.",
+          "Chắc bạn đang bận chuẩn bị đám cưới vậy mà vẫn đến, cảm ơn nhé."
+        ],
+        [
+          "주말이라서 예식장에 사람이 많을 텐데 일찍 출발합시다.",
+          "Cuối tuần chắc nhà hàng cưới đông, ta xuất phát sớm đi."
+        ],
+        [
+          "미리 연락했으면 좋았을 텐데요.",
+          "Giá mà đã liên lạc trước thì tốt."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "신부가 많이 ___ 텐데 물 좀 갖다 줄까요?",
+          "options": [
+            "긴장했을",
+            "긴장했던",
+            "긴장하는",
+            "긴장하러"
+          ],
+          "explain": "Phỏng đoán việc đã/đang (quá khứ) → -았/었을 텐데."
+        },
+        {
+          "q": "지금 출발하면 길이 ___ 텐데 조금 이따가 가요.",
+          "options": [
+            "막힐",
+            "막히는",
+            "막혔던",
+            "막히고"
+          ],
+          "explain": "Dự đoán sắp xảy ra → -(으)ㄹ 텐데."
+        },
+        {
+          "q": "그 사람이 제 이상형이면 ___ 텐데요.",
+          "options": [
+            "좋을",
+            "좋은",
+            "좋던",
+            "좋게"
+          ],
+          "explain": "Cuối câu -(으)ㄹ 텐데요: mong ước/tiếc nuối."
+        },
+        {
+          "q": "Câu nào ĐÚNG?",
+          "options": [
+            "내일 비가 올 텐데 우산을 가져가세요.",
+            "내일 비가 오는 텐데 우산을 가져가세요.",
+            "내일 비가 올 텐데서 우산을 가져가세요.",
+            "내일 비가 왔을 텐데 우산을 가져갔어요."
+          ],
+          "explain": "Phỏng đoán tương lai + lời khuyên → -(으)ㄹ 텐데."
+        },
+        {
+          "q": "Nghĩa của \"부모님께 미리 말씀드렸으면 좋았을 텐데.\"",
+          "options": [
+            "Giá mà đã thưa trước với bố mẹ thì tốt.",
+            "Tôi định thưa trước với bố mẹ.",
+            "Vì đã thưa trước với bố mẹ nên tốt.",
+            "Nếu thưa với bố mẹ thì chắc sẽ không tốt."
+          ],
+          "explain": "-았/었으면 좋았을 텐데 = giá mà… (tiếc nuối)."
+        }
+      ]
+    },
+    {
+      "pattern": "A/V -(으)ㄹ까 봐",
+      "title": "vì sợ rằng…, lo là…",
+      "note": [
+        "Lo lắng một việc không mong muốn có thể xảy ra nên làm/không làm điều gì: 늦을까 봐 택시를 탔어요.",
+        "Thân có patchim + -을까 봐, không patchim/ㄹ + -ㄹ까 봐; quá khứ -았/었을까 봐. Cuối câu -(으)ㄹ까 봐(서) 걱정이다/-(으)ㄹ까 봐요.",
+        "Vế sau không dùng mệnh lệnh, rủ rê. Khác -(으)ㄹ까 하다 (đang định)."
+      ],
+      "examples": [
+        [
+          "부모님이 반대하실까 봐 아직 말씀을 못 드렸어요.",
+          "Sợ bố mẹ phản đối nên vẫn chưa dám thưa."
+        ],
+        [
+          "청첩장을 못 받았을까 봐 다시 전화했어요.",
+          "Sợ bạn chưa nhận được thiệp cưới nên tôi gọi lại."
+        ],
+        [
+          "결혼식 날 비가 올까 봐 걱정이에요.",
+          "Tôi lo ngày cưới trời mưa."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "발표 때 실수___ 여러 번 연습했어요.",
+          "options": [
+            "할까 봐",
+            "할까 해서",
+            "한다면",
+            "할 텐데"
+          ],
+          "explain": "Sợ mắc lỗi nên tập nhiều lần → -(으)ㄹ까 봐."
+        },
+        {
+          "q": "아이가 ___ 조용히 들어왔어요.",
+          "options": [
+            "깰까 봐",
+            "깨까 봐",
+            "깨을까 봐",
+            "깨는까 봐"
+          ],
+          "explain": "깨다 (không patchim) + -ㄹ까 봐."
+        },
+        {
+          "q": "그 사람이 제 마음을 ___ 고백을 못 했어요.",
+          "options": [
+            "몰라줄까 봐",
+            "몰라줄 텐데",
+            "몰라준다면",
+            "몰라주느라"
+          ],
+          "explain": "Lo người ấy không hiểu lòng mình."
+        },
+        {
+          "q": "Câu nào ĐÚNG?",
+          "options": [
+            "짐이 무거울까 봐 택배로 보냈어요.",
+            "짐이 무거울까 봐 택배로 보내세요.",
+            "짐이 무거을까 봐 택배로 보냈어요.",
+            "짐이 무거울까 해서 택배로 보냈어요."
+          ],
+          "explain": "-(으)ㄹ까 봐: vế sau không mệnh lệnh; 무겁다 → 무거울."
+        },
+        {
+          "q": "Nghĩa của \"시어머니가 음식을 싫어하실까 봐 걱정했어요.\"",
+          "options": [
+            "Tôi đã lo mẹ chồng không thích món ăn.",
+            "Tôi định nấu món mẹ chồng thích.",
+            "Nếu mẹ chồng không thích thì tôi sẽ nấu lại.",
+            "Chắc mẹ chồng thích món ăn nên tôi yên tâm."
+          ],
+          "explain": "-(으)ㄹ까 봐 걱정하다 = lo rằng…"
+        }
+      ]
+    }
+  ],
+  "usage": [
+    {
+      "q": "요즘은 결혼하지 않고 혼자 사는 ___ 인구가 늘고 있어요.",
+      "options": [
+        "독신",
+        "기혼",
+        "혼수",
+        "피로연"
+      ],
+      "explain": "Sống một mình, không kết hôn → 독신."
+    },
+    {
+      "q": "결혼 날짜가 정해져서 친구들에게 ___을 보냈어요.",
+      "options": [
+        "청첩장",
+        "축의금",
+        "주례사",
+        "절차"
+      ],
+      "explain": "Thiệp mời cưới → 청첩장."
+    },
+    {
+      "q": "결혼식 전에 두 집안 부모님이 처음 만나는 자리를 ___라고 해요.",
+      "options": [
+        "상견례",
+        "폐백",
+        "교제",
+        "대조"
+      ],
+      "explain": "Buổi ra mắt hai bên → 상견례."
+    },
+    {
+      "q": "친구 결혼식에 가서 ___을 봉투에 넣어 드렸어요.",
+      "options": [
+        "축의금",
+        "청첩장",
+        "예식장",
+        "이상형"
+      ],
+      "explain": "Tiền mừng cưới → 축의금."
+    },
+    {
+      "q": "결혼한 여자가 자기 부모님 집에 가는 것을 ‘___에 간다’고 해요.",
+      "options": [
+        "친정",
+        "시댁",
+        "장인",
+        "세대 차이"
+      ],
+      "explain": "Nhà bố mẹ đẻ của vợ → 친정."
+    },
+    {
+      "q": "제 ___은 웃는 얼굴이 예쁘고 성격이 밝은 사람이에요.",
+      "options": [
+        "이상형",
+        "하객",
+        "주례",
+        "노동력"
+      ],
+      "explain": "Mẫu người lý tưởng → 이상형."
+    },
+    {
+      "q": "남편이 아내보다 나이가 적으면 ‘___ 남편’이라고 해요.",
+      "options": [
+        "연하",
+        "연상",
+        "미혼",
+        "자식"
+      ],
+      "explain": "Chồng nhỏ tuổi hơn → 연하 남편."
+    },
+    {
+      "q": "요즘은 맞벌이 부부가 많아서 ___와 육아를 함께 해요.",
+      "options": [
+        "가사",
+        "추세",
+        "비율",
+        "인식"
+      ],
+      "explain": "Việc nhà → 가사."
+    }
+  ],
+  "listening": [
+    {
+      "listen": "가: 두 분은 어떻게 만났어요? 나: 친구가 소개해 줬어요. 처음 만났을 때부터 천생연분이라는 느낌이 들었어요.",
+      "q": "Hai người gặp nhau thế nào?",
+      "options": [
+        "Bạn giới thiệu",
+        "Đi xem mắt qua mai mối",
+        "Gặp ở công ty",
+        "Gặp khi đi du lịch"
+      ],
+      "explain": "친구가 소개해 줬어요."
+    },
+    {
+      "listen": "가: 결혼식에 사람이 많이 올까 봐 걱정이에요. 나: 예식장이 넓으니까 괜찮을 거예요.",
+      "q": "Người thứ nhất lo điều gì?",
+      "options": [
+        "Khách đến quá đông",
+        "Trời mưa",
+        "Không ai đến",
+        "Thức ăn không ngon"
+      ],
+      "explain": "사람이 많이 올까 봐 걱정이에요."
+    },
+    {
+      "listen": "가: 결혼한다면 큰 결혼식을 하고 싶어요? 나: 아니요, 가족들만 모여서 작게 하고 싶어요.",
+      "q": "Người thứ hai muốn đám cưới thế nào?",
+      "options": [
+        "Nhỏ, chỉ có gia đình",
+        "Thật lớn ở khách sạn",
+        "Ở nước ngoài",
+        "Không tổ chức gì"
+      ],
+      "explain": "가족들만 모여서 작게 하고 싶어요."
+    },
+    {
+      "listen": "가: 신혼집은 구했어요? 나: 아직요. 집값이 비싸서 처음에는 시댁 근처에 작은 집을 얻을까 해요.",
+      "q": "Người thứ hai định làm gì?",
+      "options": [
+        "Thuê nhà nhỏ gần nhà chồng",
+        "Mua nhà lớn",
+        "Sống cùng nhà vợ",
+        "Ở nước ngoài"
+      ],
+      "explain": "시댁 근처에 작은 집을 얻을까 해요."
+    },
+    {
+      "listen": "가: 수진 씨 결혼식에 못 가서 미안해서 어떡하죠? 나: 많이 바빴을 텐데 축하 메시지라도 보내면 좋아할 거예요.",
+      "q": "Người thứ hai khuyên gì?",
+      "options": [
+        "Gửi tin nhắn chúc mừng",
+        "Gửi thiệp mời",
+        "Đến nhà Su-jin ngay",
+        "Không cần làm gì"
+      ],
+      "explain": "축하 메시지라도 보내면 좋아할 거예요."
+    }
+  ],
+  "reading": {
+    "passage": "최근 한 조사에 따르면 결혼을 꼭 해야 한다고 생각하는 20대의 비율이 10년 전보다 크게 감소했습니다. 결혼을 하지 않는 이유로는 집값과 육아 비용에 대한 부담이 가장 많이 꼽혔습니다. 결혼식 문화도 달라지고 있습니다. 많은 하객을 초대하는 큰 결혼식 대신 가까운 사람들만 모이는 ‘작은 결혼식’이 늘고 있습니다. 전문가들은 결혼에 대한 인식이 개인의 선택을 존중하는 쪽으로 바뀌고 있다고 분석합니다.",
+    "passageVi": "Theo một khảo sát gần đây, tỷ lệ người ở độ tuổi 20 nghĩ nhất định phải kết hôn đã giảm mạnh so với 10 năm trước. Lý do không kết hôn được nêu nhiều nhất là gánh nặng về giá nhà và chi phí nuôi con. Văn hóa đám cưới cũng đang thay đổi. Thay vì đám cưới lớn mời nhiều khách, ‘đám cưới nhỏ’ chỉ có những người thân thiết đang tăng lên. Các chuyên gia phân tích rằng nhận thức về hôn nhân đang chuyển theo hướng tôn trọng lựa chọn của mỗi cá nhân.",
+    "questions": [
+      {
+        "q": "Lý do không kết hôn được nêu nhiều nhất là gì?",
+        "options": [
+          "Gánh nặng giá nhà và chi phí nuôi con",
+          "Không có thời gian hẹn hò",
+          "Gia đình phản đối",
+          "Muốn đi du học"
+        ],
+        "explain": "집값과 육아 비용에 대한 부담이 가장 많이 꼽혔습니다."
+      },
+      {
+        "q": "Điều nào đúng với đoạn văn?",
+        "options": [
+          "Đám cưới nhỏ chỉ mời người thân đang tăng",
+          "Người trẻ muốn kết hôn ngày càng nhiều",
+          "Đám cưới lớn đang được ưa chuộng hơn",
+          "Chuyên gia khuyên nên cưới sớm"
+        ],
+        "explain": "‘작은 결혼식’이 늘고 있습니다."
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "Viết 3–4 câu về quan niệm hôn nhân hoặc đám cưới mơ ước của bạn. Dùng -다면, -(으)ㄹ 텐데 và -(으)ㄹ까 봐.",
+    "samples": [
+      [
+        "제가 결혼한다면 가족과 친한 친구들만 초대해서 작은 결혼식을 하고 싶어요.",
+        "Nếu tôi kết hôn, tôi muốn làm đám cưới nhỏ chỉ mời gia đình và bạn thân."
+      ],
+      [
+        "큰 결혼식은 비용이 많이 들 텐데 그 돈으로 신혼집을 꾸미고 싶어요.",
+        "Đám cưới lớn chắc tốn nhiều tiền, tôi muốn dùng số tiền đó trang trí nhà mới cưới."
+      ],
+      [
+        "부모님이 서운해하실까 봐 걱정이지만 잘 말씀드릴 거예요.",
+        "Tôi lo bố mẹ sẽ buồn nhưng tôi sẽ thưa chuyện khéo."
+      ],
+      [
+        "배우자는 서로 존중할 수 있는 사람이면 좋겠어요.",
+        "Tôi mong người bạn đời là người có thể tôn trọng lẫn nhau."
+      ]
+    ],
+    "tips": "Giả định: -ㄴ/는다면, A-다면, N(이)라면. Phỏng đoán làm nền: -(으)ㄹ 텐데. Lo lắng: -(으)ㄹ까 봐 걱정이에요."
+  },
+  "topik": [
+    {
+      "type": "blank",
+      "q": "만약 다시 대학생이 (    ) 여러 나라로 여행을 다니고 싶어요.",
+      "options": [
+        "된다면",
+        "될까 봐",
+        "될 텐데",
+        "되느라고"
+      ],
+      "explain": "Giả định → -ㄴ다면."
+    },
+    {
+      "type": "blank",
+      "q": "부모님이 결혼을 (    ) 아직 남자 친구 이야기를 못 했어요.",
+      "options": [
+        "반대하실까 봐",
+        "반대하신다면",
+        "반대하실 텐데요",
+        "반대하실수록"
+      ],
+      "explain": "Sợ bị phản đối → -(으)ㄹ까 봐."
+    },
+    {
+      "type": "blank",
+      "q": "결혼 준비 때문에 요즘 정신이 (    ) 이렇게 와 줘서 고마워.",
+      "options": [
+        "없을 텐데",
+        "없을까 봐",
+        "없다면",
+        "없느라고"
+      ],
+      "explain": "Phỏng đoán làm nền cho lời cảm ơn → -(으)ㄹ 텐데."
+    },
+    {
+      "type": "similar",
+      "q": "청첩장이 안 도착했을까 봐 __걱정이 돼서__ 다시 연락했어요.",
+      "options": [
+        "걱정스러워서",
+        "기대가 돼서",
+        "궁금하지 않아서",
+        "기뻐서"
+      ],
+      "explain": "걱정이 되다 ≈ 걱정스럽다 (lo lắng)."
+    },
+    {
+      "type": "similar",
+      "q": "그 사람과 __결혼할 수 있으면__ 얼마나 좋을까요?",
+      "options": [
+        "결혼할 수 있다면",
+        "결혼할까 봐",
+        "결혼할 텐데",
+        "결혼하느라고"
+      ],
+      "explain": "Giả định -(으)면 ≈ -다면."
+    },
+    {
+      "type": "notice",
+      "passage": "💍 작은 결혼식 무료 장소 안내\n· 장소: 시청 야외 정원\n· 대상: 우리 시에 사는 예비부부\n· 인원: 하객 100명 이하\n· 신청: 결혼식 3개월 전까지 시청 홈페이지에서 신청\n· 장소 사용료는 무료이며, 꽃 장식과 음식은 부부가 준비해야 합니다.",
+      "passageVi": "Thông báo địa điểm miễn phí cho đám cưới nhỏ. Địa điểm: vườn ngoài trời của tòa thị chính. Đối tượng: các cặp sắp cưới sống ở thành phố. Số người: tối đa 100 khách. Đăng ký: trên trang web tòa thị chính trước lễ cưới 3 tháng. Phí sử dụng địa điểm miễn phí, hoa trang trí và đồ ăn do cặp đôi tự chuẩn bị.",
+      "q": "이 글의 내용과 같은 것을 고르십시오.",
+      "options": [
+        "장소는 무료로 사용할 수 있습니다.",
+        "하객 수에는 제한이 없습니다.",
+        "꽃 장식은 시청에서 준비해 줍니다.",
+        "결혼식 한 달 전에 신청하면 됩니다."
+      ],
+      "explain": "장소 사용료는 무료이며…"
+    },
+    {
+      "type": "order",
+      "passage": "(가) 그래서 결혼식은 가족과 가까운 친구들만 초대해서 작게 하기로 했습니다.\n(나) 저와 남자 친구는 올가을에 결혼할 예정입니다.\n(다) 결혼식 비용을 알아보니 생각보다 너무 비쌌습니다.\n(라) 아낀 돈은 신혼여행과 집 꾸미기에 쓸 생각입니다.",
+      "passageVi": "(나) Tôi và bạn trai dự định kết hôn vào mùa thu năm nay. (다) Tìm hiểu chi phí đám cưới thì đắt hơn nghĩ rất nhiều. (가) Vì vậy chúng tôi quyết định làm đám cưới nhỏ chỉ mời gia đình và bạn thân. (라) Số tiền tiết kiệm được chúng tôi định dùng cho tuần trăng mật và trang trí nhà.",
+      "q": "다음을 순서대로 맞게 배열한 것을 고르십시오.",
+      "options": [
+        "(나)-(다)-(가)-(라)",
+        "(나)-(가)-(다)-(라)",
+        "(다)-(나)-(라)-(가)",
+        "(나)-(라)-(다)-(가)"
+      ],
+      "explain": "Giới thiệu (나) → chi phí đắt (다) → 그래서 làm nhỏ (가) → dùng tiền tiết kiệm (라)."
+    },
+    {
+      "type": "main",
+      "passage": "결혼을 앞둔 많은 사람들이 상대방의 직업이나 경제적 조건을 먼저 봅니다. 물론 이런 조건도 중요합니다. 그러나 함께 오래 살아가려면 생각이 잘 통하고 서로를 존중할 수 있는지가 더 중요합니다. 조건은 시간이 지나면 바뀌지만 서로를 대하는 태도는 쉽게 바뀌지 않기 때문입니다.",
+      "passageVi": "Nhiều người sắp kết hôn trước hết nhìn vào nghề nghiệp hay điều kiện kinh tế của đối phương. Tất nhiên những điều kiện này cũng quan trọng. Nhưng để sống cùng nhau lâu dài thì việc có hợp ý và tôn trọng nhau hay không còn quan trọng hơn. Bởi điều kiện qua thời gian sẽ thay đổi nhưng thái độ đối xử với nhau thì không dễ thay đổi.",
+      "q": "다음 글의 중심 생각으로 알맞은 것을 고르십시오.",
+      "options": [
+        "배우자를 고를 때는 조건보다 서로 존중하는 태도가 더 중요합니다.",
+        "결혼할 때는 경제적 조건을 가장 먼저 봐야 합니다.",
+        "직업이 좋은 사람과 결혼해야 행복합니다.",
+        "결혼 후에는 태도가 쉽게 바뀝니다."
+      ],
+      "explain": "Ý chính: tôn trọng, hiểu nhau quan trọng hơn điều kiện."
+    },
+    {
+      "type": "dialog",
+      "lines": [
+        [
+          "남자",
+          "민지 씨, 결혼 축하해요! 날짜는 정했어요?"
+        ],
+        [
+          "여자",
+          "고마워요. 다음 달 셋째 주 토요일이에요. 청첩장은 받았어요?"
+        ],
+        [
+          "남자",
+          "네, 어제 받았어요. 준비하느라 많이 바쁠 텐데 몸 잘 챙기세요."
+        ],
+        [
+          "여자",
+          "네, 꼭 와 주세요."
+        ]
+      ],
+      "linesVi": "Nam: Min-ji, chúc mừng đám cưới! Đã chọn ngày chưa? Nữ: Cảm ơn anh. Thứ Bảy tuần thứ ba tháng sau. Anh nhận thiệp chưa? Nam: Rồi, hôm qua tôi nhận được. Chắc chị bận chuẩn bị lắm, nhớ giữ sức khỏe nhé. Nữ: Vâng, nhất định đến nhé.",
+      "q": "들은 내용과 같은 것을 고르십시오.",
+      "options": [
+        "여자는 다음 달에 결혼합니다.",
+        "여자는 결혼식 날짜를 아직 안 정했습니다.",
+        "남자는 청첩장을 받지 못했습니다.",
+        "여자는 결혼식에 남자를 초대하지 않았습니다."
+      ],
+      "explain": "다음 달 셋째 주 토요일이에요."
+    },
+    {
+      "type": "dialog",
+      "lines": [
+        [
+          "여자",
+          "여자 친구하고 사귄 지 오래됐지요? 부모님께는 소개해 드렸어요?"
+        ],
+        [
+          "남자",
+          "아직요. 부모님이 나이 차이 때문에 반대하실까 봐 걱정이에요."
+        ],
+        [
+          "여자",
+          "직접 만나 보시면 좋아하실 거예요. 숨기면 더 서운해하실 텐데요."
+        ],
+        [
+          "남자",
+          "그 말이 맞네요. 이번 주말에 부모님께 소개해 드려야겠어요."
+        ]
+      ],
+      "linesVi": "Nữ: Anh quen bạn gái lâu rồi nhỉ? Đã giới thiệu với bố mẹ chưa? Nam: Chưa. Tôi lo bố mẹ sẽ phản đối vì chênh lệch tuổi. Nữ: Gặp trực tiếp thì chắc ông bà sẽ thích. Giấu thì chắc ông bà còn buồn hơn. Nam: Chị nói đúng. Cuối tuần này tôi phải giới thiệu với bố mẹ.",
+      "q": "남자가 할 행동으로 알맞은 것을 고르십시오.",
+      "options": [
+        "부모님께 여자 친구를 소개합니다.",
+        "여자 친구와 헤어집니다.",
+        "결혼식장을 예약합니다.",
+        "여자 친구에게 청첩장을 보냅니다."
+      ],
+      "explain": "Nam: 이번 주말에 부모님께 소개해 드려야겠어요."
+    }
+  ],
+  "fillWriting": [
+    {
+      "text": "제목: 결혼식 초대\n안녕하세요? 저희 두 사람이 다음 달 10일에 결혼합니다. 바쁘시겠지만 와 주신다면 정말 ( ㉠ ). 예식장이 시내에 있어서 주차가 ( ㉡ ) 대중교통을 이용해 주시기 바랍니다.",
+      "textVi": "Tiêu đề: Mời dự đám cưới. Xin chào. Hai chúng tôi sẽ kết hôn vào ngày 10 tháng sau. Biết là mọi người bận nhưng nếu đến dự thì chúng tôi thật sự ( ㉠ ). Nhà hàng cưới ở trung tâm nên việc đỗ xe ( ㉡ ), xin hãy dùng phương tiện công cộng.",
+      "blanks": [
+        {
+          "mark": "㉠",
+          "answers": [
+            "감사하겠습니다",
+            "기쁘겠습니다"
+          ]
+        },
+        {
+          "mark": "㉡",
+          "answers": [
+            "어려울 텐데",
+            "불편할 텐데"
+          ]
+        }
+      ],
+      "tips": "㉠ sau giả định -다면 → lời cảm ơn trước: -겠습니다. ㉡ phỏng đoán làm nền cho lời đề nghị → -(으)ㄹ 텐데."
+    },
+    {
+      "text": "요즘 결혼식을 하지 않고 혼인 신고만 하는 부부가 늘고 있습니다. 결혼식 비용이 ( ㉠ ) 결혼식을 포기하는 것입니다. 하지만 부모님이 서운해하실까 봐 걱정하는 사람도 많습니다. 그래서 전문가들은 결혼식을 하지 않더라도 ( ㉡ ) 조언합니다.",
+      "textVi": "Dạo này số cặp không làm đám cưới mà chỉ đăng ký kết hôn đang tăng. Họ bỏ đám cưới vì ( ㉠ ) chi phí đám cưới. Nhưng cũng có nhiều người lo bố mẹ sẽ buồn. Vì vậy các chuyên gia khuyên rằng dù không làm đám cưới thì ( ㉡ ).",
+      "blanks": [
+        {
+          "mark": "㉠",
+          "answers": [
+            "부담이 돼서",
+            "너무 많이 들어서"
+          ]
+        },
+        {
+          "mark": "㉡",
+          "answers": [
+            "부모님과 충분히 이야기해야 한다고",
+            "가족끼리 식사 자리를 갖는 것이 좋다고"
+          ]
+        }
+      ],
+      "tips": "㉠ nêu lý do → -아/어서. ㉡ thuật lại lời khuyên của chuyên gia → -아/어야 한다고 / -는 것이 좋다고 + 조언하다."
+    }
+  ]
+}

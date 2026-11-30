@@ -574,6 +574,7 @@ async function noHScroll(page) {
       if (id === 'tc3-03') assert(r.nextHref === '#/bai/tc3-04', 'TC3 Bài 3 phải dẫn sang Bài 4, đang là ' + r.nextHref);
       if (id === 'tc3-06') assert(r.nextHref === '#/bai/tc3-07', 'TC3 Bài 6 phải dẫn sang Bài 7, đang là ' + r.nextHref);
       if (id === 'tc3-15' && TC4N) assert(r.nextHref === '#/bai/tc4-01', 'TC3 Bài 15 phải dẫn sang Bài 1 Trung cấp 4, đang là ' + r.nextHref);
+      if (id.startsWith('tc4-') && TC4.indexOf(id) < TC4N - 1) assert(r.nextHref === '#/bai/' + TC4[TC4.indexOf(id) + 1], lname(id) + ' phải dẫn sang bài kế tiếp, đang là ' + r.nextHref);
       if (id.startsWith('tc3-') && TC3.indexOf(id) < TC3N - 1) assert(r.nextHref === '#/bai/' + TC3[TC3.indexOf(id) + 1], lname(id) + ' phải dẫn sang bài kế tiếp, đang là ' + r.nextHref);
       if (DATA[id].fillWriting) assert((await page.$$('.fill-in')).length === 4, 'bài Trung cấp cũ phải còn 4 ô viết điền');
       else assert(!(await page.$('.fill-in')), 'bài không có viết điền thì không được có ô viết điền');
