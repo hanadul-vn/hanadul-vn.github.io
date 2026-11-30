@@ -11,7 +11,7 @@ const idx = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/index.json'), 'utf8
 const LESSONS = idx.levels.flatMap((lv) => lv.lessons);
 const DATA = {};
 LESSONS.forEach((l) => { DATA[l.id] = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/lessons', l.id + '.json'), 'utf8')); });
-const NEW = process.env.NEW ? process.env.NEW.split(',') : ['tc4-07', 'tc4-08', 'tc4-09']; // NEW=tc3-07,tc3-08,tc3-09 để kiểm lại một đợt cũ
+const NEW = process.env.NEW ? process.env.NEW.split(',') : ['tc4-10', 'tc4-11', 'tc4-12']; // NEW=tc3-07,tc3-08,tc3-09 để kiểm lại một đợt cũ
 const NEWR = (+NEW[0].slice(-2)) + '–' + (+NEW[NEW.length - 1].slice(-2)); // vd "7–9"
 const SC2 = idx.levels.find((lv) => lv.id === 'sc2').lessons.map((l) => l.id);
 const TC3 = idx.levels.find((lv) => lv.id === 'tc3').lessons.map((l) => l.id);
@@ -574,6 +574,7 @@ async function noHScroll(page) {
       if (id === 'tc3-03') assert(r.nextHref === '#/bai/tc3-04', 'TC3 Bài 3 phải dẫn sang Bài 4, đang là ' + r.nextHref);
       if (id === 'tc3-06') assert(r.nextHref === '#/bai/tc3-07', 'TC3 Bài 6 phải dẫn sang Bài 7, đang là ' + r.nextHref);
       if (id === 'tc3-15' && TC4N) assert(r.nextHref === '#/bai/tc4-01', 'TC3 Bài 15 phải dẫn sang Bài 1 Trung cấp 4, đang là ' + r.nextHref);
+      if (id.startsWith('tc4-') && TC4.indexOf(id) < TC4N - 1) assert(r.nextHref === '#/bai/' + TC4[TC4.indexOf(id) + 1], lname(id) + ' phải dẫn sang bài kế tiếp, đang là ' + r.nextHref);
       if (id.startsWith('tc3-') && TC3.indexOf(id) < TC3N - 1) assert(r.nextHref === '#/bai/' + TC3[TC3.indexOf(id) + 1], lname(id) + ' phải dẫn sang bài kế tiếp, đang là ' + r.nextHref);
       if (DATA[id].fillWriting) assert((await page.$$('.fill-in')).length === 4, 'bài Trung cấp cũ phải còn 4 ô viết điền');
       else assert(!(await page.$('.fill-in')), 'bài không có viết điền thì không được có ô viết điền');

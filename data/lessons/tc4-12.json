@@ -1,0 +1,886 @@
+{
+  "id": "tc4-12",
+  "title": "Sự cố và tai nạn",
+  "ko": "사건과 사고",
+  "goal": "Kể và nghe tin về sự cố, tai nạn; nói điều phát hiện ra sau khi làm “làm thử thì thấy…”, “suýt nữa thì…” và trạng thái “đang ở nguyên…”.",
+  "vocab": [
+    {
+      "group": "Sự cố, thiên tai",
+      "words": [
+        [
+          "집중호우",
+          "mưa lớn tập trung"
+        ],
+        [
+          "자연재해",
+          "thiên tai"
+        ],
+        [
+          "인명 피해",
+          "thiệt hại về người"
+        ],
+        [
+          "응급처치",
+          "sơ cứu"
+        ],
+        [
+          "구조대원",
+          "nhân viên cứu hộ"
+        ],
+        [
+          "신고하다",
+          "báo (cảnh sát, cứu hỏa)"
+        ],
+        [
+          "구조하다",
+          "cứu hộ, cứu nạn"
+        ],
+        [
+          "사건이 발생하다",
+          "sự việc xảy ra"
+        ],
+        [
+          "사건을 해결하다",
+          "giải quyết vụ việc"
+        ]
+      ]
+    },
+    {
+      "group": "Tai nạn",
+      "words": [
+        [
+          "교통사고",
+          "tai nạn giao thông"
+        ],
+        [
+          "안전사고",
+          "tai nạn do lơ là an toàn"
+        ],
+        [
+          "인명 사고",
+          "tai nạn gây chết người"
+        ],
+        [
+          "대형 사고",
+          "tai nạn nghiêm trọng"
+        ],
+        [
+          "과속 운전",
+          "lái xe quá tốc độ"
+        ],
+        [
+          "화재가 나다",
+          "xảy ra hỏa hoạn"
+        ],
+        [
+          "화재가 발생하다",
+          "phát sinh hỏa hoạn"
+        ],
+        [
+          "사고가 나다",
+          "xảy ra tai nạn"
+        ],
+        [
+          "사고를 당하다",
+          "bị tai nạn"
+        ],
+        [
+          "미끄러지다",
+          "trượt ngã"
+        ],
+        [
+          "실종되다",
+          "mất tích"
+        ],
+        [
+          "부딪히다",
+          "bị va, đâm vào"
+        ]
+      ]
+    },
+    {
+      "group": "Đưa tin",
+      "words": [
+        [
+          "속보",
+          "tin nhanh, tin nóng"
+        ],
+        [
+          "주요 뉴스",
+          "tin chính"
+        ],
+        [
+          "피해자",
+          "nạn nhân"
+        ],
+        [
+          "피의자",
+          "nghi phạm"
+        ],
+        [
+          "목격자",
+          "nhân chứng"
+        ],
+        [
+          "사망자",
+          "người tử vong"
+        ],
+        [
+          "부상자",
+          "người bị thương"
+        ],
+        [
+          "실종자",
+          "người mất tích"
+        ],
+        [
+          "사고 현장",
+          "hiện trường tai nạn"
+        ],
+        [
+          "보도하다",
+          "đưa tin"
+        ],
+        [
+          "조사하다",
+          "điều tra"
+        ],
+        [
+          "위반하다",
+          "vi phạm"
+        ]
+      ]
+    },
+    {
+      "group": "Từ mới trong bài",
+      "words": [
+        [
+          "강화하다",
+          "tăng cường"
+        ],
+        [
+          "고개를 숙이다",
+          "cúi đầu"
+        ],
+        [
+          "구명조끼",
+          "áo phao cứu sinh"
+        ],
+        [
+          "구조 장비",
+          "thiết bị cứu hộ"
+        ],
+        [
+          "대책을 세우다",
+          "đề ra đối sách"
+        ],
+        [
+          "도난 사고",
+          "vụ mất trộm"
+        ],
+        [
+          "보호구역",
+          "khu vực bảo vệ"
+        ],
+        [
+          "분석하다",
+          "phân tích"
+        ],
+        [
+          "붕대로 감다",
+          "băng bó bằng băng gạc"
+        ],
+        [
+          "삐다",
+          "bị trật, bong gân"
+        ],
+        [
+          "소독약",
+          "thuốc sát trùng"
+        ],
+        [
+          "심장",
+          "tim"
+        ],
+        [
+          "쓰러지다",
+          "ngã quỵ, ngất xỉu"
+        ],
+        [
+          "유출 사고",
+          "sự cố rò rỉ, tràn"
+        ],
+        [
+          "음주 운전",
+          "lái xe khi say rượu"
+        ],
+        [
+          "의식이 없다",
+          "bất tỉnh, mất ý thức"
+        ],
+        [
+          "인터넷 보안",
+          "an ninh mạng"
+        ],
+        [
+          "절벽",
+          "vách đá dựng đứng"
+        ],
+        [
+          "조난 사고",
+          "tai nạn gặp nạn (trên núi, biển)"
+        ],
+        [
+          "조치를 취하다",
+          "áp dụng biện pháp xử lý"
+        ],
+        [
+          "찜질하다",
+          "chườm (nóng/lạnh)"
+        ],
+        [
+          "취사 행위",
+          "việc nấu nướng (ngoài trời)"
+        ],
+        [
+          "통계",
+          "thống kê"
+        ],
+        [
+          "평평하다",
+          "bằng phẳng"
+        ],
+        [
+          "피서객",
+          "khách đi nghỉ mát"
+        ],
+        [
+          "하천",
+          "sông suối, kênh rạch"
+        ],
+        [
+          "화제가 되다",
+          "trở thành đề tài bàn tán"
+        ]
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "V -아/어 보니까",
+      "title": "làm thử thì thấy…, sau khi… mới biết",
+      "note": [
+        "Sau khi làm/trải nghiệm việc ở vế trước, người nói phát hiện ra điều ở vế sau: 한국에 와 보니까 생각보다 교통이 편리해요.",
+        "Thân có ㅏ/ㅗ + -아 보니까, còn lại -어 보니까, 하다 → 해 보니까. Dạng rút gọn -아/어 보니.",
+        "Vế sau là điều phát hiện (thường ở thì hiện tại hoặc quá khứ), không dùng mệnh lệnh, rủ rê. Chủ ngữ vế trước thường là người nói."
+      ],
+      "examples": [
+        [
+          "뉴스를 들어 보니까 어젯밤에 큰불이 났대요.",
+          "Nghe tin tức thì thấy nói đêm qua có vụ cháy lớn."
+        ],
+        [
+          "사고 현장에 가 보니까 차가 완전히 부서져 있었어요.",
+          "Đến hiện trường thì thấy chiếc xe bị hỏng hoàn toàn."
+        ],
+        [
+          "혼자 살아 보니까 부모님의 마음을 알겠어요.",
+          "Sống một mình rồi mới hiểu lòng bố mẹ."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "집에 ___ 창문이 깨져 있었어요.",
+          "options": [
+            "돌아와 보니까",
+            "돌아오느라고",
+            "돌아올 텐데",
+            "돌아오도록"
+          ],
+          "explain": "Về nhà thì phát hiện → -아/어 보니까."
+        },
+        {
+          "q": "그 식당 음식을 ___ 생각보다 맵지 않았어요.",
+          "options": [
+            "먹어 보니까",
+            "먹아 보니까",
+            "먹어 봤니까",
+            "먹으면 보니까"
+          ],
+          "explain": "먹다 → 먹어 보니까."
+        },
+        {
+          "q": "직접 ___ 운전이 그렇게 어렵지 않네요.",
+          "options": [
+            "해 보니까",
+            "하어 보니까",
+            "했어 보니까",
+            "해 보려니까"
+          ],
+          "explain": "하다 → 해 보니까."
+        },
+        {
+          "q": "Câu nào ĐÚNG?",
+          "options": [
+            "CCTV를 확인해 보니까 범인이 찍혀 있었어요.",
+            "CCTV를 확인해 보니까 경찰에 신고하세요.",
+            "CCTV를 확인해 보니까 같이 봅시다.",
+            "CCTV를 확인하어 보니까 범인이 있었어요."
+          ],
+          "explain": "Vế sau là điều phát hiện, không mệnh lệnh/rủ rê."
+        },
+        {
+          "q": "Nghĩa của \"병원에 가 보니까 다리를 삔 거래요.\"",
+          "options": [
+            "Đến bệnh viện thì mới biết là bị bong gân chân.",
+            "Vì bị bong gân nên đã đến bệnh viện.",
+            "Hãy đến bệnh viện nếu bị bong gân.",
+            "Tôi định đến bệnh viện khám chân."
+          ],
+          "explain": "-아/어 보니까: phát hiện sau khi làm."
+        }
+      ]
+    },
+    {
+      "pattern": "V -(으)ㄹ 뻔하다",
+      "title": "suýt nữa thì…",
+      "note": [
+        "Một việc (thường không mong muốn) gần như đã xảy ra nhưng cuối cùng không xảy ra: 넘어질 뻔했어요.",
+        "Thân có patchim + -을 뻔하다, không patchim/ㄹ + -ㄹ 뻔하다. Luôn dùng ở quá khứ: -(으)ㄹ 뻔했다.",
+        "Hay đi với 하마터면, 큰일 날 뻔했다; vế trước có thể dùng -아/어서, -다가 để nêu lý do: 졸다가 사고가 날 뻔했어요."
+      ],
+      "examples": [
+        [
+          "하마터면 버스를 놓칠 뻔했어요.",
+          "Suýt nữa thì lỡ xe buýt."
+        ],
+        [
+          "빗길에 미끄러져서 사고가 날 뻔했어요.",
+          "Trượt trên đường mưa nên suýt gây tai nạn."
+        ],
+        [
+          "너무 웃겨서 눈물이 날 뻔했어요.",
+          "Buồn cười quá suýt chảy nước mắt."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "길이 얼어서 ___ 뻔했어요.",
+          "options": [
+            "넘어질",
+            "넘어진",
+            "넘어지는",
+            "넘어졌을"
+          ],
+          "explain": "-(으)ㄹ 뻔했다 gắn vào thân động từ."
+        },
+        {
+          "q": "알람을 못 들어서 회사에 ___ 뻔했어요.",
+          "options": [
+            "지각할",
+            "지각했을",
+            "지각하는",
+            "지각하게"
+          ],
+          "explain": "Suýt đi muộn → 지각할 뻔했어요."
+        },
+        {
+          "q": "하마터면 지갑을 ___ 뻔했어요.",
+          "options": [
+            "잃어버릴",
+            "잃어버리을",
+            "잃어버린",
+            "잃어버리게"
+          ],
+          "explain": "Không patchim + -ㄹ 뻔하다."
+        },
+        {
+          "q": "Câu nào ĐÚNG?",
+          "options": [
+            "횡단보도에서 차에 부딪힐 뻔했어요.",
+            "횡단보도에서 차에 부딪힐 뻔해요.",
+            "횡단보도에서 차에 부딪힐 뻔하세요.",
+            "횡단보도에서 차에 부딪힌 뻔했어요."
+          ],
+          "explain": "-(으)ㄹ 뻔하다 luôn dùng ở quá khứ."
+        },
+        {
+          "q": "Nghĩa của \"구명조끼를 안 입었으면 큰일 날 뻔했어요.\"",
+          "options": [
+            "Nếu không mặc áo phao thì suýt nữa đã gặp chuyện lớn.",
+            "Vì không mặc áo phao nên đã gặp chuyện lớn.",
+            "Hãy mặc áo phao để không gặp chuyện.",
+            "Tôi định mặc áo phao cho an toàn."
+          ],
+          "explain": "큰일 날 뻔했다 = suýt nữa thì nguy."
+        }
+      ]
+    },
+    {
+      "pattern": "V -아/어 있다",
+      "title": "đang ở trạng thái… (kết quả còn lại)",
+      "note": [
+        "Trạng thái do một hành động đã kết thúc vẫn tiếp tục: 문이 열려 있어요, 의자에 앉아 있어요.",
+        "Thường gắn với nội động từ, bị động: 열리다, 닫히다, 켜지다, 꺼지다, 서다, 앉다, 눕다, 쓰러지다, 떨어지다… Kính ngữ: -아/어 계시다.",
+        "Khác -고 있다 (hành động đang diễn ra): 옷을 입고 있다 (đang mặc / đang mặc trên người), không nói 입어 있다."
+      ],
+      "examples": [
+        [
+          "사고 현장에 차 두 대가 서 있었어요.",
+          "Ở hiện trường có hai chiếc xe đang đứng đó."
+        ],
+        [
+          "길에 한 사람이 쓰러져 있어서 119에 신고했어요.",
+          "Có một người nằm gục trên đường nên tôi gọi 119."
+        ],
+        [
+          "할머니께서 병원에 입원해 계세요.",
+          "Bà tôi đang nằm viện."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "교실 불이 아직 ___. 누가 안 끈 모양이에요.",
+          "options": [
+            "켜져 있어요",
+            "켜고 있어요",
+            "켜져 봤어요",
+            "켜질 뻔했어요"
+          ],
+          "explain": "Trạng thái còn lại (bị động 켜지다) → -아/어 있다."
+        },
+        {
+          "q": "지갑이 바닥에 ___ 주웠어요.",
+          "options": [
+            "떨어져 있어서",
+            "떨어지고 있어서",
+            "떨어질 뻔해서",
+            "떨어져 보니까"
+          ],
+          "explain": "Ví đang nằm trên sàn → 떨어져 있다."
+        },
+        {
+          "q": "벽에 가족사진이 ___.",
+          "options": [
+            "걸려 있어요",
+            "걸고 있어요",
+            "걸려 했어요",
+            "걸 뻔했어요"
+          ],
+          "explain": "걸리다 (bị động) + -어 있다."
+        },
+        {
+          "q": "Câu nào ĐÚNG?",
+          "options": [
+            "환자가 침대에 누워 있어요.",
+            "환자가 침대에 누워 고 있어요.",
+            "환자가 옷을 입어 있어요.",
+            "환자가 침대에 눕어 있어요."
+          ],
+          "explain": "눕다 → 누워 있다; 입다 dùng 입고 있다."
+        },
+        {
+          "q": "Nghĩa của \"창문이 열려 있어서 도둑이 들어온 것 같아요.\"",
+          "options": [
+            "Cửa sổ đang mở nên hình như trộm đã vào.",
+            "Trộm đang mở cửa sổ để vào.",
+            "Suýt nữa trộm mở được cửa sổ.",
+            "Mở cửa sổ ra thì thấy có trộm."
+          ],
+          "explain": "-아/어 있다: trạng thái cửa đang mở."
+        }
+      ]
+    }
+  ],
+  "usage": [
+    {
+      "q": "사고가 나면 먼저 119에 ___ 다친 사람을 도와야 해요.",
+      "options": [
+        "신고하고",
+        "보도하고",
+        "위반하고",
+        "분석하고"
+      ],
+      "explain": "Báo cứu hộ/cảnh sát → 신고하다."
+    },
+    {
+      "q": "구급차가 오기 전에 다친 사람에게 ___를 했어요.",
+      "options": [
+        "응급처치",
+        "속보",
+        "통계",
+        "피서객"
+      ],
+      "explain": "Sơ cứu → 응급처치."
+    },
+    {
+      "q": "사고를 직접 본 ___가 경찰에게 그때 상황을 설명했어요.",
+      "options": [
+        "목격자",
+        "피의자",
+        "사망자",
+        "실종자"
+      ],
+      "explain": "Người chứng kiến → 목격자."
+    },
+    {
+      "q": "술을 마시고 운전하는 ___은 큰 사고의 원인이 돼요.",
+      "options": [
+        "음주 운전",
+        "구조 장비",
+        "보호구역",
+        "인터넷 보안"
+      ],
+      "explain": "Lái xe khi say → 음주 운전."
+    },
+    {
+      "q": "배를 탈 때는 꼭 ___를 입어야 해요.",
+      "options": [
+        "구명조끼",
+        "소독약",
+        "절벽",
+        "하천"
+      ],
+      "explain": "Áo phao → 구명조끼."
+    },
+    {
+      "q": "발목을 ___ 걷기가 힘들어요.",
+      "options": [
+        "삐어서",
+        "찜질해서",
+        "강화해서",
+        "숙여서"
+      ],
+      "explain": "Bong gân → 삐다."
+    },
+    {
+      "q": "어린이 ___에서는 속도를 30km 이하로 줄여야 해요.",
+      "options": [
+        "보호구역",
+        "사고 현장",
+        "주요 뉴스",
+        "집중호우"
+      ],
+      "explain": "Khu vực bảo vệ trẻ em → 어린이 보호구역."
+    },
+    {
+      "q": "방송에서 지금 막 들어온 ___를 전해 드리겠습니다.",
+      "options": [
+        "속보",
+        "통계",
+        "절벽",
+        "심장"
+      ],
+      "explain": "Tin nóng → 속보."
+    }
+  ],
+  "listening": [
+    {
+      "listen": "가: 왜 이렇게 늦었어요? 나: 오는 길에 교통사고가 나서 길이 많이 막혔어요.",
+      "q": "Vì sao người thứ hai đến muộn?",
+      "options": [
+        "Tắc đường do tai nạn giao thông",
+        "Ngủ quên",
+        "Lạc đường",
+        "Xe buýt hỏng"
+      ],
+      "explain": "오는 길에 교통사고가 나서 길이 많이 막혔어요."
+    },
+    {
+      "listen": "가: 다리는 왜 그래요? 나: 계단에서 미끄러져서 발목을 삐었어요. 하마터면 크게 다칠 뻔했어요.",
+      "q": "Người thứ hai bị sao?",
+      "options": [
+        "Trượt ở cầu thang, bong gân cổ chân",
+        "Bị xe đâm",
+        "Gãy chân khi chơi bóng",
+        "Bị ngã xe đạp"
+      ],
+      "explain": "계단에서 미끄러져서 발목을 삐었어요."
+    },
+    {
+      "listen": "가: 어제 뉴스 봤어요? 나: 네, 집중호우로 하천이 넘쳐서 실종자가 생겼대요.",
+      "q": "Tin tức nói gì?",
+      "options": [
+        "Mưa lớn làm sông tràn, có người mất tích",
+        "Có hỏa hoạn ở chung cư",
+        "Có tai nạn máy bay",
+        "Có vụ mất trộm ở ngân hàng"
+      ],
+      "explain": "집중호우로 하천이 넘쳐서 실종자가 생겼대요."
+    },
+    {
+      "listen": "가: 집에 와 보니까 현관문이 열려 있었어요. 나: 혹시 도둑이 든 거 아니에요? 빨리 경찰에 신고하세요.",
+      "q": "Người thứ hai khuyên gì?",
+      "options": [
+        "Báo cảnh sát ngay",
+        "Đóng cửa rồi đi ngủ",
+        "Gọi thợ sửa khóa",
+        "Chờ đến sáng"
+      ],
+      "explain": "빨리 경찰에 신고하세요."
+    },
+    {
+      "listen": "가: 계곡에서 취사 행위를 해도 돼요? 나: 아니요, 화재 위험 때문에 금지돼 있어요. 위반하면 벌금을 내야 해요.",
+      "q": "Điều nào đúng?",
+      "options": [
+        "Nấu nướng ở thung lũng bị cấm, vi phạm sẽ bị phạt",
+        "Được nấu nướng tự do",
+        "Chỉ được nấu buổi sáng",
+        "Phải xin phép nhân viên"
+      ],
+      "explain": "화재 위험 때문에 금지돼 있어요. 위반하면 벌금…"
+    }
+  ],
+  "reading": {
+    "passage": "여름 휴가철이 되면 바다와 계곡에서 물놀이 사고가 자주 발생합니다. 지난 5년간의 통계를 분석해 보니 사고의 절반 이상이 수영 금지 구역에서 일어났습니다. 또 구명조끼를 입지 않은 경우가 대부분이었습니다. 소방서는 피서객들에게 물에 들어가기 전에 꼭 준비 운동을 하고, 술을 마신 후에는 물에 들어가지 말라고 당부했습니다.",
+    "passageVi": "Đến mùa nghỉ hè, tai nạn khi chơi dưới nước thường xảy ra ở biển và thung lũng. Phân tích thống kê 5 năm qua thì thấy hơn một nửa số vụ xảy ra ở khu vực cấm bơi. Hơn nữa phần lớn là trường hợp không mặc áo phao. Sở cứu hỏa dặn khách đi nghỉ mát trước khi xuống nước nhất định phải khởi động, và sau khi uống rượu thì đừng xuống nước.",
+    "questions": [
+      {
+        "q": "Thống kê cho thấy điều gì?",
+        "options": [
+          "Hơn nửa số vụ xảy ra ở khu vực cấm bơi",
+          "Tai nạn chủ yếu xảy ra vào mùa đông",
+          "Đa số nạn nhân đã mặc áo phao",
+          "Tai nạn đang giảm mạnh"
+        ],
+        "explain": "사고의 절반 이상이 수영 금지 구역에서 일어났습니다."
+      },
+      {
+        "q": "Sở cứu hỏa dặn điều gì?",
+        "options": [
+          "Khởi động trước khi xuống nước, không xuống nước sau khi uống rượu",
+          "Chỉ bơi vào ban đêm",
+          "Không cần mặc áo phao ở thung lũng",
+          "Mang theo đồ nấu ăn"
+        ],
+        "explain": "준비 운동을 하고, 술을 마신 후에는 물에 들어가지 말라고 당부했습니다."
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "Viết 3–4 câu về một sự cố hoặc tai nạn bạn đã trải qua hoặc chứng kiến. Dùng -아/어 보니까, -(으)ㄹ 뻔하다 và -아/어 있다.",
+    "samples": [
+      [
+        "지난겨울에 눈길을 걷다가 미끄러져서 크게 다칠 뻔했어요.",
+        "Mùa đông năm ngoái tôi đi trên đường tuyết bị trượt, suýt nữa thì bị thương nặng."
+      ],
+      [
+        "병원에 가 보니까 다행히 발목을 조금 삔 거였어요.",
+        "Đến bệnh viện mới biết may là chỉ bị bong gân cổ chân nhẹ."
+      ],
+      [
+        "며칠 동안 발목에 붕대가 감겨 있어서 불편했어요.",
+        "Mấy ngày cổ chân bị quấn băng nên bất tiện."
+      ],
+      [
+        "그 후로는 겨울에 미끄럽지 않은 신발을 신어요.",
+        "Từ đó mùa đông tôi đi giày không trơn."
+      ]
+    ],
+    "tips": "Phát hiện sau khi làm: V-아/어 보니까. Suýt nữa: 하마터면 V-(으)ㄹ 뻔했어요. Trạng thái còn lại: V(bị động/nội động)-아/어 있다."
+  },
+  "topik": [
+    {
+      "type": "blank",
+      "q": "길이 미끄러워서 하마터면 (    ).",
+      "options": [
+        "넘어질 뻔했어요",
+        "넘어져 있었어요",
+        "넘어져 보니까요",
+        "넘어질 텐데요"
+      ],
+      "explain": "하마터면 … -(으)ㄹ 뻔했다."
+    },
+    {
+      "type": "blank",
+      "q": "사고 현장에 (    ) 차 두 대가 크게 부서져 있었어요.",
+      "options": [
+        "가 보니까",
+        "갈 뻔해서",
+        "가 있어서",
+        "가느라고"
+      ],
+      "explain": "Đến nơi thì phát hiện → -아/어 보니까."
+    },
+    {
+      "type": "blank",
+      "q": "교실 문이 (    ) 아무도 들어갈 수 없었어요.",
+      "options": [
+        "잠겨 있어서",
+        "잠그고 있어서",
+        "잠글 뻔해서",
+        "잠가 보니까"
+      ],
+      "explain": "Trạng thái cửa đang khóa → 잠기다 + -어 있다."
+    },
+    {
+      "type": "similar",
+      "q": "졸음운전을 하다가 __사고가 날 뻔했어요__.",
+      "options": [
+        "사고가 나지는 않았지만 아주 위험했어요",
+        "사고가 크게 났어요",
+        "사고를 해결했어요",
+        "사고를 신고했어요"
+      ],
+      "explain": "-(으)ㄹ 뻔했다 = suýt (không xảy ra)."
+    },
+    {
+      "type": "similar",
+      "q": "직접 __이용해 보니까__ 생각보다 편리했어요.",
+      "options": [
+        "이용해 보니",
+        "이용하려고",
+        "이용할 텐데",
+        "이용하느라고"
+      ],
+      "explain": "-아/어 보니까 = -아/어 보니."
+    },
+    {
+      "type": "notice",
+      "passage": "⚠️ 계곡 안전 안내\n· 수영 금지 구역에서는 물에 들어가지 마십시오.\n· 물놀이를 할 때는 반드시 구명조끼를 입으십시오.\n· 계곡 주변에서의 취사 행위는 금지되어 있습니다. (위반 시 벌금 50만 원)\n· 사고가 나면 즉시 119에 신고하십시오.",
+      "passageVi": "Hướng dẫn an toàn tại thung lũng. Không xuống nước ở khu vực cấm bơi. Khi chơi dưới nước nhất định phải mặc áo phao. Cấm nấu nướng quanh thung lũng (vi phạm phạt 500.000 won). Nếu xảy ra tai nạn hãy báo ngay 119.",
+      "q": "이 글의 내용과 같은 것을 고르십시오.",
+      "options": [
+        "계곡 주변에서 음식을 만들면 벌금을 냅니다.",
+        "수영 금지 구역에서도 구명조끼를 입으면 수영할 수 있습니다.",
+        "구명조끼는 원하는 사람만 입으면 됩니다.",
+        "사고가 나면 관리 사무소에 먼저 연락해야 합니다."
+      ],
+      "explain": "취사 행위는 금지… 위반 시 벌금 50만 원."
+    },
+    {
+      "type": "order",
+      "passage": "(가) 다행히 근처에 있던 사람이 응급처치를 해서 남자는 의식을 찾았습니다.\n(나) 어제 오후 지하철역에서 한 남자가 갑자기 쓰러졌습니다.\n(다) 이 소식이 인터넷에 알려지면서 화제가 되었습니다.\n(라) 그 사람은 간호사였는데 구급차가 올 때까지 남자 옆을 지켰습니다.",
+      "passageVi": "(나) Chiều hôm qua ở ga tàu điện ngầm, một người đàn ông bỗng ngã quỵ. (가) May mắn là người ở gần đó sơ cứu nên người đàn ông tỉnh lại. (라) Người đó là y tá và đã ở bên ông đến khi xe cấp cứu tới. (다) Tin này lan truyền trên mạng và trở thành chủ đề bàn tán.",
+      "q": "다음을 순서대로 맞게 배열한 것을 고르십시오.",
+      "options": [
+        "(나)-(가)-(라)-(다)",
+        "(나)-(라)-(다)-(가)",
+        "(가)-(나)-(라)-(다)",
+        "(나)-(다)-(가)-(라)"
+      ],
+      "explain": "Sự việc (나) → được sơ cứu (가) → người đó là y tá (라) → thành chủ đề bàn tán (다)."
+    },
+    {
+      "type": "main",
+      "passage": "큰 사고는 갑자기 일어나는 것 같지만 그 전에 작은 사고나 위험한 신호가 여러 번 나타나는 경우가 많습니다. 이런 신호를 무시하면 결국 대형 사고로 이어질 수 있습니다. 그러므로 작은 위험이라도 그냥 넘기지 말고 미리 대책을 세우는 것이 중요합니다.",
+      "passageVi": "Tai nạn lớn có vẻ xảy ra đột ngột nhưng nhiều trường hợp trước đó đã có những sự cố nhỏ hay tín hiệu nguy hiểm xuất hiện nhiều lần. Nếu bỏ qua những tín hiệu này thì cuối cùng có thể dẫn đến tai nạn lớn. Vì vậy dù là nguy cơ nhỏ cũng đừng bỏ qua mà phải đề ra đối sách trước.",
+      "q": "다음 글의 중심 생각으로 알맞은 것을 고르십시오.",
+      "options": [
+        "작은 위험 신호에도 미리 대책을 세워야 합니다.",
+        "큰 사고는 아무 신호 없이 갑자기 일어납니다.",
+        "작은 사고는 무시해도 괜찮습니다.",
+        "사고가 난 후에 대책을 세우면 됩니다."
+      ],
+      "explain": "Câu cuối: dù là nguy cơ nhỏ cũng phải đề ra đối sách trước."
+    },
+    {
+      "type": "dialog",
+      "lines": [
+        [
+          "여자",
+          "얼굴이 왜 그렇게 하얘요? 무슨 일 있었어요?"
+        ],
+        [
+          "남자",
+          "아침에 횡단보도를 건너는데 차가 신호를 위반하고 달려왔어요."
+        ],
+        [
+          "여자",
+          "어머, 괜찮아요?"
+        ],
+        [
+          "남자",
+          "네, 하마터면 차에 부딪힐 뻔했는데 다행히 피했어요."
+        ]
+      ],
+      "linesVi": "Nữ: Sao mặt anh trắng bệch thế? Có chuyện gì à? Nam: Sáng nay tôi đang qua vạch sang đường thì một chiếc xe vượt đèn đỏ lao tới. Nữ: Trời ơi, anh có sao không? Nam: Không, suýt nữa thì bị xe đâm nhưng may là tránh được.",
+      "q": "들은 내용과 같은 것을 고르십시오.",
+      "options": [
+        "남자는 아침에 사고가 날 뻔했습니다.",
+        "남자는 교통사고로 병원에 입원했습니다.",
+        "여자는 사고 현장을 직접 봤습니다.",
+        "남자는 차를 운전하다가 다쳤습니다."
+      ],
+      "explain": "하마터면 차에 부딪힐 뻔했어요."
+    },
+    {
+      "type": "dialog",
+      "lines": [
+        [
+          "여자",
+          "아파트 앞에 세워 둔 자전거가 없어졌어요."
+        ],
+        [
+          "남자",
+          "관리 사무소에서 CCTV를 확인해 보니까 어젯밤에 누가 가져갔대요."
+        ],
+        [
+          "여자",
+          "정말요? 어떻게 해야 하지요?"
+        ],
+        [
+          "남자",
+          "영상이 있으니까 경찰에 도난 신고를 하는 게 좋겠어요."
+        ],
+        [
+          "여자",
+          "그럼 지금 바로 신고할게요."
+        ]
+      ],
+      "linesVi": "Nữ: Chiếc xe đạp tôi để trước chung cư biến mất rồi. Nam: Ban quản lý kiểm tra CCTV thì thấy nói đêm qua có người lấy đi. Nữ: Thật sao? Phải làm sao đây? Nam: Có video rồi nên chị báo mất trộm với cảnh sát thì hơn. Nữ: Vậy tôi sẽ báo ngay bây giờ.",
+      "q": "여자가 할 행동으로 알맞은 것을 고르십시오.",
+      "options": [
+        "경찰에 도난 신고를 합니다.",
+        "새 자전거를 삽니다.",
+        "자전거를 찾으러 다른 곳에 갑니다.",
+        "관리 사무소에 CCTV를 설치해 달라고 합니다."
+      ],
+      "explain": "Nữ: 그럼 지금 바로 신고할게요."
+    }
+  ],
+  "fillWriting": [
+    {
+      "text": "제목: 엘리베이터 점검 안내\n주민 여러분, 내일 오전 10시부터 12시까지 엘리베이터 안전 점검이 있습니다. 점검 시간에는 엘리베이터가 ( ㉠ ) 이용할 수 없습니다. 지난주에 엘리베이터가 갑자기 멈춰서 주민이 ( ㉡ ) 일이 있었으니 점검에 협조해 주시기 바랍니다.",
+      "textVi": "Tiêu đề: Thông báo kiểm tra thang máy. Thưa cư dân, ngày mai từ 10 giờ đến 12 giờ trưa có kiểm tra an toàn thang máy. Trong thời gian kiểm tra, thang máy ( ㉠ ) nên không thể sử dụng. Tuần trước thang máy đột ngột dừng, đã có việc cư dân ( ㉡ ), mong mọi người hợp tác.",
+      "blanks": [
+        {
+          "mark": "㉠",
+          "answers": [
+            "멈춰 있어서",
+            "꺼져 있어서"
+          ]
+        },
+        {
+          "mark": "㉡",
+          "answers": [
+            "다칠 뻔한",
+            "갇힐 뻔한"
+          ]
+        }
+      ],
+      "tips": "㉠ trạng thái thang máy (nội động từ) → -아/어 있어서. ㉡ suýt nữa gặp chuyện + bổ nghĩa cho 일 → -(으)ㄹ 뻔한."
+    },
+    {
+      "text": "요즘 스마트폰을 보면서 길을 걷는 사람이 많습니다. 그런데 이런 행동은 매우 위험합니다. 한 연구소에서 실험해 ( ㉠ ) 스마트폰을 보면서 걸을 때는 주변 소리를 잘 듣지 못했습니다. 그래서 차나 자전거가 와도 피하기 어렵습니다. 그러므로 길을 걸을 때는 ( ㉡ ).",
+      "textVi": "Dạo này nhiều người vừa đi bộ vừa nhìn điện thoại. Nhưng hành động này rất nguy hiểm. Một viện nghiên cứu ( ㉠ ) làm thí nghiệm thì thấy khi vừa đi vừa xem điện thoại, người ta không nghe rõ âm thanh xung quanh. Vì vậy dù xe hơi hay xe đạp đến cũng khó tránh. Do đó khi đi bộ ( ㉡ ).",
+      "blanks": [
+        {
+          "mark": "㉠",
+          "answers": [
+            "보니까",
+            "보니"
+          ]
+        },
+        {
+          "mark": "㉡",
+          "answers": [
+            "스마트폰을 보지 않아야 합니다",
+            "주변을 잘 살펴야 합니다"
+          ]
+        }
+      ],
+      "tips": "㉠ làm thử thì phát hiện → -아/어 보니까 (đã có 실험해). ㉡ kết luận sau 그러므로 → lời khuyên -아/어야 합니다."
+    }
+  ]
+}
