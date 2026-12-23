@@ -90,5 +90,6 @@ Chạy lại toàn bộ [`schema.sql`](schema.sql): thêm cột `profiles.leader
 ## Ghi chú gói miễn phí
 
 - Gói Free: 50.000 người dùng hoạt động/tháng, 500 MB dữ liệu, đủ dư cho giai đoạn đầu (mỗi người học chỉ vài chục KB).
-- Project Free **tự tạm dừng nếu 7 ngày không có ai dùng**; vào dashboard bấm Restore là chạy lại. Khi web có người học đều thì không bị.
+- Project Free **tự tạm dừng nếu 7 ngày không có ai dùng**; vào dashboard bấm Resume project là chạy lại. Khách chỉ học bài thì web không gọi Supabase, nên workflow [`supabase-ping.yml`](../.github/workflows/supabase-ping.yml) đọc bảng xếp hạng 3 lần mỗi ngày để giữ project chạy; workflow báo lỗi là project có thể đã dừng.
+  - Repo 60 ngày không có thay đổi thì GitHub tự tắt lịch: tab Actions → **Giữ Supabase hoạt động** → Enable workflow.
 - Đồng bộ: mỗi tài khoản 1 dòng `progress.data` (cùng dạng localStorage `hanadul:v2`), cột `version` tránh 2 máy ghi đè nhau. Cách gộp: [`assets/merge.js`](../assets/merge.js).
