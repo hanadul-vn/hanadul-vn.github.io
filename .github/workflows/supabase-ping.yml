@@ -1,0 +1,27 @@
+name: Giữ Supabase hoạt động
+
+# Project Supabase gói Free tự tạm dừng khi khoảng 7 ngày ít hoạt động. Khách chỉ học bài thì web không gọi Supabase,
+# nên workflow này đọc bảng xếp hạng (hàm công khai, chỉ đọc) 3 lần mỗi ngày.
+# Lỗi = đăng nhập, bảng xếp hạng, chứng nhận có thể đang hỏng: vào Supabase Dashboard xem project có bị tạm dừng không.
+# Repo công khai 60 ngày không có thay đổi thì GitHub tự tắt lịch: tab Actions → workflow này → Enable workflow.
+on:
+  schedule:
+    - cron: '23 1,9,17 * * *' # 08:23, 16:23, 00:23 giờ Việt Nam
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - .github/workflows/supabase-ping.yml
+      - tools/ping_supabase.js
+      - assets/config.js
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Đọc bảng xếp hạng
+        run: node tools/ping_supabase.js
