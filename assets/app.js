@@ -800,7 +800,7 @@
         '</div>' + (HD.share && (srs || !review) ? '<p class="share-row"><button type="button" class="btn ghost small" id="shareResult">📸 Khoe kết quả</button></p>' : '') + '</div>';
       if (!review && data.writing) h += '<div class="panel write-panel"><h2>✍️ Luyện viết</h2>' + writingBox(data) + '</div>';
       if (!review && data.fillWriting && data.fillWriting.length) h += '<div class="panel write-panel"><h2>✍️ Viết điền ㉠, ㉡</h2>' + fillBox(data) + '</div>';
-      if (!review) h += HD.signupHtml('ket-qua', true);
+      if (!review) h += HD.promoHtml('ket-qua-bai', String(data.id).split('-')[0]) + HD.signupHtml('ket-qua', true);
       h += '</div>';
       app.innerHTML = h;
       window.scrollTo(0, 0);

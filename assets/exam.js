@@ -448,6 +448,7 @@
       groups.map(function (g) { return '<tr><td>' + esc(g.label) + '</td><td class="num' + (g.ok < g.n / 2 ? ' low' : '') + '">' + g.ok + '/' + g.n + '</td></tr>'; }).join('') +
       '</tbody></table></details>' +
       '<div class="actions"><a class="btn ghost" href="#/thi-thu">Danh sách đề</a><a class="btn" href="#/thi-thu/' + esc(ex.id) + '">🔁 Làm lại đề</a></div>' + shareRow() + '</div>';
+    h += HD.promoHtml('ket-qua-thi-thu', ex.topik === 1 ? 'topik1' : 'topik2');
 
     h += '<div class="exam-review"><h2>Xem lại từng câu</h2><div class="seg ex-filter" role="tablist">' +
       '<button type="button" data-f="all" aria-pressed="true">Tất cả</button>' +
@@ -656,6 +657,7 @@
       '<p class="wr-pending" id="pendingMsg" role="status">' + pendingText(sc.pending) + '</p>' +
       '<p class="muted small-note">Điểm tự chấm chỉ để bạn theo dõi tiến bộ, không phải điểm TOPIK chính thức. Chấm khắt khe với chính mình sẽ thấy rõ chỗ cần luyện.</p>' +
       '<div class="actions"><a class="btn ghost" href="#/thi-thu">Danh sách đề</a><a class="btn" href="#/thi-thu/' + esc(ex.id) + '">🔁 Làm lại đề</a></div>' + shareRow() + '</div>';
+    h += HD.promoHtml('ket-qua-thi-thu', ex.topik === 1 ? 'topik1' : 'topik2');
     h += '<div class="exam-review wr-review"><h2>Chấm từng câu</h2>';
     ex.sets.forEach(function (st, si) {
       var rg = rangeOf(ex, si);
