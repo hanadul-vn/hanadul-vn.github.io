@@ -3,24 +3,21 @@ on:
   push:
     branches: [claude/tmp-e2e-goi-y]
 permissions:
-  contents: write
+  contents: read
 jobs:
-  e2e:
+  r:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 6
     strategy:
       fail-fast: false
       matrix:
-        test: [e2e_promo]
+        ref: [main, claude/goi-y-san-pham]
+        id: [R5,R7,R8]
     steps:
       - uses: actions/checkout@v4
+        with: { ref: '${{ matrix.ref }}' }
       - run: npm install --no-save --no-package-lock playwright@1.63.0 && npx playwright install --with-deps chromium
       - run: |
-          mkdir -p /tmp/shots
           python3 -m http.server 8765 >/dev/null 2>&1 &
           sleep 1
-          SHOTS=/tmp/shots node tests/${{ matrix.test }}.js
-      - run: |
-          mkdir -p tmp-shots && cp /tmp/shots/* tmp-shots/
-          git config user.name github-actions && git config user.email github-actions@users.noreply.github.com
-          git add tmp-shots && git commit -qm "Ảnh chụp thử" && git push -q
+          ONLY=${{ matrix.id }} timeout 270 node tests/e2e_regression.js
