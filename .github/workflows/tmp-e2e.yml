@@ -1,0 +1,25 @@
+name: Tạm thời - chạy e2e
+on:
+  push:
+    branches: [claude/tmp-e2e-goi-y]
+permissions:
+  contents: read
+jobs:
+  e2e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        test: [e2e_promo, e2e_contact, e2e_regression, e2e_exam, e2e_exam_them, e2e_review, e2e_dot_d, e2e_seo, e2e_account]
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm install --no-save --no-package-lock playwright@1.63.0 && npx playwright install --with-deps chromium
+      - run: |
+          mkdir -p /tmp/shots
+          python3 -m http.server 8765 >/dev/null 2>&1 &
+          sleep 1
+          SHOTS=/tmp/shots node tests/${{ matrix.test }}.js
+      - if: always() && matrix.test == 'e2e_promo'
+        uses: actions/upload-artifact@v4
+        with: { name: shots, path: /tmp/shots, retention-days: 1 }
