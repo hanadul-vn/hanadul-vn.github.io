@@ -76,6 +76,21 @@
     return h ? '<div class="channel-links">' + h + '</div>' : '';
   }
 
+  // Gợi ý sản phẩm ở màn kết quả (cfg.promos trong assets/config.js). Mục chưa có link https thì không hiện.
+  HD.promoHtml = function (source, level) {
+    var list = (cfg.promos || []).filter(function (p) {
+      return p && /^https:\/\/[^\s]+$/.test(p.url || '') && (!p.levels || !p.levels.length || p.levels.indexOf(level) >= 0);
+    });
+    if (!list.length) return '';
+    return '<aside class="promos" aria-label="Gợi ý sản phẩm">' + list.map(function (p) {
+      return '<div class="promo"><span class="promo-ic" aria-hidden="true">' + esc(p.icon || '🔗') + '</span><div class="promo-body">' +
+        '<p class="promo-tag">' + (p.own ? 'Sản phẩm của Hana Dul' : 'Quảng cáo') + '</p>' +
+        '<h3>' + esc(p.title) + '</h3><p class="muted">' + esc(p.text) + '</p>' +
+        (p.own ? '' : '<p class="muted promo-note">Đây là link tiếp thị liên kết. Nếu bạn mua qua link, Hana Dul có thể nhận hoa hồng.</p>') +
+        '</div><a class="btn ghost small" href="' + esc(p.url) + '" target="_blank" rel="noopener' + (p.own ? '' : ' sponsored') + '" data-promo="' + esc(p.id) + '" data-source="' + esc(source) + '">' + esc(p.cta) + '</a></div>';
+    }).join('') + '</aside>';
+  };
+
   // Trang tĩnh: bật/tắt các khối theo cấu hình, gắn link kênh.
   HD.applyConfig = function (root) {
     root = root || document;
@@ -159,9 +174,11 @@
   }
   document.addEventListener('submit', onSubmit);
 
-  // Bấm vào nút kênh (Zalo/Facebook) cũng được ghi lại.
+  // Bấm vào nút kênh (Zalo/Facebook) và gợi ý sản phẩm cũng được ghi lại.
   document.addEventListener('click', function (e) {
     var a = e.target.closest('[data-channel]');
     if (a) HD.track('join_channel', { channel: a.getAttribute('data-channel') });
+    var p = e.target.closest('[data-promo]');
+    if (p) HD.track('promo_click', { promo: p.getAttribute('data-promo'), source: p.getAttribute('data-source') });
   });
 })();

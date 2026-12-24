@@ -57,9 +57,10 @@ python3 -m http.server 8000
 - `gioi-thieu.html`: trang giới thiệu (lợi ích, lộ trình tới TOPIK, cảm nhận, đăng ký, hỏi đáp). Dùng link này khi chia sẻ lên mạng xã hội.
 - `chinh-sach-bao-mat.html`: quyền riêng tư.
 - `assets/config.js`: bật các dịch vụ ngoài. Mục nào để trống thì phần đó tự ẩn.
-  - `gaId`: mã Google Analytics 4 (`G-…`). Ghi lượt xem từng màn (`/bai/sc1-03`, `/bai/sc1-03/lam-bai`…) và sự kiện `quiz_start`, `quiz_complete`, `review_complete`, `sign_up`, `feedback_sent`, `join_channel`, `cta_click`.
+  - `gaId`: mã Google Analytics 4 (`G-…`). Ghi lượt xem từng màn (`/bai/sc1-03`, `/bai/sc1-03/lam-bai`…) và sự kiện `quiz_start`, `quiz_complete`, `review_complete`, `sign_up`, `feedback_sent`, `join_channel`, `cta_click`, `promo_click`.
   - `form`: nơi nhận email đăng ký và cảm nhận (Formspree hoặc Google Form).
   - `zaloUrl`, `facebookUrl`: link nhóm/trang.
+  - `promos`: gợi ý sản phẩm ở màn kết quả bài học và đề thi thử. Mục nào `url` trống thì không hiện; mục không có `own: true` tự ghi "Quảng cáo" và câu tiếp thị liên kết. Test: `node tests/e2e_promo.js`.
 - `data/cam-nhan.json`: cảm nhận được đăng lên trang giới thiệu, dạng `[{"name": "Lan", "note": "sinh viên", "text": "…"}]`. Chỉ thêm cảm nhận thật mà người gửi đã đánh dấu đồng ý đăng.
 
 ## Tài khoản
