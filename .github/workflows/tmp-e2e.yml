@@ -2,22 +2,30 @@ name: Tạm thời - chạy e2e
 on:
   push:
     branches: [claude/tmp-e2e-goi-y]
+    paths: ['.github/workflows/tmp-e2e.yml']
 permissions:
-  contents: read
+  contents: write
 jobs:
   r:
     runs-on: ubuntu-latest
     timeout-minutes: 25
-    strategy:
-      fail-fast: false
-      matrix:
-        ref: [claude/goi-y-san-pham]
-        id: [R2, R2b, 'R3,R4,R6,R9', 'R3b,R4b,R6b,R9b', 'R5,R7,R8']
     steps:
       - uses: actions/checkout@v4
-        with: { ref: '${{ matrix.ref }}' }
-      - run: npm install --no-save --no-package-lock playwright@1.63.0 && npx playwright install --with-deps chromium
-      - run: |
+        with: { ref: claude/bat-italki, path: web }
+      - uses: actions/checkout@v4
+        with: { ref: claude/tmp-e2e-goi-y, path: tmp }
+      - working-directory: web
+        run: npm install --no-save --no-package-lock playwright@1.63.0 && npx playwright install --with-deps chromium
+      - working-directory: web
+        run: |
           python3 -m http.server 8765 >/dev/null 2>&1 &
           sleep 1
-          ONLY=${{ matrix.id }} node tests/e2e_regression.js
+          SHOTS=../tmp/tmp-shots node tests/e2e_promo.js
+          node tests/e2e_exam.js
+      - if: always()
+        working-directory: tmp
+        run: |
+          git config user.name Claude
+          git config user.email noreply@anthropic.com
+          git add tmp-shots
+          git commit -m "Ảnh chụp thử italki" && git push || true
