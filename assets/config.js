@@ -22,7 +22,7 @@ window.HANADUL_CONFIG = {
     { id: 'anki', own: true, icon: '🗂️', levels: ['sc1', 'sc2', 'topik1'],
       url: 'https://script.google.com/macros/s/AKfycbzOU6jy08QrvzAZ7jIlLROracyVX4Rb_ZAnnQOycrpdUgvpqSc-hdVeJ4Mek2xI0E28/exec?p=anki',
       title: 'Bộ thẻ Anki 755 từ TOPIK I', text: 'Mỗi từ có âm Hán Việt và câu ví dụ kèm bản dịch. Giá 99.000đ.', cta: 'Xem bộ thẻ' },
-    { id: 'italki', icon: '🗣️', url: '',
+    { id: 'italki', icon: '🗣️', url: 'https://www.italki.com/affshare?ref=af34879467',
       title: 'Luyện nói 1-1 với gia sư tiếng Hàn', text: 'Tự chọn gia sư và giờ học trên italki.', cta: 'Xem gia sư' },
     { id: 'shopee', icon: '📚', url: '',
       title: 'Sách luyện thi TOPIK', text: 'Sách giấy bán trên Shopee.', cta: 'Xem sách' }

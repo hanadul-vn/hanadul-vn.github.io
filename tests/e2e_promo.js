@@ -61,12 +61,15 @@ const noOverflow = (page) => page.evaluate(() => document.documentElement.scroll
   const browser = await chromium.launch();
   const ALL = { italki: 'https://example.com/italki', shopee: 'https://example.com/shopee' };
 
-  await tc('P1', 'Cấu hình thật: bài Sơ cấp chỉ hiện bộ Anki, đúng nhãn, không ghi tiếp thị liên kết', async () => {
+  await tc('P1', 'Cấu hình thật: bài Sơ cấp hiện bộ Anki (không ghi tiếp thị liên kết) và italki (ghi Quảng cáo)', async () => {
     const d = await device(browser);
     await lesson(d.page, 'sc1-01');
-    assert.deepStrictEqual(await ids(d.page), ['anki']);
-    const t = await d.page.innerText('.promos');
+    assert.deepStrictEqual(await ids(d.page), ['anki', 'italki']);
+    const t = await d.page.locator('.promo').first().innerText();
     assert.ok(t.includes('Sản phẩm của Hana Dul') && !/liên kết|Quảng cáo/.test(t), t);
+    const it = await d.page.locator('.promo').nth(1).innerText();
+    assert.ok(it.includes('Quảng cáo') && it.includes('có thể nhận hoa hồng'), it);
+    assert.strictEqual(await d.page.getAttribute('[data-promo=italki]', 'href'), 'https://www.italki.com/affshare?ref=af34879467');
     assert.ok(/^https:\/\/script\.google\.com\/.+\?p=anki$/.test(await d.page.getAttribute('.promo a', 'href')));
     assert.ok(await noOverflow(d.page), 'tràn ngang');
     if (SHOTS) await d.page.locator('.promos').screenshot({ path: SHOTS + '/bai.png' });
@@ -79,10 +82,10 @@ const noOverflow = (page) => page.evaluate(() => document.documentElement.scroll
     assert.deepStrictEqual(d.errors, []);
     await d.ctx.close();
   });
-  await tc('P2', 'Cấu hình thật: bài Trung cấp không hiện khối nào', async () => {
+  await tc('P2', 'Cấu hình thật: bài Trung cấp chỉ hiện italki', async () => {
     const d = await device(browser);
     await lesson(d.page, 'tc3-01');
-    assert.strictEqual(await d.page.locator('.promos').count(), 0);
+    assert.deepStrictEqual(await ids(d.page), ['italki']);
     await d.ctx.close();
   });
   await tc('P3', 'Điền link: hiện đủ 3 mục, mục liên kết ghi Quảng cáo + hoa hồng, rel sponsored', async () => {
@@ -104,13 +107,13 @@ const noOverflow = (page) => page.evaluate(() => document.documentElement.scroll
     assert.strictEqual(await d.page.locator('.promos').count(), 0);
     await d.ctx.close();
   });
-  await tc('P5', 'Kết quả đề thi thử: TOPIK I hiện Anki; TOPIK II (Đọc, Viết) chỉ hiện mục liên kết khi có link', async () => {
+  await tc('P5', 'Kết quả đề thi thử: TOPIK I hiện Anki và italki; TOPIK II (Đọc, Viết) chỉ hiện mục liên kết có link', async () => {
     const d = await device(browser);
     await exam(d.page, 't1-doc-01');
-    assert.deepStrictEqual(await ids(d.page), ['anki']);
+    assert.deepStrictEqual(await ids(d.page), ['anki', 'italki']);
     if (SHOTS) await d.page.screenshot({ path: SHOTS + '/thi-thu.png' });
     await exam(d.page, 'doc-01');
-    assert.deepStrictEqual(await ids(d.page), []);
+    assert.deepStrictEqual(await ids(d.page), ['italki']);
     await d.ctx.close();
     const e = await device(browser, ALL, { colorScheme: 'dark' });
     for (const id of ['doc-01', 'viet-01']) { await exam(e.page, id); assert.deepStrictEqual(await ids(e.page), ['italki', 'shopee'], id); }
