@@ -73,7 +73,7 @@ Không bắt buộc. Bật bằng `supabaseUrl` + `supabaseKey` (khóa công kha
 - Tên hiển thị (bảng `profiles`): khung "Tên hiển thị" ở `#/tai-khoan`, dùng cho chứng nhận và bảng xếp hạng; đọc bằng `HD.displayName()`.
 - Đăng xuất xóa tiến độ khỏi máy đó (vẫn còn trên tài khoản). Thư viện `assets/vendor/supabase-2.118.0.js` (MIT) chỉ tải khi đã bật.
 
-## Đề thi thử TOPIK II
+## Đề thi thử TOPIK I và II
 
 - `#/thi-thu`: danh sách đề; `#/thi-thu/<id>`: giới thiệu; `/lam`: làm bài; `/ket-qua`: điểm và xem lại. Code ở [`assets/exam.js`](assets/exam.js).
 - Miễn phí, không cần đăng nhập. Đồng hồ và chấm điểm chạy trên máy: bài đang làm lưu ở `localStorage` `hanadul:exam-run` (tải lại trang vẫn đếm tiếp, hết giờ tự nộp). Kết quả lưu vào tiến độ `exams` (điểm cao nhất, lượt gần nhất, đáp án đã chọn), đăng nhập thì đồng bộ như bài học. Mỗi câu đúng +2 XP.
@@ -112,6 +112,7 @@ python3 -m http.server 8765 & SHOTS=/tmp node tests/e2e_account.js   # giao di�
 node tests/e2e_regression.js                   # hồi quy phần học, làm bài, sổ câu sai
 node tests/e2e_contact.js                      # GA4 + form đăng ký/cảm nhận
 node tests/e2e_exam.js                         # đề thi thử (đồng hồ giả lập, không phải chờ 70 phút)
+node tests/e2e_exam_them.js                    # đề TOPIK I, danh sách đề theo nhóm, đề thêm sau
 node tests/e2e_review.js                       # Ôn hôm nay, huy hiệu, ảnh chia sẻ
 node tests/e2e_dot_d.js                        # xếp lớp, thẻ từ, chính tả, đề Nghe, cài app + offline
 ```

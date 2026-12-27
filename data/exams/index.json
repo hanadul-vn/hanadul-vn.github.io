@@ -91,11 +91,31 @@
    "level": "TOPIK I · Nghe"
   },
   {
+   "id": "t1-nghe-02",
+   "title": "Đề thi thử Nghe TOPIK I số 2",
+   "part": "nghe",
+   "topik": 1,
+   "icon": "🎧",
+   "minutes": 40,
+   "count": 30,
+   "level": "TOPIK I · Nghe"
+  },
+  {
    "id": "t1-doc-01",
    "title": "Đề thi thử Đọc TOPIK I số 1",
    "part": "doc",
    "topik": 1,
    "icon": "📖",
+   "minutes": 60,
+   "count": 40,
+   "level": "TOPIK I · Đọc"
+  },
+  {
+   "id": "t1-doc-02",
+   "title": "Đề thi thử Đọc TOPIK I số 2",
+   "part": "doc",
+   "topik": 1,
+   "icon": "📗",
    "minutes": 60,
    "count": 40,
    "level": "TOPIK I · Đọc"
