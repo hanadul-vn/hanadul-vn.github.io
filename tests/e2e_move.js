@@ -194,14 +194,14 @@ const PROGRESS = {
     return raw.length;
   });
 
-  await tc('M10', 'Trang Quyền riêng tư: ghi Brevo, team@hanadul.app (mailto), mục Liên hệ, ngày cập nhật 23/11/2026, đánh số mục 1–8 liên tục', async () => {
+  await tc('M10', 'Trang Quyền riêng tư: ghi Brevo, team@hanadul.app (mailto), mục Liên hệ, ngày cập nhật 25/12/2026, đánh số mục 1–9 liên tục', async () => {
     const { ctx, page } = await device(browser);
     await page.goto(NEW + '/chinh-sach-bao-mat.html');
     const t = await page.textContent('main');
-    assert.ok(/Brevo/.test(t) && /team@hanadul\.app/.test(t) && /23\/11\/2026/.test(t));
+    assert.ok(/Brevo/.test(t) && /team@hanadul\.app/.test(t) && /25\/12\/2026/.test(t));
     assert.ok(await page.$('a[href="mailto:team@hanadul.app"]'));
     const h2 = await page.$$eval('main h2', (a) => a.map((e) => parseInt(e.textContent, 10)));
-    assert.deepStrictEqual(h2, [1, 2, 3, 4, 5, 6, 7, 8]);
+    assert.deepStrictEqual(h2, [1, 2, 3, 4, 5, 6, 7, 8, 9]);
     assert.ok((await page.getAttribute('link[rel=canonical]', 'href')) === NEW + '/chinh-sach-bao-mat.html');
     await ctx.close();
   });
