@@ -1,5 +1,5 @@
 // Test đợt thêm đề thi thử (30/11/2026): đề TOPIK I (Nghe 01, Đọc 01), TOPIK II Đọc 03, Nghe 02 (50 câu), Viết 02–03,
-// đợt 27/12/2026: TOPIK I Nghe 02, Đọc 02 (N12–N15); danh sách đề chia nhóm TOPIK I / TOPIK II, mục link đề thật chính thức, điểm TOPIK I quy đổi thang 100.
+// đợt 27/12/2026: TOPIK I Nghe/Đọc 02, 03 (N12–N15); danh sách đề chia nhóm TOPIK I / TOPIK II, mục link đề thật chính thức, điểm TOPIK I quy đổi thang 100.
 // Chạy: python3 -m http.server 8765 (ở thư mục gốc repo), rồi SHOTS=/tmp node tests/e2e_exam_them.js   (ONLY=N1,N2 chạy riêng)
 'use strict';
 const { chromium } = require('playwright');
@@ -75,12 +75,12 @@ async function noOverflow(page, label) {
   const d = await device(browser);
   const p = d.page;
 
-  await tc('N1', 'Danh sách đề chia 2 nhóm: TOPIK I (Nghe 01–02, Đọc 01–02) và TOPIK II (8 đề, gồm Đọc 03, Nghe 02, Viết 02–03); mục đề thật có link topik.go.kr mở tab mới', async () => {
+  await tc('N1', 'Danh sách đề chia 2 nhóm: TOPIK I (Nghe 01–03, Đọc 01–03) và TOPIK II (8 đề, gồm Đọc 03, Nghe 02, Viết 02–03); mục đề thật có link topik.go.kr mở tab mới', async () => {
     await p.goto(BASE + '#/thi-thu');
     await p.waitForSelector('.exam-group');
     const g1 = await p.locator('.exam-group[data-topik="1"] .exam-item').evaluateAll((a) => a.map((x) => x.getAttribute('data-exam')));
     const g2 = await p.locator('.exam-group[data-topik="2"] .exam-item').evaluateAll((a) => a.map((x) => x.getAttribute('data-exam')));
-    assert.deepStrictEqual(g1, ['t1-nghe-01', 't1-nghe-02', 't1-doc-01', 't1-doc-02']);
+    assert.deepStrictEqual(g1, ['t1-nghe-01', 't1-nghe-02', 't1-nghe-03', 't1-doc-01', 't1-doc-02', 't1-doc-03']);
     assert.deepStrictEqual(g2, ['doc-01', 'doc-02', 'doc-03', 'nghe-01', 'nghe-02', 'viet-01', 'viet-02', 'viet-03']);
     assert.ok((await p.textContent('.exam-group[data-topik="1"] h2')).includes('TOPIK I'));
     assert.ok((await p.textContent('.exam-item[data-exam="nghe-02"]')).includes('50 câu · 60 phút'));
@@ -197,55 +197,56 @@ async function noOverflow(page, label) {
     });
   }
 
-  await tc('N12', 'Đọc TOPIK I số 2: 60:00, câu 31–70, câu chèn câu có hộp 보기; 30/40 đúng → 75/100, xem lại có bản dịch từng đoạn văn', async () => {
-    await startExam(p, 't1-doc-02');
-    assert.ok((await p.textContent('#examTimer')).includes('60:00'));
-    const jumps = await p.locator('[data-jump]').evaluateAll((a) => a.map((x) => +x.getAttribute('data-jump')));
-    assert.deepStrictEqual(jumps, Array.from({ length: 40 }, (_, i) => 31 + i));
-    assert.ok(await p.locator('.ex-box .ko', { hasText: '그 편지에는 저를 걱정하는 말이 많았습니다' }).count());
-    await p.evaluate(() => localStorage.removeItem('hanadul:exam-run'));
-    await doExam(p, 't1-doc-02', 30);
-    assert.strictEqual(await p.textContent('#scoreRight'), '30');
-    assert.strictEqual(await p.textContent('#scorePts'), '75/100');
-    assert.ok(await p.locator('.ex-vi').count() >= EX['t1-doc-02'].sets.filter((st) => st.passage).length);
-    assert.strictEqual((await store(p)).exams['t1-doc-02'].best, 30);
-  });
+  for (const no of ['02', '03']) {
+    const doc = 't1-doc-' + no, nghe = 't1-nghe-' + no;
+    await tc('N12-' + no, 'Đọc TOPIK I số ' + +no + ': 60:00, câu 31–70, câu chèn câu có hộp 보기; 30/40 đúng → 75/100, xem lại có bản dịch từng đoạn văn', async () => {
+      await startExam(p, doc);
+      assert.ok((await p.textContent('#examTimer')).includes('60:00'));
+      const jumps = await p.locator('[data-jump]').evaluateAll((a) => a.map((x) => +x.getAttribute('data-jump')));
+      assert.deepStrictEqual(jumps, Array.from({ length: 40 }, (_, i) => 31 + i));
+      assert.ok(await p.locator('.ex-box .ko', { hasText: EX[doc].sets.find((st) => st.sentence).sentence }).count());
+      await p.evaluate(() => localStorage.removeItem('hanadul:exam-run'));
+      await doExam(p, doc, 30);
+      assert.strictEqual(await p.textContent('#scoreRight'), '30');
+      assert.strictEqual(await p.textContent('#scorePts'), '75/100');
+      assert.ok(await p.locator('.ex-vi').count() >= EX[doc].sets.filter((st) => st.passage).length);
+      assert.strictEqual((await store(p)).exams[doc].best, 30);
+    });
 
-  await tc('N13', 'Nghe TOPIK I số 2: 30 câu, 40:00; đọc đúng lời thoại từng đoạn, 2 lượt rồi khóa', async () => {
-    const sets = EX['t1-nghe-02'].sets;
-    await startExam(p, 't1-nghe-02');
-    assert.ok((await p.textContent('#examTimer')).includes('40:00'));
-    assert.strictEqual(await p.locator('.ex-q').count(), 30);
-    assert.strictEqual(await p.locator('[data-play]').count(), sets.length);
-    await p.evaluate(() => { window.__spoken = []; });
-    const b = p.locator('[data-play="0"]');
-    await b.click();
-    await p.waitForFunction(() => window.__spoken.length > 0);
-    assert.ok((await p.evaluate(() => window.__spoken.join(' '))).includes(sets[0].lines[0][1]), 'không đọc lời thoại');
-    await b.click();
-    assert.ok((await p.textContent('[data-left="0"]')).includes('Đã hết'));
-    assert.ok(await b.isDisabled());
-    await p.evaluate(() => localStorage.removeItem('hanadul:exam-run'));
-  });
+    await tc('N13-' + no, 'Nghe TOPIK I số ' + +no + ': 30 câu, 40:00; đọc đúng lời thoại từng đoạn, 2 lượt rồi khóa', async () => {
+      const sets = EX[nghe].sets;
+      await startExam(p, nghe);
+      assert.ok((await p.textContent('#examTimer')).includes('40:00'));
+      assert.strictEqual(await p.locator('.ex-q').count(), 30);
+      assert.strictEqual(await p.locator('[data-play]').count(), sets.length);
+      await p.evaluate(() => { window.__spoken = []; });
+      const b = p.locator('[data-play="0"]');
+      await b.click();
+      await p.waitForFunction(() => window.__spoken.length > 0);
+      assert.ok((await p.evaluate(() => window.__spoken.join(' '))).includes(sets[0].lines[0][1]), 'không đọc lời thoại');
+      await b.click();
+      assert.ok((await p.textContent('[data-left="0"]')).includes('Đã hết'));
+      assert.ok(await b.isDisabled());
+      await p.evaluate(() => localStorage.removeItem('hanadul:exam-run'));
+    });
 
-  await tc('N14', 'Nghe TOPIK I số 2: đúng hết → 30/30, 100/100; xem lại đủ lời thoại; danh sách hiện Cao nhất của 2 đề mới', async () => {
-    await doExam(p, 't1-nghe-02', 30);
-    assert.strictEqual(await p.textContent('#scorePts'), '100/100');
-    assert.strictEqual(await p.locator('.ex-script').count(), EX['t1-nghe-02'].sets.length);
-    await p.goto(BASE + '#/thi-thu');
-    await p.waitForSelector('.exam-item[data-exam="t1-nghe-02"] .tag.ok');
-    assert.ok((await p.textContent('.exam-item[data-exam="t1-nghe-02"]')).includes('Cao nhất 30/30'));
-    assert.ok((await p.textContent('.exam-item[data-exam="t1-doc-02"]')).includes('Cao nhất 30/40'));
-  });
+    await tc('N14-' + no, 'Nghe TOPIK I số ' + +no + ': đúng hết → 30/30, 100/100; xem lại đủ lời thoại; danh sách hiện Cao nhất của 2 đề mới', async () => {
+      await doExam(p, nghe, 30);
+      assert.strictEqual(await p.textContent('#scorePts'), '100/100');
+      assert.strictEqual(await p.locator('.ex-script').count(), EX[nghe].sets.length);
+      await p.goto(BASE + '#/thi-thu');
+      await p.waitForSelector('.exam-item[data-exam="' + nghe + '"] .tag.ok');
+      assert.ok((await p.textContent('.exam-item[data-exam="' + nghe + '"]')).includes('Cao nhất 30/30'));
+      assert.ok((await p.textContent('.exam-item[data-exam="' + doc + '"]')).includes('Cao nhất 30/40'));
+    });
+  }
 
-  await tc('N15', 'Đề TOPIK I số 2 không trùng lời thoại, đoạn văn hay câu dẫn với đề số 1', async () => {
+  await tc('N15', 'Các đề TOPIK I số 1–3 không trùng lời thoại, đoạn văn hay câu dẫn với nhau', async () => {
     const texts = (id) => EX[id].sets.flatMap((st) => [st.passage, st.lines && st.lines.map((l) => l[1]).join(' ')]
       .concat(st.passage || st.lines ? [] : st.questions.map((q) => q.q))).filter(Boolean);
     for (const k of ['doc', 'nghe']) {
-      const old = new Set(texts('t1-' + k + '-01'));
-      const now = texts('t1-' + k + '-02');
-      assert.strictEqual(new Set(now).size, now.length);
-      assert.deepStrictEqual(now.filter((t) => old.has(t)), []);
+      const all = ['01', '02', '03'].flatMap((no) => texts('t1-' + k + '-' + no));
+      assert.deepStrictEqual(all.filter((t, i) => all.indexOf(t) !== i), []);
     }
   });
 
@@ -262,13 +263,11 @@ async function noOverflow(page, label) {
       await mp.waitForSelector('#examOfficial');
       await noOverflow(mp, 'danh sách');
       if (!dark) await mp.screenshot({ path: SHOTS + '/thi-thu-danh-sach-dien-thoai.png', fullPage: true });
-      await startExam(mp, 't1-doc-02');
-      await noOverflow(mp, 'làm bài Đọc 02');
-      if (!dark) await mp.screenshot({ path: SHOTS + '/thi-thu-topik1-doc-02-dien-thoai.png' });
-      await mp.evaluate(() => localStorage.removeItem('hanadul:exam-run'));
-      await startExam(mp, 't1-nghe-02');
-      await noOverflow(mp, 'làm bài Nghe 02');
-      await mp.evaluate(() => localStorage.removeItem('hanadul:exam-run'));
+      for (const id of ['t1-doc-02', 't1-nghe-02', 't1-doc-03', 't1-nghe-03']) {
+        await startExam(mp, id);
+        await noOverflow(mp, 'làm bài ' + id);
+        await mp.evaluate(() => localStorage.removeItem('hanadul:exam-run'));
+      }
       await doExam(mp, 't1-doc-01', 36);
       await noOverflow(mp, 'kết quả');
       assert.strictEqual(await mp.textContent('#scorePts'), '90/100');
