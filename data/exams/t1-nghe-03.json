@@ -1,0 +1,814 @@
+{
+ "id": "t1-nghe-03",
+ "title": "Đề thi thử Nghe TOPIK I số 3",
+ "part": "nghe",
+ "topik": 1,
+ "minutes": 40,
+ "plays": 2,
+ "note": "Đề tự soạn theo cấu trúc phần Nghe TOPIK I (30 câu, 40 phút). Câu 15–16 của đề thật là chọn tranh, ở đây thay bằng dạng chọn câu đúng với nội dung. Không phải đề thi chính thức.",
+ "sets": [
+  {
+   "instruction": "다음을 듣고 물음에 맞는 대답을 고르십시오.",
+   "instructionVi": "Nghe và chọn câu trả lời đúng.",
+   "lines": [
+    [
+     "남자",
+     "이거 커피예요?"
+    ]
+   ],
+   "linesVi": "Nam: Đây là cà phê à?",
+   "questions": [
+    {
+     "n": 1,
+     "options": [
+      "네, 커피가 없어요.",
+      "네, 커피예요.",
+      "아니요, 커피예요.",
+      "아니요, 커피가 맛있어요."
+     ],
+     "answer": 1,
+     "explain": "Hỏi \"Đây là cà phê à?\" → 네 + khẳng định."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 물음에 맞는 대답을 고르십시오.",
+   "instructionVi": "Nghe và chọn câu trả lời đúng.",
+   "lines": [
+    [
+     "여자",
+     "친구를 자주 만나요?"
+    ]
+   ],
+   "linesVi": "Nữ: Bạn có hay gặp bạn bè không?",
+   "questions": [
+    {
+     "n": 2,
+     "options": [
+      "네, 자주 만나요.",
+      "네, 안 만나요.",
+      "아니요, 자주 만나요.",
+      "아니요, 친구예요."
+     ],
+     "answer": 0,
+     "explain": "Hỏi \"có hay gặp bạn không?\" → 네 phải đi với khẳng định \"hay gặp\"."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 물음에 맞는 대답을 고르십시오.",
+   "instructionVi": "Nghe và chọn câu trả lời đúng.",
+   "lines": [
+    [
+     "남자",
+     "점심에 뭐 먹었어요?"
+    ]
+   ],
+   "linesVi": "Nam: Trưa nay bạn ăn gì?",
+   "questions": [
+    {
+     "n": 3,
+     "options": [
+      "식당에서 먹었어요.",
+      "열두 시에 먹었어요.",
+      "언니하고 먹었어요.",
+      "비빔밥을 먹었어요."
+     ],
+     "answer": 3,
+     "explain": "Hỏi \"ăn gì\" (뭐) → món ăn: bibimbap."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 물음에 맞는 대답을 고르십시오.",
+   "instructionVi": "Nghe và chọn câu trả lời đúng.",
+   "lines": [
+    [
+     "여자",
+     "집에서 고향까지 얼마나 걸려요?"
+    ]
+   ],
+   "linesVi": "Nữ: Từ nhà về quê bạn mất bao lâu?",
+   "questions": [
+    {
+     "n": 4,
+     "options": [
+      "세 시에 출발해요.",
+      "기차를 타요.",
+      "세 시간 걸려요.",
+      "세 번 갔어요."
+     ],
+     "answer": 2,
+     "explain": "Hỏi \"mất bao lâu\" (얼마나 걸려요) → khoảng thời gian: ba tiếng."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 이어지는 말을 고르십시오.",
+   "instructionVi": "Nghe và chọn câu nói tiếp theo.",
+   "lines": [
+    [
+     "남자",
+     "수미 씨, 생일 축하해요."
+    ]
+   ],
+   "linesVi": "Nam: Sumi, chúc mừng sinh nhật.",
+   "questions": [
+    {
+     "n": 5,
+     "options": [
+      "미안해요.",
+      "고마워요.",
+      "괜찮아요.",
+      "실례해요."
+     ],
+     "answer": 1,
+     "explain": "Được chúc mừng sinh nhật → cảm ơn."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 이어지는 말을 고르십시오.",
+   "instructionVi": "Nghe và chọn câu nói tiếp theo.",
+   "lines": [
+    [
+     "여자",
+     "회사에 다녀오겠습니다."
+    ]
+   ],
+   "linesVi": "Nữ: Tôi đi làm đây.",
+   "questions": [
+    {
+     "n": 6,
+     "options": [
+      "네, 다녀오세요.",
+      "네, 어서 오세요.",
+      "네, 맛있게 드세요.",
+      "네, 안녕히 주무세요."
+     ],
+     "answer": 0,
+     "explain": "Người kia chào đi làm (다녀오겠습니다) → \"Vâng, chị đi nhé\" (다녀오세요)."
+    }
+   ]
+  },
+  {
+   "instruction": "여기는 어디입니까? 알맞은 것을 고르십시오.",
+   "instructionVi": "Đây là đâu? Chọn đáp án đúng.",
+   "lines": [
+    [
+     "여자",
+     "배가 언제부터 아프셨어요?"
+    ],
+    [
+     "남자",
+     "어젯밤부터 아팠어요, 선생님."
+    ]
+   ],
+   "linesVi": "Nữ: Anh đau bụng từ khi nào? — Nam: Từ tối qua, thưa bác sĩ.",
+   "questions": [
+    {
+     "n": 7,
+     "options": [
+      "은행",
+      "학교",
+      "서점",
+      "병원"
+     ],
+     "answer": 3,
+     "explain": "Hỏi đau bụng từ khi nào, gọi 선생님 (bác sĩ) → bệnh viện."
+    }
+   ]
+  },
+  {
+   "instruction": "여기는 어디입니까? 알맞은 것을 고르십시오.",
+   "instructionVi": "Đây là đâu? Chọn đáp án đúng.",
+   "lines": [
+    [
+     "남자",
+     "장미 열 송이 주세요. 여자 친구한테 줄 거예요."
+    ],
+    [
+     "여자",
+     "네, 예쁘게 포장해 드릴게요."
+    ]
+   ],
+   "linesVi": "Nam: Cho tôi mười bông hồng. Tôi tặng bạn gái. — Nữ: Vâng, tôi sẽ gói thật đẹp.",
+   "questions": [
+    {
+     "n": 8,
+     "options": [
+      "빵집",
+      "과일 가게",
+      "꽃집",
+      "문구점"
+     ],
+     "answer": 2,
+     "explain": "Mua hoa hồng, gói đẹp → tiệm hoa."
+    }
+   ]
+  },
+  {
+   "instruction": "여기는 어디입니까? 알맞은 것을 고르십시오.",
+   "instructionVi": "Đây là đâu? Chọn đáp án đúng.",
+   "lines": [
+    [
+     "여자",
+     "일곱 시 영화 두 장 주세요."
+    ],
+    [
+     "남자",
+     "네, 자리는 가운데가 괜찮으세요?"
+    ]
+   ],
+   "linesVi": "Nữ: Cho tôi hai vé phim lúc 7 giờ. — Nam: Vâng, chỗ ngồi ở giữa được không ạ?",
+   "questions": [
+    {
+     "n": 9,
+     "options": [
+      "도서관",
+      "극장",
+      "사진관",
+      "공항"
+     ],
+     "answer": 1,
+     "explain": "Mua vé phim 7 giờ, chọn ghế giữa → rạp chiếu phim."
+    }
+   ]
+  },
+  {
+   "instruction": "여기는 어디입니까? 알맞은 것을 고르십시오.",
+   "instructionVi": "Đây là đâu? Chọn đáp án đúng.",
+   "lines": [
+    [
+     "남자",
+     "손님, 어디로 갈까요?"
+    ],
+    [
+     "여자",
+     "서울역으로 가 주세요. 역 앞에서 세워 주세요."
+    ]
+   ],
+   "linesVi": "Nam: Quý khách đi đâu ạ? — Nữ: Cho tôi đến ga Seoul. Anh dừng trước ga nhé.",
+   "questions": [
+    {
+     "n": 10,
+     "options": [
+      "택시",
+      "교실",
+      "호텔",
+      "백화점"
+     ],
+     "answer": 0,
+     "explain": "Đưa đến ga Seoul, dừng trước cổng ga → trên taxi."
+    }
+   ]
+  },
+  {
+   "instruction": "다음은 무엇에 대해 말하고 있습니까? 알맞은 것을 고르십시오.",
+   "instructionVi": "Hai người đang nói về điều gì? Chọn đáp án đúng.",
+   "lines": [
+    [
+     "남자",
+     "수미 씨는 언제 태어났어요?"
+    ],
+    [
+     "여자",
+     "8월 5일이에요. 민수 씨는요?"
+    ],
+    [
+     "남자",
+     "저는 10월이에요."
+    ]
+   ],
+   "linesVi": "Nam: Sumi sinh ngày nào? — Nữ: Ngày 5 tháng 8. Còn anh Minsu? — Nam: Tôi sinh tháng 10.",
+   "questions": [
+    {
+     "n": 11,
+     "options": [
+      "이름",
+      "주소",
+      "계절",
+      "생일"
+     ],
+     "answer": 3,
+     "explain": "Sinh ngày nào: ngày 5 tháng 8 → sinh nhật."
+    }
+   ]
+  },
+  {
+   "instruction": "다음은 무엇에 대해 말하고 있습니까? 알맞은 것을 고르십시오.",
+   "instructionVi": "Hai người đang nói về điều gì? Chọn đáp án đúng.",
+   "lines": [
+    [
+     "여자",
+     "투안 씨는 어디에서 왔어요?"
+    ],
+    [
+     "남자",
+     "다낭에서 왔어요. 바다가 아름다운 곳이에요."
+    ]
+   ],
+   "linesVi": "Nữ: Tuấn từ đâu đến? — Nam: Tôi đến từ Đà Nẵng. Đó là nơi có biển đẹp.",
+   "questions": [
+    {
+     "n": 12,
+     "options": [
+      "직업",
+      "취미",
+      "고향",
+      "학교"
+     ],
+     "answer": 2,
+     "explain": "Đến từ đâu, từ Đà Nẵng, có biển đẹp → quê quán."
+    }
+   ]
+  },
+  {
+   "instruction": "다음은 무엇에 대해 말하고 있습니까? 알맞은 것을 고르십시오.",
+   "instructionVi": "Hai người đang nói về điều gì? Chọn đáp án đúng.",
+   "lines": [
+    [
+     "남자",
+     "저는 주말마다 축구를 해요."
+    ],
+    [
+     "여자",
+     "저는 수영을 해요. 건강에 좋아요."
+    ]
+   ],
+   "linesVi": "Nam: Cuối tuần nào tôi cũng đá bóng. — Nữ: Tôi thì bơi. Tốt cho sức khỏe.",
+   "questions": [
+    {
+     "n": 13,
+     "options": [
+      "날씨",
+      "운동",
+      "음악",
+      "여행"
+     ],
+     "answer": 1,
+     "explain": "Đá bóng, bơi lội → thể thao."
+    }
+   ]
+  },
+  {
+   "instruction": "다음은 무엇에 대해 말하고 있습니까? 알맞은 것을 고르십시오.",
+   "instructionVi": "Hai người đang nói về điều gì? Chọn đáp án đúng.",
+   "lines": [
+    [
+     "여자",
+     "내일 몇 시에 만날까요?"
+    ],
+    [
+     "남자",
+     "두 시에 학교 앞에서 만나요."
+    ]
+   ],
+   "linesVi": "Nữ: Mai mấy giờ mình gặp nhau? — Nam: Gặp lúc hai giờ trước cổng trường nhé.",
+   "questions": [
+    {
+     "n": 14,
+     "options": [
+      "약속",
+      "가격",
+      "건강",
+      "가족"
+     ],
+     "answer": 0,
+     "explain": "Hẹn mấy giờ, gặp ở đâu ngày mai → cuộc hẹn."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 대화 내용과 같은 것을 고르십시오.",
+   "instructionVi": "Nghe và chọn câu đúng với nội dung hội thoại.",
+   "lines": [
+    [
+     "남자",
+     "비가 많이 오네요. 저는 우산이 없는데요."
+    ],
+    [
+     "여자",
+     "저한테 우산이 두 개 있어요. 하나 빌려줄게요."
+    ]
+   ],
+   "linesVi": "Nam: Mưa to quá. Tôi không có ô. — Nữ: Tôi có hai cái. Để tôi cho anh mượn một cái.",
+   "questions": [
+    {
+     "n": 15,
+     "options": [
+      "남자는 우산을 두 개 가지고 있습니다.",
+      "지금 비가 오지 않습니다.",
+      "여자는 우산이 없습니다.",
+      "여자는 남자에게 우산을 빌려줄 겁니다."
+     ],
+     "answer": 3,
+     "explain": "Người nữ có hai cái ô nên cho người nam mượn một cái."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 대화 내용과 같은 것을 고르십시오.",
+   "instructionVi": "Nghe và chọn câu đúng với nội dung hội thoại.",
+   "lines": [
+    [
+     "남자",
+     "저는 커피를 마실 거예요. 수미 씨도 커피 마실래요?"
+    ],
+    [
+     "여자",
+     "저는 오늘 벌써 두 잔 마셨어요. 그냥 녹차 마실게요."
+    ]
+   ],
+   "linesVi": "Nam: Tôi uống cà phê. Sumi cũng uống cà phê nhé? — Nữ: Hôm nay tôi uống hai cốc rồi. Tôi uống trà xanh thôi.",
+   "questions": [
+    {
+     "n": 16,
+     "options": [
+      "남자는 녹차를 마실 겁니다.",
+      "여자는 오늘 커피를 안 마셨습니다.",
+      "여자는 커피를 마시지 않을 겁니다.",
+      "두 사람은 같은 것을 마십니다."
+     ],
+     "answer": 2,
+     "explain": "Người nữ đã uống hai cốc cà phê nên chọn trà xanh; người nam uống cà phê."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 대화 내용과 같은 것을 고르십시오.",
+   "instructionVi": "Nghe và chọn câu đúng với nội dung hội thoại.",
+   "lines": [
+    [
+     "남자",
+     "제 안경 못 봤어요? 책상 위에도 없네요."
+    ],
+    [
+     "여자",
+     "안경요? 거기 옷 주머니에 있는 거 아니에요?"
+    ],
+    [
+     "남자",
+     "아, 여기 있네요. 고마워요."
+    ]
+   ],
+   "linesVi": "Nam: Em có thấy kính của anh không? Trên bàn cũng không có. — Nữ: Kính à? Chẳng phải trong túi áo kia sao? — Nam: À, đây rồi. Cảm ơn em.",
+   "questions": [
+    {
+     "n": 17,
+     "options": [
+      "여자가 안경을 가지고 갔습니다.",
+      "남자는 안경을 찾고 있습니다.",
+      "안경은 책상 위에 있습니다.",
+      "남자는 새 안경을 샀습니다."
+     ],
+     "answer": 1,
+     "explain": "Người nam tìm kính; trên bàn không có, kính ở trong túi áo."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 대화 내용과 같은 것을 고르십시오.",
+   "instructionVi": "Nghe và chọn câu đúng với nội dung hội thoại.",
+   "lines": [
+    [
+     "남자",
+     "이번 토요일에 반 모임이 있는데 올 수 있어요?"
+    ],
+    [
+     "여자",
+     "가고 싶은데 토요일에 아르바이트를 해야 돼요."
+    ],
+    [
+     "남자",
+     "아쉽네요. 다음에는 꼭 같이 가요."
+    ]
+   ],
+   "linesVi": "Nam: Thứ Bảy này lớp mình họp mặt, bạn đến được không? — Nữ: Tôi muốn đi lắm nhưng thứ Bảy phải làm thêm. — Nam: Tiếc quá. Lần sau nhất định cùng đi nhé.",
+   "questions": [
+    {
+     "n": 18,
+     "options": [
+      "여자는 토요일에 못 옵니다.",
+      "모임은 일요일에 있습니다.",
+      "여자는 토요일에 쉽니다.",
+      "남자는 모임에 가지 않습니다."
+     ],
+     "answer": 0,
+     "explain": "Buổi gặp mặt vào thứ Bảy nhưng người nữ phải đi làm nên không đến được."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 대화 내용과 같은 것을 고르십시오.",
+   "instructionVi": "Nghe và chọn câu đúng với nội dung hội thoại.",
+   "lines": [
+    [
+     "여자",
+     "네, 하나 피자입니다."
+    ],
+    [
+     "남자",
+     "여기 행복아파트 301호인데요. 불고기 피자 하나 갖다주세요."
+    ],
+    [
+     "여자",
+     "네, 30분쯤 걸립니다."
+    ]
+   ],
+   "linesVi": "Nữ: Vâng, Hana Pizza xin nghe. — Nam: Đây là chung cư Haengbok, phòng 301. Giao cho tôi một pizza bulgogi. — Nữ: Vâng, khoảng 30 phút ạ.",
+   "questions": [
+    {
+     "n": 19,
+     "options": [
+      "남자는 식당에서 음식을 먹습니다.",
+      "음식은 한 시간 후에 옵니다.",
+      "남자는 피자를 두 개 시켰습니다.",
+      "남자는 전화로 음식을 주문했습니다."
+     ],
+     "answer": 3,
+     "explain": "Người nam gọi điện đặt một pizza về nhà, 30 phút sau giao tới."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 대화 내용과 같은 것을 고르십시오.",
+   "instructionVi": "Nghe và chọn câu đúng với nội dung hội thoại.",
+   "lines": [
+    [
+     "남자",
+     "여러분, 여기가 오늘 첫 번째로 구경할 한옥 마을입니다. 지금부터 자유롭게 구경하시고 사진도 많이 찍으세요. 열두 시에 버스가 식당으로 출발하니까 열한 시 오십 분까지 버스 앞으로 오세요."
+    ]
+   ],
+   "linesVi": "Nam: Thưa các bạn, đây là làng hanok, điểm tham quan đầu tiên hôm nay. Từ giờ các bạn tự do tham quan và chụp nhiều ảnh nhé. 12 giờ xe chạy đến nhà hàng nên các bạn có mặt trước xe trước 11 giờ 50.",
+   "questions": [
+    {
+     "n": 20,
+     "options": [
+      "점심은 버스에서 먹습니다.",
+      "사람들은 지금 버스 안에 있습니다.",
+      "버스는 열두 시에 출발합니다.",
+      "여기에서 사진을 찍을 수 없습니다."
+     ],
+     "answer": 2,
+     "explain": "Hướng dẫn viên: tham quan tự do, chụp ảnh thoải mái, 12 giờ xe chạy đi ăn trưa, có mặt trước xe lúc 11 giờ 50."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 대화 내용과 같은 것을 고르십시오.",
+   "instructionVi": "Nghe và chọn câu đúng với nội dung hội thoại.",
+   "lines": [
+    [
+     "남자",
+     "기타를 정말 잘 치시네요. 저도 배우고 싶은데 좀 가르쳐 주실 수 있어요?"
+    ],
+    [
+     "여자",
+     "그럼요. 저는 어릴 때부터 배웠어요. 주말에 시간 괜찮으세요?"
+    ],
+    [
+     "남자",
+     "네, 좋아요."
+    ]
+   ],
+   "linesVi": "Nam: Chị chơi ghi-ta giỏi thật. Tôi cũng muốn học, chị dạy tôi được không? — Nữ: Được chứ. Tôi học từ nhỏ. Cuối tuần anh rảnh không? — Nam: Vâng, được ạ.",
+   "questions": [
+    {
+     "n": 21,
+     "options": [
+      "여자는 기타를 배운 적이 없습니다.",
+      "남자는 기타를 배우고 싶어 합니다.",
+      "남자는 기타를 잘 칩니다.",
+      "여자는 기타를 팔려고 합니다."
+     ],
+     "answer": 1,
+     "explain": "Người nam nhờ dạy ghi-ta; người nữ học từ nhỏ, đồng ý dạy vào cuối tuần."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 여자의 중심 생각을 고르십시오.",
+   "instructionVi": "Nghe và chọn suy nghĩ chính của người phụ nữ.",
+   "lines": [
+    [
+     "남자",
+     "감기 때문에 머리가 아픈데 일이 많아서 집에 갈 수 없어요."
+    ],
+    [
+     "여자",
+     "그렇게 계속 일하면 더 오래 아파요. 일은 내일 해도 되니까 오늘은 집에 가서 푹 쉬세요."
+    ]
+   ],
+   "linesVi": "Nam: Tôi bị cảm nên đau đầu, nhưng việc nhiều không về được. — Nữ: Cứ làm tiếp như thế thì ốm lâu hơn đấy. Việc để mai làm cũng được, hôm nay anh về nghỉ cho khỏe đi.",
+   "questions": [
+    {
+     "n": 22,
+     "options": [
+      "아플 때는 쉬어야 합니다.",
+      "일을 빨리 끝내야 합니다.",
+      "약은 많이 먹어야 합니다.",
+      "회사는 매일 가야 합니다."
+     ],
+     "answer": 0,
+     "explain": "Người nữ khuyên ốm thì nên về nghỉ, làm cố càng ốm lâu."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 여자의 중심 생각을 고르십시오.",
+   "instructionVi": "Nghe và chọn suy nghĩ chính của người phụ nữ.",
+   "lines": [
+    [
+     "남자",
+     "무거운 책을 왜 가지고 다녀요? 휴대 전화로 읽으면 편한데요."
+    ],
+    [
+     "여자",
+     "저는 종이책이 더 좋아요. 눈도 덜 아프고 읽은 내용도 더 잘 생각나거든요."
+    ]
+   ],
+   "linesVi": "Nam: Sao chị mang sách nặng theo làm gì? Đọc bằng điện thoại tiện mà. — Nữ: Tôi thích sách giấy hơn. Mắt đỡ mỏi mà nội dung đã đọc cũng nhớ rõ hơn.",
+   "questions": [
+    {
+     "n": 23,
+     "options": [
+      "책은 휴대 전화로 읽는 것이 편합니다.",
+      "책을 많이 사면 안 됩니다.",
+      "책은 도서관에서 읽어야 합니다.",
+      "책은 종이책으로 읽는 것이 좋습니다."
+     ],
+     "answer": 3,
+     "explain": "Người nữ thích sách giấy: không mỏi mắt, nhớ lâu hơn."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 여자의 중심 생각을 고르십시오.",
+   "instructionVi": "Nghe và chọn suy nghĩ chính của người phụ nữ.",
+   "lines": [
+    [
+     "남자",
+     "아이가 신발을 너무 천천히 신네요. 그냥 제가 신겨 줄게요."
+    ],
+    [
+     "여자",
+     "조금만 기다려 주세요. 느려도 혼자 해 봐야 배울 수 있어요. 자꾸 도와주면 나중에도 혼자 못 해요."
+    ]
+   ],
+   "linesVi": "Nam: Con đi giày chậm quá. Thôi để anh đi giày cho con. — Nữ: Anh chờ một chút. Chậm nhưng phải tự làm thì con mới học được. Cứ giúp mãi thì sau này con cũng không tự làm được.",
+   "questions": [
+    {
+     "n": 24,
+     "options": [
+      "아이의 일은 부모가 다 해 줘야 합니다.",
+      "아이는 일찍 자야 합니다.",
+      "아이에게 스스로 할 시간을 줘야 합니다.",
+      "아이와 같이 놀아 줘야 합니다."
+     ],
+     "answer": 2,
+     "explain": "Người nữ: dù chậm cũng nên để con tự làm thì con mới học được."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 물음에 답하십시오.",
+   "instructionVi": "Nghe và trả lời câu hỏi.",
+   "lines": [
+    [
+     "여자",
+     "안녕하세요? 하나 문화 센터입니다. 다음 달부터 외국인을 위한 한국 요리 수업을 새로 시작합니다. 수업은 매주 토요일 오전에 있습니다. 요리 재료는 저희가 모두 준비하니까 그냥 오시면 됩니다. 배우고 싶은 분은 이번 주까지 전화로 신청해 주세요."
+    ]
+   ],
+   "linesVi": "Nữ: Xin chào, đây là trung tâm văn hóa Hana. Từ tháng sau chúng tôi mở lớp nấu món Hàn mới dành cho người nước ngoài. Lớp học vào sáng thứ Bảy hằng tuần. Nguyên liệu chúng tôi chuẩn bị hết nên bạn chỉ cần đến. Ai muốn học xin đăng ký qua điện thoại trong tuần này.",
+   "questions": [
+    {
+     "n": 25,
+     "q": "여자가 왜 이 이야기를 하고 있는지 고르십시오.",
+     "options": [
+      "수업 시간을 바꾸려고",
+      "새로운 수업을 소개하려고",
+      "선생님을 찾으려고",
+      "문화 센터의 위치를 알리려고"
+     ],
+     "answer": 1,
+     "explain": "Thông báo giới thiệu lớp nấu món Hàn mới cho người nước ngoài."
+    },
+    {
+     "n": 26,
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "수업을 들으려면 전화로 신청해야 합니다.",
+      "수업은 일주일에 두 번 있습니다.",
+      "수업에 재료를 가지고 가야 합니다.",
+      "한국 사람만 수업을 들을 수 있습니다."
+     ],
+     "answer": 0,
+     "explain": "Đăng ký qua điện thoại; học thứ Bảy hằng tuần, nguyên liệu đã chuẩn bị sẵn, dành cho người nước ngoài."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 물음에 답하십시오.",
+   "instructionVi": "Nghe và trả lời câu hỏi.",
+   "lines": [
+    [
+     "남자",
+     "이사는 잘 했어요? 새집은 어때요?"
+    ],
+    [
+     "여자",
+     "아주 좋아요. 집 앞에 공원이 있어서 조용하고 공기도 좋아요."
+    ],
+    [
+     "남자",
+     "지하철역은 가까워요?"
+    ],
+    [
+     "여자",
+     "아니요, 역은 조금 멀어요. 그래도 저는 마음에 들어요. 다음 주에 한번 놀러 오세요."
+    ],
+    [
+     "남자",
+     "네, 꼭 갈게요."
+    ]
+   ],
+   "linesVi": "Nam: Chị chuyển nhà ổn chứ? Nhà mới thế nào? — Nữ: Rất thích. Trước nhà có công viên nên yên tĩnh và không khí trong lành. — Nam: Có gần ga tàu điện ngầm không? — Nữ: Không, ga hơi xa. Nhưng tôi vẫn ưng. Tuần sau anh đến chơi nhé. — Nam: Vâng, nhất định tôi sẽ đến.",
+   "questions": [
+    {
+     "n": 27,
+     "q": "두 사람이 무엇에 대해 이야기하고 있는지 고르십시오.",
+     "options": [
+      "회사에서 하는 일",
+      "주말에 본 영화",
+      "좋아하는 가구",
+      "새로 이사한 집"
+     ],
+     "answer": 3,
+     "explain": "Hai người nói về căn nhà người nữ mới chuyển đến."
+    },
+    {
+     "n": 28,
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "여자는 이사한 집이 마음에 안 듭니다.",
+      "여자의 집은 지하철역에서 가깝습니다.",
+      "여자의 집 앞에는 공원이 있습니다.",
+      "남자는 여자의 집에 가 봤습니다."
+     ],
+     "answer": 2,
+     "explain": "Trước nhà có công viên, yên tĩnh; chỉ có điểm là hơi xa ga tàu. Người nam sẽ đến chơi lần tới."
+    }
+   ]
+  },
+  {
+   "instruction": "다음을 듣고 물음에 답하십시오.",
+   "instructionVi": "Nghe và trả lời câu hỏi.",
+   "lines": [
+    [
+     "여자",
+     "한국어 글쓰기 대회에서 일 등을 하셨는데요. 한국어는 왜 배우기 시작하셨어요?"
+    ],
+    [
+     "남자",
+     "고등학교 때 한국 친구가 생겼는데 그 친구하고 한국어로 이야기하고 싶었어요."
+    ],
+    [
+     "여자",
+     "글쓰기는 어떻게 연습하셨어요?"
+    ],
+    [
+     "남자",
+     "쓰기가 제일 어려워서 매일 한국어로 일기를 써요. 작년 대회에서는 상을 못 받았는데 올해 일 등을 해서 정말 기뻐요."
+    ]
+   ],
+   "linesVi": "Nữ: Anh vừa đoạt giải nhất cuộc thi viết tiếng Hàn. Vì sao anh bắt đầu học tiếng Hàn? — Nam: Hồi cấp ba tôi có một người bạn Hàn và tôi muốn nói chuyện với bạn ấy bằng tiếng Hàn. — Nữ: Anh luyện viết thế nào? — Nam: Viết là khó nhất nên ngày nào tôi cũng viết nhật ký bằng tiếng Hàn. Cuộc thi năm ngoái tôi không được giải, năm nay được giải nhất nên rất vui.",
+   "questions": [
+    {
+     "n": 29,
+     "q": "남자가 한국어를 배우기 시작한 이유를 고르십시오.",
+     "options": [
+      "한국 회사에서 일하고 싶어서",
+      "한국 친구와 이야기하고 싶어서",
+      "한국 대학교에 가고 싶어서",
+      "한국 노래를 부르고 싶어서"
+     ],
+     "answer": 1,
+     "explain": "Người nam nói có bạn Hàn, muốn nói chuyện với bạn bằng tiếng Hàn nên bắt đầu học."
+    },
+    {
+     "n": 30,
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "남자는 매일 한국어로 일기를 씁니다.",
+      "남자는 한국어 쓰기가 제일 쉽습니다.",
+      "남자는 대회에 처음 나왔습니다.",
+      "남자는 한국 친구가 없습니다."
+     ],
+     "answer": 0,
+     "explain": "Người nam viết nhật ký tiếng Hàn hằng ngày để luyện viết vì viết khó nhất; năm ngoái đã dự thi nhưng không được giải."
+    }
+   ]
+  }
+ ]
+}
