@@ -202,8 +202,12 @@ button { font: inherit; color: inherit; }
 .level-jump a:hover { border-color: var(--primary); }
 .level-jump a.active, .level-jump a[aria-selected="true"] { background: var(--primary); border-color: var(--primary); color: #fff; box-shadow: 0 4px 12px rgba(255, 107, 91, .28); }
 .level-jump a:focus-visible { outline: 3px solid var(--primary-soft); outline-offset: 2px; }
+/* 4 cấp trở lên: thu lề nút để cả hàng vừa khung; khung hẹp hơn thì xuống dòng, không cắt nút cuối. */
+.level-jump.many { flex-wrap: wrap; }
+.level-jump.many a { padding: 9px 13px; }
 @media (max-width: 480px) {
   .level-jump { gap: 6px; }
+  .level-jump.many { flex-wrap: nowrap; }
   .level-jump a { flex: 1 1 0; min-width: 0; justify-content: center; padding: 9px 6px; font-size: .86rem; }
   /* 4 cấp trở lên: chữ nhỏ lại, cho phép xuống 2 dòng trong ô để cả hàng tab vẫn vừa màn hình 375px. */
   .level-jump.many a { padding: 7px 4px; font-size: .8rem; line-height: 1.2; white-space: normal; text-align: center; border-radius: 14px; }
