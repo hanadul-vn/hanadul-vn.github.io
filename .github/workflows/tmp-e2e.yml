@@ -14,6 +14,7 @@ jobs:
       matrix:
         include:
           - { n: fix-shot }
+          - { n: fix-dotd, t: tests/e2e_dot_d.js }
           - { n: fix-tabs, t: tools/e2e/run.js, only: '^(N06|N12|T0|R05|R08)' }
           - { n: fix-R07, t: tools/e2e/run.js, only: '^R07' }
           - { n: fix-seo, t: tests/e2e_seo.js }
@@ -38,7 +39,7 @@ jobs:
           else
             [ -z "$ONLY" ] && unset ONLY
             cd sau; python3 -m http.server 8765 >/dev/null 2>&1 & sleep 1
-            cd sau && node ${{ matrix.t }} 2>&1 | tee /tmp/out/${{ matrix.n }}.log
+            node ${{ matrix.t }} 2>&1 | tee /tmp/out/${{ matrix.n }}.log
           fi
       - if: always()
         working-directory: tmp
