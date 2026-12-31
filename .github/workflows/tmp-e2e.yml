@@ -12,9 +12,10 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        t: [tools/e2e/run.js, tests/e2e_regression.js, tests/e2e_seo.js, tests/e2e_dot_d.js]
+        t: [tools/e2e/run.js]
     steps:
       - uses: actions/checkout@v4
+      - run: git fetch -q origin claude/sua-e2e-5-cap && git checkout FETCH_HEAD -- tools/e2e/run.js
       - run: npm install --no-save --no-package-lock playwright@1.63.0 && npx playwright install --with-deps chromium
       - name: Test
         run: |
@@ -22,12 +23,12 @@ jobs:
           python3 -m http.server 8765 >/dev/null 2>&1 &
           sleep 1
           set -o pipefail
-          node ${{ matrix.t }} 2>&1 | tee /tmp/out/$(basename ${{ matrix.t }} .js).log
+          ONLY='^T08' node tools/e2e/run.js 2>&1 | tee /tmp/out/t08.log
       - if: always()
         name: Lưu kết quả vào nhánh tạm
         run: |
           mkdir -p tmp-out && cp /tmp/out/*.log tmp-out/
           git config user.name Claude
           git config user.email noreply@anthropic.com
-          git add tmp-out && git commit -qm "Kết quả e2e tạm"
-          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 3; done
+          git add tmp-out && git reset -q -- tools && git commit -qm "Kết quả e2e tạm"
+          for i in 1 2 3 4 5; do git checkout -q HEAD -- tools; git pull -q --rebase && git push -q && break; sleep 3; done
