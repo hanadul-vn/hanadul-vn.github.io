@@ -1,0 +1,865 @@
+{
+ "id": "cc5-05",
+ "title": "Thời sự và báo chí",
+ "ko": "뉴스와 신문",
+ "goal": "Nói về các loại báo, tin tức, cách đưa tin và tin giả; dùng “rốt cuộc thì…”, “nghe nói… đúng không?” và “chừng nào còn… thì…”.",
+ "vocab": [
+  {
+   "group": "Loại hình truyền thông",
+   "words": [
+    [
+     "일간지",
+     "báo ra hằng ngày"
+    ],
+    [
+     "주간지",
+     "tuần báo"
+    ],
+    [
+     "월간지",
+     "tạp chí ra hằng tháng"
+    ],
+    [
+     "조간신문",
+     "báo buổi sáng"
+    ],
+    [
+     "석간신문",
+     "báo buổi chiều"
+    ],
+    [
+     "공중파 방송",
+     "truyền hình quảng bá (kênh mặt đất)"
+    ],
+    [
+     "유선 방송",
+     "truyền hình cáp"
+    ],
+    [
+     "전자 신문",
+     "báo điện tử"
+    ],
+    [
+     "무가지",
+     "báo phát miễn phí"
+    ],
+    [
+     "언론",
+     "báo chí, truyền thông (ngôn luận)"
+    ]
+   ]
+  },
+  {
+   "group": "Làm báo",
+   "words": [
+    [
+     "취재하다",
+     "lấy tin, tác nghiệp"
+    ],
+    [
+     "생중계하다",
+     "tường thuật trực tiếp"
+    ],
+    [
+     "편집하다",
+     "biên tập"
+    ],
+    [
+     "발행하다",
+     "phát hành"
+    ],
+    [
+     "창간하다",
+     "ra số đầu tiên"
+    ],
+    [
+     "기고하다",
+     "gửi bài đăng báo"
+    ],
+    [
+     "섭외",
+     "việc liên hệ, mời (nhân vật)"
+    ],
+    [
+     "사실 확인",
+     "xác minh sự thật"
+    ],
+    [
+     "육하원칙",
+     "nguyên tắc 5W1H"
+    ],
+    [
+     "특종",
+     "tin độc quyền"
+    ],
+    [
+     "호외",
+     "bản tin đặc biệt ngoài số thường"
+    ]
+   ]
+  },
+  {
+   "group": "Cấu trúc tờ báo, độc giả",
+   "words": [
+    [
+     "표제",
+     "tít báo"
+    ],
+    [
+     "부제",
+     "tít phụ"
+    ],
+    [
+     "본문",
+     "phần thân bài"
+    ],
+    [
+     "지면",
+     "mặt báo, trang báo"
+    ],
+    [
+     "칼럼",
+     "bài bình luận chuyên mục"
+    ],
+    [
+     "독자 투고",
+     "bài độc giả gửi đến"
+    ],
+    [
+     "구독료",
+     "phí đặt báo dài hạn"
+    ],
+    [
+     "구독률",
+     "tỉ lệ đặt mua báo"
+    ],
+    [
+     "여론 조사",
+     "thăm dò dư luận"
+    ]
+   ]
+  },
+  {
+   "group": "Mặt trái",
+   "words": [
+    [
+     "논란",
+     "tranh cãi"
+    ],
+    [
+     "악플",
+     "bình luận ác ý"
+    ],
+    [
+     "왜곡하다",
+     "bóp méo, xuyên tạc"
+    ],
+    [
+     "가짜 뉴스",
+     "tin giả"
+    ],
+    [
+     "네티켓",
+     "phép lịch sự trên mạng"
+    ],
+    [
+     "사생활 침해",
+     "xâm phạm đời tư"
+    ]
+   ]
+  },
+  {
+   "group": "Từ mới trong bài",
+   "words": [
+    [
+     "정보화 사회",
+     "xã hội thông tin"
+    ],
+    [
+     "상호 작용",
+     "sự tương tác"
+    ],
+    [
+     "현장감",
+     "cảm giác như ở hiện trường"
+    ],
+    [
+     "선별하다",
+     "chọn lọc"
+    ],
+    [
+     "제약",
+     "sự hạn chế, ràng buộc"
+    ],
+    [
+     "주저하다",
+     "do dự"
+    ],
+    [
+     "허물다",
+     "phá bỏ, dỡ bỏ"
+    ],
+    [
+     "대폭",
+     "(tăng, giảm) mạnh, đáng kể"
+    ],
+    [
+     "몰리다",
+     "dồn về, đổ xô về"
+    ],
+    [
+     "희귀하다",
+     "hiếm có"
+    ],
+    [
+     "숨지다",
+     "thiệt mạng (từ báo chí)"
+    ],
+    [
+     "출처",
+     "nguồn, xuất xứ"
+    ],
+    [
+     "공정하다",
+     "công bằng, công tâm"
+    ],
+    [
+     "퍼뜨리다",
+     "phát tán, lan truyền"
+    ],
+    [
+     "정정하다",
+     "đính chính"
+    ]
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "pattern": "V -고 말다",
+   "title": "rốt cuộc thì… (mất rồi); nhất định sẽ…",
+   "note": [
+    "Việc ngoài ý muốn rốt cuộc đã xảy ra, thường ở quá khứ (-고 말았다), kèm cảm giác tiếc nuối. Hay đi với 결국, 끝내.",
+    "Với -고 말겠다, -고 말 것이다: quyết tâm làm cho bằng được (이번에는 꼭 합격하고 말겠다).",
+    "Không dùng cho tính từ. Gần nghĩa -아/어 버리다 (Bài 10) nhưng nhấn vào kết cục cuối cùng."
+   ],
+   "examples": [
+    [
+     "서두르다가 결국 큰 실수를 하고 말았다.",
+     "Vội vàng rốt cuộc đã mắc lỗi lớn mất rồi."
+    ],
+    [
+     "그 신문사는 독자가 줄어 문을 닫고 말았다.",
+     "Tòa soạn ấy ít độc giả dần nên rốt cuộc phải đóng cửa."
+    ],
+    [
+     "이번에는 반드시 특종을 잡고 말겠어요.",
+     "Lần này tôi nhất định phải săn được tin độc quyền."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "비밀로 하기로 했는데 그만 친구에게 다 ___.",
+     "options": [
+      "말하고 말았다",
+      "말할 만했다",
+      "말할까 했다",
+      "말하기로 했다"
+     ],
+     "explain": "Lỡ kể ra mất, ngoài ý muốn → -고 말았다."
+    },
+    {
+     "q": "최선을 다했지만 결승에서 아깝게 ___ 말았어요.",
+     "options": [
+      "지고",
+      "져서",
+      "진 채",
+      "지게"
+     ],
+     "explain": "Mẫu cố định: V-고 말다 → 지고 말았어요."
+    },
+    {
+     "q": "이번 시험에는 꼭 합격하고 ___!",
+     "options": [
+      "말겠어요",
+      "말았어요",
+      "마세요",
+      "말아요"
+     ],
+     "explain": "Quyết tâm → -고 말겠다."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "늦잠을 자서 기차를 놓치고 말았어요.",
+      "늦잠을 자서 기차를 놓쳤고 말았어요.",
+      "늦잠을 자서 기차를 놓치는 말았어요.",
+      "늦잠을 자서 기차를 놓쳐 말았어요."
+     ],
+     "explain": "V (không chia thì) + 고 말았어요."
+    },
+    {
+     "q": "Nghĩa của \"참으려고 했는데 웃고 말았다.\"",
+     "options": [
+      "Tôi định nhịn nhưng rốt cuộc vẫn bật cười.",
+      "Tôi đã nhịn được cười.",
+      "Tôi cười rồi mới nhịn.",
+      "Tôi quyết không cười nữa."
+     ],
+     "explain": "-고 말았다: rốt cuộc đã xảy ra ngoài ý muốn."
+    }
+   ]
+  },
+  {
+   "pattern": "A-다지요? / V-ㄴ/는다지요? / N(이)라지요?",
+   "title": "nghe nói… đúng không?",
+   "note": [
+    "Hỏi lại để xác nhận điều mình đã nghe từ người khác. Khi nói thường rút thành -다죠?",
+    "Quá khứ: -았/었다지요?; tương lai: -(으)ㄹ 거라지요? / -겠다지요?",
+    "Gần với -다면서요? (Bài 14): -다면서요? hỏi lại thông tin về người nghe hoặc kèm ngạc nhiên; -다지요? chủ yếu xác nhận tin đã biết."
+   ],
+   "examples": [
+    [
+     "요즘은 종이 신문을 읽는 사람이 거의 없다지요?",
+     "Nghe nói dạo này hầu như không còn ai đọc báo giấy, phải không?"
+    ],
+    [
+     "어제 지진 때문에 피해가 컸다지요?",
+     "Nghe nói hôm qua động đất gây thiệt hại lớn, đúng không?"
+    ],
+    [
+     "저 사람이 유명한 기자라지요?",
+     "Nghe nói người kia là nhà báo nổi tiếng, phải không?"
+    ]
+   ],
+   "questions": [
+    {
+     "q": "내일부터 신문 구독료가 ___? 뉴스에서 봤어요.",
+     "options": [
+      "오른다지요",
+      "오른답니다",
+      "오르자지요",
+      "오르라지요"
+     ],
+     "explain": "Xác nhận tin đã nghe, động từ hiện tại → 오른다지요?"
+    },
+    {
+     "q": "가: 지난주에 새 방송국이 문을 ___? 나: 네, 그렇다고 하네요.",
+     "options": [
+      "열었다지요",
+      "열자지요",
+      "열라지요",
+      "여느냐지요"
+     ],
+     "explain": "Tin trong quá khứ → -았/었다지요?"
+    },
+    {
+     "q": "저 건물이 이 도시에서 제일 오래된 ___?",
+     "options": [
+      "건물이라지요",
+      "건물다지요",
+      "건물는다지요",
+      "건물이었자지요"
+     ],
+     "explain": "Danh từ + (이)라지요? → 건물이라지요?"
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "그 드라마가 아주 재미있다지요?",
+      "그 드라마가 아주 재미있는다지요?",
+      "그 드라마가 아주 재미있라지요?",
+      "그 드라마가 아주 재미있자지요?"
+     ],
+     "explain": "Tính từ (재미있다) + 다지요?"
+    },
+    {
+     "q": "Nghĩa của \"민수 씨가 신문사에 취직했다지요?\"",
+     "options": [
+      "Nghe nói Min-su xin được việc ở tòa soạn, đúng không?",
+      "Min-su có muốn làm ở tòa soạn không?",
+      "Min-su bảo tôi xin việc ở tòa soạn.",
+      "Min-su sẽ xin việc ở tòa soạn chứ?"
+     ],
+     "explain": "-았/었다지요? = nghe nói đã…, đúng không?"
+    }
+   ]
+  },
+  {
+   "pattern": "V -는 한",
+   "title": "chừng nào còn… thì; miễn là",
+   "note": [
+    "Vế trước là điều kiện hoặc phạm vi; khi điều kiện đó còn thì vế sau còn đúng.",
+    "Động từ + 는 한; 있다/없다 + 는 한; tính từ -(으)ㄴ 한; danh từ N인 한.",
+    "Cụm hay gặp: 되는 한 / 가능한 한 (hết mức có thể), 내가 아는 한 (theo như tôi biết)."
+   ],
+   "examples": [
+    [
+     "사실을 확인하지 않는 한 기사를 내보낼 수 없습니다.",
+     "Chừng nào chưa kiểm chứng sự thật thì không thể đăng bài."
+    ],
+    [
+     "독자가 있는 한 신문은 사라지지 않을 것이다.",
+     "Chừng nào còn độc giả thì báo chí sẽ không biến mất."
+    ],
+    [
+     "제가 아는 한 그 소문은 사실이 아니에요.",
+     "Theo như tôi biết thì tin đồn đó không đúng."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "노력하지 ___ 한 성공하기 어렵다.",
+     "options": [
+      "않는",
+      "않은",
+      "않을",
+      "않던"
+     ],
+     "explain": "V-지 않다 (động từ) + 는 한 → 않는 한."
+    },
+    {
+     "q": "제가 살아 있___ 한 이 약속은 꼭 지키겠습니다.",
+     "options": [
+      "는",
+      "은",
+      "을",
+      "던"
+     ],
+     "explain": "있다 + 는 한: chừng nào còn sống."
+    },
+    {
+     "q": "가능한 ___ 빨리 연락해 주세요.",
+     "options": [
+      "한",
+      "채",
+      "뿐",
+      "만큼"
+     ],
+     "explain": "Cụm cố định 가능한 한: hết mức có thể."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "비가 오지 않는 한 행사는 예정대로 열립니다.",
+      "비가 오지 않은 한 행사는 예정대로 열립니다.",
+      "비가 오지 않을 한 행사는 예정대로 열립니다.",
+      "비가 오지 않고 한 행사는 예정대로 열립니다."
+     ],
+     "explain": "Động từ hiện tại + 는 한: 오지 않는 한."
+    },
+    {
+     "q": "Nghĩa của \"특별한 일이 없는 한 매일 아침 신문을 읽는다.\"",
+     "options": [
+      "Trừ khi có việc đặc biệt, sáng nào tôi cũng đọc báo.",
+      "Vì không có việc gì nên tôi đọc báo.",
+      "Chỉ khi có việc đặc biệt tôi mới đọc báo.",
+      "Tôi đọc báo dù ngày nào cũng có việc."
+     ],
+     "explain": "-는 한 = chừng nào (không có việc đặc biệt)."
+    }
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "q": "기사를 쓸 때는 누가, 언제, 어디서, 무엇을, 어떻게, 왜라는 ___을 지켜야 한다.",
+   "options": [
+    "육하원칙",
+    "독자 투고",
+    "여론 조사",
+    "네티켓"
+   ],
+   "explain": "5W1H trong viết tin → 육하원칙."
+  },
+  {
+   "q": "확인되지 않은 소문을 그대로 기사로 쓰면 안 되고 먼저 사실인지 ___ 한다.",
+   "options": [
+    "검증해야",
+    "퍼뜨려야",
+    "왜곡해야",
+    "주저해야"
+   ],
+   "explain": "Kiểm chứng sự thật → 검증하다."
+  },
+  {
+   "q": "연예인들은 기사 밑에 달린 ___ 때문에 상처를 많이 받는다.",
+   "options": [
+    "악플",
+    "특종",
+    "표제",
+    "부제"
+   ],
+   "explain": "Bình luận ác ý → 악플."
+  },
+  {
+   "q": "잡지사마다 매달 한 번 나오는 ___의 표지에 신경을 많이 쓴다.",
+   "options": [
+    "월간지",
+    "일간지",
+    "주간지",
+    "석간신문"
+   ],
+   "explain": "Mỗi tháng một lần → 월간지."
+  },
+  {
+   "q": "기사의 내용이 사실과 달라서 신문사는 다음 날 기사를 ___.",
+   "options": [
+    "정정했다",
+    "창간했다",
+    "구독했다",
+    "허물었다"
+   ],
+   "explain": "Đính chính bài báo sai → 정정하다."
+  },
+  {
+   "q": "대통령의 발언이 알려지자 인터넷에서 큰 ___이 일었다.",
+   "options": [
+    "논란",
+    "지면",
+    "제약",
+    "출처"
+   ],
+   "explain": "논란이 일다: nổ ra tranh cãi."
+  },
+  {
+   "q": "생방송 뉴스는 사건이 일어난 곳을 바로 보여 주기 때문에 ___이 있다.",
+   "options": [
+    "현장감",
+    "구독률",
+    "본문",
+    "섭외"
+   ],
+   "explain": "Cảm giác như ở hiện trường → 현장감."
+  },
+  {
+   "q": "다른 사람의 글이나 사진을 쓸 때는 반드시 ___를 밝혀야 한다.",
+   "options": [
+    "출처",
+    "호외",
+    "무가지",
+    "부제"
+   ],
+   "explain": "출처를 밝히다: ghi rõ nguồn."
+  },
+  {
+   "q": "할인 행사가 시작되자 백화점에 손님들이 한꺼번에 ___.",
+   "options": [
+    "몰렸다",
+    "숨졌다",
+    "주저했다",
+    "선별했다"
+   ],
+   "explain": "Khách đổ xô tới → 몰리다."
+  }
+ ],
+ "listening": [
+  {
+   "listen": "가: 그 신문사가 다음 달에 문을 닫는다지요? 나: 네, 독자가 계속 줄어서 결국 그렇게 되고 말았어요.",
+   "q": "Vì sao tòa soạn đóng cửa?",
+   "options": [
+    "Vì độc giả giảm liên tục",
+    "Vì đăng tin giả",
+    "Vì tăng giá báo",
+    "Vì chuyển địa điểm"
+   ],
+   "explain": "독자가 계속 줄어서 결국 그렇게 되고 말았어요."
+  },
+  {
+   "listen": "가: 이 소식, 친구들한테 빨리 보내야겠어요. 나: 잠깐만요. 출처를 확인하지 않는 한 믿으면 안 돼요.",
+   "q": "Người thứ hai khuyên gì?",
+   "options": [
+    "Kiểm tra nguồn trước khi tin",
+    "Gửi ngay cho bạn bè",
+    "Xóa điện thoại",
+    "Hỏi ý kiến bạn bè"
+   ],
+   "explain": "출처를 확인하지 않는 한 믿으면 안 돼요."
+  },
+  {
+   "listen": "가: 요즘은 뉴스를 어떻게 봐요? 나: 예전에는 신문을 구독했는데 지금은 거의 휴대전화로 봐요.",
+   "q": "Bây giờ người thứ hai xem tin tức bằng gì?",
+   "options": [
+    "Điện thoại di động",
+    "Báo giấy",
+    "Tivi",
+    "Đài phát thanh"
+   ],
+   "explain": "지금은 거의 휴대전화로 봐요."
+  },
+  {
+   "listen": "가: 기자 일은 할 만해요? 나: 힘들지만 직접 취재한 기사가 1면에 실리면 정말 보람 있어요.",
+   "q": "Khi nào người thứ hai thấy công việc đáng làm?",
+   "options": [
+    "Khi bài mình viết được lên trang nhất",
+    "Khi được nghỉ phép",
+    "Khi gặp người nổi tiếng",
+    "Khi nhận lương"
+   ],
+   "explain": "직접 취재한 기사가 1면에 실리면 정말 보람 있어요."
+  },
+  {
+   "listen": "가: 발표 시간을 못 지켰다면서요? 나: 네, 말이 길어져서 결국 10분이나 넘기고 말았어요.",
+   "q": "Chuyện gì đã xảy ra với bài phát biểu?",
+   "options": [
+    "Quá giờ mười phút",
+    "Kết thúc sớm mười phút",
+    "Bị hủy",
+    "Bị hoãn đến hôm sau"
+   ],
+   "explain": "10분이나 넘기고 말았어요."
+  }
+ ],
+ "reading": {
+  "passage": "인터넷이 발달하면서 누구나 쉽게 소식을 전할 수 있게 되었다. 덕분에 정보를 얻는 데 드는 시간과 장소의 제약은 크게 줄었다. 그러나 확인되지 않은 이야기가 순식간에 퍼져 피해를 입는 사람도 늘고 있다. 얼마 전에는 한 식당이 거짓 소문 때문에 손님이 끊겨 결국 문을 닫고 말았다. 나중에 사실이 아니라는 기사가 나왔지만 이미 늦은 뒤였다. 가짜 뉴스를 만드는 사람도 문제지만 그것을 그대로 옮기는 사람이 있는 한 이런 일은 계속될 것이다. 소식을 전하기 전에 출처부터 확인하는 습관이 필요하다.",
+  "passageVi": "Internet phát triển, ai cũng có thể dễ dàng truyền tin. Nhờ đó những hạn chế về thời gian và địa điểm khi tìm thông tin giảm đi nhiều. Nhưng những câu chuyện chưa kiểm chứng lan đi trong chớp mắt khiến ngày càng nhiều người chịu thiệt hại. Mới đây một quán ăn bị mất hết khách vì tin đồn sai và rốt cuộc phải đóng cửa. Sau này có bài báo nói đó không phải sự thật nhưng đã quá muộn. Người tạo tin giả là vấn đề, nhưng chừng nào còn người chuyển tiếp nguyên xi thì chuyện này sẽ còn tiếp diễn. Cần có thói quen kiểm tra nguồn trước khi truyền tin.",
+  "questions": [
+   {
+    "q": "Chuyện gì đã xảy ra với quán ăn?",
+    "options": [
+     "Phải đóng cửa vì tin đồn sai",
+     "Nổi tiếng nhờ mạng Internet",
+     "Bị phạt vì đồ ăn kém vệ sinh",
+     "Chuyển đến nơi khác"
+    ],
+    "explain": "거짓 소문 때문에 손님이 끊겨 결국 문을 닫고 말았다."
+   },
+   {
+    "q": "Người viết cho rằng cần điều gì?",
+    "options": [
+     "Thói quen kiểm tra nguồn tin",
+     "Cấm sử dụng Internet",
+     "Đọc báo giấy nhiều hơn",
+     "Chia sẻ tin thật nhanh"
+    ],
+    "explain": "소식을 전하기 전에 출처부터 확인하는 습관이 필요하다."
+   }
+  ]
+ },
+ "writing": {
+  "samples": [
+   [
+    "요즘은 뉴스를 인터넷으로만 보는 사람이 많다지요?",
+    "Nghe nói dạo này nhiều người chỉ xem tin trên mạng, phải không?"
+   ],
+   [
+    "저도 얼마 전에 가짜 뉴스를 믿고 친구에게 보내고 말았어요.",
+    "Mới đây tôi cũng tin vào tin giả rồi lỡ gửi cho bạn mất."
+   ],
+   [
+    "출처를 확인하지 않는 한 이런 실수는 계속될 거예요.",
+    "Chừng nào không kiểm tra nguồn thì lỗi như vậy còn tiếp diễn."
+   ],
+   [
+    "그래서 이제는 여러 기사를 비교해 본 다음에 믿으려고 해요.",
+    "Vì vậy giờ tôi định so sánh nhiều bài báo rồi mới tin."
+   ]
+  ],
+  "prompt": "Viết 4 câu nêu ý kiến về tin tức trên mạng. Dùng -고 말다, -다지요? và -는 한.",
+  "tips": "-고 말았다: lỡ… mất, kết cục đáng tiếc. -다지요?: xác nhận tin đã nghe. -는 한: chừng nào còn… Viết ý kiến thì nên nêu ví dụ trước, kết luận sau."
+ },
+ "topik": [
+  {
+   "type": "blank",
+   "q": "급하게 뛰어가다가 계단에서 (    ).",
+   "options": [
+    "넘어지고 말았다",
+    "넘어질 만했다",
+    "넘어지기로 했다",
+    "넘어질 셈이다"
+   ],
+   "explain": "Kết cục ngoài ý muốn → -고 말았다."
+  },
+  {
+   "type": "blank",
+   "q": "본인이 직접 신청하지 (    ) 장학금을 받을 수 없습니다.",
+   "options": [
+    "않는 한",
+    "않는 채",
+    "않는 김에",
+    "않는 대신"
+   ],
+   "explain": "Chừng nào không tự đăng ký thì không được nhận → -지 않는 한."
+  },
+  {
+   "type": "blank",
+   "q": "가: 새로 나온 그 영화가 아주 (    )? 나: 네, 저도 그렇게 들었어요.",
+   "options": [
+    "재미있다지요",
+    "재미있자지요",
+    "재미있으라지요",
+    "재미있느냐지요"
+   ],
+   "explain": "Xác nhận điều đã nghe → -다지요?"
+  },
+  {
+   "type": "similar",
+   "q": "끝까지 비밀을 지키려고 했지만 결국 __말하고 말았다__.",
+   "options": [
+    "말해 버렸다",
+    "말할 뻔했다",
+    "말하는 척했다",
+    "말할까 했다"
+   ],
+   "explain": "-고 말았다 ≈ -아/어 버렸다."
+  },
+  {
+   "type": "similar",
+   "q": "약속을 __지키는 한__ 아무 문제도 없을 것이다.",
+   "options": [
+    "지키기만 하면",
+    "지키는데도",
+    "지키자마자",
+    "지키는 대신"
+   ],
+   "explain": "-는 한 ≈ chỉ cần, miễn là… (-기만 하면)."
+  },
+  {
+   "type": "notice",
+   "passage": "📰 독자 투고를 기다립니다\n· 주제: 우리 동네 이야기, 생활 속 의견\n· 분량: 원고지 5장 이내\n· 보내실 곳: 이메일 (이름과 연락처를 꼭 적어 주세요)\n· 실린 글에는 원고료를 드립니다.\n※ 보내신 원고는 돌려드리지 않습니다.",
+   "passageVi": "Chờ bài độc giả gửi đến. Chủ đề: chuyện khu phố chúng ta, ý kiến trong đời sống. Độ dài: trong vòng 5 trang giấy viết văn. Gửi tới: email (nhớ ghi tên và số liên lạc). Bài được đăng sẽ có nhuận bút. ※ Bản thảo đã gửi không trả lại.",
+   "q": "이 글의 내용과 같은 것을 고르십시오.",
+   "options": [
+    "글이 신문에 실리면 돈을 받는다.",
+    "이름을 쓰지 않아도 된다.",
+    "보낸 원고는 나중에 돌려받는다.",
+    "원고지 10장까지 쓸 수 있다."
+   ],
+   "explain": "실린 글에는 원고료를 드립니다 = bài được đăng có nhuận bút."
+  },
+  {
+   "type": "order",
+   "passage": "(가) 그래서 많은 신문사가 종이 신문 대신 전자 신문에 힘을 쏟고 있다.\n(나) 과거에는 아침마다 배달되는 신문으로 새 소식을 접했다.\n(다) 전자 신문은 독자가 바로 의견을 남길 수 있다는 장점도 있다.\n(라) 그러나 스마트폰이 보급된 뒤로 신문을 구독하는 집이 크게 줄었다.",
+   "passageVi": "(나) Trước đây người ta biết tin mới qua tờ báo giao đến mỗi sáng. (라) Nhưng từ khi điện thoại thông minh phổ biến, số nhà đặt báo giảm mạnh. (가) Vì vậy nhiều tòa soạn dồn sức cho báo điện tử thay cho báo giấy. (다) Báo điện tử còn có ưu điểm là độc giả có thể để lại ý kiến ngay.",
+   "q": "다음을 순서대로 맞게 배열한 것을 고르십시오.",
+   "options": [
+    "(나)-(라)-(가)-(다)",
+    "(나)-(가)-(라)-(다)",
+    "(다)-(나)-(라)-(가)",
+    "(라)-(나)-(다)-(가)"
+   ],
+   "explain": "(나) 과거에는 → (라) 그러나 thay đổi → (가) 그래서 báo điện tử → (다) ưu điểm của báo điện tử."
+  },
+  {
+   "type": "main",
+   "passage": "같은 사건이라도 신문마다 표제와 강조하는 내용이 다르다. 한 신문만 읽으면 사건의 한쪽 면만 보게 되기 쉽다. 그러므로 어떤 문제를 바르게 이해하려면 관점이 다른 여러 신문을 비교하면서 읽는 태도가 필요하다.",
+   "passageVi": "Cùng một sự kiện nhưng mỗi tờ báo có tít và nội dung nhấn mạnh khác nhau. Chỉ đọc một tờ thì dễ chỉ thấy một mặt của sự việc. Vì vậy, muốn hiểu đúng một vấn đề, cần có thái độ đọc và so sánh nhiều tờ báo có góc nhìn khác nhau.",
+   "q": "다음 글의 중심 생각으로 알맞은 것을 고르십시오.",
+   "options": [
+    "여러 신문을 비교하며 읽어야 한다.",
+    "신문의 표제는 짧을수록 좋다.",
+    "한 신문을 꾸준히 읽는 것이 좋다.",
+    "모든 신문은 같은 내용을 실어야 한다."
+   ],
+   "explain": "Ý chính ở câu cuối (그러므로): 여러 신문을 비교하면서 읽는 태도."
+  },
+  {
+   "type": "dialog",
+   "lines": [
+    [
+     "남자",
+     "어제 축구 경기 결과 봤어요? 우리 팀이 이겼다지요?"
+    ],
+    [
+     "여자",
+     "아니에요. 끝나기 1분 전에 골을 내줘서 지고 말았어요."
+    ],
+    [
+     "남자",
+     "그래요? 이상하네요. 아침에 인터넷에서 이겼다는 글을 봤는데요."
+    ],
+    [
+     "여자",
+     "요즘 확인도 안 하고 글을 올리는 사람이 많아요."
+    ]
+   ],
+   "linesVi": "Nam: Chị xem kết quả trận bóng hôm qua chưa? Nghe nói đội mình thắng, đúng không? Nữ: Không đâu. Trước khi hết giờ một phút bị thủng lưới nên rốt cuộc thua mất rồi. Nam: Thế à? Lạ nhỉ. Sáng nay tôi thấy trên mạng viết là thắng mà. Nữ: Dạo này nhiều người đăng bài mà chẳng kiểm chứng gì.",
+   "q": "들은 내용과 같은 것을 고르십시오.",
+   "options": [
+    "남자가 본 글은 사실이 아니었다.",
+    "우리 팀이 어제 경기에서 이겼다.",
+    "여자는 경기를 보지 못했다.",
+    "남자가 인터넷에 글을 올렸다."
+   ],
+   "explain": "이겼다는 글을 봤는데 실제로는 지고 말았어요."
+  },
+  {
+   "type": "dialog",
+   "lines": [
+    [
+     "여자",
+     "부장님, 화재 사건 기사를 다 썼습니다. 지금 올려도 될까요?"
+    ],
+    [
+     "남자",
+     "다친 사람 수는 확인했어요?"
+    ],
+    [
+     "여자",
+     "소방서에 전화했는데 아직 정확한 숫자가 안 나왔대요."
+    ],
+    [
+     "남자",
+     "그럼 확인하지 않는 한 올리면 안 돼요. 현장에 직접 가서 알아보세요."
+    ],
+    [
+     "여자",
+     "네, 바로 다녀오겠습니다."
+    ]
+   ],
+   "linesVi": "Nữ: Thưa trưởng ban, tôi viết xong bài về vụ cháy rồi. Giờ đăng được chưa ạ? Nam: Đã xác nhận số người bị thương chưa? Nữ: Tôi gọi cho đội cứu hỏa nhưng họ bảo chưa có con số chính xác. Nam: Vậy chừng nào chưa xác nhận thì không được đăng. Cô đến tận hiện trường tìm hiểu đi. Nữ: Vâng, tôi đi ngay ạ.",
+   "q": "여자가 이어서 할 행동으로 알맞은 것을 고르십시오.",
+   "options": [
+    "사건 현장으로 간다.",
+    "기사를 인터넷에 올린다.",
+    "소방서에 다시 전화한다.",
+    "기사를 새로 쓴다."
+   ],
+   "explain": "현장에 직접 가서 알아보세요 - 네, 바로 다녀오겠습니다."
+  }
+ ],
+ "fillWriting": [
+  {
+   "text": "제목: 기사 내용에 대해 문의드립니다\n안녕하세요? 어제 신문에 실린 우리 마을 축제 기사를 읽었습니다. 그런데 기사에 나온 축제 날짜가 실제와 ( ㉠ ). 축제는 5일이 아니라 15일에 시작합니다. 독자들이 잘못 알지 않도록 날짜를 ( ㉡ ).",
+   "textVi": "Tiêu đề: Tôi xin hỏi về nội dung bài báo. Xin chào. Tôi đã đọc bài về lễ hội làng tôi đăng trên báo hôm qua. Nhưng ngày lễ hội trong bài ( ㉠ ) so với thực tế. Lễ hội bắt đầu ngày 15 chứ không phải ngày 5. Để độc giả không hiểu nhầm, xin ( ㉡ ) ngày tháng.",
+   "blanks": [
+    {
+     "mark": "㉠",
+     "answers": [
+      "다릅니다",
+      "맞지 않습니다"
+     ]
+    },
+    {
+     "mark": "㉡",
+     "answers": [
+      "고쳐 주시기 바랍니다",
+      "수정해 주시기 바랍니다"
+     ]
+    }
+   ],
+   "tips": "㉠ 와/과 + 다르다. ㉡ đề nghị sửa lịch sự: 고쳐/수정해/정정해 주시기 바랍니다."
+  },
+  {
+   "text": "신문이나 뉴스가 항상 사실만을 전하는 것은 아니다. 기자도 사람이기 때문에 실수를 하거나 자신의 생각을 ( ㉠ ). 따라서 우리는 뉴스를 볼 때 그 내용을 무조건 믿지 말고 정말 사실인지 스스로 ( ㉡ ).",
+   "textVi": "Báo chí, tin tức không phải lúc nào cũng chỉ truyền tải sự thật. Vì nhà báo cũng là người nên có thể mắc lỗi hoặc ( ㉠ ) suy nghĩ của mình. Vì vậy khi xem tin, chúng ta đừng tin vô điều kiện mà cần tự ( ㉡ ) xem có đúng là sự thật không.",
+   "blanks": [
+    {
+     "mark": "㉠",
+     "answers": [
+      "넣을 수 있다",
+      "담을 수 있다"
+     ]
+    },
+    {
+     "mark": "㉡",
+     "answers": [
+      "확인해야 한다",
+      "생각해 봐야 한다"
+     ]
+    }
+   ],
+   "tips": "㉠ câu trước nói “không phải lúc nào cũng là sự thật” → nêu khả năng: -(으)ㄹ 수 있다. ㉡ -(으)ㄴ지 + 확인하다; 따라서 → -아/어야 한다."
+  }
+ ]
+}

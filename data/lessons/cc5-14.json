@@ -1,0 +1,854 @@
+{
+ "id": "cc5-14",
+ "title": "Một đời của người Hàn Quốc",
+ "ko": "한국인의 일생",
+ "goal": "Nói về các nghi lễ trong đời người từ sinh nhật đầu đời đến tang lễ; dùng “nghe nói… phải không?”, “thế nào cũng…” và “ngay cả… cũng (không)…”.",
+ "vocab": [
+  {
+   "group": "Nghi lễ đời người",
+   "words": [
+    [
+     "통과 의례",
+     "nghi lễ chuyển tiếp trong đời"
+    ],
+    [
+     "관혼상제",
+     "quan, hôn, tang, tế"
+    ],
+    [
+     "관례",
+     "lễ trưởng thành (ngày xưa)"
+    ],
+    [
+     "혼례",
+     "hôn lễ"
+    ],
+    [
+     "상례",
+     "tang lễ (nghi thức)"
+    ],
+    [
+     "제례",
+     "nghi thức cúng tế"
+    ],
+    [
+     "일생",
+     "cả cuộc đời"
+    ],
+    [
+     "출산",
+     "sinh con"
+    ],
+    [
+     "백일",
+     "(tiệc) một trăm ngày của em bé"
+    ],
+    [
+     "돌상",
+     "mâm cỗ thôi nôi"
+    ],
+    [
+     "돌잡이",
+     "nghi thức bốc đồ đoán tương lai"
+    ],
+    [
+     "회갑",
+     "mừng thọ 60 tuổi"
+    ],
+    [
+     "칠순",
+     "tuổi 70"
+    ],
+    [
+     "팔순",
+     "tuổi 80"
+    ]
+   ]
+  },
+  {
+   "group": "Hôn nhân",
+   "words": [
+    [
+     "맞선",
+     "buổi xem mặt"
+    ],
+    [
+     "혼인하다",
+     "kết hôn (trang trọng)"
+    ],
+    [
+     "함",
+     "hòm sính lễ"
+    ],
+    [
+     "예물",
+     "quà cưới (nhẫn, trang sức)"
+    ],
+    [
+     "백년가약",
+     "lời hẹn ước trăm năm"
+    ],
+    [
+     "백년해로",
+     "bách niên giai lão"
+    ],
+    [
+     "국수를 먹다",
+     "ăn cỗ cưới (nghĩa bóng)"
+    ],
+    [
+     "맏며느리",
+     "nàng dâu trưởng"
+    ]
+   ]
+  },
+  {
+   "group": "Tang lễ, cúng tế",
+   "words": [
+    [
+     "장례를 지내다",
+     "cử hành tang lễ"
+    ],
+    [
+     "빈소",
+     "nơi đặt linh cữu"
+    ],
+    [
+     "상주",
+     "tang chủ"
+    ],
+    [
+     "조문객",
+     "khách đến viếng"
+    ],
+    [
+     "고인",
+     "người đã khuất"
+    ],
+    [
+     "조의금",
+     "tiền phúng viếng"
+    ],
+    [
+     "상복",
+     "đồ tang"
+    ],
+    [
+     "화장하다 (장례)",
+     "hỏa táng",
+     "화장하다"
+    ],
+    [
+     "매장하다",
+     "chôn cất, thổ táng"
+    ],
+    [
+     "제사상",
+     "mâm cúng giỗ"
+    ],
+    [
+     "성묘",
+     "tảo mộ"
+    ],
+    [
+     "세상을 뜨다",
+     "lìa đời"
+    ]
+   ]
+  },
+  {
+   "group": "Lời chúc",
+   "words": [
+    [
+     "무병장수",
+     "không bệnh tật, sống lâu"
+    ],
+    [
+     "만수무강",
+     "vạn thọ vô cương"
+    ],
+    [
+     "희로애락",
+     "hỉ nộ ái lạc"
+    ]
+   ]
+  },
+  {
+   "group": "Từ mới trong bài",
+   "words": [
+    [
+     "계승되다",
+     "được kế tục"
+    ],
+    [
+     "격식",
+     "nghi thức, khuôn phép"
+    ],
+    [
+     "두드러지다",
+     "nổi bật, rõ rệt"
+    ],
+    [
+     "섬기다",
+     "thờ phụng, phụng dưỡng"
+    ],
+    [
+     "앞장서다",
+     "đi đầu"
+    ],
+    [
+     "의뢰하다",
+     "nhờ cậy, ủy thác"
+    ],
+    [
+     "일컫다",
+     "gọi là"
+    ],
+    [
+     "감소세",
+     "xu hướng giảm"
+    ],
+    [
+     "연령층",
+     "nhóm tuổi"
+    ],
+    [
+     "간소화하다",
+     "đơn giản hóa"
+    ],
+    [
+     "은퇴하다",
+     "nghỉ hưu"
+    ],
+    [
+     "위로하다",
+     "an ủi"
+    ]
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "pattern": "A-다면서요? / V-ㄴ/는다면서요? / N(이)라면서요?",
+   "title": "nghe nói… phải không?",
+   "note": [
+    "Hỏi lại để xác nhận điều mình nghe được, thường liên quan đến người nghe, kèm ngạc nhiên hoặc quan tâm. Nói thân mật: -다면서?, rút gọn -다며?",
+    "Quá khứ -았/었다면서요?; tương lai -(으)ㄹ 거라면서요?; mệnh lệnh -(으)라면서요?; rủ rê -자면서요?",
+    "So với -다지요? (Bài 5): -다면서요? hợp khi hỏi thẳng người trong cuộc. Không dùng khi chính mình chứng kiến."
+   ],
+   "examples": [
+    [
+     "다음 달에 결혼하신다면서요? 축하드려요.",
+     "Nghe nói tháng sau anh cưới phải không? Chúc mừng anh."
+    ],
+    [
+     "아기가 벌써 돌이라면서요?",
+     "Nghe nói em bé đã thôi nôi rồi à?"
+    ],
+    [
+     "어제 할머니 팔순 잔치를 했다면서요?",
+     "Nghe nói hôm qua nhà chị làm tiệc mừng bà 80 tuổi phải không?"
+    ]
+   ],
+   "questions": [
+    {
+     "q": "이번에 딸을 ___? 정말 축하합니다.",
+     "options": [
+      "낳으셨다면서요",
+      "낳으신다니까요",
+      "낳으시자면서요",
+      "낳으시라면서요"
+     ],
+     "explain": "Xác nhận tin trong quá khứ → -(으)셨다면서요?"
+    },
+    {
+     "q": "내일부터 휴가___? 어디로 가세요?",
+     "options": [
+      "라면서요",
+      "다면서요",
+      "는다면서요",
+      "자면서요"
+     ],
+     "explain": "휴가 (danh từ, không 받침) + 라면서요?"
+    },
+    {
+     "q": "요즘 한국어를 ___? 어렵지 않아요?",
+     "options": [
+      "배운다면서요",
+      "배우다면서요",
+      "배우라면서요",
+      "배우자면서요"
+     ],
+     "explain": "Động từ hiện tại → 배운다면서요?"
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "새집이 아주 넓다면서요?",
+      "새집이 아주 넓는다면서요?",
+      "새집이 아주 넓라면서요?",
+      "새집이 아주 넓자면서요?"
+     ],
+     "explain": "Tính từ + 다면서요? → 넓다면서요?"
+    },
+    {
+     "q": "Nghĩa của \"내년에 은퇴하신다면서요?\"",
+     "options": [
+      "Nghe nói sang năm bác nghỉ hưu phải không?",
+      "Sang năm bác hãy nghỉ hưu đi ạ.",
+      "Sang năm tôi sẽ nghỉ hưu.",
+      "Sao sang năm bác chưa nghỉ hưu?"
+     ],
+     "explain": "-ㄴ/는다면서요? = nghe nói… phải không?"
+    }
+   ]
+  },
+  {
+   "pattern": "A/V -게 마련이다 (= -기 마련이다)",
+   "title": "thế nào cũng…, tất yếu sẽ…",
+   "note": [
+    "Điều đương nhiên sẽ xảy ra theo lẽ tự nhiên. Hai dạng -게 마련이다 và -기 마련이다 đều đúng, nghĩa như nhau.",
+    "Hay đi với 누구나, 언젠가는, -(으)면. Gần nghĩa -는 법이다 (Bài 7).",
+    "Không dùng cho sự việc riêng lẻ cụ thể."
+   ],
+   "examples": [
+    [
+     "사람은 누구나 늙게 마련이다.",
+     "Con người ai rồi cũng già đi."
+    ],
+    [
+     "자식이 크면 부모 곁을 떠나게 마련이에요.",
+     "Con cái lớn lên thế nào cũng rời cha mẹ."
+    ],
+    [
+     "시간이 지나면 슬픔도 잊히게 마련이다.",
+     "Thời gian trôi qua thì nỗi buồn rồi cũng nguôi quên."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "비밀은 언젠가 알려지___ 마련이다.",
+     "options": [
+      "게",
+      "는",
+      "고",
+      "도록"
+     ],
+     "explain": "Mẫu cố định -게 마련이다."
+    },
+    {
+     "q": "처음 하는 일은 누구에게나 어렵게 ___.",
+     "options": [
+      "마련이다",
+      "마련한다",
+      "마련되었다",
+      "마련하자"
+     ],
+     "explain": "마련이다 (danh từ + 이다), không phải động từ 마련하다 (chuẩn bị)."
+    },
+    {
+     "q": "겨울이 지나면 봄이 ___ 마련입니다.",
+     "options": [
+      "오게",
+      "와서",
+      "온",
+      "올"
+     ],
+     "explain": "V-게 마련이다: 오게 마련이다."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "만남이 있으면 이별도 있게 마련이다.",
+      "만남이 있으면 이별도 있는 마련이다.",
+      "만남이 있으면 이별도 있을 마련이다.",
+      "만남이 있으면 이별도 있어 마련이다."
+     ],
+     "explain": "Trước 마련이다 dùng -게 hoặc -기."
+    },
+    {
+     "q": "Nghĩa của \"돈은 쓰면 없어지게 마련이다.\"",
+     "options": [
+      "Tiền cứ tiêu thì thế nào cũng hết.",
+      "Tiền tiêu rồi vẫn còn.",
+      "Phải chuẩn bị tiền để tiêu.",
+      "Không có tiền nên không tiêu được."
+     ],
+     "explain": "-게 마련이다 = tất yếu sẽ."
+    }
+   ]
+  },
+  {
+   "pattern": "N조차",
+   "title": "ngay cả… cũng (không)…",
+   "note": [
+    "Nêu trường hợp cơ bản nhất hoặc ít ngờ nhất, thường trong câu phủ định hoặc tình huống xấu: 이름조차 모른다.",
+    "Có thể nói 조차도 để nhấn mạnh. Với động từ: V-(으)ㄹ 수조차 없다, -기조차 싫다.",
+    "So với 까지, 도: 조차 nhấn vào mức tối thiểu cũng không đạt; ít dùng cho việc tốt đẹp."
+   ],
+   "examples": [
+    [
+     "너무 슬퍼서 눈물조차 나오지 않았다.",
+     "Buồn quá đến nước mắt cũng không chảy ra được."
+    ],
+    [
+     "바빠서 부모님께 전화조차 못 드렸어요.",
+     "Bận quá, ngay cả gọi điện cho bố mẹ tôi cũng không gọi được."
+    ],
+    [
+     "그 일은 생각하기조차 싫다.",
+     "Việc đó tôi chẳng muốn nghĩ đến nữa."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "그 사람은 가까운 친구___ 모르게 결혼했다.",
+     "options": [
+      "조차",
+      "로서",
+      "만큼",
+      "처럼"
+     ],
+     "explain": "Đến bạn thân cũng không biết → 조차."
+    },
+    {
+     "q": "목이 너무 아파서 물___ 마실 수 없었다.",
+     "options": [
+      "조차",
+      "이라면",
+      "만큼",
+      "으로써"
+     ],
+     "explain": "Đến nước cũng không uống nổi → 조차."
+    },
+    {
+     "q": "할아버지는 제 이름조차 ___.",
+     "options": [
+      "기억하지 못하세요",
+      "잘 기억하세요",
+      "기억하십시오",
+      "기억하고 계세요"
+     ],
+     "explain": "조차 thường đi với phủ định: ngay cả tên cũng không nhớ."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "바빠서 밥 먹을 시간조차 없다.",
+      "바빠서 밥 먹을 시간조차 많다.",
+      "바빠서 밥 먹을 시간을조차 없다.",
+      "바빠서 밥 먹을 시간이조차 없다."
+     ],
+     "explain": "조차 thay cho 이/가, 을/를 và đi với phủ định."
+    },
+    {
+     "q": "Nghĩa của \"그 소식은 상상조차 못 했다.\"",
+     "options": [
+      "Tin đó tôi còn không thể tưởng tượng nổi.",
+      "Tin đó tôi đã tưởng tượng ra từ trước.",
+      "Tin đó chỉ là tưởng tượng.",
+      "Tôi tưởng tượng tin đó rất vui."
+     ],
+     "explain": "상상조차 못 하다 = ngay cả tưởng tượng cũng không."
+    }
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "q": "아기가 태어난 지 백 일이 되는 날에 하는 잔치를 ___ 잔치라고 한다.",
+   "options": [
+    "백일",
+    "회갑",
+    "팔순",
+    "관례"
+   ],
+   "explain": "Tròn 100 ngày → 백일 잔치."
+  },
+  {
+   "q": "___에서 아기가 연필을 잡으면 공부를 잘할 것이라고 믿었다.",
+   "options": [
+    "돌잡이",
+    "성묘",
+    "맞선",
+    "빈소"
+   ],
+   "explain": "Nghi thức bốc đồ ngày thôi nôi → 돌잡이."
+  },
+  {
+   "q": "“언제 ___ 해 줄 거예요?”라는 말은 언제 결혼할 거냐는 뜻이다.",
+   "options": [
+    "국수를 먹게",
+    "상복을 입게",
+    "성묘를 가게",
+    "제사상을 차리게"
+   ],
+   "explain": "국수를 먹다: ăn cỗ cưới."
+  },
+  {
+   "q": "___들은 고인에게 절을 하고 가족들을 위로했다.",
+   "options": [
+    "조문객",
+    "신랑",
+    "연령층",
+    "맏며느리"
+   ],
+   "explain": "Người đến viếng → 조문객."
+  },
+  {
+   "q": "추석이 되면 조상의 묘를 찾아가 ___를 한다.",
+   "options": [
+    "성묘",
+    "화장",
+    "혼례",
+    "의뢰"
+   ],
+   "explain": "Thăm mộ tổ tiên → 성묘."
+  },
+  {
+   "q": "요즘은 결혼식을 작고 소박하게 ___ 사람들이 늘고 있다.",
+   "options": [
+    "간소화하는",
+    "두드러지는",
+    "섬기는",
+    "은퇴하는"
+   ],
+   "explain": "Làm đơn giản lại → 간소화하다."
+  },
+  {
+   "q": "신랑과 신부는 많은 사람 앞에서 ___을 맺었다.",
+   "options": [
+    "백년가약",
+    "만수무강",
+    "희로애락",
+    "무병장수"
+   ],
+   "explain": "백년가약을 맺다: kết nghĩa trăm năm."
+  },
+  {
+   "q": "할머니, 오래오래 건강하시고 ___하세요.",
+   "options": [
+    "만수무강",
+    "백년해로",
+    "백년가약",
+    "희로애락"
+   ],
+   "explain": "Lời chúc thọ người già → 만수무강하세요."
+  },
+  {
+   "q": "아이의 수가 줄면서 학교 수도 ___를 보이고 있다.",
+   "options": [
+    "감소세",
+    "격식",
+    "출산",
+    "연령층"
+   ],
+   "explain": "Xu hướng giảm → 감소세를 보이다."
+  }
+ ],
+ "listening": [
+  {
+   "listen": "가: 다음 주에 아기 돌잔치를 하신다면서요? 나: 네, 가족끼리 집에서 작게 하려고요.",
+   "q": "Tuần sau có việc gì?",
+   "options": [
+    "Tiệc thôi nôi của em bé",
+    "Đám cưới",
+    "Mừng thọ ông bà",
+    "Tân gia"
+   ],
+   "explain": "아기 돌잔치를 하신다면서요? - 네."
+  },
+  {
+   "listen": "가: 장례식은 잘 마치셨어요? 나: 네, 너무 정신이 없어서 와 주신 분들께 인사조차 제대로 못 했어요.",
+   "q": "Người thứ hai tiếc điều gì?",
+   "options": [
+    "Chưa chào hỏi chu đáo khách đến viếng",
+    "Không dự được tang lễ",
+    "Đến muộn",
+    "Quên gửi tiền phúng viếng"
+   ],
+   "explain": "인사조차 제대로 못 했어요."
+  },
+  {
+   "listen": "가: 아들이 대학에 가면서 집을 떠나니까 너무 허전해요. 나: 자식은 크면 떠나게 마련이에요. 곧 익숙해지실 거예요.",
+   "q": "Vì sao người thứ nhất thấy trống trải?",
+   "options": [
+    "Vì con trai rời nhà đi học đại học",
+    "Vì con trai lấy vợ",
+    "Vì vừa nghỉ hưu",
+    "Vì chuyển nhà"
+   ],
+   "explain": "아들이 대학에 가면서 집을 떠나니까."
+  },
+  {
+   "listen": "가: 요즘도 결혼식 때 한복을 입어요? 나: 부모님들은 많이 입으시는데 신랑 신부는 보통 드레스와 양복을 입어요.",
+   "q": "Ai thường mặc Hanbok trong đám cưới?",
+   "options": [
+    "Bố mẹ",
+    "Cô dâu chú rể",
+    "Khách mời",
+    "Bạn bè cô dâu"
+   ],
+   "explain": "부모님들은 많이 입으시는데."
+  },
+  {
+   "listen": "가: 돌잡이 때 뭘 잡았다고 해요? 나: 실을 잡았대요. 그래서 오래 살 거라고 다들 좋아하셨대요.",
+   "q": "Sợi chỉ trong 돌잡이 có ý nghĩa gì?",
+   "options": [
+    "Sống lâu",
+    "Học giỏi",
+    "Giàu có",
+    "Khéo tay"
+   ],
+   "explain": "실을 잡았대요. 그래서 오래 살 거라고."
+  }
+ ],
+ "reading": {
+  "passage": "한국 사람은 태어나서 죽을 때까지 여러 통과 의례를 거친다. 아기가 태어난 지 1년이 되면 돌잔치를 열어 건강하게 자란 것을 축하한다. 어른이 되어 결혼을 하고, 예순 살이 되면 자식들이 회갑 잔치를 열어 드렸다. 그러나 평균 수명이 길어짐에 따라 이제 회갑 잔치를 크게 하는 집은 드물고 대신 가족 여행을 가는 경우가 많다. 결혼식이나 장례식도 예전보다 간소해지고 있다. 시대가 변하면 의례의 모습도 달라지게 마련이다. 하지만 기쁨과 슬픔을 함께 나누려는 마음은 예나 지금이나 그대로이다.",
+  "passageVi": "Người Hàn từ lúc sinh ra đến khi mất trải qua nhiều nghi lễ. Khi em bé tròn một tuổi, gia đình mở tiệc thôi nôi mừng bé lớn khỏe. Trưởng thành thì kết hôn, và khi đến 60 tuổi con cái mở tiệc mừng thọ cho cha mẹ. Nhưng tuổi thọ trung bình tăng nên giờ ít nhà làm lễ 60 tuổi thật lớn mà thay bằng chuyến du lịch gia đình. Đám cưới, đám tang cũng giản dị hơn xưa. Thời đại thay đổi thì hình thức nghi lễ tất yếu cũng thay đổi. Nhưng tấm lòng muốn chia sẻ niềm vui nỗi buồn thì xưa nay vẫn vậy.",
+  "questions": [
+   {
+    "q": "Vì sao ngày nay ít nhà làm lễ 60 tuổi thật lớn?",
+    "options": [
+     "Vì tuổi thọ trung bình tăng",
+     "Vì luật cấm",
+     "Vì con cái ở nước ngoài",
+     "Vì chi phí du lịch rẻ"
+    ],
+    "explain": "평균 수명이 길어짐에 따라 이제 회갑 잔치를 크게 하는 집은 드물고."
+   },
+   {
+    "q": "Theo người viết, điều gì không thay đổi?",
+    "options": [
+     "Tấm lòng muốn chia sẻ vui buồn",
+     "Quy mô đám cưới",
+     "Hình thức nghi lễ",
+     "Độ tuổi kết hôn"
+    ],
+    "explain": "기쁨과 슬픔을 함께 나누려는 마음은 예나 지금이나 그대로이다."
+   }
+  ]
+ },
+ "writing": {
+  "samples": [
+   [
+    "한국에서는 아기가 한 살이 되면 돌잔치를 한다면서요?",
+    "Nghe nói ở Hàn Quốc em bé tròn một tuổi thì làm tiệc thôi nôi phải không?"
+   ],
+   [
+    "베트남에서는 아기가 태어난 지 한 달이 되면 가족과 이웃이 모여 축하해요.",
+    "Ở Việt Nam, khi em bé tròn một tháng, gia đình và hàng xóm tụ họp chúc mừng."
+   ],
+   [
+    "요즘은 너무 바빠서 이웃의 이름조차 모르는 사람도 있어요.",
+    "Dạo này có người bận đến mức ngay cả tên hàng xóm cũng không biết."
+   ],
+   [
+    "그래도 좋은 일이 있으면 함께 나누고 싶어지게 마련이에요.",
+    "Dù vậy, có chuyện vui thì thế nào cũng muốn cùng chia sẻ."
+   ]
+  ],
+  "prompt": "Viết 4 câu về một nghi lễ trong đời người ở Việt Nam (đầy tháng, thôi nôi, cưới hỏi…). Dùng -게 마련이다 và 조차; thử mở đầu bằng -다면서요?",
+  "tips": "-다면서요? chỉ dùng khi trò chuyện, viết thư cho người quen. 조차 + phủ định. -게 마련이다: lẽ tự nhiên, hợp làm câu kết."
+ },
+ "topik": [
+  {
+   "type": "blank",
+   "q": "가: 이번에 승진을 (    )? 축하해요. 나: 고마워요.",
+   "options": [
+    "하셨다면서요",
+    "하신다니요",
+    "하시라면서요",
+    "하시자면서요"
+   ],
+   "explain": "Xác nhận tin nghe được, quá khứ → -(으)셨다면서요?"
+  },
+  {
+   "type": "blank",
+   "q": "누구나 실수를 (    ). 중요한 것은 같은 실수를 되풀이하지 않는 것이다.",
+   "options": [
+    "하게 마련이다",
+    "할 뻔했다",
+    "하고 말겠다",
+    "하는 척한다"
+   ],
+   "explain": "Lẽ đương nhiên → -게 마련이다."
+  },
+  {
+   "type": "blank",
+   "q": "다리를 다쳐서 걷는 것은 물론 서 있는 것(    ) 힘들었다.",
+   "options": [
+    "조차",
+    "만큼",
+    "보다",
+    "처럼"
+   ],
+   "explain": "Ngay cả đứng cũng khó → 조차."
+  },
+  {
+   "type": "similar",
+   "q": "열심히 노력하면 실력이 __늘게 마련이다__.",
+   "options": [
+    "느는 법이다",
+    "늘 뻔했다",
+    "는 셈이다",
+    "늘 리가 없다"
+   ],
+   "explain": "-게 마련이다 ≈ -는 법이다."
+  },
+  {
+   "type": "similar",
+   "q": "결혼식 준비는 처음이라서 무엇부터 해야 할지 짐작__조차__ 할 수 없었다.",
+   "options": [
+    "도",
+    "만",
+    "이나",
+    "부터"
+   ],
+   "explain": "조차 ≈ 도 trong câu phủ định (đến… cũng không)."
+  },
+  {
+   "type": "notice",
+   "passage": "💌 저희 두 사람이 결혼합니다\n· 신랑 이준호 ♥ 신부 박서연\n· 일시: 5월 18일 토요일 낮 12시\n· 장소: 행복예식장 3층\n· 식사: 예식 후 지하 1층 식당\n· 주차: 2시간 무료\n※ 축하 화환은 정중히 사양합니다.",
+   "passageVi": "Hai chúng tôi sẽ kết hôn. Chú rể Lee Jun-ho ♥ Cô dâu Park Seo-yeon. Thời gian: 12 giờ trưa thứ Bảy 18/5. Địa điểm: tầng 3 nhà cưới Haengbok. Tiệc: sau lễ tại nhà ăn tầng hầm 1. Đỗ xe: miễn phí 2 giờ. ※ Xin phép không nhận vòng hoa chúc mừng.",
+   "q": "이 글의 내용과 같은 것을 고르십시오.",
+   "options": [
+    "신랑 신부는 화환을 받지 않으려고 한다.",
+    "식사는 3층에서 한다.",
+    "결혼식은 저녁에 한다.",
+    "주차는 하루 종일 무료이다."
+   ],
+   "explain": "축하 화환은 정중히 사양합니다 = xin từ chối vòng hoa."
+  },
+  {
+   "type": "order",
+   "passage": "(가) 상 위에는 실, 연필, 돈 같은 여러 물건을 놓는다.\n(나) 아기의 첫 번째 생일에는 돌잔치를 열고 ‘돌잡이’를 한다.\n(다) 물론 이것을 그대로 믿는 사람은 거의 없지만 가족 모두가 즐거워하는 순간이다.\n(라) 아기가 그중에서 무엇을 잡는지를 보고 아기의 미래를 짐작해 보는 것이다.",
+   "passageVi": "(나) Vào sinh nhật đầu tiên của em bé, người ta mở tiệc thôi nôi và làm “doljabi”. (가) Trên mâm bày nhiều thứ như sợi chỉ, bút chì, tiền. (라) Người ta xem em bé cầm lấy thứ gì trong đó để đoán tương lai của bé. (다) Tất nhiên hầu như không ai tin hẳn nhưng đó là khoảnh khắc cả nhà đều vui.",
+   "q": "다음을 순서대로 맞게 배열한 것을 고르십시오.",
+   "options": [
+    "(나)-(가)-(라)-(다)",
+    "(나)-(라)-(가)-(다)",
+    "(가)-(나)-(다)-(라)",
+    "(나)-(가)-(다)-(라)"
+   ],
+   "explain": "(나) giới thiệu → (가) bày đồ vật → (라) 그중에서 chọn → (다) 물론 이것을."
+  },
+  {
+   "type": "main",
+   "passage": "요즘 많은 돈을 들여 결혼식을 화려하게 올리는 사람이 많다. 남들에게 좋게 보이고 싶기 때문이다. 그러나 하객들이 기억하는 것은 비싼 꽃이나 음식이 아니라 두 사람의 행복한 모습이다. 결혼식에서 중요한 것은 겉모습이 아니라 앞으로 함께 살아갈 두 사람의 마음이다.",
+   "passageVi": "Dạo này nhiều người tốn nhiều tiền để làm đám cưới lộng lẫy, vì muốn trông đẹp mắt người khác. Nhưng điều khách mời nhớ không phải hoa hay món ăn đắt tiền mà là hình ảnh hạnh phúc của hai người. Điều quan trọng ở đám cưới không phải vẻ ngoài mà là tấm lòng của hai người sẽ cùng sống về sau.",
+   "q": "다음 글의 중심 생각으로 알맞은 것을 고르십시오.",
+   "options": [
+    "결혼식에서는 겉모습보다 두 사람의 마음이 중요하다.",
+    "결혼식은 화려하게 할수록 좋다.",
+    "하객들에게 비싼 음식을 대접해야 한다.",
+    "결혼식에 많은 사람을 초대해야 한다."
+   ],
+   "explain": "Ý chính ở câu cuối: 겉모습이 아니라 두 사람의 마음."
+  },
+  {
+   "type": "dialog",
+   "lines": [
+    [
+     "남자",
+     "회사 동료 아버지께서 돌아가셨다는데 장례식장에 갈 때 뭘 입어야 해요?"
+    ],
+    [
+     "여자",
+     "검은색 옷을 입는 게 좋아요. 없으면 어두운 색도 괜찮고요."
+    ],
+    [
+     "남자",
+     "돈도 준비해야 한다면서요?"
+    ],
+    [
+     "여자",
+     "네, 하얀 봉투에 조의금을 넣어서 가져가면 돼요."
+    ]
+   ],
+   "linesVi": "Nam: Nghe nói bố của đồng nghiệp tôi mất, đến nhà tang lễ thì phải mặc gì ạ? Nữ: Nên mặc đồ đen. Không có thì màu tối cũng được. Nam: Nghe nói còn phải chuẩn bị tiền nữa phải không? Nữ: Vâng, anh cho tiền phúng viếng vào phong bì trắng mang đi là được.",
+   "q": "들은 내용과 같은 것을 고르십시오.",
+   "options": [
+    "조의금은 하얀 봉투에 넣는다.",
+    "남자의 아버지가 돌아가셨다.",
+    "장례식에는 밝은 옷을 입어도 된다.",
+    "여자는 남자와 함께 장례식장에 간다."
+   ],
+   "explain": "하얀 봉투에 조의금을 넣어서 가져가면 돼요."
+  },
+  {
+   "type": "dialog",
+   "lines": [
+    [
+     "여자",
+     "여보, 다음 달이 어머님 칠순인데 잔치를 어떻게 할까요?"
+    ],
+    [
+     "남자",
+     "어머니는 잔치보다 여행을 가고 싶어 하시는 것 같던데."
+    ],
+    [
+     "여자",
+     "그래요? 그럼 제주도는 어때요? 바다를 좋아하시잖아요."
+    ],
+    [
+     "남자",
+     "좋네. 근데 다리가 불편하시니까 먼저 여쭤봐야겠어. 지금 전화해 볼게."
+    ]
+   ],
+   "linesVi": "Nữ: Mình ơi, tháng sau mẹ tròn bảy mươi, tổ chức tiệc thế nào đây? Nam: Hình như mẹ thích đi du lịch hơn là làm tiệc. Nữ: Thế à? Vậy đảo Jeju thì sao? Mẹ thích biển mà. Nam: Hay đấy. Nhưng chân mẹ không khỏe nên phải hỏi mẹ trước đã. Để anh gọi ngay.",
+   "q": "남자가 이어서 할 행동으로 알맞은 것을 고르십시오.",
+   "options": [
+    "어머니께 전화를 드린다.",
+    "제주도 비행기표를 산다.",
+    "잔치할 식당을 예약한다.",
+    "어머니와 병원에 간다."
+   ],
+   "explain": "먼저 여쭤봐야겠어. 지금 전화해 볼게."
+  }
+ ],
+ "fillWriting": [
+  {
+   "text": "제목: 돌잔치에 초대합니다\n안녕하세요? 우리 딸 하은이가 벌써 첫 번째 생일을 ( ㉠ ). 그동안 하은이를 사랑해 주신 분들을 모시고 작은 잔치를 하려고 합니다. 바쁘시더라도 꼭 오셔서 축하해 ( ㉡ ).",
+   "textVi": "Tiêu đề: Mời dự tiệc thôi nôi. Xin chào, con gái Ha-eun của chúng tôi đã ( ㉠ ) sinh nhật đầu tiên. Chúng tôi định làm bữa tiệc nhỏ mời những người đã yêu thương cháu. Dù bận rộn, xin nhất định đến ( ㉡ ) chúc mừng cháu.",
+   "blanks": [
+    {
+     "mark": "㉠",
+     "answers": [
+      "맞이했습니다",
+      "맞았습니다"
+     ]
+    },
+    {
+     "mark": "㉡",
+     "answers": [
+      "주시기 바랍니다",
+      "주시면 감사하겠습니다"
+     ]
+    }
+   ],
+   "tips": "㉠ kết hợp 생일을 맞다 / 맞이하다. ㉡ 축하해 + 주시기 바랍니다: lời mời trang trọng."
+  },
+  {
+   "text": "옛날에는 결혼을 꼭 해야 하는 일로 생각했다. 그러나 요즘은 결혼을 해도 되고 하지 않아도 된다고 생각하는 사람이 ( ㉠ ). 일을 더 중요하게 생각하거나 혼자 사는 것이 편하다고 느끼기 때문이다. 이처럼 결혼에 대한 생각은 시대에 따라 ( ㉡ ).",
+   "textVi": "Ngày xưa người ta coi kết hôn là việc nhất định phải làm. Nhưng dạo này ( ㉠ ) người nghĩ kết hôn hay không đều được, vì họ coi trọng công việc hơn hoặc thấy sống một mình thoải mái. Như vậy suy nghĩ về hôn nhân ( ㉡ ) theo thời đại.",
+   "blanks": [
+    {
+     "mark": "㉠",
+     "answers": [
+      "늘고 있다",
+      "많아졌다"
+     ]
+    },
+    {
+     "mark": "㉡",
+     "answers": [
+      "달라진다",
+      "변하게 마련이다"
+     ]
+    }
+   ],
+   "tips": "㉠ 옛날에는 ↔ 요즘은: nêu sự thay đổi 늘고 있다 / 많아졌다. ㉡ 이처럼 + 시대에 따라 달라진다."
+  }
+ ]
+}

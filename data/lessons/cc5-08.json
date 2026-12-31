@@ -1,0 +1,848 @@
+{
+ "id": "cc5-08",
+ "title": "Quảng cáo",
+ "ko": "광고",
+ "goal": "Nói về các loại quảng cáo, tác dụng và mặt trái; dùng “tôi sẽ… nên…”, “có cái thì… lại có cái…” và “tức là…, ý tôi là…”.",
+ "vocab": [
+  {
+   "group": "Loại quảng cáo",
+   "words": [
+    [
+     "공익 광고",
+     "quảng cáo vì lợi ích cộng đồng"
+    ],
+    [
+     "상업 광고",
+     "quảng cáo thương mại"
+    ],
+    [
+     "간접 광고",
+     "quảng cáo lồng ghép (PPL)"
+    ],
+    [
+     "기업 이미지 광고",
+     "quảng cáo hình ảnh doanh nghiệp"
+    ],
+    [
+     "과장 광고",
+     "quảng cáo phóng đại"
+    ],
+    [
+     "허위 광고",
+     "quảng cáo sai sự thật"
+    ],
+    [
+     "현수막",
+     "băng rôn"
+    ],
+    [
+     "전광판",
+     "bảng điện tử"
+    ],
+    [
+     "광고판",
+     "biển quảng cáo"
+    ]
+   ]
+  },
+  {
+   "group": "Làm quảng cáo",
+   "words": [
+    [
+     "광고를 싣다",
+     "đăng quảng cáo (trên báo)"
+    ],
+    [
+     "광고를 기획하다",
+     "lên kế hoạch quảng cáo"
+    ],
+    [
+     "광고 모델",
+     "người mẫu quảng cáo"
+    ],
+    [
+     "광고 문구",
+     "câu khẩu hiệu, lời quảng cáo"
+    ],
+    [
+     "광고업계",
+     "ngành quảng cáo"
+    ],
+    [
+     "협찬",
+     "tài trợ (hiện vật, kinh phí)"
+    ],
+    [
+     "수익",
+     "lợi nhuận, khoản thu được"
+    ],
+    [
+     "노출하다",
+     "để lộ ra, cho xuất hiện"
+    ],
+    [
+     "제작하다",
+     "sản xuất, chế tác (phim, quảng cáo)"
+    ]
+   ]
+  },
+  {
+   "group": "Tác động",
+   "words": [
+    [
+     "구매 욕구",
+     "ham muốn mua sắm"
+    ],
+    [
+     "부추기다",
+     "xúi giục, kích động"
+    ],
+    [
+     "호감을 주다",
+     "gây thiện cảm"
+    ],
+    [
+     "설득력",
+     "sức thuyết phục"
+    ],
+    [
+     "인상에 남다",
+     "để lại ấn tượng"
+    ],
+    [
+     "촉진하다",
+     "thúc đẩy"
+    ],
+    [
+     "계몽하다",
+     "khai sáng, nâng cao nhận thức"
+    ],
+    [
+     "처벌하다",
+     "xử phạt"
+    ],
+    [
+     "항의하다",
+     "phản đối, khiếu nại"
+    ],
+    [
+     "피해를 보다",
+     "chịu thiệt hại"
+    ]
+   ]
+  },
+  {
+   "group": "Từ mới trong bài",
+   "words": [
+    [
+     "기호",
+     "sở thích, khẩu vị; ký hiệu"
+    ],
+    [
+     "소품",
+     "đạo cụ nhỏ"
+    ],
+    [
+     "언급하다",
+     "đề cập"
+    ],
+    [
+     "추구하다",
+     "theo đuổi, tìm kiếm"
+    ],
+    [
+     "불합리하다",
+     "bất hợp lý"
+    ],
+    [
+     "비참하다",
+     "bi thảm"
+    ],
+    [
+     "초라하다",
+     "tồi tàn, xoàng xĩnh"
+    ],
+    [
+     "우유부단하다",
+     "thiếu quyết đoán"
+    ],
+    [
+     "지불하다",
+     "chi trả, thanh toán"
+    ],
+    [
+     "탈출하다",
+     "thoát ra"
+    ],
+    [
+     "횡단",
+     "sự băng qua, đi ngang qua"
+    ],
+    [
+     "열대야",
+     "đêm nóng nhiệt đới (trên 25 độ)"
+    ],
+    [
+     "소음",
+     "tiếng ồn"
+    ],
+    [
+     "개혁",
+     "cải cách"
+    ],
+    [
+     "도모하다",
+     "mưu cầu, tìm cách đạt được"
+    ],
+    [
+     "안보 의식",
+     "ý thức an ninh quốc gia"
+    ],
+    [
+     "건너뛰다",
+     "bỏ qua, nhảy cóc"
+    ],
+    [
+     "원재료",
+     "nguyên liệu gốc"
+    ],
+    [
+     "효능",
+     "công hiệu"
+    ],
+    [
+     "꼼꼼히",
+     "một cách kỹ lưỡng"
+    ]
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "pattern": "A/V -(으)ㄹ 테니까",
+   "title": "tôi sẽ… nên (bạn)…; chắc là… nên…",
+   "note": [
+    "Ý định của người nói (chủ ngữ là tôi): 제가 준비할 테니까 먼저 가세요 (tôi sẽ chuẩn bị nên anh cứ đi trước).",
+    "Phỏng đoán (chủ ngữ ngôi khác): 비가 올 테니까 우산을 가져가세요 (chắc trời mưa nên mang ô đi).",
+    "Vế sau thường là khuyên, nhờ, rủ. Khác -(으)ㄹ 텐데 (TC4 Bài 11): -(으)ㄹ 텐데 nghiêng về lo lắng, tiếc nuối."
+   ],
+   "examples": [
+    [
+     "광고 문구는 제가 쓸 테니까 사진을 골라 주세요.",
+     "Tôi sẽ viết lời quảng cáo nên anh chọn ảnh giúp nhé."
+    ],
+    [
+     "주말에는 사람이 많을 테니까 평일에 가는 게 어때요?",
+     "Cuối tuần chắc đông người nên đi ngày thường thì sao?"
+    ],
+    [
+     "곧 할인 행사를 할 테니까 조금만 기다려 보세요.",
+     "Chắc sắp có đợt giảm giá nên bạn cứ chờ chút xem."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "짐은 내가 ___ 너는 문을 좀 열어 줘.",
+     "options": [
+      "들 테니까",
+      "든 테니까",
+      "드는 테니까",
+      "들었는 테니까"
+     ],
+     "explain": "들다 + -(으)ㄹ 테니까 → 들 테니까 (ý định của tôi)."
+    },
+    {
+     "q": "길이 ___ 테니까 지하철을 타세요.",
+     "options": [
+      "막힐",
+      "막히는",
+      "막힌",
+      "막혀"
+     ],
+     "explain": "Phỏng đoán: -(으)ㄹ 테니까 → 막힐 테니까."
+    },
+    {
+     "q": "제가 자리를 맡아 놓을 테니까 천천히 ___.",
+     "options": [
+      "오세요",
+      "왔어요",
+      "온대요",
+      "오더라고요"
+     ],
+     "explain": "Vế sau là lời khuyên, đề nghị → 오세요."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "아이가 배고플 테니까 뭐 좀 먹입시다.",
+      "아이가 배고픈 테니까 뭐 좀 먹입시다.",
+      "아이가 배고프는 테니까 뭐 좀 먹입시다.",
+      "아이가 배고팠는 테니까 뭐 좀 먹입시다."
+     ],
+     "explain": "Chỉ dùng -(으)ㄹ/-았/었을 trước 테니까: 배고플 테니까."
+    },
+    {
+     "q": "Nghĩa của \"벌써 도착했을 테니까 전화해 보세요.\"",
+     "options": [
+      "Chắc họ đến nơi rồi, bạn gọi thử xem.",
+      "Khi nào họ đến thì gọi cho tôi.",
+      "Tôi đã đến rồi nên đừng gọi.",
+      "Họ chưa đến nên hãy gọi hỏi."
+     ],
+     "explain": "-았/었을 테니까: phỏng đoán việc đã xong."
+    }
+   ]
+  },
+  {
+   "pattern": "A-(으)ㄴ가 하면 / V-는가 하면",
+   "title": "có… thì lại cũng có…",
+   "note": [
+    "Đặt cạnh nhau hai mặt đối lập hoặc khác nhau của cùng một đối tượng, chủ đề.",
+    "Mẫu hay gặp: -는 사람이 있는가 하면 -는 사람도 있다. Quá khứ: -았/었는가 하면.",
+    "Dùng trong văn viết, bài luận, khi so sánh các ý kiến. Danh từ: N인가 하면."
+   ],
+   "examples": [
+    [
+     "광고를 즐기는 사람이 있는가 하면 싫어하는 사람도 있다.",
+     "Có người thích xem quảng cáo thì lại cũng có người ghét."
+    ],
+    [
+     "어떤 광고는 감동을 주는가 하면 어떤 광고는 불쾌감을 준다.",
+     "Có quảng cáo gây xúc động thì lại có quảng cáo gây khó chịu."
+    ],
+    [
+     "그 가게는 비싼 옷이 있는가 하면 싼 옷도 많다.",
+     "Cửa hàng đó có đồ đắt nhưng cũng có nhiều đồ rẻ."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "아침형 인간이 ___ 저녁형 인간도 있다.",
+     "options": [
+      "있는가 하면",
+      "있을 테니까",
+      "있으려면",
+      "있느라고"
+     ],
+     "explain": "Đặt hai loại người cạnh nhau → -는가 하면."
+    },
+    {
+     "q": "성격이 급한 사람이 있는가 하면 느긋한 사람___ 있다.",
+     "options": [
+      "도",
+      "만",
+      "밖에",
+      "까지는"
+     ],
+     "explain": "Vế sau của -는가 하면 thường có 도: “cũng có”."
+    },
+    {
+     "q": "이 도시는 여름에 아주 ___ 하면 겨울에는 매우 춥다.",
+     "options": [
+      "더운가",
+      "덥는가",
+      "더울가",
+      "더워가"
+     ],
+     "explain": "Tính từ + (으)ㄴ가 하면: 덥다 → 더운가 하면."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "책을 많이 읽는 사람이 있는가 하면 전혀 안 읽는 사람도 있다.",
+      "책을 많이 읽는 사람이 있는가 하면 책을 많이 읽으세요.",
+      "책을 많이 읽는 사람이 있은가 하면 전혀 안 읽는 사람도 있다.",
+      "책을 많이 읽는 사람이 있을가 하면 전혀 안 읽는 사람도 있다."
+     ],
+     "explain": "있다 + 는가 하면; vế sau nêu mặt đối lập, không dùng mệnh lệnh."
+    },
+    {
+     "q": "Nghĩa của \"기뻐서 우는 사람이 있는가 하면 웃는 사람도 있었다.\"",
+     "options": [
+      "Có người khóc vì vui, lại cũng có người cười.",
+      "Vì vui nên mọi người đều khóc.",
+      "Nếu ai khóc thì người khác cười.",
+      "Không ai khóc, chỉ có người cười."
+     ],
+     "explain": "-는가 하면: nêu hai trường hợp song song."
+    }
+   ]
+  },
+  {
+   "pattern": "A-단 말이다 / V-ㄴ/는단 말이다",
+   "title": "tức là…, ý (tôi) là…",
+   "note": [
+    "Nhấn mạnh hoặc giải thích lại lời mình; dạng câu hỏi -단 말이에요? để hỏi lại với vẻ ngạc nhiên, khó tin.",
+    "Rút gọn của -다는 말이다. Danh từ (이)란 말이다; mệnh lệnh -(으)란 말이다; rủ rê -잔 말이다; quá khứ -았/었단 말이다.",
+    "Dạng nhấn mạnh có thể nghe gắt, nên tránh dùng với người trên."
+   ],
+   "examples": [
+    [
+     "이 물건이 정말 만 원밖에 안 한단 말이에요?",
+     "Ý bạn là món này thật sự chỉ có mười nghìn won thôi sao?"
+    ],
+    [
+     "나도 어제부터 아무것도 못 먹었단 말이야.",
+     "Tớ cũng từ hôm qua chưa ăn được gì đấy."
+    ],
+    [
+     "광고만 믿고 샀다가 피해를 봤단 말입니다.",
+     "Tức là tôi chỉ tin quảng cáo mà mua nên bị thiệt đấy."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "뭐라고요? 그 가게가 벌써 문을 ___?",
+     "options": [
+      "닫았단 말이에요",
+      "닫으란 말이에요",
+      "닫잔 말이에요",
+      "닫을 말이에요"
+     ],
+     "explain": "Hỏi lại việc đã xảy ra, ngạc nhiên → -았/었단 말이에요?"
+    },
+    {
+     "q": "가: 왜 자꾸 전화해? 나: 걱정___ 말이야.",
+     "options": [
+      "된단",
+      "되란",
+      "되잔",
+      "될"
+     ],
+     "explain": "Động từ 되다 hiện tại → 된단 말이야."
+    },
+    {
+     "q": "저 아이가 다섯 살___ 말이에요? 그렇게 안 보이는데요.",
+     "options": [
+      "이란",
+      "단",
+      "는단",
+      "으란"
+     ],
+     "explain": "Danh từ + (이)란 말이다 → 다섯 살이란 말이에요?"
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "이 옷이 저한테 너무 작단 말이에요.",
+      "이 옷이 저한테 너무 작는단 말이에요.",
+      "이 옷이 저한테 너무 작으란 말이에요.",
+      "이 옷이 저한테 너무 작잔 말이에요."
+     ],
+     "explain": "Tính từ + 단 말이다: 작단 말이에요."
+    },
+    {
+     "q": "Nghĩa của \"그럼 저보고 혼자 가란 말이에요?\"",
+     "options": [
+      "Vậy ý anh là bảo tôi đi một mình sao?",
+      "Tôi muốn đi một mình được không?",
+      "Anh ấy nói sẽ đi một mình.",
+      "Vậy chúng ta cùng đi nhé?"
+     ],
+     "explain": "-(으)란 말이에요?: hỏi lại lời sai bảo, vẻ không hài lòng."
+    }
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "q": "“담배는 이웃의 건강도 해칩니다”와 같은 광고를 ___라고 한다.",
+   "options": [
+    "공익 광고",
+    "상업 광고",
+    "허위 광고",
+    "간접 광고"
+   ],
+   "explain": "Vì lợi ích cộng đồng → 공익 광고."
+  },
+  {
+   "q": "드라마 주인공이 특정 회사의 휴대전화를 계속 쓰는 것은 ___의 한 예이다.",
+   "options": [
+    "간접 광고",
+    "공익 광고",
+    "현수막",
+    "허위 광고"
+   ],
+   "explain": "Lồng sản phẩm vào phim → 간접 광고."
+  },
+  {
+   "q": "할인 광고는 필요 없는 물건까지 사도록 소비를 ___.",
+   "options": [
+    "부추긴다",
+    "처벌한다",
+    "탈출한다",
+    "언급한다"
+   ],
+   "explain": "소비를 부추기다: kích thích tiêu dùng."
+  },
+  {
+   "q": "가게 앞에 “개업 기념 50% 할인”이라고 쓴 ___이 걸려 있다.",
+   "options": [
+    "현수막",
+    "소품",
+    "소음",
+    "수익"
+   ],
+   "explain": "Băng rôn treo → 현수막이 걸리다."
+  },
+  {
+   "q": "그 회사는 효과가 없는 약을 만병통치약이라고 속여 ___로 처벌을 받았다.",
+   "options": [
+    "허위 광고",
+    "공익 광고",
+    "협찬",
+    "광고 모델"
+   ],
+   "explain": "Quảng cáo sai sự thật → 허위 광고."
+  },
+  {
+   "q": "물건을 사기 전에 상품의 ___과 가격을 꼼꼼히 비교하세요.",
+   "options": [
+    "성분",
+    "횡단",
+    "열대야",
+    "개혁"
+   ],
+   "explain": "Thành phần sản phẩm → 성분."
+  },
+  {
+   "q": "그는 무엇 하나 쉽게 결정하지 못하는 ___ 성격이다.",
+   "options": [
+    "우유부단한",
+    "불합리한",
+    "초라한",
+    "비참한"
+   ],
+   "explain": "Thiếu quyết đoán → 우유부단하다."
+  },
+  {
+   "q": "밤에도 기온이 25도 이상인 ___ 때문에 잠을 이루지 못했다.",
+   "options": [
+    "열대야",
+    "전광판",
+    "안보 의식",
+    "구매 욕구"
+   ],
+   "explain": "Đêm nóng trên 25 độ → 열대야."
+  },
+  {
+   "q": "짧지만 재미있는 광고 문구가 오래 ___.",
+   "options": [
+    "인상에 남는다",
+    "피해를 본다",
+    "광고를 싣는다",
+    "항의한다"
+   ],
+   "explain": "Để lại ấn tượng → 인상에 남다."
+  }
+ ],
+ "listening": [
+  {
+   "listen": "가: 이 광고지를 언제 다 돌리죠? 나: 제가 아파트 쪽을 맡을 테니까 학교 앞에서 돌려 주세요.",
+   "q": "Người thứ hai sẽ phát tờ rơi ở đâu?",
+   "options": [
+    "Khu chung cư",
+    "Trước cổng trường",
+    "Trong siêu thị",
+    "Ở nhà ga"
+   ],
+   "explain": "제가 아파트 쪽을 맡을 테니까…"
+  },
+  {
+   "listen": "가: 이 화장품을 바르면 일주일 만에 피부가 하얘진대요. 나: 그 말을 정말 믿는단 말이에요? 과장 광고예요.",
+   "q": "Người thứ hai nghĩ gì?",
+   "options": [
+    "Đó là quảng cáo phóng đại",
+    "Đó là mỹ phẩm tốt",
+    "Nên mua dùng thử",
+    "Giá quá đắt"
+   ],
+   "explain": "과장 광고예요."
+  },
+  {
+   "listen": "가: 광고에 대한 사람들의 반응이 어때요? 나: 재미있다는 사람이 있는가 하면 너무 시끄럽다는 사람도 있어요.",
+   "q": "Phản ứng của mọi người thế nào?",
+   "options": [
+    "Có khen có chê",
+    "Ai cũng khen thú vị",
+    "Ai cũng chê ồn ào",
+    "Không ai quan tâm"
+   ],
+   "explain": "-는 사람이 있는가 하면 …사람도 있어요."
+  },
+  {
+   "listen": "가: 왜 물건을 반품했어요? 나: 광고에서 본 것과 색이 완전히 달랐거든요.",
+   "q": "Vì sao người thứ hai trả hàng?",
+   "options": [
+    "Màu khác với quảng cáo",
+    "Hàng bị vỡ",
+    "Giá đắt hơn",
+    "Kích cỡ không vừa"
+   ],
+   "explain": "광고에서 본 것과 색이 완전히 달랐거든요."
+  },
+  {
+   "listen": "가: 새 광고에 유명한 배우를 쓰면 어떨까요? 나: 모델료가 비쌀 테니까 일반인을 쓰는 게 좋겠어요.",
+   "q": "Vì sao người thứ hai muốn dùng người bình thường?",
+   "options": [
+    "Vì thù lao diễn viên chắc sẽ đắt",
+    "Vì diễn viên bận",
+    "Vì diễn viên bị chê",
+    "Vì khách hàng yêu cầu"
+   ],
+   "explain": "모델료가 비쌀 테니까."
+  }
+ ],
+ "reading": {
+  "passage": "우리는 하루에도 수많은 광고를 보고 들으며 산다. 광고는 새로운 상품에 대한 정보를 알려 주는가 하면 필요하지 않은 물건까지 사도록 부추기기도 한다. 요즘에는 드라마나 개인 방송에 상품을 자연스럽게 노출하는 간접 광고도 많아졌다. 문제는 광고인지 아닌지 알기 어려워 그대로 믿기 쉽다는 것이다. 그래서 대가를 받고 상품을 소개할 때는 광고라는 사실을 분명히 밝히도록 하고 있다. 소비자도 광고의 말을 그대로 믿기보다 성분과 가격을 꼼꼼히 확인하는 자세가 필요하다.",
+  "passageVi": "Mỗi ngày chúng ta sống giữa vô vàn quảng cáo. Quảng cáo có lúc cho ta thông tin về sản phẩm mới, lại có lúc xúi ta mua cả thứ không cần. Dạo này quảng cáo lồng ghép, đưa sản phẩm vào phim hay kênh cá nhân một cách tự nhiên, cũng nhiều hơn. Vấn đề là khó biết đó có phải quảng cáo hay không nên người ta dễ tin ngay. Vì vậy, khi nhận thù lao để giới thiệu sản phẩm thì phải nói rõ đó là quảng cáo. Người tiêu dùng cũng cần có thái độ kiểm tra kỹ thành phần và giá cả thay vì tin nguyên lời quảng cáo.",
+  "questions": [
+   {
+    "q": "Vấn đề của quảng cáo lồng ghép là gì?",
+    "options": [
+     "Khó nhận ra là quảng cáo nên dễ tin",
+     "Chi phí sản xuất quá cao",
+     "Làm phim kém hay",
+     "Không cho biết giá sản phẩm"
+    ],
+    "explain": "광고인지 아닌지 알기 어려워 그대로 믿기 쉽다."
+   },
+   {
+    "q": "Người tiêu dùng nên làm gì?",
+    "options": [
+     "Kiểm tra kỹ thành phần và giá cả",
+     "Không xem quảng cáo nữa",
+     "Chỉ mua hàng của hãng lớn",
+     "Hỏi ý kiến người nổi tiếng"
+    ],
+    "explain": "성분과 가격을 꼼꼼히 확인하는 자세가 필요하다."
+   }
+  ]
+ },
+ "writing": {
+  "samples": [
+   [
+    "인터넷 광고는 유용한 정보를 주는가 하면 우리를 귀찮게 하기도 해요.",
+    "Quảng cáo trên mạng có lúc cho thông tin hữu ích, lại có lúc làm phiền ta."
+   ],
+   [
+    "광고 때문에 필요 없는 물건을 사게 된단 말이에요.",
+    "Tức là vì quảng cáo mà ta mua cả thứ không cần."
+   ],
+   [
+    "할인은 다음에도 또 할 테니까 서두르지 마세요.",
+    "Lần sau chắc lại giảm giá nên đừng vội."
+   ],
+   [
+    "사기 전에 정말 필요한지 하루만 더 생각해 보는 게 좋아요.",
+    "Trước khi mua nên nghĩ thêm một ngày xem có thực sự cần không."
+   ]
+  ],
+  "prompt": "Viết 4 câu nêu ý kiến của bạn về quảng cáo trên mạng. Dùng -(으)ㄴ/는가 하면, -단 말이다 và -(으)ㄹ 테니까.",
+  "tips": "-(으)ㄴ/는가 하면 nêu hai mặt; -단 말이다 nhấn mạnh ý vừa nói (văn nói); -(으)ㄹ 테니까 + lời khuyên. Bài luận trang trọng thì bỏ -단 말이다."
+ },
+ "topik": [
+  {
+   "type": "blank",
+   "q": "저녁은 제가 (    ) 먼저 들어가서 쉬세요.",
+   "options": [
+    "준비할 테니까",
+    "준비하느라고",
+    "준비했더라면",
+    "준비하는가 하면"
+   ],
+   "explain": "Ý định của tôi + lời khuyên → -(으)ㄹ 테니까."
+  },
+  {
+   "type": "blank",
+   "q": "같은 광고를 보고 웃는 사람이 (    ) 화를 내는 사람도 있다.",
+   "options": [
+    "있는가 하면",
+    "있을 테니까",
+    "있는 만큼",
+    "있다시피"
+   ],
+   "explain": "Hai trường hợp đối lập → -는가 하면."
+  },
+  {
+   "type": "blank",
+   "q": "뭐라고요? 이 작은 가방이 백만 원(    )?",
+   "options": [
+    "이란 말이에요",
+    "단 말이에요",
+    "는단 말이에요",
+    "자는 말이에요"
+   ],
+   "explain": "Danh từ + (이)란 말이에요? hỏi lại ngạc nhiên."
+  },
+  {
+   "type": "similar",
+   "q": "손님이 곧 __도착할 테니까__ 음식을 준비합시다.",
+   "options": [
+    "도착할 것이니까",
+    "도착했으니까",
+    "도착하려면",
+    "도착하고 나서"
+   ],
+   "explain": "-(으)ㄹ 테니까 (phỏng đoán) ≈ -(으)ㄹ 것이니까."
+  },
+  {
+   "type": "similar",
+   "q": "광고가 소비를 __부추긴다는__ 비판도 있다.",
+   "options": [
+    "지나치게 자극한다는",
+    "크게 줄인다는",
+    "정확히 알린다는",
+    "잠시 멈춘다는"
+   ],
+   "explain": "부추기다 ≈ kích thích quá mức."
+  },
+  {
+   "type": "notice",
+   "passage": "🎬 제10회 대학생 광고 공모전\n· 주제: 환경 보호를 위한 공익 광고\n· 형식: 30초 이내 영상 또는 포스터\n· 참가 자격: 전국 대학생 (개인 또는 3명 이하 팀)\n· 접수: 9월 1일~9월 20일, 홈페이지\n· 시상: 대상 300만 원 외\n※ 이미 발표된 작품은 낼 수 없습니다.",
+   "passageVi": "Cuộc thi quảng cáo sinh viên lần thứ 10. Chủ đề: quảng cáo công ích bảo vệ môi trường. Hình thức: video trong 30 giây hoặc áp phích. Điều kiện: sinh viên toàn quốc (cá nhân hoặc nhóm tối đa 3 người). Nhận bài: 1/9–20/9 qua trang web. Giải thưởng: giải đặc biệt 3 triệu won và các giải khác. ※ Không được nộp tác phẩm đã công bố.",
+   "q": "이 글의 내용과 같은 것을 고르십시오.",
+   "options": [
+    "두 명이 함께 참가할 수 있다.",
+    "포스터는 낼 수 없다.",
+    "고등학생도 참가할 수 있다.",
+    "다른 대회에 낸 작품도 괜찮다."
+   ],
+   "explain": "개인 또는 3명 이하 팀 → nhóm 2 người được."
+  },
+  {
+   "type": "order",
+   "passage": "(가) 이처럼 15초의 짧은 시간에도 사람의 마음을 움직일 수 있다.\n(나) 얼마 전 텔레비전에서 본 공익 광고가 기억에 남는다.\n(다) 광고가 끝난 뒤 나는 바로 부모님께 전화를 드렸다.\n(라) 혼자 저녁을 드시는 노부모의 모습을 말없이 보여 주는 광고였다.",
+   "passageVi": "(나) Tôi nhớ mãi một quảng cáo công ích xem trên tivi mới đây. (라) Đó là quảng cáo lặng lẽ cho thấy hình ảnh cha mẹ già ăn tối một mình. (다) Quảng cáo vừa hết tôi gọi ngay cho bố mẹ. (가) Như vậy, chỉ trong 15 giây ngắn ngủi cũng có thể lay động lòng người.",
+   "q": "다음을 순서대로 맞게 배열한 것을 고르십시오.",
+   "options": [
+    "(나)-(라)-(다)-(가)",
+    "(나)-(다)-(라)-(가)",
+    "(라)-(나)-(가)-(다)",
+    "(가)-(라)-(나)-(다)"
+   ],
+   "explain": "(나) giới thiệu → (라) nội dung quảng cáo → (다) sau khi xem → (가) 이처럼 kết luận."
+  },
+  {
+   "type": "main",
+   "passage": "광고 모델이 유명하다고 해서 그 상품이 좋은 것은 아니다. 유명한 사람을 쓰는 데 든 비용은 결국 상품 가격에 포함된다. 그런데도 많은 사람이 모델의 이미지만 보고 물건을 고른다. 현명한 소비자라면 모델이 아니라 상품 자체를 보고 판단해야 한다.",
+   "passageVi": "Người mẫu quảng cáo nổi tiếng không có nghĩa là sản phẩm tốt. Chi phí thuê người nổi tiếng rốt cuộc được tính vào giá sản phẩm. Vậy mà nhiều người vẫn chỉ nhìn hình ảnh người mẫu để chọn hàng. Người tiêu dùng khôn ngoan phải nhìn vào chính sản phẩm chứ không phải người mẫu để đánh giá.",
+   "q": "다음 글의 중심 생각으로 알맞은 것을 고르십시오.",
+   "options": [
+    "상품을 고를 때는 상품 자체를 보고 판단해야 한다.",
+    "유명한 모델을 쓰면 상품이 잘 팔린다.",
+    "광고 비용을 더 늘려야 한다.",
+    "유명한 사람은 광고에 나오지 말아야 한다."
+   ],
+   "explain": "Ý chính ở câu cuối: 모델이 아니라 상품 자체를 보고 판단해야."
+  },
+  {
+   "type": "dialog",
+   "lines": [
+    [
+     "여자",
+     "이거 광고에서 본 청소기인데 하나 살까 해요."
+    ],
+    [
+     "남자",
+     "그 청소기요? 저도 써 봤는데 소음이 너무 커요."
+    ],
+    [
+     "여자",
+     "그래요? 광고에서는 아주 조용하다고 했는데요."
+    ],
+    [
+     "남자",
+     "광고를 그대로 믿으면 안 돼요. 사용한 사람들의 후기를 먼저 읽어 보세요."
+    ]
+   ],
+   "linesVi": "Nữ: Đây là máy hút bụi tôi thấy trên quảng cáo, tôi định mua một cái. Nam: Máy đó à? Tôi dùng rồi, ồn lắm. Nữ: Thế à? Quảng cáo nói là rất êm mà. Nam: Đừng tin nguyên lời quảng cáo. Chị đọc nhận xét của người đã dùng trước đi.",
+   "q": "들은 내용과 같은 것을 고르십시오.",
+   "options": [
+    "남자는 그 청소기를 써 본 적이 있다.",
+    "여자는 청소기를 이미 샀다.",
+    "그 청소기는 아주 조용하다.",
+    "남자는 청소기를 사라고 권했다."
+   ],
+   "explain": "저도 써 봤는데 소음이 너무 커요."
+  },
+  {
+   "type": "dialog",
+   "lines": [
+    [
+     "남자",
+     "새 음료수 광고 말인데요. 영상에 자막을 넣는 게 좋지 않을까요?"
+    ],
+    [
+     "여자",
+     "좋은 생각이에요. 소리 없이 보는 사람도 많을 테니까요."
+    ],
+    [
+     "남자",
+     "그럼 자막은 제가 넣을까요?"
+    ],
+    [
+     "여자",
+     "아니요, 자막은 제가 넣을 테니까 배경 음악을 좀 바꿔 주세요. 지금 음악은 너무 조용해요."
+    ],
+    [
+     "남자",
+     "알겠습니다. 바로 찾아보겠습니다."
+    ]
+   ],
+   "linesVi": "Nam: Về quảng cáo nước ngọt mới ấy, hay là mình chèn phụ đề vào video? Nữ: Ý hay đấy, chắc nhiều người xem không bật tiếng mà. Nam: Vậy để tôi chèn phụ đề nhé? Nữ: Không, phụ đề để tôi chèn, anh đổi giúp nhạc nền nhé. Nhạc bây giờ trầm quá. Nam: Tôi hiểu rồi. Tôi tìm ngay.",
+   "q": "남자가 이어서 할 행동으로 알맞은 것을 고르십시오.",
+   "options": [
+    "새 배경 음악을 찾는다.",
+    "영상에 자막을 넣는다.",
+    "영상을 다시 찍는다.",
+    "광고를 인터넷에 올린다."
+   ],
+   "explain": "배경 음악을 좀 바꿔 주세요 - 바로 찾아보겠습니다."
+  }
+ ],
+ "fillWriting": [
+  {
+   "text": "제목: 상품 교환을 부탁드립니다\n지난주에 홈페이지에서 운동화를 주문했습니다. 그런데 받아 보니 광고 사진과 색깔이 많이 ( ㉠ ). 사진과 같은 색의 운동화로 ( ㉡ ). 받은 상품은 한 번도 신지 않았습니다.",
+   "textVi": "Tiêu đề: Đề nghị đổi hàng. Tuần trước tôi đặt giày thể thao trên trang web. Nhưng khi nhận thì màu sắc ( ㉠ ) nhiều so với ảnh quảng cáo. Xin ( ㉡ ) sang đôi có màu giống trong ảnh. Hàng đã nhận tôi chưa đi lần nào.",
+   "blanks": [
+    {
+     "mark": "㉠",
+     "answers": [
+      "달랐습니다",
+      "다릅니다"
+     ]
+    },
+    {
+     "mark": "㉡",
+     "answers": [
+      "바꿔 주시기 바랍니다",
+      "교환해 주시기 바랍니다"
+     ]
+    }
+   ],
+   "tips": "㉠ 와/과 다르다: khác với. ㉡ N(으)로 바꾸다/교환하다 + -아/어 주시기 바랍니다."
+  },
+  {
+   "text": "광고는 소비자에게 상품에 대한 정보를 준다. 그러나 모든 광고가 정확한 정보만 전하는 것은 아니다. 상품을 많이 팔기 위해 장점은 크게 보여 주고 단점은 잘 ( ㉠ ). 그러므로 소비자는 광고를 볼 때 광고에 나오지 않은 내용도 스스로 ( ㉡ ).",
+   "textVi": "Quảng cáo cho người tiêu dùng thông tin về sản phẩm. Nhưng không phải quảng cáo nào cũng chỉ truyền tải thông tin chính xác. Để bán được nhiều, người ta phô ưu điểm thật to và ( ㉠ ) nhược điểm. Vì vậy khi xem quảng cáo, người tiêu dùng cần tự ( ㉡ ) cả những điều không có trong quảng cáo.",
+   "blanks": [
+    {
+     "mark": "㉠",
+     "answers": [
+      "알려 주지 않는다",
+      "말하지 않는다"
+     ]
+    },
+    {
+     "mark": "㉡",
+     "answers": [
+      "찾아봐야 한다",
+      "확인해야 한다"
+     ]
+    }
+   ],
+   "tips": "㉠ cấu trúc đối lập 장점은… 단점은…: vế sau trái với “phô to” → 잘 알려 주지 않는다. ㉡ 그러므로 → -아/어야 한다."
+  }
+ ]
+}

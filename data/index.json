@@ -526,6 +526,136 @@
         }
       ],
       "status": "Đủ 15 bài"
+    },
+    {
+      "id": "cc5",
+      "name": "Cao cấp 5",
+      "icon": "🏔️",
+      "prefix": true,
+      "subtitle": "Cao cấp: văn viết, tin tức, xã hội và văn hóa Hàn, hướng tới TOPIK II cấp 5",
+      "status": "Đủ 15 bài",
+      "lessons": [
+        {
+          "id": "cc5-01",
+          "no": "1",
+          "title": "Gặp gỡ và giao lưu",
+          "ko": "만남과 교류",
+          "summary": "-게 · -(으)ㄹ걸 (그랬다) · (으)로 인해",
+          "icon": "🤝"
+        },
+        {
+          "id": "cc5-02",
+          "no": "2",
+          "title": "Seoul",
+          "ko": "서울",
+          "summary": "-(으)ㄴ/는 만큼 · -(으)ㄹ 뿐이다 · (으)로서",
+          "icon": "🏯"
+        },
+        {
+          "id": "cc5-03",
+          "no": "3",
+          "title": "Sức khỏe của người hiện đại",
+          "ko": "현대인의 건강",
+          "summary": "-(으)ㄴ 채(로) · -(으)ㄹ 수밖에 없다 · -되",
+          "icon": "🩺"
+        },
+        {
+          "id": "cc5-04",
+          "no": "4",
+          "title": "Xã hội và hoạt động tình nguyện",
+          "ko": "사회와 봉사",
+          "summary": "-아/어다(가) · -았/었더니 · -자면",
+          "icon": "🤲"
+        },
+        {
+          "id": "cc5-05",
+          "no": "5",
+          "title": "Thời sự và báo chí",
+          "ko": "뉴스와 신문",
+          "summary": "-고 말다 · -다지요? · -는 한",
+          "icon": "📰"
+        },
+        {
+          "id": "cc5-06",
+          "no": "6",
+          "title": "Nhân vật lịch sử",
+          "ko": "역사 속의 인물",
+          "summary": "-다시피 · (으)로써 / -(으)ㅁ으로써 · (이)며 · -았/었더라면",
+          "icon": "📜"
+        },
+        {
+          "id": "cc5-07",
+          "no": "7",
+          "title": "Tục ngữ và quán ngữ",
+          "ko": "속담과 관용표현",
+          "summary": "-다고 (trích dẫn) · -는 법이다 · -듯(이)",
+          "icon": "🗣️"
+        },
+        {
+          "id": "cc5-08",
+          "no": "8",
+          "title": "Quảng cáo",
+          "ko": "광고",
+          "summary": "-(으)ㄹ 테니까 · -(으)ㄴ/는가 하면 · -단 말이다",
+          "icon": "📣"
+        },
+        {
+          "id": "cc5-09",
+          "no": "9",
+          "title": "Thay đổi lối sống và nhà ở",
+          "ko": "생활의 변화와 주거",
+          "summary": "-더라도 · -는 통에 · -기에 (좋다/편하다)",
+          "icon": "🏘️"
+        },
+        {
+          "id": "cc5-10",
+          "no": "10",
+          "title": "Văn hóa đại chúng",
+          "ko": "대중문화",
+          "summary": "-더니 · -(으)ㄹ걸요 / -는걸요 · -아/어 버리다",
+          "icon": "🎤"
+        },
+        {
+          "id": "cc5-11",
+          "no": "11",
+          "title": "Du lịch và hướng dẫn",
+          "ko": "관광과 안내",
+          "summary": "-는데도 (불구하고) · -(으)ㄴ/는 셈이다 · 여간 -지 않다",
+          "icon": "🧭"
+        },
+        {
+          "id": "cc5-12",
+          "no": "12",
+          "title": "Công nghiệp và kinh tế",
+          "ko": "산업과 경제",
+          "summary": "-(으)ㅁ에 따라 · 만 해도 · -는 대로",
+          "icon": "🏭"
+        },
+        {
+          "id": "cc5-13",
+          "no": "13",
+          "title": "Cách nghĩ của người Hàn Quốc",
+          "ko": "한국인의 사고방식",
+          "summary": "-(으)면서도 · -기가 무섭게 · -아/어서 그런지",
+          "icon": "💭"
+        },
+        {
+          "id": "cc5-14",
+          "no": "14",
+          "title": "Một đời của người Hàn Quốc",
+          "ko": "한국인의 일생",
+          "summary": "-다면서요? · -게 마련이다 · 조차",
+          "icon": "🎎"
+        },
+        {
+          "id": "cc5-15",
+          "no": "15",
+          "title": "Du học Hàn Quốc",
+          "ko": "한국 유학",
+          "summary": "-거든 (điều kiện) · -아/어 내다 · (이)라든가",
+          "icon": "🎓"
+        }
+      ]
     }
   ]
 }

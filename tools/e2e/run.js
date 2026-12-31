@@ -11,19 +11,23 @@ const idx = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/index.json'), 'utf8
 const LESSONS = idx.levels.flatMap((lv) => lv.lessons);
 const DATA = {};
 LESSONS.forEach((l) => { DATA[l.id] = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/lessons', l.id + '.json'), 'utf8')); });
-const NEW = process.env.NEW ? process.env.NEW.split(',') : ['tc4-13', 'tc4-14', 'tc4-15']; // NEW=tc3-07,tc3-08,tc3-09 để kiểm lại một đợt cũ
+const NEW = process.env.NEW ? process.env.NEW.split(',') : Array.from({ length: 15 }, (_, i) => 'cc5-' + String(i + 1).padStart(2, '0')); // NEW=tc3-07,tc3-08,tc3-09 để kiểm lại một đợt cũ
 const NEWR = (+NEW[0].slice(-2)) + '–' + (+NEW[NEW.length - 1].slice(-2)); // vd "7–9"
 const SC2 = idx.levels.find((lv) => lv.id === 'sc2').lessons.map((l) => l.id);
 const TC3 = idx.levels.find((lv) => lv.id === 'tc3').lessons.map((l) => l.id);
 const TC4 = idx.levels.find((lv) => lv.id === 'tc4').lessons.map((l) => l.id);
 const TC4N = TC4.length;
+const CC5 = idx.levels.find((lv) => lv.id === 'cc5').lessons.map((l) => l.id);
+const CC5N = CC5.length;
+const CC5_STATUS = CC5N >= 15 ? 'Đủ 15 bài' : 'Đang mở ' + CC5N + ' bài';
+const CC5_LIST = 'Bài ' + CC5.map((id) => +id.slice(-2)).join(', ');
 const TC4_STATUS = TC4N >= 15 ? 'Đủ 15 bài' : 'Đang mở ' + TC4N + ' bài';
 const TC4_LIST = 'Bài ' + TC4.map((id) => +id.slice(-2)).join(', ');
-const TOTAL = LESSONS.length; // 16 bài Sơ cấp 1 (gồm Hangeul) + 15 bài Sơ cấp 2 + 15 bài Trung cấp 3 + các bài Trung cấp 4 đang mở
+const TOTAL = LESSONS.length; // 16 bài Sơ cấp 1 (gồm Hangeul) + 15 bài Sơ cấp 2 + 15 bài Trung cấp 3 + 15 bài Trung cấp 4 + các bài Cao cấp 5 đang mở
 const TC3N = TC3.length;
 const TC3_STATUS = TC3N >= 15 ? 'Đủ 15 bài' : 'Đang mở ' + TC3N + ' bài'; // trang chủ + trang giới thiệu
 const TC3_LIST = 'Bài ' + TC3.map((id) => +id.slice(-2)).join(', ');
-const LVNAME = { sc1: 'Sơ cấp 1', sc2: 'Sơ cấp 2', tc3: 'Trung cấp 3', tc4: 'Trung cấp 4' };
+const LVNAME = { sc1: 'Sơ cấp 1', sc2: 'Sơ cấp 2', tc3: 'Trung cấp 3', tc4: 'Trung cấp 4', cc5: 'Cao cấp 5' };
 const NEWLV = LVNAME[NEW[0].slice(0, 3)]; // cấp của đợt bài đang kiểm
 const lname = (id) => LVNAME[id.slice(0, 3)] + ' Bài ' + (+id.slice(-2));
 const TOPIK_TAGS = ['Điền vào chỗ trống', 'Nghĩa gần nhất', 'Đọc thông báo', 'Sắp xếp câu', 'Đọc đoạn văn', 'Nghe hội thoại'];
@@ -193,7 +197,7 @@ async function noHScroll(page) {
     return notes.join(', ');
   });
 
-  await tc('N03', 'Từ vựng ' + NEWLV + ' Bài ' + NEWR + ' không lặp lại từ của Sơ cấp 1 (Hangeul + 15 bài), Sơ cấp 2 (15 bài), Trung cấp 3, các bài Trung cấp 4 khác và không lặp giữa 3 bài mới', async () => {
+  await tc('N03', 'Từ vựng ' + NEWLV + ' Bài ' + NEWR + ' không lặp lại từ của Sơ cấp 1 (Hangeul + 15 bài), Sơ cấp 2 (15 bài), Trung cấp 3, Trung cấp 4, các bài khác cùng cấp và không lặp giữa các bài mới', async () => {
     const old = new Set(OLD.flatMap((id) => (DATA[id].vocab || []).flatMap((g) => g.words.map((w) => norm(w[0])))));
     const seen = new Map(); const dup = [];
     NEW.forEach((id) => DATA[id].vocab.forEach((g) => g.words.forEach((w) => {
@@ -214,8 +218,8 @@ async function noHScroll(page) {
     });
   });
 
-  await tc('N05', 'index.json: Sơ cấp 1 (0→15), Sơ cấp 2 (1→15), Trung cấp 3 (1→15) giữ nguyên; thêm cấp Trung cấp 4 riêng (tc4, ghi cấp trong tên bài) gồm ' + TC4_LIST + ', mỗi bài có tên, chữ Hàn, tóm tắt ngữ pháp, icon', async () => {
-    assert(idx.levels.map((l) => l.id).join(',') === 'sc1,sc2,tc3,tc4', idx.levels.map((l) => l.id).join(','));
+  await tc('N05', 'index.json: Sơ cấp 1 (0→15), Sơ cấp 2 (1→15), Trung cấp 3 (1→15) giữ nguyên; Trung cấp 4 (tc4) gồm ' + TC4_LIST + '; Cao cấp 5 (cc5, ghi cấp trong tên bài) gồm ' + CC5_LIST + ', mỗi bài có tên, chữ Hàn, tóm tắt ngữ pháp, icon', async () => {
+    assert(idx.levels.map((l) => l.id).join(',') === 'sc1,sc2,tc3,tc4,cc5', idx.levels.map((l) => l.id).join(','));
     const n1 = idx.levels[0].lessons.map((l) => l.no).join(',');
     assert(n1 === '0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15', 'SC1 ' + n1);
     const n2 = idx.levels[1].lessons.map((l) => l.id + ':' + l.no).join(',');
@@ -229,20 +233,25 @@ async function noHScroll(page) {
     assert(lv4.name === 'Trung cấp 4' && lv4.prefix === true && lv4.icon && lv4.subtitle && lv4.status === TC4_STATUS, 'cấp TC4: ' + JSON.stringify(lv4).slice(0, 160));
     const n4 = lv4.lessons.map((l) => l.id + ':' + l.no).join(',');
     assert(n4 === TC4.map((id) => id + ':' + (+id.slice(-2))).join(','), 'TC4 ' + n4);
-    NEW.forEach((id) => assert(TC3.includes(id) || TC4.includes(id), 'thiếu ' + id));
+    const lv5 = idx.levels[4];
+    assert(lv5.name === 'Cao cấp 5' && lv5.prefix === true && lv5.icon && lv5.subtitle && lv5.status === CC5_STATUS, 'cấp CC5: ' + JSON.stringify(lv5).slice(0, 160));
+    const n5 = lv5.lessons.map((l) => l.id + ':' + l.no).join(',');
+    assert(n5 === CC5.map((id) => id + ':' + (+id.slice(-2))).join(','), 'CC5 ' + n5);
+    assert(CC5.slice().sort().join(',') === CC5.join(','), 'CC5 sai thứ tự: ' + CC5.join(','));
+    NEW.forEach((id) => assert(TC3.includes(id) || TC4.includes(id) || CC5.includes(id), 'thiếu ' + id));
     assert(TC4.slice().sort().join(',') === TC4.join(','), 'TC4 sai thứ tự: ' + TC4.join(','));
     NEW.forEach((id) => { const l = LESSONS.find((x) => x.id === id); assert(l.title && l.ko && l.summary && l.icon, id); });
   });
 
-  await tc('N06', 'Trang chủ: đếm "' + TOTAL + ' bài học", hiện link 15 bài Trung cấp 3 và ' + TC4_LIST + ' Trung cấp 4', async () => {
+  await tc('N06', 'Trang chủ: đếm "' + TOTAL + ' bài học", hiện link 15 bài Trung cấp 3, 15 bài Trung cấp 4 và ' + CC5_LIST + ' Cao cấp 5', async () => {
     await go(page, '#/');
     await page.waitForSelector('.hero-facts');
     const facts = await page.$eval('.hero-facts', (e) => e.innerText);
     assert(new RegExp(TOTAL + '\\s*bài học').test(facts), facts);
-    for (const id of [...TC3, ...TC4]) assert(await page.$(`a[href="#/bai/${id}"]`), 'thiếu link ' + id);
+    for (const id of [...TC3, ...TC4, ...CC5]) assert(await page.$(`a[href="#/bai/${id}"]`), 'thiếu link ' + id);
   });
 
-  await tc('N12', 'Lộ trình tách rõ 4 cấp: 4 khối riêng theo thứ tự Sơ cấp 1 → Sơ cấp 2 → Trung cấp 3 → Trung cấp 4, mỗi khối chỉ chứa bài của cấp đó, nhãn "Cấp 1/2/3/4", đếm x/16, x/15, x/15, x/' + TC4N + ', ô "Bài tiếp theo" chỉ ở cuối Trung cấp 4', async () => {
+  await tc('N12', 'Lộ trình tách rõ 5 cấp: 5 khối riêng theo thứ tự Sơ cấp 1 → Sơ cấp 2 → Trung cấp 3 → Trung cấp 4 → Cao cấp 5, mỗi khối chỉ chứa bài của cấp đó, nhãn "Cấp 1/2/3/4/5", đếm x/16, x/15, x/15, x/' + TC4N + ', x/' + CC5N + ', ô "Bài tiếp theo" chỉ ở cuối Cao cấp 5', async () => {
     await go(page, '#/');
     await page.waitForSelector('.level');
     const lv = await page.$$eval('.level', (els) => els.map((e) => ({
@@ -251,17 +260,19 @@ async function noHScroll(page) {
       links: [...e.querySelectorAll('a.node')].map((a) => a.getAttribute('href').replace('#/bai/', '')),
       soon: !!e.querySelector('.soon'),
     })));
-    assert(lv.length === 4, lv.length + ' khối');
+    assert(lv.length === 5, lv.length + ' khối');
     assert(lv[0].id === 'lo-trinh-sc1' && lv[0].h2 === 'Sơ cấp 1' && /Cấp 1/.test(lv[0].badge), JSON.stringify(lv[0]).slice(0, 120));
     assert(lv[1].id === 'lo-trinh-sc2' && lv[1].h2 === 'Sơ cấp 2' && /Cấp 2/.test(lv[1].badge), JSON.stringify(lv[1]).slice(0, 120));
     assert(lv[2].id === 'lo-trinh-tc3' && lv[2].h2 === 'Trung cấp 3' && /Cấp 3/.test(lv[2].badge) && lv[2].badge.includes(TC3_STATUS), JSON.stringify(lv[2]).slice(0, 160));
     assert(lv[3].id === 'lo-trinh-tc4' && lv[3].h2 === 'Trung cấp 4' && /Cấp 4/.test(lv[3].badge) && lv[3].badge.includes(TC4_STATUS), JSON.stringify(lv[3]).slice(0, 160));
     assert(lv[3].links.join(',') === TC4.join(','), 'khối TC4: ' + lv[3].links.join(','));
+    assert(lv[4].id === 'lo-trinh-cc5' && lv[4].h2 === 'Cao cấp 5' && /Cấp 5/.test(lv[4].badge) && lv[4].badge.includes(CC5_STATUS), JSON.stringify(lv[4]).slice(0, 160));
+    assert(lv[4].links.join(',') === CC5.join(','), 'khối CC5: ' + lv[4].links.join(','));
     assert(lv[0].links.length === 16 && lv[0].links.every((x) => x.startsWith('sc1-')), 'khối SC1: ' + lv[0].links.join(','));
     assert(lv[1].links.join(',') === SC2.join(',') && SC2.length === 15, 'khối SC2: ' + lv[1].links.join(','));
     assert(lv[2].links.join(',') === TC3.join(',') && TC3.length === TC3N, 'khối TC3: ' + lv[2].links.join(','));
-    assert(/\/16 bài/.test(lv[0].prog) && /\/15 bài/.test(lv[1].prog) && lv[2].prog.includes('/' + TC3N + ' bài') && lv[3].prog.includes('/' + TC4N + ' bài'), lv.map((x) => x.prog).join(' | '));
-    assert(!lv[0].soon && !lv[1].soon && !lv[2].soon && lv[3].soon, 'ô Bài tiếp theo sai chỗ');
+    assert(/\/16 bài/.test(lv[0].prog) && /\/15 bài/.test(lv[1].prog) && lv[2].prog.includes('/' + TC3N + ' bài') && lv[3].prog.includes('/' + TC4N + ' bài') && lv[4].prog.includes('/' + CC5N + ' bài'), lv.map((x) => x.prog).join(' | '));
+    assert(!lv[0].soon && !lv[1].soon && !lv[2].soon && !lv[3].soon && lv[4].soon, 'ô Bài tiếp theo sai chỗ');
     const ids = await page.$$eval('[id]', (els) => els.map((e) => e.id));
     assert(ids.filter((x) => x === 'lo-trinh').length === 1, 'id lo-trinh bị trùng');
   });
@@ -275,21 +286,21 @@ async function noHScroll(page) {
     y: window.scrollY, hash: location.hash,
   }));
 
-  await tc('T01', 'Vào trang chủ: có thanh tab 4 cấp (role tablist), mặc định chọn và tô nổi tab Sơ cấp 1, chỉ hiện 16 bài Sơ cấp 1; Sơ cấp 2, Trung cấp 3, Trung cấp 4 bị ẩn', async () => {
+  await tc('T01', 'Vào trang chủ: có thanh tab 5 cấp (role tablist), mặc định chọn và tô nổi tab Sơ cấp 1, chỉ hiện 16 bài Sơ cấp 1; Sơ cấp 2, Trung cấp 3, Trung cấp 4, Cao cấp 5 bị ẩn', async () => {
     await go(page, '#/');
     await page.waitForSelector('.level-jump [role="tab"]');
     const chips = await page.$$eval('.level-jump a', (els) => els.map((a) => a.innerText.trim() + '|' + a.getAttribute('href')));
-    assert(chips.length === 4 && /Sơ cấp 1\|#lo-trinh-sc1/.test(chips[0]) && /Sơ cấp 2\|#lo-trinh-sc2/.test(chips[1]) && /Trung cấp 3\|#lo-trinh-tc3/.test(chips[2]) && /Trung cấp 4\|#lo-trinh-tc4/.test(chips[3]), chips.join(' / '));
+    assert(chips.length === 5 && /Sơ cấp 1\|#lo-trinh-sc1/.test(chips[0]) && /Sơ cấp 2\|#lo-trinh-sc2/.test(chips[1]) && /Trung cấp 3\|#lo-trinh-tc3/.test(chips[2]) && /Trung cấp 4\|#lo-trinh-tc4/.test(chips[3]) && /Cao cấp 5\|#lo-trinh-cc5/.test(chips[4]), chips.join(' / '));
     assert(await page.$('.level-jump[role="tablist"]'), 'thiếu role=tablist');
     const st = await tabState(page);
     assert(st.sel.join() === 'sc1' && st.active.join() === 'sc1', 'tab chọn: ' + st.sel + ' / ' + st.active);
     assert(st.shown.join() === 'lo-trinh-sc1', 'khối đang hiện: ' + st.shown);
     assert(st.links.length === 16 && st.links.every((x) => x.startsWith('sc1-')), 'bài đang hiện: ' + st.links.join(','));
     const bg = await page.$$eval('.level-jump a', (els) => els.map((a) => getComputedStyle(a).backgroundColor));
-    assert(bg[0] !== bg[1] && bg[1] === bg[2] && bg[2] === bg[3], 'tab đang chọn không nổi bật: ' + bg.join(' | '));
+    assert(bg[0] !== bg[1] && bg[1] === bg[2] && bg[2] === bg[3] && bg[3] === bg[4], 'tab đang chọn không nổi bật: ' + bg.join(' | '));
   });
 
-  await tc('T02', 'Bấm tab Sơ cấp 2, Trung cấp 3 rồi Trung cấp 4: đổi highlight, thay danh sách đúng bài cấp đó, KHÔNG cuộn trang, không vẽ lại trang (hero giữ nguyên), hash đổi thành #lo-trinh-<cấp>', async () => {
+  await tc('T02', 'Bấm tab Sơ cấp 2, Trung cấp 3, Trung cấp 4 rồi Cao cấp 5: đổi highlight, thay danh sách đúng bài cấp đó, KHÔNG cuộn trang, không vẽ lại trang (hero giữ nguyên), hash đổi thành #lo-trinh-<cấp>', async () => {
     await go(page, '#/');
     await page.waitForSelector('.level-jump');
     await page.evaluate(() => { document.querySelector('.hero').dataset.mark = '1'; });
@@ -316,7 +327,14 @@ async function noHScroll(page) {
     assert(st.sel.join() === 'tc4' && st.shown.join() === 'lo-trinh-tc4' && st.links.join(',') === TC4.join(','), 'TC4: ' + JSON.stringify(st));
     assert(st.y === y0, 'trang bị cuộn: ' + y0 + ' → ' + st.y);
     assert(st.hash === '#lo-trinh-tc4', 'hash ' + st.hash);
-    assert(await page.$('.level-tc4 .soon'), 'thiếu ô "Bài tiếp theo" ở TC4');
+    assert(!(await page.$('.level-tc4 .soon')), 'TC4 đã đủ bài và có cấp sau, không còn ô "Bài tiếp theo"');
+    await page.click('.level-jump a[href="#lo-trinh-cc5"]');
+    await page.waitForTimeout(800);
+    st = await tabState(page);
+    assert(st.sel.join() === 'cc5' && st.shown.join() === 'lo-trinh-cc5' && st.links.join(',') === CC5.join(','), 'CC5: ' + JSON.stringify(st));
+    assert(st.y === y0, 'trang bị cuộn: ' + y0 + ' → ' + st.y);
+    assert(st.hash === '#lo-trinh-cc5', 'hash ' + st.hash);
+    assert(await page.$('.level-cc5 .soon'), 'thiếu ô "Bài tiếp theo" ở CC5');
     await page.click('.level-jump a[href="#lo-trinh-sc1"]');
     await page.waitForTimeout(500);
     st = await tabState(page);
@@ -324,13 +342,14 @@ async function noHScroll(page) {
     assert(await page.$('.hero[data-mark="1"]'), 'trang bị vẽ lại khi đổi tab');
   });
 
-  await tc('T03', 'Đổi tab không thêm bước vào lịch sử: SC1→SC2→TC3→TC4 rồi Back về đúng trang trước (không lùi từng tab)', async () => {
+  await tc('T03', 'Đổi tab không thêm bước vào lịch sử: SC1→SC2→TC3→TC4→CC5 rồi Back về đúng trang trước (không lùi từng tab)', async () => {
     await page.goto(BASE + 'index.html#/so-cau-sai'); await page.reload();
     await page.waitForTimeout(300);
     await page.goto(BASE + 'index.html#/'); await page.waitForSelector('.level-jump');
     await page.click('.level-jump a[href="#lo-trinh-sc2"]');
     await page.click('.level-jump a[href="#lo-trinh-tc3"]');
     await page.click('.level-jump a[href="#lo-trinh-tc4"]');
+    await page.click('.level-jump a[href="#lo-trinh-cc5"]');
     await page.goBack(); await page.waitForTimeout(400);
     const h = await page.evaluate(() => location.hash);
     assert(h === '#/so-cau-sai', 'Back về ' + h);
@@ -382,10 +401,13 @@ async function noHScroll(page) {
     assert(st.sel.join() === 'tc4', 'ArrowRight → ' + st.sel);
     await page.keyboard.press('ArrowRight'); await page.waitForTimeout(200);
     st = await tabState(page);
+    assert(st.sel.join() === 'cc5', 'ArrowRight → ' + st.sel);
+    await page.keyboard.press('ArrowRight'); await page.waitForTimeout(200);
+    st = await tabState(page);
     assert(st.sel.join() === 'sc1', 'ArrowRight vòng về → ' + st.sel);
     await page.keyboard.press('ArrowLeft'); await page.waitForTimeout(200);
     st = await tabState(page);
-    assert(st.sel.join() === 'tc4', 'ArrowLeft → ' + st.sel);
+    assert(st.sel.join() === 'cc5', 'ArrowLeft → ' + st.sel);
   });
 
   await tc('T07', 'Nút "Xem lộ trình" vẫn cuộn tới thanh tab (giữ hành vi cũ), tab đang chọn không đổi', async () => {
@@ -399,7 +421,7 @@ async function noHScroll(page) {
     assert(st.sel.join() === 'sc1', 'tab ' + st.sel);
   });
 
-  await tc('N14', 'Tên bài Trung cấp 4, Trung cấp 3 và Sơ cấp 2 có ghi cấp (tiêu đề tab, đường dẫn) để không nhầm với bài cùng số; tên bài Sơ cấp 1 giữ nguyên', async () => {
+  await tc('N14', 'Tên bài Cao cấp 5, Trung cấp 4, Trung cấp 3 và Sơ cấp 2 có ghi cấp (tiêu đề tab, đường dẫn) để không nhầm với bài cùng số; tên bài Sơ cấp 1 giữ nguyên', async () => {
     await go(page, '#/bai/tc3-01');
     await page.waitForSelector('.lesson-hero h1');
     assert((await page.title()) === 'Trung cấp 3 · Bài 1: Đời sống học đường – Hana Dul', await page.title());
@@ -408,6 +430,10 @@ async function noHScroll(page) {
     await page.waitForSelector('.lesson-hero h1');
     assert((await page.title()) === 'Trung cấp 4 · Bài 1: ' + DATA['tc4-01'].title + ' – Hana Dul', await page.title());
     assert(await page.$('.crumbs a[href="#lo-trinh-tc4"]'), 'đường dẫn thiếu link về tab Trung cấp 4');
+    await go(page, '#/bai/cc5-01');
+    await page.waitForSelector('.lesson-hero h1');
+    assert((await page.title()) === 'Cao cấp 5 · Bài 1: ' + DATA['cc5-01'].title + ' – Hana Dul', await page.title());
+    assert(await page.$('.crumbs a[href="#lo-trinh-cc5"]'), 'đường dẫn thiếu link về tab Cao cấp 5');
     await go(page, '#/bai/sc2-01');
     await page.waitForSelector('.lesson-hero h1');
     const t = await page.title();
@@ -549,11 +575,11 @@ async function noHScroll(page) {
     assert(/Sổ đang trống/.test(h2), h2);
   });
 
-  await tc('N16', 'Trang giới thiệu: lộ trình tách Trung cấp 3 ("' + TC3_STATUS + '") và Trung cấp 4 ("' + TC4_STATUS + '"), Trung cấp 4 nằm sau Trung cấp 3', async () => {
+  await tc('N16', 'Trang giới thiệu: lộ trình tách Trung cấp 3 ("' + TC3_STATUS + '") và Trung cấp 4 ("' + TC4_STATUS + '"), Cao cấp 5 ("' + CC5_STATUS + '"), đúng thứ tự', async () => {
     await page.goto(BASE + 'gioi-thieu.html');
     await page.waitForFunction((t) => document.querySelector('[data-fill="tc4"]').textContent === t, TC4_STATUS, { timeout: 4000 });
     const r = await page.evaluate(() => [...document.querySelectorAll('.rm-top h3')].map((h) => h.innerText));
-    assert(r.indexOf('Trung cấp 3') >= 0 && r.indexOf('Trung cấp 4') === r.indexOf('Trung cấp 3') + 1, r.join(' / '));
+    assert(r.indexOf('Trung cấp 3') >= 0 && r.indexOf('Trung cấp 4') === r.indexOf('Trung cấp 3') + 1 && r.indexOf('Cao cấp 5') === r.indexOf('Trung cấp 4') + 1, r.join(' / '));
     const t3 = await page.$eval('[data-fill="tc3"]', (e) => e.textContent);
     assert(t3 === TC3_STATUS, t3);
   });
@@ -574,6 +600,7 @@ async function noHScroll(page) {
       if (id === 'tc3-03') assert(r.nextHref === '#/bai/tc3-04', 'TC3 Bài 3 phải dẫn sang Bài 4, đang là ' + r.nextHref);
       if (id === 'tc3-06') assert(r.nextHref === '#/bai/tc3-07', 'TC3 Bài 6 phải dẫn sang Bài 7, đang là ' + r.nextHref);
       if (id === 'tc3-15' && TC4N) assert(r.nextHref === '#/bai/tc4-01', 'TC3 Bài 15 phải dẫn sang Bài 1 Trung cấp 4, đang là ' + r.nextHref);
+      if (id === 'tc4-15' && CC5N) assert(r.nextHref === '#/bai/cc5-01', 'TC4 Bài 15 phải dẫn sang Bài 1 Cao cấp 5, đang là ' + r.nextHref);
       if (id.startsWith('tc4-') && TC4.indexOf(id) < TC4N - 1) assert(r.nextHref === '#/bai/' + TC4[TC4.indexOf(id) + 1], lname(id) + ' phải dẫn sang bài kế tiếp, đang là ' + r.nextHref);
       if (id.startsWith('tc3-') && TC3.indexOf(id) < TC3N - 1) assert(r.nextHref === '#/bai/' + TC3[TC3.indexOf(id) + 1], lname(id) + ' phải dẫn sang bài kế tiếp, đang là ' + r.nextHref);
       if (DATA[id].fillWriting) assert((await page.$$('.fill-in')).length === 4, 'bài Trung cấp cũ phải còn 4 ô viết điền');
@@ -619,7 +646,7 @@ async function noHScroll(page) {
     assert(/Sổ đang trống/.test(h2), h2);
   });
 
-  await tc('R05', 'Trang giới thiệu: đếm ' + TOTAL + ' bài đang mở, thẻ Sơ cấp 1 báo "Đủ 15 bài", thẻ Sơ cấp 2 báo "Đủ 15 bài", thẻ Trung cấp 3 báo "' + TC3_STATUS + '", thẻ Trung cấp 4 báo "' + TC4_STATUS + '", không lỗi JS', async () => {
+  await tc('R05', 'Trang giới thiệu: đếm ' + TOTAL + ' bài đang mở, thẻ Sơ cấp 1 báo "Đủ 15 bài", thẻ Sơ cấp 2 báo "Đủ 15 bài", thẻ Trung cấp 3 báo "' + TC3_STATUS + '", thẻ Trung cấp 4 báo "' + TC4_STATUS + '", thẻ Cao cấp 5 báo "' + CC5_STATUS + '", không lỗi JS', async () => {
     page.errors = [];
     await page.goto(BASE + 'gioi-thieu.html');
     await page.waitForFunction((n) => document.querySelector('[data-fill="lessons"]').textContent === String(n), TOTAL, { timeout: 4000 });
@@ -631,6 +658,8 @@ async function noHScroll(page) {
     assert(tag3 === TC3_STATUS, tag3);
     const tag4 = await page.$eval('[data-fill="tc4"]', (e) => e.textContent);
     assert(tag4 === TC4_STATUS, tag4);
+    const tag5 = await page.$eval('[data-fill="cc5"]', (e) => e.textContent);
+    assert(tag5 === CC5_STATUS, tag5);
     assert(!page.errors.length, page.errors.join('; '));
   });
 

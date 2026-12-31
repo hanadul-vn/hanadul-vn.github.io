@@ -1,0 +1,856 @@
+{
+ "id": "cc5-03",
+ "title": "Sức khỏe của người hiện đại",
+ "ko": "현대인의 건강",
+ "goal": "Nói về thói quen ăn uống, sinh hoạt và bệnh thời hiện đại; dùng “trong tình trạng…”, “không còn cách nào khác ngoài…” và “…nhưng với điều kiện…”.",
+ "vocab": [
+  {
+   "group": "Ăn uống",
+   "words": [
+    [
+     "식이요법",
+     "chế độ ăn trị liệu"
+    ],
+    [
+     "건강식품",
+     "thực phẩm chức năng, thực phẩm tốt cho sức khỏe"
+    ],
+    [
+     "가공식품",
+     "thực phẩm chế biến sẵn"
+    ],
+    [
+     "먹을거리",
+     "đồ ăn thức uống (nói chung)"
+    ],
+    [
+     "유기농",
+     "hữu cơ (trồng trọt)"
+    ],
+    [
+     "채식",
+     "ăn chay, ăn rau củ"
+    ],
+    [
+     "소식하다",
+     "ăn ít, ăn vừa phải"
+    ],
+    [
+     "편식",
+     "kén ăn"
+    ],
+    [
+     "폭식",
+     "ăn quá độ trong một lần"
+    ],
+    [
+     "야식",
+     "đồ ăn khuya"
+    ],
+    [
+     "영양소",
+     "chất dinh dưỡng"
+    ],
+    [
+     "열량",
+     "nhiệt lượng, calo"
+    ],
+    [
+     "제철 음식",
+     "món ăn đúng mùa"
+    ],
+    [
+     "기름지다",
+     "nhiều dầu mỡ, béo"
+    ]
+   ]
+  },
+  {
+   "group": "Cơ thể, bệnh",
+   "words": [
+    [
+     "성인병",
+     "bệnh mạn tính ở người trưởng thành"
+    ],
+    [
+     "고혈압",
+     "huyết áp cao"
+    ],
+    [
+     "당뇨병",
+     "tiểu đường"
+    ],
+    [
+     "비만",
+     "béo phì"
+    ],
+    [
+     "수면 장애",
+     "rối loạn giấc ngủ"
+    ],
+    [
+     "혈액 순환",
+     "tuần hoàn máu"
+    ],
+    [
+     "체질",
+     "thể chất, cơ địa"
+    ],
+    [
+     "면역력",
+     "sức đề kháng"
+    ],
+    [
+     "호르몬",
+     "hoóc môn"
+    ],
+    [
+     "저리다",
+     "tê (tay chân)"
+    ],
+    [
+     "속이 쓰리다",
+     "xót ruột, cồn cào dạ dày"
+    ],
+    [
+     "속이 더부룩하다",
+     "đầy bụng, chướng bụng"
+    ],
+    [
+     "중독",
+     "nghiện; ngộ độc"
+    ]
+   ]
+  },
+  {
+   "group": "Chăm sóc sức khỏe",
+   "words": [
+    [
+     "건강 검진",
+     "khám sức khỏe tổng quát"
+    ],
+    [
+     "예방",
+     "sự phòng ngừa"
+    ],
+    [
+     "보약",
+     "thuốc bổ"
+    ],
+    [
+     "한약",
+     "thuốc đông y"
+    ],
+    [
+     "챙겨 먹다",
+     "nhớ ăn uống đầy đủ"
+    ],
+    [
+     "조절하다",
+     "điều chỉnh"
+    ],
+    [
+     "억제하다",
+     "kiềm chế, ức chế"
+    ],
+    [
+     "배출하다",
+     "thải ra"
+    ],
+    [
+     "함유되다",
+     "có chứa (thành phần)"
+    ],
+    [
+     "흡수되다",
+     "được hấp thu"
+    ],
+    [
+     "활력",
+     "sinh lực, sức sống"
+    ]
+   ]
+  },
+  {
+   "group": "Từ mới trong bài",
+   "words": [
+    [
+     "거르다",
+     "bỏ (bữa)"
+    ],
+    [
+     "삼가다",
+     "kiêng, tránh làm"
+    ],
+    [
+     "금물",
+     "điều cấm kỵ, tối kỵ"
+    ],
+    [
+     "과로",
+     "làm việc quá sức"
+    ],
+    [
+     "습관적",
+     "mang tính thói quen"
+    ],
+    [
+     "서구화",
+     "sự Tây hóa"
+    ],
+    [
+     "골고루",
+     "đều các loại, đa dạng"
+    ],
+    [
+     "꾸준히",
+     "một cách đều đặn, bền bỉ"
+    ],
+    [
+     "무리가 가다",
+     "bị quá tải, quá sức chịu đựng"
+    ],
+    [
+     "해롭다",
+     "có hại"
+    ],
+    [
+     "뒤척이다",
+     "trằn trọc, trở mình"
+    ],
+    [
+     "자세",
+     "tư thế; thái độ"
+    ]
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "pattern": "V -(으)ㄴ 채(로)",
+   "title": "trong tình trạng (vẫn đang)…",
+   "note": [
+    "Giữ nguyên trạng thái của vế trước mà làm vế sau, thường là trạng thái đáng ra không nên: 안경을 쓴 채(로) 잠이 들었다.",
+    "Chỉ đi với động từ có kết quả còn lại (입다, 켜다, 앉다, 열다…), luôn chia -(으)ㄴ. Có thể bỏ 로.",
+    "Khác -(으)면서: -(으)면서 là hai hành động cùng diễn ra; -(으)ㄴ 채로 là trạng thái sẵn có kéo dài."
+   ],
+   "examples": [
+    [
+     "텔레비전을 켜 놓은 채로 잠이 들었어요.",
+     "Tôi ngủ thiếp đi trong khi tivi vẫn bật."
+    ],
+    [
+     "하루 종일 의자에 앉은 채 일하면 허리에 해롭다.",
+     "Ngồi nguyên trên ghế làm việc cả ngày thì có hại cho lưng."
+    ],
+    [
+     "화장을 지우지 않은 채로 자면 피부에 안 좋아요.",
+     "Để nguyên lớp trang điểm mà ngủ thì không tốt cho da."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "너무 피곤해서 옷을 ___ 채로 잤어요.",
+     "options": [
+      "입은",
+      "입는",
+      "입을",
+      "입던"
+     ],
+     "explain": "Trạng thái “đang mặc nguyên” → V-(으)ㄴ 채로."
+    },
+    {
+     "q": "문을 ___ 외출해서 걱정이 돼요.",
+     "options": [
+      "열어 놓은 채",
+      "열어 놓게",
+      "열어 놓도록",
+      "열어 놓을수록"
+     ],
+     "explain": "Ra ngoài trong khi cửa vẫn mở → 열어 놓은 채."
+    },
+    {
+     "q": "아이가 신발을 ___ 들어와서 방이 더러워졌어요.",
+     "options": [
+      "신은 채로",
+      "신을 만큼",
+      "신을까 봐",
+      "신더라도"
+     ],
+     "explain": "Vẫn đi giày mà vào phòng → 신은 채로."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "불을 켠 채로 나왔어요.",
+      "불을 켜는 채로 나왔어요.",
+      "불을 켤 채로 나왔어요.",
+      "불을 켰은 채로 나왔어요."
+     ],
+     "explain": "켜다 → 켠 채로 (luôn dùng -(으)ㄴ)."
+    },
+    {
+     "q": "Nghĩa của \"눈을 감은 채 음악을 들었다.\"",
+     "options": [
+      "Tôi nhắm mắt nghe nhạc.",
+      "Tôi nghe nhạc xong thì nhắm mắt.",
+      "Tôi nghe nhạc để nhắm mắt ngủ.",
+      "Tôi mở mắt khi nghe nhạc."
+     ],
+     "explain": "눈을 감은 채 = trong trạng thái nhắm mắt."
+    }
+   ]
+  },
+  {
+   "pattern": "A/V -(으)ㄹ 수밖에 없다",
+   "title": "đành phải…, không thể không…",
+   "note": [
+    "Hoàn cảnh khiến không còn cách nào khác, hoặc kết quả đó là đương nhiên.",
+    "밖에 luôn đi với phủ định (없다) nhưng cả cụm mang nghĩa khẳng định mạnh: 갈 수밖에 없다 = buộc phải đi.",
+    "Trong bài viết hay đi sau -(으)니까, -(으)면, -기 때문에. Danh từ: N일 수밖에 없다."
+   ],
+   "examples": [
+    [
+     "매일 야식을 먹으면 살이 찔 수밖에 없다.",
+     "Ngày nào cũng ăn khuya thì đương nhiên sẽ béo."
+    ],
+    [
+     "막차가 끊겨서 택시를 탈 수밖에 없었어요.",
+     "Hết chuyến cuối nên tôi đành phải đi taxi."
+    ],
+    [
+     "과로가 계속되면 건강이 나빠질 수밖에 없습니다.",
+     "Nếu cứ làm việc quá sức thì sức khỏe tất yếu sẽ xấu đi."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "다리를 다쳐서 여행을 ___ 수밖에 없었어요.",
+     "options": [
+      "취소할",
+      "취소하는",
+      "취소한",
+      "취소하던"
+     ],
+     "explain": "Luôn là -(으)ㄹ 수밖에 없다 → 취소할."
+    },
+    {
+     "q": "운동은 안 하고 많이 먹기만 하면 살이 ___.",
+     "options": [
+      "찔 수밖에 없다",
+      "찔 수 없다",
+      "찌지 않을 수 있다",
+      "찐 적이 없다"
+     ],
+     "explain": "Kết quả đương nhiên → -(으)ㄹ 수밖에 없다."
+    },
+    {
+     "q": "이렇게 맛있는데 손님이 많을 수___ 없지요.",
+     "options": [
+      "밖에",
+      "만",
+      "도",
+      "까지"
+     ],
+     "explain": "Mẫu cố định: 수밖에 없다."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "비가 너무 많이 와서 집에 있을 수밖에 없었어요.",
+      "비가 너무 많이 와서 집에 있을 수밖에 있었어요.",
+      "비가 너무 많이 와서 집에 있는 수밖에 없었어요.",
+      "비가 너무 많이 와서 집에 있었을 수밖에 없어요."
+     ],
+     "explain": "밖에 + 없다; quá khứ chia ở 없다: 없었어요."
+    },
+    {
+     "q": "Nghĩa của \"의사가 권하니 술을 끊을 수밖에 없다.\"",
+     "options": [
+      "Bác sĩ khuyên nên đành phải bỏ rượu.",
+      "Bác sĩ khuyên nhưng không thể bỏ rượu.",
+      "Bác sĩ nói có thể uống rượu.",
+      "Chỉ có bác sĩ mới bỏ được rượu."
+     ],
+     "explain": "-(으)ㄹ 수밖에 없다 = đành phải, không thể không."
+    }
+   ]
+  },
+  {
+   "pattern": "A/V -되",
+   "title": "được/hãy… nhưng (với điều kiện)…",
+   "note": [
+    "Vế trước cho phép, chấp nhận một việc; vế sau thêm điều kiện, lưu ý, ngoại lệ. Hay gặp trong hướng dẫn, quy định, lời khuyên trang trọng.",
+    "Gắn vào thân từ: 먹되, 하되, 좋되; sau 있다/없다/-았/었-/-겠- dùng -으되 (있으되).",
+    "Vế sau thường là mệnh lệnh, đề nghị hoặc -아/어야 한다."
+   ],
+   "examples": [
+    [
+     "고기를 먹되 채소와 함께 드세요.",
+     "Cứ ăn thịt nhưng hãy ăn cùng rau."
+    ],
+    [
+     "운동을 하되 무리하지 않는 것이 중요하다.",
+     "Tập thể dục nhưng điều quan trọng là không quá sức."
+    ],
+    [
+     "의견을 자유롭게 말하되 예의를 지켜야 한다.",
+     "Cứ tự do nêu ý kiến nhưng phải giữ phép lịch sự."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "약을 ___ 반드시 식사 후에 드십시오.",
+     "options": [
+      "드시되",
+      "드시다가",
+      "드시느라고",
+      "드시자마자"
+     ],
+     "explain": "Cho phép + điều kiện (sau bữa ăn) → -되."
+    },
+    {
+     "q": "커피를 ___ 하루에 두 잔을 넘기지 마세요.",
+     "options": [
+      "마시되",
+      "마셔야",
+      "마셔서",
+      "마시자"
+     ],
+     "explain": "Được uống nhưng có giới hạn → 마시되."
+    },
+    {
+     "q": "사진을 ___ 플래시는 사용하지 마십시오.",
+     "options": [
+      "찍되",
+      "찍어서",
+      "찍느라고",
+      "찍을수록"
+     ],
+     "explain": "Quy định: được chụp nhưng không dùng đèn flash → 찍되."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "간식을 먹되 조금만 먹어라.",
+      "간식을 먹었되 조금만 먹어라.",
+      "간식을 먹는되 조금만 먹어라.",
+      "간식을 먹을되 조금만 먹어라."
+     ],
+     "explain": "-되 gắn thẳng vào thân từ: 먹되."
+    },
+    {
+     "q": "Nghĩa của \"여행을 가되 연락은 꼭 해라.\"",
+     "options": [
+      "Cứ đi du lịch nhưng nhất định phải liên lạc.",
+      "Vì đi du lịch nên không liên lạc được.",
+      "Nếu không liên lạc được thì đi du lịch.",
+      "Đi du lịch rồi thì khỏi cần liên lạc."
+     ],
+     "explain": "-되 = được… nhưng (kèm điều kiện)."
+    }
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "q": "아침을 자주 ___ 점심에 폭식을 하게 되기 쉽다.",
+   "options": [
+    "거르면",
+    "삼가면",
+    "억제하면",
+    "배출하면"
+   ],
+   "explain": "아침을 거르다: bỏ bữa sáng."
+  },
+  {
+   "q": "같은 자세로 오래 앉아 있었더니 다리가 ___.",
+   "options": [
+    "저려요",
+    "기름져요",
+    "더부룩해요",
+    "해로워요"
+   ],
+   "explain": "Tê chân → 다리가 저리다."
+  },
+  {
+   "q": "저녁을 너무 급하게 먹어서 속이 ___.",
+   "options": [
+    "더부룩해요",
+    "저려요",
+    "꾸준해요",
+    "골고루예요"
+   ],
+   "explain": "Đầy bụng → 속이 더부룩하다."
+  },
+  {
+   "q": "수술한 지 얼마 안 됐으니까 술은 절대 ___이에요.",
+   "options": [
+    "금물",
+    "활력",
+    "채식",
+    "체질"
+   ],
+   "explain": "N은/는 금물이다: tối kỵ."
+  },
+  {
+   "q": "건강을 위해서는 한 가지만 먹지 말고 여러 음식을 ___ 먹어야 한다.",
+   "options": [
+    "골고루",
+    "억지로",
+    "급격히",
+    "간신히"
+   ],
+   "explain": "Ăn đều các loại → 골고루."
+  },
+  {
+   "q": "이 과일에는 비타민 C가 많이 ___ 있다.",
+   "options": [
+    "함유되어",
+    "거르고",
+    "삼가고",
+    "과로하고"
+   ],
+   "explain": "N이/가 함유되다: có chứa."
+  },
+  {
+   "q": "1년에 한 번은 병원에서 ___을 받는 것이 좋다.",
+   "options": [
+    "건강 검진",
+    "수면 장애",
+    "혈액 순환",
+    "서구화"
+   ],
+   "explain": "건강 검진을 받다: khám sức khỏe."
+  },
+  {
+   "q": "요즘 스트레스 때문에 밤새 ___ 잠을 못 잤어요.",
+   "options": [
+    "뒤척이느라",
+    "섭취하느라",
+    "조절하느라",
+    "예방하느라"
+   ],
+   "explain": "Trằn trọc cả đêm → 뒤척이다."
+  },
+  {
+   "q": "식생활의 ___로 고기와 빵을 먹는 사람이 많아졌다.",
+   "options": [
+    "서구화",
+    "한약",
+    "제철",
+    "과로"
+   ],
+   "explain": "Thói quen ăn bị Tây hóa → 식생활의 서구화."
+  }
+ ],
+ "listening": [
+  {
+   "listen": "가: 목이 왜 그렇게 아파요? 나: 어제 소파에 앉은 채로 잠이 들었거든요.",
+   "q": "Vì sao người thứ hai đau cổ?",
+   "options": [
+    "Vì ngủ quên khi đang ngồi trên sofa",
+    "Vì tập thể dục quá sức",
+    "Vì bị cảm lạnh",
+    "Vì nằm gối quá cao"
+   ],
+   "explain": "소파에 앉은 채로 잠이 들었거든요."
+  },
+  {
+   "listen": "가: 이제 운동을 해도 될까요? 나: 네, 하되 처음 한 달은 걷기만 하세요.",
+   "q": "Bác sĩ khuyên gì?",
+   "options": [
+    "Được tập nhưng tháng đầu chỉ đi bộ",
+    "Chưa được tập trong một tháng",
+    "Tập chạy mỗi ngày",
+    "Nghỉ ngơi hoàn toàn"
+   ],
+   "explain": "하되 처음 한 달은 걷기만 하세요."
+  },
+  {
+   "listen": "가: 담배를 끊으셨다고요? 나: 네, 건강 검진 결과가 안 좋아서 끊을 수밖에 없었어요.",
+   "q": "Vì sao người thứ hai bỏ thuốc lá?",
+   "options": [
+    "Vì kết quả khám sức khỏe không tốt",
+    "Vì giá thuốc lá tăng",
+    "Vì gia đình phản đối",
+    "Vì công ty cấm hút"
+   ],
+   "explain": "건강 검진 결과가 안 좋아서."
+  },
+  {
+   "listen": "가: 요즘 소화가 잘 안 돼요. 나: 자기 전에 기름진 음식을 먹는 습관부터 고쳐 보세요.",
+   "q": "Người thứ hai khuyên thay đổi điều gì?",
+   "options": [
+    "Thói quen ăn đồ dầu mỡ trước khi ngủ",
+    "Thói quen dậy muộn",
+    "Thói quen bỏ bữa sáng",
+    "Thói quen uống ít nước"
+   ],
+   "explain": "자기 전에 기름진 음식을 먹는 습관부터 고쳐 보세요."
+  },
+  {
+   "listen": "가: 할머니는 아흔이 넘으셨는데 정말 건강하시네요. 비결이 뭐예요? 나: 특별한 건 없어요. 제철 음식을 골고루 먹고 매일 조금씩 걸어요.",
+   "q": "Bí quyết của bà là gì?",
+   "options": [
+    "Ăn đa dạng món đúng mùa và đi bộ mỗi ngày",
+    "Uống thuốc bổ mỗi ngày",
+    "Chỉ ăn rau",
+    "Ngủ thật nhiều"
+   ],
+   "explain": "제철 음식을 골고루 먹고 매일 조금씩 걸어요."
+  }
+ ],
+ "reading": {
+  "passage": "현대인은 하루의 대부분을 앉은 채로 보낸다. 회사에서는 컴퓨터 앞에 앉아 있고, 집에 돌아와서는 소파에 앉아 텔레비전을 본다. 게다가 바쁘다는 이유로 아침을 거르고 저녁에 기름진 음식을 먹는 사람도 많다. 이런 생활이 계속되면 비만이나 고혈압 같은 성인병에 걸릴 위험이 커질 수밖에 없다. 전문가들은 운동을 꾸준히 하되 처음부터 무리하지는 말라고 조언한다. 한 시간에 한 번 일어나 몸을 움직이고 가까운 거리는 걸어 다니는 것만으로도 건강을 지키는 데 큰 도움이 된다는 것이다.",
+  "passageVi": "Người hiện đại dành phần lớn thời gian trong ngày ở tư thế ngồi. Ở công ty thì ngồi trước máy tính, về nhà thì ngồi sofa xem tivi. Thêm vào đó, nhiều người lấy cớ bận mà bỏ bữa sáng rồi ăn đồ dầu mỡ vào buổi tối. Nếu cứ sống như vậy, nguy cơ mắc các bệnh như béo phì, cao huyết áp tất yếu sẽ tăng. Các chuyên gia khuyên hãy tập thể dục đều đặn nhưng đừng quá sức ngay từ đầu. Chỉ cần mỗi giờ đứng dậy vận động một lần và đi bộ ở quãng đường gần cũng giúp ích lớn cho việc giữ gìn sức khỏe.",
+  "questions": [
+   {
+    "q": "Theo bài đọc, điều gì làm tăng nguy cơ mắc bệnh?",
+    "options": [
+     "Ngồi nhiều và ăn uống không điều độ",
+     "Đi bộ quá nhiều mỗi ngày",
+     "Ăn sáng quá sớm",
+     "Tập thể dục đều đặn"
+    ],
+    "explain": "앉은 채로 보낸다… 아침을 거르고 저녁에 기름진 음식을 먹는… 성인병에 걸릴 위험."
+   },
+   {
+    "q": "Chuyên gia khuyên điều gì?",
+    "options": [
+     "Tập đều đặn nhưng không quá sức từ đầu",
+     "Tập thật nặng ngay từ ngày đầu",
+     "Chỉ cần ăn kiêng, không cần vận động",
+     "Đi khám bệnh mỗi tháng một lần"
+    ],
+    "explain": "운동을 꾸준히 하되 처음부터 무리하지는 말라고 조언한다."
+   }
+  ]
+ },
+ "writing": {
+  "samples": [
+   [
+    "요즘 불을 켜 놓은 채로 자는 날이 많다고 들었어요.",
+    "Nghe nói dạo này bạn hay để đèn sáng mà ngủ."
+   ],
+   [
+    "잠을 제대로 못 자면 면역력이 떨어질 수밖에 없어요.",
+    "Ngủ không đủ giấc thì sức đề kháng tất yếu sẽ giảm."
+   ],
+   [
+    "커피를 마시되 오후 세 시 이후에는 삼가는 게 좋겠어요.",
+    "Cứ uống cà phê nhưng nên tránh sau ba giờ chiều."
+   ],
+   [
+    "그리고 한 시간에 한 번씩 일어나서 몸을 움직여 보세요.",
+    "Và cứ mỗi giờ hãy đứng dậy vận động một lần."
+   ]
+  ],
+  "prompt": "Viết 4 câu khuyên một người bạn hay thức khuya, ngồi nhiều. Dùng -(으)ㄴ 채(로), -(으)ㄹ 수밖에 없다 và -되.",
+  "tips": "-(으)ㄴ 채로: giữ nguyên trạng thái. -(으)ㄹ 수밖에 없다: kết quả tất yếu. -되: cho phép kèm điều kiện, rất hợp khi khuyên nhủ."
+ },
+ "topik": [
+  {
+   "type": "blank",
+   "q": "어제는 너무 피곤해서 안경을 (    ) 잠이 들었다.",
+   "options": [
+    "쓴 채로",
+    "쓰는 대로",
+    "쓸 정도로",
+    "쓰는 대신"
+   ],
+   "explain": "Ngủ khi vẫn đeo kính → -(으)ㄴ 채로."
+  },
+  {
+   "type": "blank",
+   "q": "이 약은 식후에 (    ) 우유와 함께 먹지 마십시오.",
+   "options": [
+    "먹되",
+    "먹도록",
+    "먹을수록",
+    "먹느라고"
+   ],
+   "explain": "Được uống nhưng có điều kiện → -되."
+  },
+  {
+   "type": "blank",
+   "q": "회사가 멀리 이사를 가서 나도 집을 (    ).",
+   "options": [
+    "옮길 수밖에 없었다",
+    "옮길 필요가 없었다",
+    "옮길 리가 없었다",
+    "옮길 걱정이 없었다"
+   ],
+   "explain": "Hoàn cảnh bắt buộc → -(으)ㄹ 수밖에 없었다."
+  },
+  {
+   "type": "similar",
+   "q": "매일 이렇게 늦게까지 일하니 몸이 __아플 수밖에 없다__.",
+   "options": [
+    "아픈 것이 당연하다",
+    "아픈 척한다",
+    "아플 뿐이다",
+    "아플까 걱정이다"
+   ],
+   "explain": "-(으)ㄹ 수밖에 없다 ≈ đương nhiên là."
+  },
+  {
+   "type": "similar",
+   "q": "발표는 자유롭게 __하되__ 10분을 넘기면 안 된다.",
+   "options": [
+    "하지만",
+    "하면",
+    "하거나",
+    "하도록"
+   ],
+   "explain": "-되 gần với “nhưng”: cho phép + giới hạn."
+  },
+  {
+   "type": "notice",
+   "passage": "🏥 건강 검진 전 주의 사항\n· 검진 전날 밤 9시 이후에는 아무것도 드시지 마십시오.\n· 검진 당일 아침에는 물도 마시지 마십시오.\n· 혈압약은 드시되 물은 조금만 드십시오.\n· 임신 중이신 분은 직원에게 미리 말씀해 주십시오.",
+   "passageVi": "Lưu ý trước khi khám sức khỏe. Từ sau 9 giờ tối hôm trước không ăn uống gì. Sáng hôm khám không uống cả nước. Thuốc huyết áp thì cứ uống nhưng chỉ dùng thật ít nước. Người đang mang thai vui lòng báo trước cho nhân viên.",
+   "q": "이 글의 내용과 같은 것을 고르십시오.",
+   "options": [
+    "혈압약은 검진 날 아침에도 먹을 수 있다.",
+    "검진 전날 밤 10시까지 식사할 수 있다.",
+    "검진 날 아침에 물을 많이 마셔야 한다.",
+    "임신 중인 사람은 검진을 받을 수 없다."
+   ],
+   "explain": "혈압약은 드시되 물은 조금만 드십시오."
+  },
+  {
+   "type": "order",
+   "passage": "(가) 이 때문에 잠자리에 누워서도 쉽게 잠들지 못하는 사람이 많다.\n(나) 스마트폰의 밝은 빛은 잠을 부르는 호르몬이 나오는 것을 방해한다.\n(다) 따라서 자기 한 시간 전에는 스마트폰을 멀리 두는 것이 좋다.\n(라) 요즘 자기 직전까지 스마트폰을 보는 사람이 늘고 있다.",
+   "passageVi": "(라) Dạo này ngày càng nhiều người xem điện thoại đến tận trước khi ngủ. (나) Ánh sáng mạnh của điện thoại cản trở việc tiết ra hoóc môn gây buồn ngủ. (가) Vì vậy nhiều người nằm trên giường rồi mà vẫn khó ngủ. (다) Do đó, nên để điện thoại xa mình từ một tiếng trước khi ngủ.",
+   "q": "다음을 순서대로 맞게 배열한 것을 고르십시오.",
+   "options": [
+    "(라)-(나)-(가)-(다)",
+    "(라)-(가)-(다)-(나)",
+    "(나)-(다)-(라)-(가)",
+    "(라)-(다)-(나)-(가)"
+   ],
+   "explain": "(라) hiện tượng → (나) tác động của ánh sáng → (가) 이 때문에 → (다) 따라서 lời khuyên."
+  },
+  {
+   "type": "main",
+   "passage": "몸에 좋다는 건강식품을 여러 가지 챙겨 먹는 사람이 많다. 그러나 아무리 좋은 식품이라도 지나치게 먹으면 오히려 몸에 해로울 수 있고, 사람마다 체질도 다르다. 특별한 식품을 찾기보다 매일 먹는 밥상에서 여러 영양소를 골고루 섭취하는 것이 건강의 기본이다.",
+   "passageVi": "Nhiều người dùng đủ loại thực phẩm chức năng được cho là tốt. Nhưng dù thực phẩm có tốt đến đâu, dùng quá mức lại có thể có hại, và cơ địa mỗi người cũng khác nhau. Thay vì tìm kiếm thực phẩm đặc biệt, hấp thụ đều các chất dinh dưỡng từ bữa cơm hằng ngày mới là nền tảng của sức khỏe.",
+   "q": "다음 글의 중심 생각으로 알맞은 것을 고르십시오.",
+   "options": [
+    "평소 식사로 영양소를 골고루 섭취하는 것이 중요하다.",
+    "건강식품은 여러 가지를 함께 먹어야 효과가 있다.",
+    "체질에 맞는 건강식품을 찾아야 한다.",
+    "건강식품은 비쌀수록 몸에 좋다."
+   ],
+   "explain": "Ý chính ở câu cuối: 매일 먹는 밥상에서… 골고루 섭취하는 것이 건강의 기본."
+  },
+  {
+   "type": "dialog",
+   "lines": [
+    [
+     "남자",
+     "요즘 계속 피곤해 보이네요. 무슨 일 있어요?"
+    ],
+    [
+     "여자",
+     "밤에 잠을 잘 못 자요. 누우면 자꾸 뒤척이게 되고요."
+    ],
+    [
+     "남자",
+     "혹시 저녁에도 커피를 마셔요?"
+    ],
+    [
+     "여자",
+     "네, 일이 많으니까 마실 수밖에 없어요. 하루에 네 잔쯤 마셔요."
+    ]
+   ],
+   "linesVi": "Nam: Dạo này trông chị cứ mệt mệt. Có chuyện gì không? Nữ: Ban đêm tôi ngủ không ngon. Nằm xuống là cứ trằn trọc. Nam: Hay là buổi tối chị cũng uống cà phê? Nữ: Vâng, nhiều việc quá nên đành phải uống. Mỗi ngày khoảng bốn cốc.",
+   "q": "들은 내용과 같은 것을 고르십시오.",
+   "options": [
+    "여자는 저녁에도 커피를 마신다.",
+    "남자는 밤에 잠을 못 잔다.",
+    "여자는 일이 별로 없다.",
+    "여자는 커피를 끊었다."
+   ],
+   "explain": "저녁에도 커피를 마셔요? - 네."
+  },
+  {
+   "type": "dialog",
+   "lines": [
+    [
+     "여자",
+     "어디가 불편해서 오셨어요?"
+    ],
+    [
+     "남자",
+     "속이 쓰리고 식사 후에는 더부룩해요. 한 달쯤 됐어요."
+    ],
+    [
+     "여자",
+     "오래됐네요. 우선 위 검사를 해 봅시다. 혹시 오늘 아침 식사 하셨어요?"
+    ],
+    [
+     "남자",
+     "아니요, 물만 조금 마셨어요. 그럼 지금 검사실로 가면 되나요?"
+    ],
+    [
+     "여자",
+     "네, 간호사를 따라가시면 됩니다."
+    ]
+   ],
+   "linesVi": "Nữ: Anh khó chịu ở đâu? Nam: Tôi bị xót ruột, ăn xong thì đầy bụng. Khoảng một tháng rồi. Nữ: Lâu rồi nhỉ. Trước hết ta khám dạ dày. Sáng nay anh đã ăn chưa? Nam: Chưa, tôi chỉ uống chút nước. Vậy giờ tôi sang phòng xét nghiệm được chứ? Nữ: Vâng, anh đi theo y tá là được.",
+   "q": "남자가 이어서 할 행동으로 알맞은 것을 고르십시오.",
+   "options": [
+    "위 검사를 받으러 간다.",
+    "아침 식사를 하러 간다.",
+    "약국에서 약을 산다.",
+    "다음 진료를 예약한다."
+   ],
+   "explain": "지금 검사실로 가면 되나요? - 네."
+  }
+ ],
+ "fillWriting": [
+  {
+   "text": "제목: 건강 걷기 대회 안내\n주민 여러분의 건강을 위해 이번 주 토요일에 걷기 대회를 ( ㉠ ). 5km를 걷는 짧은 코스이므로 남녀노소 누구나 참가할 수 있습니다. 당일에는 편한 옷과 운동화를 ( ㉡ ).",
+   "textVi": "Tiêu đề: Thông báo ngày hội đi bộ vì sức khỏe. Vì sức khỏe của cư dân, thứ Bảy tuần này chúng tôi ( ㉠ ) ngày hội đi bộ. Đường ngắn 5km nên già trẻ gái trai ai cũng tham gia được. Hôm đó xin quý vị ( ㉡ ) quần áo thoải mái và giày thể thao.",
+   "blanks": [
+    {
+     "mark": "㉠",
+     "answers": [
+      "개최합니다",
+      "엽니다"
+     ]
+    },
+    {
+     "mark": "㉡",
+     "answers": [
+      "착용해 주시기 바랍니다",
+      "준비해 주시기 바랍니다"
+     ]
+    }
+   ],
+   "tips": "㉠ 대회를 + 개최하다 / 열다. ㉡ 옷과 운동화를 cùng làm tân ngữ nên dùng động từ đi được với cả hai: 착용하다, 준비하다."
+  },
+  {
+   "text": "아침 식사를 거르는 사람들이 많다. 아침을 먹지 않으면 살이 빠질 것이라고 생각하기 때문이다. 그러나 아침을 거르면 배가 고파서 점심이나 저녁에 음식을 ( ㉠ ). 그 결과 오히려 살이 ( ㉡ ). 건강하게 살을 빼려면 아침을 조금이라도 먹는 것이 좋다.",
+   "textVi": "Nhiều người bỏ bữa sáng vì nghĩ rằng không ăn sáng sẽ gầy đi. Nhưng bỏ bữa sáng thì đói nên bữa trưa hoặc tối dễ ( ㉠ ). Kết quả là ngược lại còn có thể ( ㉡ ). Muốn giảm cân lành mạnh thì nên ăn sáng dù chỉ một chút.",
+   "blanks": [
+    {
+     "mark": "㉠",
+     "answers": [
+      "많이 먹게 된다",
+      "지나치게 먹게 된다"
+     ]
+    },
+    {
+     "mark": "㉡",
+     "answers": [
+      "찔 수 있다",
+      "찌게 된다"
+     ]
+    }
+   ],
+   "tips": "㉠ vì đói nên ăn nhiều: -게 된다. ㉡ 오히려 báo hiệu kết quả ngược với 살이 빠지다 → 살이 찔 수 있다."
+  }
+ ]
+}

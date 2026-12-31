@@ -1,0 +1,857 @@
+{
+ "id": "cc5-10",
+ "title": "Văn hóa đại chúng",
+ "ko": "대중문화",
+ "goal": "Bàn về âm nhạc, phim ảnh, Hàn lưu và mặt trái của thương mại hóa; dùng “(thấy) đã… rồi thì…”, “chắc là… đấy” và “(làm) mất, xong béng”.",
+ "vocab": [
+  {
+   "group": "Loại hình",
+   "words": [
+    [
+     "대중가요",
+     "ca khúc đại chúng"
+    ],
+    [
+     "판소리",
+     "hát kể chuyện pansori"
+    ],
+    [
+     "탈춤",
+     "múa mặt nạ"
+    ],
+    [
+     "사물놀이",
+     "hòa tấu bốn nhạc cụ gõ"
+    ],
+    [
+     "뮤지컬",
+     "nhạc kịch"
+    ],
+    [
+     "퓨전 음악",
+     "nhạc kết hợp (fusion)"
+    ],
+    [
+     "비보이",
+     "vũ công b-boy"
+    ],
+    [
+     "고수",
+     "người đánh trống (trong pansori)"
+    ],
+    [
+     "광대",
+     "nghệ nhân hát rong, anh hề"
+    ]
+   ]
+  },
+  {
+   "group": "Đặc điểm",
+   "words": [
+    [
+     "대중매체",
+     "phương tiện truyền thông đại chúng"
+    ],
+    [
+     "대중화",
+     "sự đại chúng hóa"
+    ],
+    [
+     "예술성",
+     "tính nghệ thuật"
+    ],
+    [
+     "상업성",
+     "tính thương mại"
+    ],
+    [
+     "선정적",
+     "khiêu gợi, câu khách"
+    ],
+    [
+     "획일적",
+     "rập khuôn, đồng loạt"
+    ],
+    [
+     "진부하다",
+     "sáo mòn, cũ kỹ"
+    ],
+    [
+     "다채롭다",
+     "đa sắc màu, phong phú"
+    ],
+    [
+     "해학적",
+     "hài hước dí dỏm"
+    ],
+    [
+     "박진감",
+     "sự gay cấn, kịch tính"
+    ],
+    [
+     "신명 나다",
+     "hào hứng, phấn khích"
+    ]
+   ]
+  },
+  {
+   "group": "Hàn lưu",
+   "words": [
+    [
+     "한류",
+     "làn sóng Hàn Quốc"
+    ],
+    [
+     "인지도",
+     "độ nhận diện, độ nổi tiếng"
+    ],
+    [
+     "우수성을 알리다",
+     "quảng bá sự ưu việt"
+    ],
+    [
+     "급부상하다",
+     "nổi lên nhanh chóng"
+    ],
+    [
+     "자리매김하다",
+     "dần được công nhận là"
+    ],
+    [
+     "선두 주자",
+     "người dẫn đầu"
+    ],
+    [
+     "수용하다",
+     "tiếp nhận"
+    ],
+    [
+     "계승하다",
+     "kế thừa"
+    ],
+    [
+     "전승되다",
+     "được truyền lại"
+    ],
+    [
+     "입지를 굳히다",
+     "củng cố chỗ đứng cho vững"
+    ],
+    [
+     "손색이 없다",
+     "không hề thua kém"
+    ]
+   ]
+  },
+  {
+   "group": "Mặt trái",
+   "words": [
+    [
+     "독점하다",
+     "độc quyền, chiếm trọn"
+    ],
+    [
+     "물의를 일으키다",
+     "gây ồn ào, tai tiếng"
+    ],
+    [
+     "난무하다",
+     "tràn lan, nhan nhản"
+    ],
+    [
+     "불신",
+     "sự mất lòng tin"
+    ],
+    [
+     "동일시하다",
+     "đồng nhất (bản thân với)"
+    ],
+    [
+     "우상",
+     "thần tượng"
+    ],
+    [
+     "시장 점유율",
+     "thị phần"
+    ]
+   ]
+  },
+  {
+   "group": "Từ mới trong bài",
+   "words": [
+    [
+     "곁들이다",
+     "kèm thêm, ăn kèm"
+    ],
+    [
+     "국한되다",
+     "giới hạn trong"
+    ],
+    [
+     "다가서다",
+     "tiến lại gần"
+    ],
+    [
+     "민망하다",
+     "ngượng, khó coi"
+    ],
+    [
+     "밀착되다",
+     "gắn sát, bám chặt"
+    ],
+    [
+     "보급되다",
+     "được phổ biến"
+    ],
+    [
+     "보완하다",
+     "bổ sung, hoàn thiện"
+    ],
+    [
+     "성취감",
+     "cảm giác thành tựu"
+    ],
+    [
+     "역량",
+     "năng lực"
+    ],
+    [
+     "우러나오다",
+     "xuất phát từ (đáy lòng)"
+    ],
+    [
+     "관객",
+     "khán giả"
+    ],
+    [
+     "앙코르",
+     "màn diễn lại theo yêu cầu khán giả"
+    ]
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "pattern": "A/V -더니",
+   "title": "(thấy) đã… rồi thì…; trước thì… mà giờ…",
+   "note": [
+    "Người nói từng trực tiếp thấy, nghe việc ở vế trước (chủ ngữ ngôi thứ hai, thứ ba), vế sau là kết quả hoặc thay đổi tiếp theo.",
+    "Hai nghĩa hay gặp: nguyên nhân (열심히 연습하더니 상을 받았다) và đối lập xưa nay (어제는 춥더니 오늘은 따뜻하다).",
+    "Hai vế cùng chủ ngữ hoặc cùng đề tài. Kể việc mình đã làm thì dùng -았/었더니 (Bài 4)."
+   ],
+   "examples": [
+    [
+     "그 가수는 밤낮으로 연습하더니 드디어 무대에 섰다.",
+     "Ca sĩ ấy tập ngày tập đêm rồi cuối cùng đã đứng trên sân khấu."
+    ],
+    [
+     "아침에는 비가 오더니 지금은 맑게 갰어요.",
+     "Sáng thì mưa mà giờ trời đã quang."
+    ],
+    [
+     "동생이 하루 종일 게임만 하더니 눈이 아프다고 한다.",
+     "Em tôi cả ngày chỉ chơi game rồi giờ kêu đau mắt."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "민수가 며칠 동안 밤을 ___ 결국 쓰러졌어요.",
+     "options": [
+      "새우더니",
+      "새웠더라면",
+      "새우더라도",
+      "새우자면"
+     ],
+     "explain": "Thấy Min-su thức đêm → kết quả ngã bệnh: -더니."
+    },
+    {
+     "q": "작년에는 팬이 별로 ___ 올해는 공연마다 매진이다.",
+     "options": [
+      "없더니",
+      "없으면",
+      "없어야",
+      "없도록"
+     ],
+     "explain": "Đối lập năm ngoái và năm nay → -더니."
+    },
+    {
+     "q": "아이가 배가 고프다고 ___ 밥을 두 그릇이나 먹었다.",
+     "options": [
+      "하더니",
+      "했더라면",
+      "하더라도",
+      "하느라고"
+     ],
+     "explain": "Thuật lại việc nghe thấy rồi kết quả → 하더니."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "친구가 급하게 뛰어가더니 넘어졌어요.",
+      "제가 급하게 뛰어가더니 친구가 넘어졌어요.",
+      "친구가 급하게 뛰어가더니 넘어지세요.",
+      "친구가 급하게 뛰어가는더니 넘어졌어요."
+     ],
+     "explain": "-더니: quan sát người khác, vế sau là kết quả; không dùng mệnh lệnh."
+    },
+    {
+     "q": "Nghĩa của \"그 배우는 젊었을 때는 인기가 없더니 요즘은 자주 보인다.\"",
+     "options": [
+      "Hồi trẻ diễn viên đó không nổi mà nay hay xuất hiện.",
+      "Diễn viên đó còn trẻ nên chưa nổi tiếng.",
+      "Diễn viên đó nổi tiếng từ hồi trẻ đến giờ.",
+      "Diễn viên đó sẽ nổi tiếng khi về già."
+     ],
+     "explain": "-더니 nêu sự đối lập giữa trước và nay."
+    }
+   ]
+  },
+  {
+   "pattern": "A/V -(으)ㄹ걸(요) / -(으)ㄴ/는걸(요)",
+   "title": "chắc là… đấy / …đấy chứ",
+   "note": [
+    "-(으)ㄹ걸요: phỏng đoán nhẹ nhàng hoặc phản bác khéo (아마 매진됐을걸요). Hay đi với 아마; cuối câu lên giọng.",
+    "-(으)ㄴ/는걸요: nêu một sự thật mình thấy để đáp lại, khác với điều người kia nghĩ (아직 어린걸요, 잘하시는걸요). Quá khứ -았/었는걸요.",
+    "Phân biệt với -(으)ㄹ걸 그랬다 (Bài 1): hối tiếc. Chỉ dùng khi nói chuyện, tránh dùng trong bài viết."
+   ],
+   "examples": [
+    [
+     "가: 표를 살 수 있을까요? 나: 아마 벌써 다 팔렸을걸요.",
+     "A: Có mua được vé không nhỉ? B: Chắc bán hết rồi đấy."
+    ],
+    [
+     "그 노래는 부모님도 아실걸요.",
+     "Bài đó chắc bố mẹ cũng biết đấy."
+    ],
+    [
+     "가: 노래를 정말 잘하시네요. 나: 아니에요, 아직 많이 부족한걸요.",
+     "A: Anh hát hay quá. B: Đâu có, tôi còn kém lắm ạ."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "가: 지금 가면 공연을 볼 수 있을까? 나: 벌써 ___.",
+     "options": [
+      "끝났을걸",
+      "끝날 뻔했어",
+      "끝내 버려",
+      "끝나더니"
+     ],
+     "explain": "Phỏng đoán việc đã xong → -았/었을걸."
+    },
+    {
+     "q": "가: 민수도 같이 갈까요? 나: 아마 바빠서 못 ___.",
+     "options": [
+      "갈걸요",
+      "간걸요",
+      "가는걸요",
+      "갔더라면요"
+     ],
+     "explain": "아마 + phỏng đoán tương lai → -(으)ㄹ걸요."
+    },
+    {
+     "q": "가: 피곤하실 텐데 좀 쉬세요. 나: 괜찮아요. 하나도 안 ___.",
+     "options": [
+      "피곤한걸요",
+      "피곤하는걸요",
+      "피곤할걸 그랬어요",
+      "피곤하던걸 그래요"
+     ],
+     "explain": "Đáp lại bằng sự thật của mình; 피곤하다 là tính từ → 피곤한걸요."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "그 드라마는 다음 주에 끝날걸요.",
+      "그 드라마는 다음 주에 끝나을걸요.",
+      "그 드라마는 다음 주에 끝났는걸 그랬어요.",
+      "그 드라마는 다음 주에 끝나는을걸요."
+     ],
+     "explain": "끝나다 + -(으)ㄹ걸요 → 끝날걸요 (phỏng đoán)."
+    },
+    {
+     "q": "Nghĩa của \"그 가수, 생각보다 나이가 많을걸.\"",
+     "options": [
+      "Ca sĩ đó chắc nhiều tuổi hơn bạn nghĩ đấy.",
+      "Tôi tiếc vì ca sĩ đó đã già.",
+      "Ca sĩ đó nghĩ mình nhiều tuổi.",
+      "Ca sĩ đó trông già hơn tuổi thật."
+     ],
+     "explain": "-(으)ㄹ걸: phỏng đoán, phản bác nhẹ."
+    }
+   ]
+  },
+  {
+   "pattern": "V -아/어 버리다",
+   "title": "(làm) mất, xong béng, sạch",
+   "note": [
+    "Hành động đã xong hoàn toàn, không còn gì hoặc không quay lại được. Tùy ngữ cảnh: tiếc nuối (잊어버렸다) hoặc nhẹ nhõm (다 끝내 버렸다).",
+    "Khác -고 말다 (Bài 5): -고 말다 nghiêng về kết cục ngoài ý muốn; -아/어 버리다 còn dùng được với việc cố ý.",
+    "Chỉ đi với động từ."
+   ],
+   "examples": [
+    [
+     "어제 산 과자를 동생이 다 먹어 버렸어요.",
+     "Em tôi ăn sạch chỗ bánh mua hôm qua rồi."
+    ],
+    [
+     "밀린 숙제를 다 해 버리니까 속이 시원하다.",
+     "Làm xong hết bài tập tồn đọng, thấy nhẹ cả người."
+    ],
+    [
+     "표가 5분 만에 매진되어 버렸어요.",
+     "Vé bán sạch chỉ trong 5 phút."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "친구가 말도 없이 먼저 ___ 버렸어요.",
+     "options": [
+      "가",
+      "가고",
+      "간",
+      "갈"
+     ],
+     "explain": "V-아/어 버리다: 가다 → 가 버렸어요."
+    },
+    {
+     "q": "헤어진 사람의 사진을 전부 ___ 버렸다.",
+     "options": [
+      "지워",
+      "지우고",
+      "지운",
+      "지우게"
+     ],
+     "explain": "지우다 → 지워 버렸다: xóa sạch."
+    },
+    {
+     "q": "약속을 깜빡 ___ 정말 미안해요.",
+     "options": [
+      "잊어버려서",
+      "잊어버리더라도",
+      "잊어버릴걸요",
+      "잊어버린 채"
+     ],
+     "explain": "Quên mất nên xin lỗi → 잊어버려서."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "귀찮은 일을 빨리 끝내 버리자.",
+      "귀찮은 일을 빨리 끝내고 버리자.",
+      "귀찮은 일을 빨리 끝낸 버리자.",
+      "귀찮은 일을 빨리 끝내서 버리자."
+     ],
+     "explain": "-아/어 버리다 dùng được khi rủ làm cho xong: 끝내 버리자."
+    },
+    {
+     "q": "Nghĩa của \"화가 나서 전화를 끊어 버렸다.\"",
+     "options": [
+      "Tức quá nên tôi cúp máy luôn.",
+      "Tức quá nên tôi gọi điện ngay.",
+      "Đang gọi thì điện thoại hỏng.",
+      "Tôi vứt điện thoại vì tức."
+     ],
+     "explain": "끊어 버리다 = cúp luôn (dứt khoát)."
+    }
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "q": "표를 팔기 시작한 지 10분 만에 전 좌석이 ___.",
+   "options": [
+    "매진되었다",
+    "국한되었다",
+    "전승되었다",
+    "보완되었다"
+   ],
+   "explain": "Bán hết vé → 매진되다."
+  },
+  {
+   "q": "그 드라마는 이야기가 너무 ___ 끝까지 보지 않아도 결말을 알 수 있다.",
+   "options": [
+    "진부해서",
+    "다채로워서",
+    "신명 나서",
+    "민망해서"
+   ],
+   "explain": "Cũ mòn, dễ đoán → 진부하다."
+  },
+  {
+   "q": "전통 판소리를 ___ 젊은 소리꾼들이 늘고 있어 다행이다.",
+   "options": [
+    "계승하는",
+    "독점하는",
+    "난무하는",
+    "불신하는"
+   ],
+   "explain": "Kế thừa truyền thống → 계승하다."
+  },
+  {
+   "q": "그 배우는 음주 운전으로 사회적 ___를 일으켰다.",
+   "options": [
+    "물의",
+    "입지",
+    "한류",
+    "인지도"
+   ],
+   "explain": "물의를 일으키다: gây tai tiếng."
+  },
+  {
+   "q": "이 영화는 세계 어느 영화와 비교해도 ___이 없다.",
+   "options": [
+    "손색",
+    "우상",
+    "역량",
+    "광대"
+   ],
+   "explain": "손색이 없다: không thua kém."
+  },
+  {
+   "q": "신인 가수는 방송에 자주 나와서 ___를 높이려고 한다.",
+   "options": [
+    "인지도",
+    "획일화",
+    "불신",
+    "고수"
+   ],
+   "explain": "인지도를 높이다: tăng độ nổi tiếng."
+  },
+  {
+   "q": "몇 달 동안 준비한 공연을 무사히 끝냈을 때 큰 ___을 느꼈다.",
+   "options": [
+    "성취감",
+    "박진감",
+    "불신",
+    "상업성"
+   ],
+   "explain": "성취감을 느끼다: cảm thấy thành tựu."
+  },
+  {
+   "q": "K팝의 인기는 이제 아시아에만 ___ 않고 전 세계로 퍼졌다.",
+   "options": [
+    "국한되지",
+    "수용되지",
+    "매진되지",
+    "보완되지"
+   ],
+   "explain": "Không giới hạn ở châu Á → 국한되지 않다."
+  },
+  {
+   "q": "관객들은 자동차가 쫓고 쫓기는 ___ 넘치는 장면에 손에 땀을 쥐었다.",
+   "options": [
+    "박진감",
+    "인지도",
+    "시장 점유율",
+    "대중화"
+   ],
+   "explain": "Gay cấn → 박진감이 넘치다."
+  }
+ ],
+ "listening": [
+  {
+   "listen": "가: 콘서트 표 아직 남아 있을까요? 나: 어제 아침에 팔기 시작했으니까 벌써 매진됐을걸요.",
+   "q": "Người thứ hai đoán gì?",
+   "options": [
+    "Vé chắc đã bán hết",
+    "Vé vẫn còn nhiều",
+    "Buổi diễn bị hủy",
+    "Ngày mai mới bán vé"
+   ],
+   "explain": "벌써 매진됐을걸요."
+  },
+  {
+   "listen": "가: 그 신인 가수, 요즘 정말 자주 보이네요. 나: 네, 데뷔했을 때는 아무도 모르더니 지금은 최고 스타가 됐어요.",
+   "q": "Ca sĩ đó lúc mới ra mắt thế nào?",
+   "options": [
+    "Không ai biết đến",
+    "Nổi tiếng ngay lập tức",
+    "Bị khán giả chê bai",
+    "Hát ở nước ngoài"
+   ],
+   "explain": "데뷔했을 때는 아무도 모르더니…"
+  },
+  {
+   "listen": "가: 내가 빌려준 만화책 어디 있어? 나: 미안해. 동생이 책에 물을 쏟아서 버려 버렸어.",
+   "q": "Quyển truyện tranh ra sao?",
+   "options": [
+    "Đã bị vứt đi",
+    "Em trai đang đọc",
+    "Đã trả cho thư viện",
+    "Bị mất ở trường"
+   ],
+   "explain": "버려 버렸어 = vứt đi mất rồi."
+  },
+  {
+   "listen": "가: 춤을 정말 잘 추시네요. 나: 아니에요. 배운 지 얼마 안 됐는걸요.",
+   "q": "Người thứ hai nói gì về mình?",
+   "options": [
+    "Mới học nhảy chưa lâu",
+    "Đã nhảy nhiều năm",
+    "Không thích nhảy",
+    "Là giáo viên dạy nhảy"
+   ],
+   "explain": "배운 지 얼마 안 됐는걸요."
+  },
+  {
+   "listen": "가: 요즘 드라마는 왜 다 비슷비슷할까요? 나: 인기 있는 소재만 자꾸 쓰니까 그런 것 같아요.",
+   "q": "Theo người thứ hai, vì sao phim giống nhau?",
+   "options": [
+    "Vì cứ dùng mãi đề tài ăn khách",
+    "Vì cùng một đạo diễn",
+    "Vì thiếu tiền làm phim",
+    "Vì khán giả ít xem phim"
+   ],
+   "explain": "인기 있는 소재만 자꾸 쓰니까."
+  }
+ ],
+ "reading": {
+  "passage": "1990년대 말부터 한국의 드라마와 대중가요가 아시아에서 인기를 끌기 시작했다. 사람들은 이 현상을 ‘한류’라고 불렀다. 처음에는 곧 식어 버릴 유행이라고 보는 사람이 많았다. 그러나 한류는 잠깐의 인기에 그치지 않더니 이제는 영화, 음식, 한글에 이르기까지 그 범위가 넓어졌다. 물론 걱정하는 목소리도 있다. 돈이 되는 것만 만들다 보면 내용이 획일적으로 변할 수 있다는 것이다. 한류가 오래 사랑받으려면 상업성만 따질 것이 아니라 예술성과 다양성을 함께 키워야 한다.",
+  "passageVi": "Từ cuối thập niên 1990, phim truyền hình và ca khúc đại chúng Hàn Quốc bắt đầu được ưa chuộng ở châu Á. Người ta gọi hiện tượng này là “Hàn lưu”. Lúc đầu nhiều người cho rằng đó là trào lưu sẽ sớm nguội mất. Nhưng Hàn lưu không dừng ở sự yêu thích nhất thời mà nay phạm vi đã mở rộng đến cả điện ảnh, ẩm thực và chữ Hangeul. Tất nhiên cũng có tiếng nói lo ngại rằng nếu chỉ làm những thứ ra tiền thì nội dung có thể trở nên rập khuôn. Để Hàn lưu được yêu mến lâu dài, không nên chỉ tính đến tính thương mại mà phải nuôi dưỡng cả tính nghệ thuật và sự đa dạng.",
+  "questions": [
+   {
+    "q": "Lúc đầu nhiều người nghĩ gì về Hàn lưu?",
+    "options": [
+     "Là trào lưu sẽ sớm nguội",
+     "Sẽ lan ra toàn thế giới",
+     "Chỉ có ở Hàn Quốc",
+     "Sẽ thay thế văn hóa địa phương"
+    ],
+    "explain": "처음에는 곧 식어 버릴 유행이라고 보는 사람이 많았다."
+   },
+   {
+    "q": "Theo người viết, cần gì để Hàn lưu được yêu mến lâu?",
+    "options": [
+     "Nuôi dưỡng tính nghệ thuật và đa dạng",
+     "Tập trung vào thứ dễ kiếm tiền",
+     "Giảm số lượng phim ảnh",
+     "Chỉ làm nội dung truyền thống"
+    ],
+    "explain": "예술성과 다양성을 함께 키워야 한다."
+   }
+  ]
+ },
+ "writing": {
+  "samples": [
+   [
+    "제가 좋아하는 배우는 처음에는 작은 역할만 맡더니 지금은 주인공으로 자주 나와요.",
+    "Diễn viên tôi thích lúc đầu chỉ đóng vai nhỏ mà giờ hay đóng vai chính."
+   ],
+   [
+    "지난달에 나온 드라마는 너무 재미있어서 하루 만에 다 봐 버렸어요.",
+    "Bộ phim ra tháng trước hay quá nên tôi xem hết sạch trong một ngày."
+   ],
+   [
+    "아마 여러분도 한번 보면 멈출 수 없을걸요.",
+    "Chắc các bạn xem thử một lần cũng không dừng được đâu."
+   ],
+   [
+    "연기가 자연스럽고 음악도 좋아서 꼭 추천하고 싶어요.",
+    "Diễn xuất tự nhiên, nhạc cũng hay nên tôi rất muốn giới thiệu."
+   ]
+  ],
+  "prompt": "Viết 4 câu về một ca sĩ, diễn viên hoặc bộ phim bạn thích. Dùng -더니, -(으)ㄹ걸요/-(으)ㄴ걸요 và -아/어 버리다.",
+  "tips": "-더니: thay đổi của người khác mà mình chứng kiến. -아/어 버리다: làm hết sạch. -(으)ㄹ걸요 chỉ dùng văn nói, khi viết cho bạn bè; bài luận thì thay bằng -(으)ㄹ 것이다."
+ },
+ "topik": [
+  {
+   "type": "blank",
+   "q": "하늘이 (    ) 비가 쏟아지기 시작했다.",
+   "options": [
+    "어두워지더니",
+    "어두워지더라도",
+    "어두워지느라고",
+    "어두워지기에는"
+   ],
+   "explain": "Quan sát trời tối đi rồi mưa → -더니."
+  },
+  {
+   "type": "blank",
+   "q": "가: 그 식당 오늘 문을 열었을까요? 나: 일요일이라서 아마 안 (    ).",
+   "options": [
+    "열었을걸요",
+    "열었더니요",
+    "여는 법이에요",
+    "열어 버려요"
+   ],
+   "explain": "Phỏng đoán (아마) → -았/었을걸요."
+  },
+  {
+   "type": "blank",
+   "q": "비밀번호를 (    ) 새로 만들어야 해요.",
+   "options": [
+    "잊어버려서",
+    "잊어버리더라도",
+    "잊어버린 채로",
+    "잊어버리기에"
+   ],
+   "explain": "Quên mất nên phải tạo mới → 잊어버려서."
+  },
+  {
+   "type": "similar",
+   "q": "표가 벌써 다 __팔렸을걸요__.",
+   "options": [
+    "팔렸을 거예요",
+    "팔리는 법이에요",
+    "팔릴 뻔했어요",
+    "팔리면 좋겠어요"
+   ],
+   "explain": "-(으)ㄹ걸요 ≈ -(으)ㄹ 거예요 (phỏng đoán)."
+  },
+  {
+   "type": "similar",
+   "q": "이 영화는 세계적인 작품과 비교해도 __손색이 없다__.",
+   "options": [
+    "뒤지지 않는다",
+    "관계가 없다",
+    "비교할 수 없다",
+    "관심을 받지 못한다"
+   ],
+   "explain": "손색이 없다 = không thua kém ≈ 뒤지지 않는다."
+  },
+  {
+   "type": "notice",
+   "passage": "🎭 뮤지컬 ‘달빛 아래서’\n· 기간: 11월 1일~12월 15일 (월요일 공연 없음)\n· 시간: 평일 19:30 / 주말 14:00, 18:00\n· 입장료: 일반 6만 원, 학생 4만 원 (학생증 확인)\n· 공연 시작 후에는 입장할 수 없습니다.\n· 사진 촬영은 공연이 끝난 뒤 인사 시간에만 가능합니다.",
+   "passageVi": "Nhạc kịch “Dưới ánh trăng”. Thời gian: 1/11–15/12 (thứ Hai không diễn). Giờ: ngày thường 19:30 / cuối tuần 14:00, 18:00. Vé: phổ thông 60.000 won, học sinh sinh viên 40.000 won (kiểm tra thẻ). Sau khi bắt đầu diễn không được vào. Chỉ được chụp ảnh vào lúc chào kết sau buổi diễn.",
+   "q": "이 글의 내용과 같은 것을 고르십시오.",
+   "options": [
+    "주말에는 하루에 두 번 공연한다.",
+    "늦게 도착해도 들어갈 수 있다.",
+    "공연 중에 사진을 찍어도 된다.",
+    "월요일에는 학생만 볼 수 있다."
+   ],
+   "explain": "주말 14:00, 18:00 = hai suất."
+  },
+  {
+   "type": "order",
+   "passage": "(가) 전통 음악은 지루하다고 생각하는 젊은이들이 많았다.\n(나) 그 결과 요즘은 젊은 관객들도 국악 공연장을 많이 찾는다.\n(다) 그런데 최근 국악에 록이나 재즈를 섞은 퓨전 음악이 등장했다.\n(라) 익숙한 리듬이 더해지자 국악이 훨씬 가깝게 느껴진 것이다.",
+   "passageVi": "(가) Nhiều người trẻ từng nghĩ nhạc truyền thống thì nhàm chán. (다) Thế nhưng gần đây xuất hiện dòng nhạc fusion trộn rock hay jazz vào nhạc truyền thống. (라) Khi có thêm nhịp điệu quen thuộc, nhạc truyền thống trở nên gần gũi hơn hẳn. (나) Kết quả là dạo này nhiều khán giả trẻ cũng tìm đến sân khấu nhạc truyền thống.",
+   "q": "다음을 순서대로 맞게 배열한 것을 고르십시오.",
+   "options": [
+    "(가)-(다)-(라)-(나)",
+    "(가)-(라)-(다)-(나)",
+    "(다)-(가)-(나)-(라)",
+    "(가)-(나)-(다)-(라)"
+   ],
+   "explain": "(가) nhận định cũ → (다) 그런데 fusion → (라) lý do gần gũi → (나) 그 결과."
+  },
+  {
+   "type": "main",
+   "passage": "청소년들은 좋아하는 스타의 옷차림과 말투를 쉽게 따라 한다. 누군가를 좋아하고 닮고 싶어 하는 것은 자연스러운 일이다. 그러나 스타의 겉모습만 따라 하다 보면 자기만의 개성을 잃을 수 있다. 스타를 좋아하되 자신의 모습도 소중히 여기는 마음이 필요하다.",
+   "passageVi": "Thanh thiếu niên dễ bắt chước cách ăn mặc và lời nói của ngôi sao mình thích. Yêu thích và muốn giống ai đó là điều tự nhiên. Nhưng nếu cứ chỉ bắt chước vẻ ngoài của ngôi sao thì có thể đánh mất cá tính riêng. Cứ yêu thích ngôi sao nhưng cần trân trọng cả dáng vẻ của chính mình.",
+   "q": "다음 글의 중심 생각으로 알맞은 것을 고르십시오.",
+   "options": [
+    "스타를 좋아하더라도 자신의 개성을 지켜야 한다.",
+    "청소년은 스타를 좋아하면 안 된다.",
+    "스타의 옷차림을 그대로 따라 해야 한다.",
+    "스타는 말투를 조심해야 한다."
+   ],
+   "explain": "Ý chính ở câu cuối: 자신의 모습도 소중히 여기는 마음."
+  },
+  {
+   "type": "dialog",
+   "lines": [
+    [
+     "남자",
+     "어제 탈춤 공연 어땠어요? 지루하지 않았어요?"
+    ],
+    [
+     "여자",
+     "전혀요. 배우들이 관객에게 말도 걸고 아주 해학적이더라고요."
+    ],
+    [
+     "남자",
+     "그래요? 저는 전통 공연은 어려울 거라고만 생각했는데요."
+    ],
+    [
+     "여자",
+     "저도 그랬는데 보다가 너무 웃어서 배가 아팠어요. 다음에는 같이 가요."
+    ]
+   ],
+   "linesVi": "Nam: Buổi múa mặt nạ hôm qua thế nào? Không chán chứ? Nữ: Không hề. Diễn viên còn bắt chuyện với khán giả, hài hước lắm. Nam: Thế à? Tôi cứ nghĩ diễn xướng truyền thống thì khó hiểu. Nữ: Tôi cũng từng nghĩ vậy nhưng xem mà cười đau cả bụng. Lần sau mình cùng đi nhé.",
+   "q": "들은 내용과 같은 것을 고르십시오.",
+   "options": [
+    "여자는 탈춤 공연을 재미있게 보았다.",
+    "남자는 어제 탈춤을 보러 갔다.",
+    "여자는 배가 아파서 일찍 나왔다.",
+    "남자는 전통 공연을 자주 본다."
+   ],
+   "explain": "보다가 너무 웃어서 배가 아팠어요 = xem rất vui."
+  },
+  {
+   "type": "dialog",
+   "lines": [
+    [
+     "여자",
+     "이번 주말 콘서트 표가 한 장 남는데 같이 갈래요? 친구가 못 간다고 해서요."
+    ],
+    [
+     "남자",
+     "정말요? 가고 싶은데 토요일에는 아르바이트가 있어요."
+    ],
+    [
+     "여자",
+     "공연은 저녁 7시예요. 그래도 안 돼요?"
+    ],
+    [
+     "남자",
+     "아, 7시면 괜찮을 수도 있어요. 사장님께 일찍 끝내도 되는지 지금 여쭤볼게요."
+    ]
+   ],
+   "linesVi": "Nữ: Cuối tuần này tôi thừa một vé hòa nhạc, anh đi cùng không? Bạn tôi bảo không đi được. Nam: Thật ạ? Tôi muốn đi nhưng thứ Bảy phải làm thêm. Nữ: Buổi diễn lúc 7 giờ tối mà. Vẫn không được à? Nam: À, 7 giờ thì có khi được. Để tôi hỏi ông chủ ngay xem có thể về sớm không.",
+   "q": "남자가 이어서 할 행동으로 알맞은 것을 고르십시오.",
+   "options": [
+    "사장님께 물어본다.",
+    "콘서트 표를 산다.",
+    "아르바이트를 그만둔다.",
+    "친구에게 표를 준다."
+   ],
+   "explain": "사장님께 일찍 끝내도 되는지 지금 여쭤볼게요."
+  }
+ ],
+ "fillWriting": [
+  {
+   "text": "제목: 콘서트 표를 양보합니다\n이번 주 토요일 콘서트 표를 두 장 예매했는데 갑자기 일이 생겨서 갈 수 ( ㉠ ). 그래서 필요하신 분께 표를 싸게 드리려고 합니다. 관심이 있으신 분은 댓글을 ( ㉡ ).",
+   "textVi": "Tiêu đề: Nhượng lại vé hòa nhạc. Tôi đã đặt hai vé hòa nhạc thứ Bảy này nhưng đột nhiên có việc nên ( ㉠ ) đi được. Vì vậy tôi muốn để lại vé giá rẻ cho ai cần. Ai quan tâm xin ( ㉡ ) bình luận.",
+   "blanks": [
+    {
+     "mark": "㉠",
+     "answers": [
+      "없게 되었습니다",
+      "없습니다"
+     ]
+    },
+    {
+     "mark": "㉡",
+     "answers": [
+      "남겨 주시기 바랍니다",
+      "달아 주시기 바랍니다"
+     ]
+    }
+   ],
+   "tips": "㉠ 갑자기 일이 생겨서 → tình huống thay đổi: -(으)ㄹ 수 없게 되다. ㉡ 댓글을 남기다 / 달다."
+  },
+  {
+   "text": "대중문화는 많은 사람이 쉽게 즐길 수 있는 문화이다. 우리는 노래나 영화를 통해 스트레스를 풀고 다른 사람과 같은 느낌을 나눈다. 하지만 청소년이 폭력적인 장면을 자주 보면 나쁜 영향을 ( ㉠ ). 그러므로 대중문화를 만드는 사람들은 재미뿐만 아니라 사회에 미치는 영향도 함께 ( ㉡ ).",
+   "textVi": "Văn hóa đại chúng là văn hóa nhiều người dễ dàng thưởng thức. Qua bài hát, phim ảnh, ta giải tỏa căng thẳng và chia sẻ cảm xúc với người khác. Nhưng nếu thanh thiếu niên hay xem cảnh bạo lực thì ( ㉠ ) ảnh hưởng xấu. Vì vậy người làm văn hóa đại chúng phải ( ㉡ ) cả ảnh hưởng tới xã hội chứ không chỉ sự thú vị.",
+   "blanks": [
+    {
+     "mark": "㉠",
+     "answers": [
+      "받을 수 있다",
+      "받기 쉽다"
+     ]
+    },
+    {
+     "mark": "㉡",
+     "answers": [
+      "생각해야 한다",
+      "고려해야 한다"
+     ]
+    }
+   ],
+   "tips": "㉠ chủ ngữ là người chịu: 영향을 받다 (không phải 주다/미치다). ㉡ 그러므로 → -아/어야 한다."
+  }
+ ]
+}

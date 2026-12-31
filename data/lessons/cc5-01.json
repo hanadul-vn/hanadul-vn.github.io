@@ -1,0 +1,860 @@
+{
+ "id": "cc5-01",
+ "title": "Gặp gỡ và giao lưu",
+ "ko": "만남과 교류",
+ "goal": "Nói về duyên gặp gỡ, giao lưu giữa hai nước và khác biệt văn hóa; dùng “để cho…”, “giá mà đã…” và “do, vì…” (văn viết).",
+ "vocab": [
+  {
+   "group": "Gặp gỡ, nhân duyên",
+   "words": [
+    [
+     "만남",
+     "cuộc gặp gỡ"
+    ],
+    [
+     "인연",
+     "nhân duyên"
+    ],
+    [
+     "우연",
+     "sự ngẫu nhiên"
+    ],
+    [
+     "필연",
+     "sự tất yếu"
+    ],
+    [
+     "악연",
+     "nghiệt duyên, duyên xấu"
+    ],
+    [
+     "재회",
+     "cuộc hội ngộ"
+    ],
+    [
+     "인연을 맺다",
+     "kết duyên, gắn bó với nhau"
+    ],
+    [
+     "인연을 끊다",
+     "cắt đứt quan hệ"
+    ],
+    [
+     "인연이 깊다",
+     "có duyên sâu nặng"
+    ],
+    [
+     "인연이 닿다",
+     "có duyên gặp được nhau"
+    ],
+    [
+     "계기가 되다",
+     "trở thành bước ngoặt, cơ duyên dẫn đến"
+    ]
+   ]
+  },
+  {
+   "group": "Giao lưu quốc tế",
+   "words": [
+    [
+     "국제 교류",
+     "giao lưu quốc tế"
+    ],
+    [
+     "문화 교류",
+     "giao lưu văn hóa"
+    ],
+    [
+     "학술 교류",
+     "giao lưu học thuật"
+    ],
+    [
+     "기술 교류",
+     "trao đổi công nghệ"
+    ],
+    [
+     "상호",
+     "lẫn nhau, qua lại"
+    ],
+    [
+     "친선",
+     "hữu nghị"
+    ],
+    [
+     "교류를 맺다",
+     "thiết lập quan hệ giao lưu"
+    ],
+    [
+     "협정",
+     "hiệp định"
+    ],
+    [
+     "체결하다",
+     "ký kết"
+    ],
+    [
+     "협력",
+     "sự hợp tác"
+    ],
+    [
+     "수교",
+     "việc thiết lập quan hệ ngoại giao"
+    ],
+    [
+     "우호 관계",
+     "quan hệ hữu hảo"
+    ],
+    [
+     "동반자",
+     "đối tác, người đồng hành"
+    ],
+    [
+     "홍보 대사",
+     "đại sứ quảng bá"
+    ],
+    [
+     "가교 역할",
+     "vai trò cầu nối"
+    ],
+    [
+     "자매결연",
+     "kết nghĩa (giữa hai tổ chức, thành phố)"
+    ],
+    [
+     "방문단",
+     "đoàn đại biểu sang thăm"
+    ],
+    [
+     "초청하다",
+     "mời (chính thức)"
+    ],
+    [
+     "증진",
+     "sự tăng cường, thúc đẩy"
+    ]
+   ]
+  },
+  {
+   "group": "Khác biệt văn hóa",
+   "words": [
+    [
+     "문화 충격",
+     "cú sốc văn hóa"
+    ],
+    [
+     "문화적 차이",
+     "sự khác biệt văn hóa"
+    ],
+    [
+     "접하다",
+     "tiếp xúc, tiếp cận"
+    ],
+    [
+     "유사하다",
+     "tương tự"
+    ],
+    [
+     "동일하다",
+     "giống hệt, đồng nhất"
+    ],
+    [
+     "상이하다",
+     "khác nhau (từ trang trọng)"
+    ],
+    [
+     "다양성",
+     "sự đa dạng"
+    ],
+    [
+     "고정관념",
+     "quan niệm cố hữu, lối nghĩ đóng khung"
+    ],
+    [
+     "편견",
+     "thành kiến"
+    ],
+    [
+     "오해를 풀다",
+     "hóa giải hiểu lầm"
+    ],
+    [
+     "시야를 넓히다",
+     "mở rộng tầm nhìn"
+    ]
+   ]
+  },
+  {
+   "group": "Từ mới trong bài",
+   "words": [
+    [
+     "서투르다",
+     "vụng về, chưa thạo"
+    ],
+    [
+     "소통하다",
+     "giao tiếp, thông hiểu nhau"
+    ],
+    [
+     "참가자",
+     "người tham gia"
+    ],
+    [
+     "활성화되다",
+     "trở nên sôi động"
+    ],
+    [
+     "소중히 여기다",
+     "trân trọng, coi trọng"
+    ],
+    [
+     "오가다",
+     "qua lại, đi về"
+    ],
+    [
+     "갈등",
+     "mâu thuẫn, xung đột"
+    ],
+    [
+     "통제되다",
+     "bị kiểm soát, bị phong tỏa (giao thông)"
+    ],
+    [
+     "옷깃",
+     "cổ áo, vạt áo"
+    ],
+    [
+     "스치다",
+     "lướt qua, sượt qua"
+    ],
+    [
+     "마음을 열다",
+     "mở lòng"
+    ]
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "pattern": "V -게",
+   "title": "để, sao cho, cho (ai đó) có thể…",
+   "note": [
+    "Nêu mục đích hoặc mức độ mà hành động ở vế sau nhắm tới: làm vế sau để vế trước xảy ra được.",
+    "Hai vế có thể khác chủ ngữ; hay đi với động từ khả năng, trạng thái: 들리게, 볼 수 있게, 늦지 않게.",
+    "Nghĩa gần -도록 (TC4 Bài 13); -게 dùng nhiều khi nói, -도록 trang trọng hơn. Khác A-게 (TC3 Bài 5) là biến tính từ thành trạng từ."
+   ],
+   "examples": [
+    [
+     "외국인 참가자도 이해할 수 있게 천천히 말해 주세요.",
+     "Hãy nói chậm để cả người tham gia nước ngoài cũng hiểu được."
+    ],
+    [
+     "방문단이 길을 잃지 않게 안내판을 크게 만들었다.",
+     "Người ta làm biển chỉ dẫn thật to để đoàn khách không bị lạc."
+    ],
+    [
+     "뒤에 앉은 사람도 들리게 마이크를 쓰세요.",
+     "Hãy dùng micro để người ngồi sau cũng nghe thấy."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "약속 시간에 ___ 일찍 출발했어요.",
+     "options": [
+      "늦지 않게",
+      "늦지 않아서",
+      "늦지 않자",
+      "늦지 않다가"
+     ],
+     "explain": "Mục đích “để không bị muộn” → 늦지 않게."
+    },
+    {
+     "q": "모두가 잘 ___ 글씨를 크게 써 주세요.",
+     "options": [
+      "볼 수 있게",
+      "볼 수 있어서",
+      "볼 수 있으니까",
+      "볼 수 있다가"
+     ],
+     "explain": "Viết to để mọi người nhìn được → 볼 수 있게."
+    },
+    {
+     "q": "아기가 ___ 텔레비전 소리를 줄였어요.",
+     "options": [
+      "깨지 않게",
+      "깨지 않고",
+      "깨지 않아도",
+      "깨지 않는데"
+     ],
+     "explain": "Vặn nhỏ để em bé không thức giấc → 깨지 않게."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "아이도 먹을 수 있게 맵지 않은 음식을 준비했어요.",
+      "아이도 먹을 수 있었게 맵지 않은 음식을 준비했어요.",
+      "아이도 먹을 수 있는게 맵지 않은 음식을 준비했어요.",
+      "아이도 먹을 수 있을게 맵지 않은 음식을 준비했어요."
+     ],
+     "explain": "-게 gắn thẳng vào thân từ, không chia quá khứ hay tương lai ở vế trước."
+    },
+    {
+     "q": "Nghĩa của \"서로 오해가 생기지 않게 솔직하게 이야기합시다.\"",
+     "options": [
+      "Hãy nói thật lòng để không nảy sinh hiểu lầm.",
+      "Vì không có hiểu lầm nên hãy nói thật lòng.",
+      "Dù có hiểu lầm cũng hãy nói thật lòng.",
+      "Hãy nói thật lòng khi đã hết hiểu lầm."
+     ],
+     "explain": "-지 않게 = để không…"
+    }
+   ]
+  },
+  {
+   "pattern": "V -(으)ㄹ걸 (그랬다)",
+   "title": "giá mà (đã)…, biết thế thì…",
+   "note": [
+    "Nói về việc mình đã không làm và giờ thấy tiếc: -(으)ㄹ걸 그랬다. Tiếc vì đã làm thì dùng -지 말걸 (그랬다).",
+    "Khi nói một mình hay với người thân có thể bỏ 그랬다: 미리 연락할걸. Đọc là [ㄹ껄].",
+    "Chủ ngữ thường là người nói. Còn -(으)ㄹ걸(요) dùng để phỏng đoán sẽ học ở Bài 10."
+   ],
+   "examples": [
+    [
+     "교환 학생으로 갔을 때 친구를 더 많이 사귈걸 그랬어요.",
+     "Hồi đi trao đổi, giá mà tôi kết bạn nhiều hơn."
+    ],
+    [
+     "이럴 줄 알았으면 통역을 부탁할걸.",
+     "Biết thế này thì đã nhờ phiên dịch rồi."
+    ],
+    [
+     "처음 만난 사람에게 나이를 묻지 말걸 그랬다.",
+     "Giá mà tôi đừng hỏi tuổi người mới gặp lần đầu."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "비행기표가 벌써 다 팔렸네. 어제 ___.",
+     "options": [
+      "살걸 그랬다",
+      "살 만했다",
+      "살 뻔했다",
+      "산 척했다"
+     ],
+     "explain": "Hết vé rồi, tiếc là hôm qua không mua → 살걸 그랬다."
+    },
+    {
+     "q": "친구에게 심한 말을 해서 후회돼요. 그런 말은 ___ 그랬어요.",
+     "options": [
+      "하지 말걸",
+      "할걸",
+      "하게",
+      "하도록"
+     ],
+     "explain": "Tiếc vì ĐÃ nói → 하지 말걸 그랬어요."
+    },
+    {
+     "q": "가: 밖이 많이 춥지? 나: 응, 코트를 ___.",
+     "options": [
+      "입고 올걸",
+      "입고 오게",
+      "입고 오자",
+      "입고 오느라고"
+     ],
+     "explain": "Hối tiếc đã không mặc áo khoác → 입고 올걸."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "길이 막히네. 지하철을 탈걸 그랬어.",
+      "길이 막히네. 지하철을 탔을걸 그랬어.",
+      "길이 막히네. 지하철을 타걸 그랬어.",
+      "길이 막히네. 지하철을 타는걸 그랬어."
+     ],
+     "explain": "Thân động từ + (으)ㄹ걸 그랬다: 타다 → 탈걸 그랬어."
+    },
+    {
+     "q": "Nghĩa của \"수업 시간에 발표를 더 열심히 할걸 그랬어요.\"",
+     "options": [
+      "Tiếc là trong giờ học tôi đã không phát biểu chăm chỉ hơn.",
+      "Trong giờ học tôi đã phát biểu rất chăm chỉ.",
+      "Từ giờ tôi sẽ phát biểu chăm chỉ hơn.",
+      "Chắc trong giờ học tôi phải phát biểu."
+     ],
+     "explain": "-(으)ㄹ걸 그랬다: tiếc vì đã không làm."
+    }
+   ]
+  },
+  {
+   "pattern": "N(으)로 인해(서)",
+   "title": "do, vì, bởi (nguyên nhân)",
+   "note": [
+    "Nêu nguyên nhân trong văn viết, tin tức, phát biểu; vế sau là kết quả hoặc sự thay đổi do nguyên nhân đó.",
+    "Đứng trước danh từ: N(으)로 인한 N (문화 차이로 인한 오해: hiểu lầm do khác biệt văn hóa).",
+    "Vế sau không dùng câu mệnh lệnh, rủ rê. Khi nói chuyện thường dùng 때문에."
+   ],
+   "examples": [
+    [
+     "폭우로 인해 문화 교류 행사가 취소되었다.",
+     "Do mưa lớn, sự kiện giao lưu văn hóa đã bị hủy."
+    ],
+    [
+     "문화적 차이로 인해 오해가 생길 수 있다.",
+     "Có thể nảy sinh hiểu lầm do khác biệt văn hóa."
+    ],
+    [
+     "고정관념으로 인한 갈등을 줄여야 한다.",
+     "Cần giảm bớt mâu thuẫn do định kiến gây ra."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "갑작스러운 ___ 비행기가 뜨지 못하고 있습니다.",
+     "options": [
+      "안개로 인해",
+      "안개에 비해",
+      "안개를 위해",
+      "안개에 대해"
+     ],
+     "explain": "Sương mù là nguyên nhân → 안개로 인해."
+    },
+    {
+     "q": "언어 차이로 ___ 문제를 해결하기 위해 통역을 준비했다.",
+     "options": [
+      "인한",
+      "인해",
+      "인하여",
+      "인하고"
+     ],
+     "explain": "Đứng trước danh từ 문제 → N(으)로 인한 N."
+    },
+    {
+     "q": "경기 ___ 인해 해외여행을 가는 사람이 줄었다.",
+     "options": [
+      "침체로",
+      "침체를",
+      "침체에",
+      "침체의"
+     ],
+     "explain": "Kết hợp cố định: N(으)로 인해."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "지진으로 인해 많은 건물이 무너졌다.",
+      "지진으로 인해 빨리 밖으로 나가십시오.",
+      "지진으로 인한 많은 건물이 무너졌다.",
+      "지진을 인해 많은 건물이 무너졌다."
+     ],
+     "explain": "지진으로 인해 + kết quả; không dùng với mệnh lệnh, không dùng trợ từ 을/를."
+    },
+    {
+     "q": "Nghĩa của \"양국의 교류가 늘어남으로 인해 서로에 대한 이해가 깊어졌다.\"",
+     "options": [
+      "Nhờ giao lưu giữa hai nước tăng lên mà sự hiểu biết lẫn nhau sâu sắc hơn.",
+      "Để tăng giao lưu, hai nước phải hiểu nhau hơn.",
+      "Dù giao lưu tăng nhưng hai nước vẫn chưa hiểu nhau.",
+      "Trước khi giao lưu tăng, hai nước đã hiểu nhau."
+     ],
+     "explain": "(으)로 인해 nêu nguyên nhân của kết quả ở vế sau."
+    }
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "q": "그 가수는 한국 관광을 알리는 ___로 활동하고 있어요.",
+   "options": [
+    "홍보 대사",
+    "방문단",
+    "참가자",
+    "악연"
+   ],
+   "explain": "Người được chọn để quảng bá → 홍보 대사."
+  },
+  {
+   "q": "한국과 베트남은 1992년 ___ 이후 빠르게 가까워졌다.",
+   "options": [
+    "수교",
+    "갈등",
+    "편견",
+    "필연"
+   ],
+   "explain": "Thiết lập quan hệ ngoại giao năm 1992 → 수교."
+  },
+  {
+   "q": "처음 외국에 갔을 때 식사 예절이 너무 달라서 ___을 받았어요.",
+   "options": [
+    "문화 충격",
+    "자매결연",
+    "협정",
+    "첫인상"
+   ],
+   "explain": "문화 충격을 받다: bị sốc văn hóa."
+  },
+  {
+   "q": "두 도시는 ___을 맺고 해마다 학생들을 서로 보내고 있다.",
+   "options": [
+    "자매결연",
+    "고정관념",
+    "다양성",
+    "옷깃"
+   ],
+   "explain": "자매결연을 맺다: kết nghĩa."
+  },
+  {
+   "q": "외국 친구들과 이야기하면서 세상을 보는 ___를 넓힐 수 있었어요.",
+   "options": [
+    "시야",
+    "인연",
+    "오해",
+    "옷깃"
+   ],
+   "explain": "시야를 넓히다: mở rộng tầm nhìn."
+  },
+  {
+   "q": "두 나라의 인사법은 비슷해 보이지만 자세히 보면 서로 ___.",
+   "options": [
+    "상이하다",
+    "동일하다",
+    "유사하다",
+    "활발하다"
+   ],
+   "explain": "Có “비슷해 보이지만” nên vế sau trái nghĩa: khác nhau → 상이하다."
+  },
+  {
+   "q": "그 봉사 활동이 제 진로를 바꾸는 ___가 되었습니다.",
+   "options": [
+    "계기",
+    "상호",
+    "친선",
+    "협력"
+   ],
+   "explain": "계기가 되다: trở thành cơ duyên, bước ngoặt."
+  },
+  {
+   "q": "양국 정부는 어제 기술 협력에 관한 ___을 체결했다.",
+   "options": [
+    "협정",
+    "우연",
+    "편견",
+    "만남"
+   ],
+   "explain": "협정을 체결하다: ký hiệp định."
+  },
+  {
+   "q": "처음에는 말이 없고 ___ 분위기였지만 게임을 하면서 금방 친해졌어요.",
+   "options": [
+    "어색한",
+    "동일한",
+    "활발한",
+    "유사한"
+   ],
+   "explain": "Chưa quen, ít nói → 어색하다."
+  }
+ ],
+ "listening": [
+  {
+   "listen": "가: 교류 행사는 잘 끝났어요? 나: 아니요, 태풍으로 인해 일정이 모두 취소됐어요.",
+   "q": "Vì sao sự kiện không diễn ra?",
+   "options": [
+    "Vì bão",
+    "Vì thiếu người tham gia",
+    "Vì không có phiên dịch",
+    "Vì hết kinh phí"
+   ],
+   "explain": "태풍으로 인해 일정이 모두 취소됐어요."
+  },
+  {
+   "listen": "가: 그 친구랑 아직도 연락해요? 나: 아니요, 귀국할 때 연락처를 물어볼걸 그랬어요.",
+   "q": "Người thứ hai tiếc điều gì?",
+   "options": [
+    "Đã không hỏi thông tin liên lạc",
+    "Đã về nước quá sớm",
+    "Đã cãi nhau với bạn",
+    "Đã cho nhầm số điện thoại"
+   ],
+   "explain": "연락처를 물어볼걸 그랬어요 = tiếc là đã không hỏi."
+  },
+  {
+   "listen": "가: 자료를 왜 두 가지 언어로 만들었어요? 나: 양국 학생들이 모두 이해할 수 있게 그렇게 했어요.",
+   "q": "Vì sao tài liệu được làm bằng hai thứ tiếng?",
+   "options": [
+    "Để học sinh cả hai nước đều hiểu",
+    "Vì trường bắt buộc",
+    "Để tiết kiệm giấy",
+    "Vì không có phiên dịch"
+   ],
+   "explain": "양국 학생들이 모두 이해할 수 있게."
+  },
+  {
+   "listen": "가: 두 분은 어떻게 처음 만나셨어요? 나: 기차에서 우연히 옆자리에 앉은 게 계기가 됐어요.",
+   "q": "Hai người quen nhau thế nào?",
+   "options": [
+    "Tình cờ ngồi cạnh nhau trên tàu",
+    "Được bạn bè giới thiệu",
+    "Cùng học một trường",
+    "Gặp ở sự kiện giao lưu"
+   ],
+   "explain": "기차에서 우연히 옆자리에 앉은 게 계기가 됐어요."
+  },
+  {
+   "listen": "가: 한국 생활에서 뭐가 제일 힘들었어요? 나: 말은 통했는데 문화적 차이로 인한 오해가 많았어요.",
+   "q": "Điều khó nhất với người thứ hai là gì?",
+   "options": [
+    "Hiểu lầm do khác biệt văn hóa",
+    "Không nói được tiếng Hàn",
+    "Đồ ăn không hợp",
+    "Thời tiết quá lạnh"
+   ],
+   "explain": "문화적 차이로 인한 오해가 많았어요."
+  }
+ ],
+ "reading": {
+  "passage": "한국에는 “옷깃만 스쳐도 인연”이라는 말이 있다. 길에서 잠깐 스쳐 지나간 사람도 인연이 있어서 만난 것이니 작은 만남도 소중히 여기라는 뜻이다. 한국과 베트남의 만남도 마찬가지다. 1992년에 수교한 뒤 두 나라는 경제뿐만 아니라 문화와 교육 분야에서도 활발하게 교류해 왔다. 물론 문화적 차이로 인해 오해가 생길 때도 있다. 그러나 서로를 이해할 수 있게 꾸준히 만나고 대화한다면 그런 차이는 갈등이 아니라 새로운 것을 배우는 기회가 될 것이다.",
+  "passageVi": "Ở Hàn Quốc có câu “Chỉ lướt qua vạt áo thôi cũng là nhân duyên”. Nghĩa là ngay cả người chỉ thoáng lướt qua trên đường cũng do có duyên mới gặp, nên hãy trân trọng cả những cuộc gặp gỡ nhỏ bé. Cuộc gặp gỡ giữa Hàn Quốc và Việt Nam cũng vậy. Từ khi thiết lập quan hệ ngoại giao năm 1992, hai nước đã giao lưu sôi nổi không chỉ về kinh tế mà cả văn hóa và giáo dục. Tất nhiên cũng có lúc nảy sinh hiểu lầm do khác biệt văn hóa. Nhưng nếu bền bỉ gặp gỡ và trò chuyện để có thể hiểu nhau thì những khác biệt ấy sẽ không phải là mâu thuẫn mà là cơ hội học điều mới.",
+  "questions": [
+   {
+    "q": "Câu “옷깃만 스쳐도 인연” khuyên điều gì?",
+    "options": [
+     "Trân trọng cả những cuộc gặp nhỏ",
+     "Tránh tiếp xúc với người lạ",
+     "Ăn mặc gọn gàng khi gặp người khác",
+     "Chỉ kết bạn với người quen lâu"
+    ],
+    "explain": "작은 만남도 소중히 여기라는 뜻이다."
+   },
+   {
+    "q": "Theo người viết, khi nào khác biệt văn hóa trở thành cơ hội?",
+    "options": [
+     "Khi bền bỉ gặp gỡ và trò chuyện để hiểu nhau",
+     "Khi hai nước chỉ hợp tác về kinh tế",
+     "Khi hai nước có cùng một nền văn hóa",
+     "Khi tránh nói đến các khác biệt"
+    ],
+    "explain": "서로를 이해할 수 있게 꾸준히 만나고 대화한다면… 기회가 될 것이다."
+   }
+  ]
+ },
+ "writing": {
+  "samples": [
+   [
+    "작년 여름에 한국 대학생들과 함께하는 문화 교류 행사에 참가했다.",
+    "Mùa hè năm ngoái tôi tham gia sự kiện giao lưu văn hóa cùng sinh viên Hàn Quốc."
+   ],
+   [
+    "처음에는 언어 차이로 인해 분위기가 조금 어색했다.",
+    "Lúc đầu không khí hơi gượng gạo do khác biệt ngôn ngữ."
+   ],
+   [
+    "하지만 친구들이 알아들을 수 있게 천천히 말해 줘서 금방 가까워졌다.",
+    "Nhưng các bạn nói chậm để tôi nghe hiểu được nên chúng tôi nhanh chóng thân nhau."
+   ],
+   [
+    "헤어질 때 사진을 더 많이 찍을걸 그랬다.",
+    "Lúc chia tay, giá mà tôi chụp nhiều ảnh hơn."
+   ]
+  ],
+  "prompt": "Viết 4 câu về một lần gặp gỡ hoặc giao lưu với người nước khác. Dùng -게, -(으)ㄹ걸 그랬다 và (으)로 인해.",
+  "tips": "-게: để cho… (mục đích). -(으)ㄹ걸 그랬다: tiếc việc đã không làm. (으)로 인해: nguyên nhân, văn viết. Viết đoạn văn thì giữ đuôi -다 từ đầu đến cuối."
+ },
+ "topik": [
+  {
+   "type": "blank",
+   "q": "길이 미끄러우니까 (    ) 조심해서 걸으세요.",
+   "options": [
+    "넘어지지 않게",
+    "넘어지지 않고도",
+    "넘어지지 않아서",
+    "넘어지지 않더니"
+   ],
+   "explain": "Mục đích “để không bị ngã” → -지 않게."
+  },
+  {
+   "type": "blank",
+   "q": "갑자기 내린 폭설(    ) 도로 곳곳이 통제되고 있다.",
+   "options": [
+    "로 인해",
+    "에 비해",
+    "을 위해",
+    "에 대해"
+   ],
+   "explain": "Tuyết lớn là nguyên nhân → (으)로 인해."
+  },
+  {
+   "type": "blank",
+   "q": "가게에 사람이 이렇게 많을 줄 몰랐네. 미리 (    ).",
+   "options": [
+    "예약할걸 그랬어",
+    "예약할 만했어",
+    "예약할 뻔했어",
+    "예약한 셈이야"
+   ],
+   "explain": "Tiếc vì đã không đặt chỗ trước → -(으)ㄹ걸 그랬어."
+  },
+  {
+   "type": "similar",
+   "q": "멀리 있는 사람도 볼 수 __있게__ 안내문을 크게 썼다.",
+   "options": [
+    "있도록",
+    "있지만",
+    "있어서",
+    "있거나"
+   ],
+   "explain": "-게 (mục đích) ≈ -도록."
+  },
+  {
+   "type": "similar",
+   "q": "양국은 문화적 차이__로 인해__ 어려움을 겪기도 했다.",
+   "options": [
+    "때문에",
+    "에 비해",
+    "대신에",
+    "덕분에"
+   ],
+   "explain": "(으)로 인해 ≈ 때문에; 덕분에 chỉ dùng cho kết quả tốt."
+  },
+  {
+   "type": "notice",
+   "passage": "🌏 한·베 청년 문화 교류의 날\n· 일시: 10월 12일(토) 13:00~18:00\n· 장소: 시민문화회관 2층\n· 대상: 만 18세~30세 청년 (국적 무관)\n· 내용: 전통 놀이, 음식 체험, 언어 교환\n· 참가비: 무료 (음식 재료비 5,000원)\n· 신청: 10월 5일까지 이메일 접수",
+   "passageVi": "Ngày giao lưu văn hóa thanh niên Hàn - Việt. Thời gian: thứ Bảy 12/10, 13–18 giờ. Địa điểm: tầng 2 Nhà văn hóa công dân. Đối tượng: thanh niên 18–30 tuổi (không phân biệt quốc tịch). Nội dung: trò chơi dân gian, trải nghiệm ẩm thực, trao đổi ngôn ngữ. Phí tham gia: miễn phí (tiền nguyên liệu nấu ăn 5.000 won). Đăng ký: nhận qua email đến hết 5/10.",
+   "q": "이 글의 내용과 같은 것을 고르십시오.",
+   "options": [
+    "어느 나라 사람이든지 신청할 수 있다.",
+    "행사 당일에 현장에서 신청하면 된다.",
+    "음식 재료비도 무료이다.",
+    "행사는 오전에 시작한다."
+   ],
+   "explain": "국적 무관 = không phân biệt quốc tịch."
+  },
+  {
+   "type": "order",
+   "passage": "(가) 그 후 우리는 매주 만나 서로의 언어를 가르쳐 주는 사이가 되었다.\n(나) 나는 재작년 봄에 도서관에서 우연히 민수를 처음 만났다.\n(다) 이렇게 작은 우연이 지금까지 이어지는 소중한 인연이 되었다.\n(라) 민수가 떨어뜨린 베트남어 책을 주워 준 것이 계기가 되어 이야기를 나누게 된 것이다.",
+   "passageVi": "(나) Mùa xuân năm kia tôi tình cờ gặp Min-su lần đầu ở thư viện. (라) Chúng tôi bắt chuyện nhờ việc tôi nhặt giúp cuốn sách tiếng Việt Min-su đánh rơi. (가) Sau đó, tuần nào chúng tôi cũng gặp nhau và dạy nhau ngôn ngữ của mình. (다) Một sự tình cờ nhỏ như vậy đã trở thành nhân duyên quý giá kéo dài đến tận bây giờ.",
+   "q": "다음을 순서대로 맞게 배열한 것을 고르십시오.",
+   "options": [
+    "(나)-(라)-(가)-(다)",
+    "(나)-(가)-(라)-(다)",
+    "(라)-(나)-(다)-(가)",
+    "(나)-(다)-(라)-(가)"
+   ],
+   "explain": "(나) gặp lần đầu → (라) giải thích lý do bắt chuyện (-ㄴ 것이다) → (가) 그 후 → (다) 이렇게 kết luận."
+  },
+  {
+   "type": "main",
+   "passage": "외국 문화를 접할 때 우리는 흔히 자기 나라의 기준으로 옳고 그름을 판단한다. 그러나 문화는 각 사회의 역사와 환경 속에서 만들어진 것이므로 어느 쪽이 더 낫다고 말할 수 없다. 낯선 문화를 만났을 때 필요한 것은 평가가 아니라 있는 그대로 받아들이려는 태도이다.",
+   "passageVi": "Khi tiếp xúc với văn hóa nước ngoài, ta thường phán xét đúng sai theo tiêu chuẩn của nước mình. Nhưng văn hóa hình thành trong lịch sử và môi trường của từng xã hội nên không thể nói bên nào hơn. Điều cần khi gặp một nền văn hóa lạ không phải là đánh giá mà là thái độ đón nhận nó như vốn có.",
+   "q": "다음 글의 중심 생각으로 알맞은 것을 고르십시오.",
+   "options": [
+    "다른 문화를 평가하지 말고 그대로 받아들여야 한다.",
+    "외국 문화는 자기 나라의 기준으로 봐야 한다.",
+    "문화는 역사와 관계없이 만들어진다.",
+    "자기 나라의 문화를 외국에 널리 알려야 한다."
+   ],
+   "explain": "Ý chính ở câu cuối: 평가가 아니라 있는 그대로 받아들이려는 태도."
+  },
+  {
+   "type": "dialog",
+   "lines": [
+    [
+     "남자",
+     "이번 주말에 열리는 국제 교류 행사, 준비는 잘돼 가요?"
+    ],
+    [
+     "여자",
+     "네, 그런데 통역을 맡은 학생이 갑자기 못 온다고 해서 걱정이에요."
+    ],
+    [
+     "남자",
+     "그래요? 제가 베트남어를 조금 하는데 도와드릴까요?"
+    ],
+    [
+     "여자",
+     "정말요? 그럼 정말 고맙죠. 미리 부탁할걸 그랬네요."
+    ]
+   ],
+   "linesVi": "Nam: Sự kiện giao lưu quốc tế cuối tuần này chuẩn bị ổn chứ? Nữ: Vâng, nhưng sinh viên phụ trách phiên dịch đột nhiên báo không đến được nên tôi lo quá. Nam: Vậy à? Tôi biết chút tiếng Việt, để tôi giúp nhé? Nữ: Thật ạ? Thế thì cảm ơn anh quá. Biết thế tôi đã nhờ anh từ trước.",
+   "q": "들은 내용과 같은 것을 고르십시오.",
+   "options": [
+    "남자는 통역을 도와주려고 한다.",
+    "행사는 지난 주말에 끝났다.",
+    "여자는 베트남어를 잘한다.",
+    "통역을 맡은 학생이 행사에 온다."
+   ],
+   "explain": "제가 베트남어를 조금 하는데 도와드릴까요?"
+  },
+  {
+   "type": "dialog",
+   "lines": [
+    [
+     "여자",
+     "과장님, 하노이에서 오는 방문단 말인데요. 공항에 누가 나가죠?"
+    ],
+    [
+     "남자",
+     "김 대리가 나가기로 했는데, 환영 안내판은 준비됐나요?"
+    ],
+    [
+     "여자",
+     "아직요. 멀리서도 보이게 크게 만들려고 하는데 지금 바로 인쇄소에 전화할게요."
+    ],
+    [
+     "남자",
+     "네, 오늘 안에 받을 수 있는지 확인해 주세요."
+    ]
+   ],
+   "linesVi": "Nữ: Trưởng phòng ơi, về đoàn khách từ Hà Nội sang ấy ạ. Ai sẽ ra sân bay ạ? Nam: Đã thống nhất là phó phòng Kim đi, còn biển chào mừng chuẩn bị xong chưa? Nữ: Chưa ạ. Tôi định làm to để từ xa cũng thấy, giờ tôi gọi ngay cho xưởng in. Nam: Vâng, cô xác nhận xem trong hôm nay có nhận được không nhé.",
+   "q": "여자가 이어서 할 행동으로 알맞은 것을 고르십시오.",
+   "options": [
+    "인쇄소에 전화를 한다.",
+    "공항으로 마중을 나간다.",
+    "김 대리를 만나러 간다.",
+    "방문단에게 이메일을 보낸다."
+   ],
+   "explain": "지금 바로 인쇄소에 전화할게요."
+  }
+ ],
+ "fillWriting": [
+  {
+   "text": "제목: 언어 교환 친구를 찾습니다\n안녕하세요? 저는 한국어를 배우는 베트남 유학생입니다. 한국어 말하기 연습을 도와줄 한국인 친구를 ( ㉠ ). 저는 대신 베트남어를 가르쳐 드릴 수 있습니다. 관심이 있으신 분은 아래 이메일로 ( ㉡ ).",
+   "textVi": "Tiêu đề: Tìm bạn trao đổi ngôn ngữ. Xin chào, tôi là du học sinh Việt Nam đang học tiếng Hàn. Tôi ( ㉠ ) một người bạn Hàn giúp tôi luyện nói. Đổi lại tôi có thể dạy bạn tiếng Việt. Ai quan tâm xin ( ㉡ ) qua email bên dưới.",
+   "blanks": [
+    {
+     "mark": "㉠",
+     "answers": [
+      "찾고 있습니다",
+      "구합니다"
+     ]
+    },
+    {
+     "mark": "㉡",
+     "answers": [
+      "연락해 주시기 바랍니다",
+      "연락해 주십시오"
+     ]
+    }
+   ],
+   "tips": "㉠ tiêu đề là “tìm bạn” → 찾고 있습니다 / 구합니다. ㉡ lời đề nghị lịch sự cuối thông báo: -아/어 주시기 바랍니다."
+  },
+  {
+   "text": "다른 나라의 문화를 접하면 처음에는 낯설고 불편할 수 있다. 그러나 문화는 옳고 그른 것이 아니라 서로 ( ㉠ ). 따라서 다른 문화를 만났을 때는 자기 기준으로 판단하지 말고 그 문화를 이해하려고 ( ㉡ ).",
+   "textVi": "Khi tiếp xúc văn hóa nước khác, ban đầu có thể thấy lạ và bất tiện. Nhưng văn hóa không phải là đúng hay sai mà chỉ là ( ㉠ ) nhau. Vì vậy khi gặp nền văn hóa khác, đừng phán xét theo tiêu chuẩn của mình mà ( ㉡ ) để hiểu nền văn hóa đó.",
+   "blanks": [
+    {
+     "mark": "㉠",
+     "answers": [
+      "다른 것이다",
+      "다를 뿐이다"
+     ]
+    },
+    {
+     "mark": "㉡",
+     "answers": [
+      "노력해야 한다",
+      "노력하는 것이 좋다"
+     ]
+    }
+   ],
+   "tips": "㉠ mẫu “A가 아니라 B”: không phải đúng sai mà là khác nhau. ㉡ 따라서 + -(으)려고 노력해야 한다: kết luận nêu việc nên làm. Giữ đuôi -다."
+  }
+ ]
+}
