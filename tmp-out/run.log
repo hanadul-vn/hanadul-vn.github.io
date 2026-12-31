@@ -1,0 +1,115 @@
+PASS  N01  Dữ liệu hợp lệ: tools/check_data.py chạy OK cho toàn bộ 76 bài
+PASS  N02  Cao cấp 5 Bài 1–15 soạn đủ phần: ≥35 từ, ≥8 câu từ trong câu, 3–4 mẫu ngữ pháp ≥5 câu/mẫu, 5 câu nghe, đọc hiểu 2 câu, luyện viết; đủ 6 dạng TOPIK (điền 3, nghĩa gần 2, thông báo 1, sắp xếp 1, đoạn văn 1, hội thoại 2) và 2 bài viết điền ㉠㉡  — cc5-01: 52 từ, 10 câu TOPIK, cc5-02: 50 từ, 10 câu TOPIK, cc5-03: 50 từ, 10 câu TOPIK, cc5-04: 48 từ, 10 câu TOPIK, cc5-05: 51 từ, 10 câu TOPIK, cc5-06: 51 từ, 10 câu TOPIK, cc5-07: 49 từ, 10 câu TOPIK, cc5-08: 48 từ, 10 câu TOPIK, cc5-09: 49 từ, 10 câu TOPIK, cc5-10: 50 từ, 10 câu TOPIK, cc5-11: 52 từ, 10 câu TOPIK, cc5-12: 50 từ, 10 câu TOPIK, cc5-13: 48 từ, 10 câu TOPIK, cc5-14: 49 từ, 10 câu TOPIK, cc5-15: 50 từ, 10 câu TOPIK
+PASS  N03  Từ vựng Cao cấp 5 Bài 1–15 không lặp lại từ của Sơ cấp 1 (Hangeul + 15 bài), Sơ cấp 2 (15 bài), Trung cấp 3, Trung cấp 4, các bài khác cùng cấp và không lặp giữa các bài mới  — 747 từ mới, 0 trùng
+PASS  N04  Trong mỗi bài mới, nghĩa tiếng Việt không trùng nhau (đáp án nhiễu không bị trùng đáp án đúng)
+PASS  N05  index.json: Sơ cấp 1 (0→15), Sơ cấp 2 (1→15), Trung cấp 3 (1→15) giữ nguyên; Trung cấp 4 (tc4) gồm Bài 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15; Cao cấp 5 (cc5, ghi cấp trong tên bài) gồm Bài 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, mỗi bài có tên, chữ Hàn, tóm tắt ngữ pháp, icon
+PASS  N06  Trang chủ: đếm "76 bài học", hiện link 15 bài Trung cấp 3, 15 bài Trung cấp 4 và Bài 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 Cao cấp 5
+PASS  N12  Lộ trình tách rõ 5 cấp: 5 khối riêng theo thứ tự Sơ cấp 1 → Sơ cấp 2 → Trung cấp 3 → Trung cấp 4 → Cao cấp 5, mỗi khối chỉ chứa bài của cấp đó, nhãn "Cấp 1/2/3/4/5", đếm x/16, x/15, x/15, x/15, x/15, ô "Bài tiếp theo" chỉ ở cuối Cao cấp 5
+PASS  T01  Vào trang chủ: có thanh tab 5 cấp (role tablist), mặc định chọn và tô nổi tab Sơ cấp 1, chỉ hiện 16 bài Sơ cấp 1; Sơ cấp 2, Trung cấp 3, Trung cấp 4, Cao cấp 5 bị ẩn
+PASS  T02  Bấm tab Sơ cấp 2, Trung cấp 3, Trung cấp 4 rồi Cao cấp 5: đổi highlight, thay danh sách đúng bài cấp đó, KHÔNG cuộn trang, không vẽ lại trang (hero giữ nguyên), hash đổi thành #lo-trinh-<cấp>
+PASS  T03  Đổi tab không thêm bước vào lịch sử: SC1→SC2→TC3→TC4→CC5 rồi Back về đúng trang trước (không lùi từng tab)
+PASS  T04  Giữ tab khi F5 và khi vào bài rồi bấm Back: đang ở tab Sơ cấp 2 → mở bài SC2 Bài 3 → Back vẫn là tab Sơ cấp 2; F5 vẫn tab Sơ cấp 2
+PASS  T05  Mở thẳng link chia sẻ #lo-trinh-tc4 → tab Trung cấp 4 được chọn, thanh tab nằm đầu màn hình; hash lạ #lo-trinh-xyz → về mặc định Sơ cấp 1
+PASS  T06  Đường dẫn trang bài có link về đúng tab cấp (SC2 Bài 1 → "Sơ cấp 2" mở tab Sơ cấp 2); phím mũi tên trái/phải chuyển tab
+PASS  T07  Nút "Xem lộ trình" vẫn cuộn tới thanh tab (giữ hành vi cũ), tab đang chọn không đổi
+PASS  N14  Tên bài Cao cấp 5, Trung cấp 4, Trung cấp 3 và Sơ cấp 2 có ghi cấp (tiêu đề tab, đường dẫn) để không nhầm với bài cùng số; tên bài Sơ cấp 1 giữ nguyên
+PASS  N07-01  Trang học Cao cấp 5 Bài 1: tiêu đề, đủ nhóm từ, ghi chú đủ các mẫu ngữ pháp, mục viết điền ㉠㉡ (4 ô), nút Làm bài, không lỗi JS
+PASS  N07-02  Trang học Cao cấp 5 Bài 2: tiêu đề, đủ nhóm từ, ghi chú đủ các mẫu ngữ pháp, mục viết điền ㉠㉡ (4 ô), nút Làm bài, không lỗi JS
+PASS  N07-03  Trang học Cao cấp 5 Bài 3: tiêu đề, đủ nhóm từ, ghi chú đủ các mẫu ngữ pháp, mục viết điền ㉠㉡ (4 ô), nút Làm bài, không lỗi JS
+PASS  N07-04  Trang học Cao cấp 5 Bài 4: tiêu đề, đủ nhóm từ, ghi chú đủ các mẫu ngữ pháp, mục viết điền ㉠㉡ (4 ô), nút Làm bài, không lỗi JS
+PASS  N07-05  Trang học Cao cấp 5 Bài 5: tiêu đề, đủ nhóm từ, ghi chú đủ các mẫu ngữ pháp, mục viết điền ㉠㉡ (4 ô), nút Làm bài, không lỗi JS
+PASS  N07-06  Trang học Cao cấp 5 Bài 6: tiêu đề, đủ nhóm từ, ghi chú đủ các mẫu ngữ pháp, mục viết điền ㉠㉡ (4 ô), nút Làm bài, không lỗi JS
+PASS  N07-07  Trang học Cao cấp 5 Bài 7: tiêu đề, đủ nhóm từ, ghi chú đủ các mẫu ngữ pháp, mục viết điền ㉠㉡ (4 ô), nút Làm bài, không lỗi JS
+PASS  N07-08  Trang học Cao cấp 5 Bài 8: tiêu đề, đủ nhóm từ, ghi chú đủ các mẫu ngữ pháp, mục viết điền ㉠㉡ (4 ô), nút Làm bài, không lỗi JS
+PASS  N07-09  Trang học Cao cấp 5 Bài 9: tiêu đề, đủ nhóm từ, ghi chú đủ các mẫu ngữ pháp, mục viết điền ㉠㉡ (4 ô), nút Làm bài, không lỗi JS
+PASS  N07-10  Trang học Cao cấp 5 Bài 10: tiêu đề, đủ nhóm từ, ghi chú đủ các mẫu ngữ pháp, mục viết điền ㉠㉡ (4 ô), nút Làm bài, không lỗi JS
+PASS  N07-11  Trang học Cao cấp 5 Bài 11: tiêu đề, đủ nhóm từ, ghi chú đủ các mẫu ngữ pháp, mục viết điền ㉠㉡ (4 ô), nút Làm bài, không lỗi JS
+PASS  N07-12  Trang học Cao cấp 5 Bài 12: tiêu đề, đủ nhóm từ, ghi chú đủ các mẫu ngữ pháp, mục viết điền ㉠㉡ (4 ô), nút Làm bài, không lỗi JS
+PASS  N07-13  Trang học Cao cấp 5 Bài 13: tiêu đề, đủ nhóm từ, ghi chú đủ các mẫu ngữ pháp, mục viết điền ㉠㉡ (4 ô), nút Làm bài, không lỗi JS
+PASS  N07-14  Trang học Cao cấp 5 Bài 14: tiêu đề, đủ nhóm từ, ghi chú đủ các mẫu ngữ pháp, mục viết điền ㉠㉡ (4 ô), nút Làm bài, không lỗi JS
+PASS  N07-15  Trang học Cao cấp 5 Bài 15: tiêu đề, đủ nhóm từ, ghi chú đủ các mẫu ngữ pháp, mục viết điền ㉠㉡ (4 ô), nút Làm bài, không lỗi JS
+PASS  N08-01  Cao cấp 5 Bài 1 – Ôn đầy đủ: làm hết (gồm 10 câu TOPIK), trả lời đúng hết → 100%, đúng số câu đã báo, có ô luyện viết + viết điền, nút bài tiếp theo đúng  — 93 câu
+PASS  N08-02  Cao cấp 5 Bài 2 – Ôn đầy đủ: làm hết (gồm 10 câu TOPIK), trả lời đúng hết → 100%, đúng số câu đã báo, có ô luyện viết + viết điền, nút bài tiếp theo đúng  — 91 câu
+PASS  N08-03  Cao cấp 5 Bài 3 – Ôn đầy đủ: làm hết (gồm 10 câu TOPIK), trả lời đúng hết → 100%, đúng số câu đã báo, có ô luyện viết + viết điền, nút bài tiếp theo đúng  — 91 câu
+PASS  N08-04  Cao cấp 5 Bài 4 – Ôn đầy đủ: làm hết (gồm 10 câu TOPIK), trả lời đúng hết → 100%, đúng số câu đã báo, có ô luyện viết + viết điền, nút bài tiếp theo đúng  — 89 câu
+PASS  N08-05  Cao cấp 5 Bài 5 – Ôn đầy đủ: làm hết (gồm 10 câu TOPIK), trả lời đúng hết → 100%, đúng số câu đã báo, có ô luyện viết + viết điền, nút bài tiếp theo đúng  — 92 câu
+PASS  N08-06  Cao cấp 5 Bài 6 – Ôn đầy đủ: làm hết (gồm 10 câu TOPIK), trả lời đúng hết → 100%, đúng số câu đã báo, có ô luyện viết + viết điền, nút bài tiếp theo đúng  — 97 câu
+PASS  N08-07  Cao cấp 5 Bài 7 – Ôn đầy đủ: làm hết (gồm 10 câu TOPIK), trả lời đúng hết → 100%, đúng số câu đã báo, có ô luyện viết + viết điền, nút bài tiếp theo đúng  — 90 câu
+PASS  N08-08  Cao cấp 5 Bài 8 – Ôn đầy đủ: làm hết (gồm 10 câu TOPIK), trả lời đúng hết → 100%, đúng số câu đã báo, có ô luyện viết + viết điền, nút bài tiếp theo đúng  — 89 câu
+PASS  N08-09  Cao cấp 5 Bài 9 – Ôn đầy đủ: làm hết (gồm 10 câu TOPIK), trả lời đúng hết → 100%, đúng số câu đã báo, có ô luyện viết + viết điền, nút bài tiếp theo đúng  — 90 câu
+PASS  N08-10  Cao cấp 5 Bài 10 – Ôn đầy đủ: làm hết (gồm 10 câu TOPIK), trả lời đúng hết → 100%, đúng số câu đã báo, có ô luyện viết + viết điền, nút bài tiếp theo đúng  — 91 câu
+PASS  N08-11  Cao cấp 5 Bài 11 – Ôn đầy đủ: làm hết (gồm 10 câu TOPIK), trả lời đúng hết → 100%, đúng số câu đã báo, có ô luyện viết + viết điền, nút bài tiếp theo đúng  — 93 câu
+PASS  N08-12  Cao cấp 5 Bài 12 – Ôn đầy đủ: làm hết (gồm 10 câu TOPIK), trả lời đúng hết → 100%, đúng số câu đã báo, có ô luyện viết + viết điền, nút bài tiếp theo đúng  — 91 câu
+PASS  N08-13  Cao cấp 5 Bài 13 – Ôn đầy đủ: làm hết (gồm 10 câu TOPIK), trả lời đúng hết → 100%, đúng số câu đã báo, có ô luyện viết + viết điền, nút bài tiếp theo đúng  — 89 câu
+PASS  N08-14  Cao cấp 5 Bài 14 – Ôn đầy đủ: làm hết (gồm 10 câu TOPIK), trả lời đúng hết → 100%, đúng số câu đã báo, có ô luyện viết + viết điền, nút bài tiếp theo đúng  — 90 câu
+PASS  N08-15  Cao cấp 5 Bài 15 – Ôn đầy đủ: làm hết (gồm 10 câu TOPIK), trả lời đúng hết → 100%, đúng số câu đã báo, có ô luyện viết + viết điền, nút bài tiếp theo đúng  — 91 câu
+PASS  N09-01  Cao cấp 5 Bài 1 – Luyện nhanh: số câu đúng như nút báo (10 từ + 3 câu từ trong câu + 2 câu/mẫu + 3 nghe + 2 đọc + 1 câu mỗi dạng TOPIK × 6)  — 30 câu
+PASS  N09-02  Cao cấp 5 Bài 2 – Luyện nhanh: số câu đúng như nút báo (10 từ + 3 câu từ trong câu + 2 câu/mẫu + 3 nghe + 2 đọc + 1 câu mỗi dạng TOPIK × 6)  — 30 câu
+PASS  N09-03  Cao cấp 5 Bài 3 – Luyện nhanh: số câu đúng như nút báo (10 từ + 3 câu từ trong câu + 2 câu/mẫu + 3 nghe + 2 đọc + 1 câu mỗi dạng TOPIK × 6)  — 30 câu
+PASS  N09-04  Cao cấp 5 Bài 4 – Luyện nhanh: số câu đúng như nút báo (10 từ + 3 câu từ trong câu + 2 câu/mẫu + 3 nghe + 2 đọc + 1 câu mỗi dạng TOPIK × 6)  — 30 câu
+PASS  N09-05  Cao cấp 5 Bài 5 – Luyện nhanh: số câu đúng như nút báo (10 từ + 3 câu từ trong câu + 2 câu/mẫu + 3 nghe + 2 đọc + 1 câu mỗi dạng TOPIK × 6)  — 30 câu
+PASS  N09-06  Cao cấp 5 Bài 6 – Luyện nhanh: số câu đúng như nút báo (10 từ + 3 câu từ trong câu + 2 câu/mẫu + 3 nghe + 2 đọc + 1 câu mỗi dạng TOPIK × 6)  — 32 câu
+PASS  N09-07  Cao cấp 5 Bài 7 – Luyện nhanh: số câu đúng như nút báo (10 từ + 3 câu từ trong câu + 2 câu/mẫu + 3 nghe + 2 đọc + 1 câu mỗi dạng TOPIK × 6)  — 30 câu
+PASS  N09-08  Cao cấp 5 Bài 8 – Luyện nhanh: số câu đúng như nút báo (10 từ + 3 câu từ trong câu + 2 câu/mẫu + 3 nghe + 2 đọc + 1 câu mỗi dạng TOPIK × 6)  — 30 câu
+PASS  N09-09  Cao cấp 5 Bài 9 – Luyện nhanh: số câu đúng như nút báo (10 từ + 3 câu từ trong câu + 2 câu/mẫu + 3 nghe + 2 đọc + 1 câu mỗi dạng TOPIK × 6)  — 30 câu
+PASS  N09-10  Cao cấp 5 Bài 10 – Luyện nhanh: số câu đúng như nút báo (10 từ + 3 câu từ trong câu + 2 câu/mẫu + 3 nghe + 2 đọc + 1 câu mỗi dạng TOPIK × 6)  — 30 câu
+PASS  N09-11  Cao cấp 5 Bài 11 – Luyện nhanh: số câu đúng như nút báo (10 từ + 3 câu từ trong câu + 2 câu/mẫu + 3 nghe + 2 đọc + 1 câu mỗi dạng TOPIK × 6)  — 30 câu
+PASS  N09-12  Cao cấp 5 Bài 12 – Luyện nhanh: số câu đúng như nút báo (10 từ + 3 câu từ trong câu + 2 câu/mẫu + 3 nghe + 2 đọc + 1 câu mỗi dạng TOPIK × 6)  — 30 câu
+PASS  N09-13  Cao cấp 5 Bài 13 – Luyện nhanh: số câu đúng như nút báo (10 từ + 3 câu từ trong câu + 2 câu/mẫu + 3 nghe + 2 đọc + 1 câu mỗi dạng TOPIK × 6)  — 30 câu
+PASS  N09-14  Cao cấp 5 Bài 14 – Luyện nhanh: số câu đúng như nút báo (10 từ + 3 câu từ trong câu + 2 câu/mẫu + 3 nghe + 2 đọc + 1 câu mỗi dạng TOPIK × 6)  — 30 câu
+PASS  N09-15  Cao cấp 5 Bài 15 – Luyện nhanh: số câu đúng như nút báo (10 từ + 3 câu từ trong câu + 2 câu/mẫu + 3 nghe + 2 đọc + 1 câu mỗi dạng TOPIK × 6)  — 30 câu
+PASS  N10  Cao cấp 5 Bài 2 – Ôn đầy đủ: gặp đủ 6 nhãn dạng TOPIK; câu nghe thường đọc đúng câu; hội thoại tự đọc ≥4 lượt với 2 giọng khác nhau, hiện lời thoại + bản dịch; sắp xếp câu hiện 4 dòng (가)(나)(다)(라); nghĩa gần nhất có gạch chân; thông báo/đoạn văn có bản dịch
+PASS  N11  Cao cấp 5 Bài 3 – Luyện viết + viết điền ㉠㉡: gõ được lưu trên máy (cả khi tải lại trang học), nút Xem câu mẫu/Xem đáp án mẫu bật/tắt
+PASS  N15  Sổ câu sai với câu TOPIK: sai câu điền chỗ trống và câu hội thoại ở Cao cấp 5 Bài 1 → sổ ghi "Cao cấp 5 · Bài 1: Gặp gỡ và giao lưu · 2 câu", câu hội thoại hiện 🎧; ôn lại được (có đoạn hội thoại) và đúng 2 lần thì sổ trống
+PASS  N16  Trang giới thiệu: lộ trình tách Trung cấp 3 ("Đủ 15 bài") và Trung cấp 4 ("Đủ 15 bài"), Cao cấp 5 ("Đủ 15 bài"), đúng thứ tự
+PASS  R01-00  Hồi quy Hangeul – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 56 câu
+PASS  R01-01  Hồi quy Bài 1 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 86 câu
+PASS  R01-02  Hồi quy Bài 2 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 91 câu
+PASS  R01-03  Hồi quy Bài 3 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 94 câu
+PASS  R01-04  Hồi quy Bài 4 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 94 câu
+PASS  R01-05  Hồi quy Bài 5 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 99 câu
+PASS  R01-06  Hồi quy Bài 6 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 79 câu
+PASS  R01-07  Hồi quy Bài 7 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 85 câu
+PASS  R01-08  Hồi quy Bài 8 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 87 câu
+PASS  R01-09  Hồi quy Bài 9 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 86 câu
+PASS  R01-10  Hồi quy Bài 10 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 92 câu
+PASS  R01-11  Hồi quy Bài 11 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 86 câu
+PASS  R01-12  Hồi quy Bài 12 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 75 câu
+PASS  R01-13  Hồi quy Bài 13 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 72 câu
+PASS  R01-14  Hồi quy Bài 14 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 72 câu
+PASS  R01-15  Hồi quy Bài 15 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 70 câu
+PASS  R01-sc2-01  Hồi quy Sơ cấp 2 Bài 1 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 70 câu
+PASS  R01-sc2-02  Hồi quy Sơ cấp 2 Bài 2 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 75 câu
+PASS  R01-sc2-03  Hồi quy Sơ cấp 2 Bài 3 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 67 câu
+PASS  R01-sc2-04  Hồi quy Sơ cấp 2 Bài 4 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 74 câu
+PASS  R01-sc2-05  Hồi quy Sơ cấp 2 Bài 5 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 67 câu
+PASS  R01-sc2-06  Hồi quy Sơ cấp 2 Bài 6 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 66 câu
+PASS  R01-sc2-07  Hồi quy Sơ cấp 2 Bài 7 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 69 câu
+PASS  R01-sc2-08  Hồi quy Sơ cấp 2 Bài 8 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 75 câu
+PASS  R01-sc2-09  Hồi quy Sơ cấp 2 Bài 9 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 73 câu
+PASS  R01-sc2-10  Hồi quy Sơ cấp 2 Bài 10 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 75 câu
+PASS  R01-sc2-11  Hồi quy Sơ cấp 2 Bài 11 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 72 câu
+PASS  R01-sc2-12  Hồi quy Sơ cấp 2 Bài 12 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 69 câu
+PASS  R01-sc2-13  Hồi quy Sơ cấp 2 Bài 13 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 76 câu
+PASS  R01-sc2-14  Hồi quy Sơ cấp 2 Bài 14 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 72 câu
+PASS  R01-sc2-15  Hồi quy Sơ cấp 2 Bài 15 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 71 câu
+PASS  R01-tc3-01  Hồi quy Trung cấp 3 Bài 1 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 91 câu
+PASS  R01-tc3-02  Hồi quy Trung cấp 3 Bài 2 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 92 câu
+PASS  R01-tc3-03  Hồi quy Trung cấp 3 Bài 3 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 80 câu
+PASS  R01-tc3-04  Hồi quy Trung cấp 3 Bài 4 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 96 câu
+PASS  R01-tc3-05  Hồi quy Trung cấp 3 Bài 5 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 151 câu
+PASS  R01-tc3-06  Hồi quy Trung cấp 3 Bài 6 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 80 câu
+PASS  R01-tc3-07  Hồi quy Trung cấp 3 Bài 7 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 93 câu
+PASS  R01-tc3-08  Hồi quy Trung cấp 3 Bài 8 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 94 câu
+PASS  R01-tc3-09  Hồi quy Trung cấp 3 Bài 9 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 100 câu
+PASS  R01-tc3-10  Hồi quy Trung cấp 3 Bài 10 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 86 câu
+PASS  R01-tc3-11  Hồi quy Trung cấp 3 Bài 11 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 112 câu
+PASS  R01-tc3-12  Hồi quy Trung cấp 3 Bài 12 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 85 câu
+PASS  R01-tc3-13  Hồi quy Trung cấp 3 Bài 13 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 117 câu
+PASS  R01-tc3-14  Hồi quy Trung cấp 3 Bài 14 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 93 câu
+PASS  R01-tc3-15  Hồi quy Trung cấp 3 Bài 15 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 76 câu
+PASS  R01-tc4-01  Hồi quy Trung cấp 4 Bài 1 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 95 câu
+PASS  R01-tc4-02  Hồi quy Trung cấp 4 Bài 2 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 115 câu
+PASS  R01-tc4-03  Hồi quy Trung cấp 4 Bài 3 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 87 câu
+PASS  R01-tc4-04  Hồi quy Trung cấp 4 Bài 4 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 100 câu
+PASS  R01-tc4-05  Hồi quy Trung cấp 4 Bài 5 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 106 câu
