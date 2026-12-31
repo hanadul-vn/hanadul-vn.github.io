@@ -1,0 +1,33 @@
+name: Tạm thời - chạy e2e Cao cấp 5
+on:
+  push:
+    branches: [claude/tmp-e2e-cc5]
+    paths: ['.github/workflows/tmp-e2e.yml']
+permissions:
+  contents: write
+jobs:
+  e2e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        t: [tools/e2e/run.js, tests/e2e_regression.js, tests/e2e_seo.js, tests/e2e_dot_d.js]
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm install --no-save --no-package-lock playwright@1.63.0 && npx playwright install --with-deps chromium
+      - name: Test
+        run: |
+          mkdir -p /tmp/out
+          python3 -m http.server 8765 >/dev/null 2>&1 &
+          sleep 1
+          set -o pipefail
+          node ${{ matrix.t }} 2>&1 | tee /tmp/out/$(basename ${{ matrix.t }} .js).log
+      - if: always()
+        name: Lưu kết quả vào nhánh tạm
+        run: |
+          mkdir -p tmp-out && cp /tmp/out/*.log tmp-out/
+          git config user.name Claude
+          git config user.email noreply@anthropic.com
+          git add tmp-out && git commit -qm "Kết quả e2e tạm"
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 3; done
