@@ -677,7 +677,7 @@ async function noHScroll(page) {
 
   // ---- điện thoại ----
   const mob = await newPage(browser, { viewport: { width: 375, height: 740 }, isMobile: true, hasTouch: true, deviceScaleFactor: 1 });
-  await tc('T08', 'Điện thoại 375px: 4 tab nằm trọn trên một hàng (không bị cắt), không tràn trang, chạm tab Sơ cấp 2 đổi danh sách và không cuộn trang', async () => {
+  await tc('T08', 'Điện thoại 375px: đủ tab các cấp nằm trọn trên một hàng (không bị cắt), không tràn trang, chạm tab Sơ cấp 2 đổi danh sách và không cuộn trang', async () => {
     const p = mob.page;
     await go(p, '#/'); await p.waitForSelector('.level-jump');
     await p.waitForTimeout(400);
@@ -687,7 +687,7 @@ async function noHScroll(page) {
     const tops = await p.$$eval('.level-jump a', (els) => els.map((a) => Math.round(a.getBoundingClientRect().top)));
     assert(new Set(tops).size === 1, 'tab xuống dòng: ' + tops.join(','));
     const rights = await p.$$eval('.level-jump a', (els) => els.map((a) => Math.round(a.getBoundingClientRect().right)));
-    assert(rights.length === 4 && rights.every((r) => r <= 375), 'tab bị cắt ngoài màn hình: ' + rights.join(','));
+    assert(rights.length === idx.levels.length && rights.every((r) => r <= 375), 'tab bị cắt ngoài màn hình: ' + rights.join(','));
     const clip = await p.$$eval('.level-jump a', (els) => els.filter((a) => a.scrollWidth > a.clientWidth + 1).map((a) => a.innerText));
     assert(!clip.length, 'chữ trong tab bị cắt: ' + clip.join(','));
     assert(await noHScroll(p), 'trang tràn ngang');
