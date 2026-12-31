@@ -1,0 +1,857 @@
+{
+ "id": "cc5-02",
+ "title": "Seoul",
+ "ko": "서울",
+ "goal": "Giới thiệu lịch sử, địa lý, danh thắng và vấn đề của Seoul; dùng “bằng chừng… / vì… nên”, “chỉ… mà thôi” và “với tư cách là…”.",
+ "vocab": [
+  {
+   "group": "Lịch sử, biểu tượng",
+   "words": [
+    [
+     "상징",
+     "biểu tượng"
+    ],
+    [
+     "한글 창제",
+     "việc sáng tạo ra chữ Hangeul"
+    ],
+    [
+     "왕조",
+     "vương triều"
+    ],
+    [
+     "건국되다",
+     "(nước) được thành lập"
+    ],
+    [
+     "유래하다",
+     "bắt nguồn từ"
+    ],
+    [
+     "도읍",
+     "kinh đô (từ cổ)"
+    ],
+    [
+     "성곽",
+     "thành quách, tường thành"
+    ],
+    [
+     "정궁",
+     "cung điện chính của nhà vua"
+    ],
+    [
+     "복원하다",
+     "phục dựng, khôi phục nguyên trạng"
+    ],
+    [
+     "전통문화",
+     "văn hóa truyền thống"
+    ]
+   ]
+  },
+  {
+   "group": "Địa lý, đô thị",
+   "words": [
+    [
+     "수도권",
+     "vùng thủ đô"
+    ],
+    [
+     "한반도",
+     "bán đảo Triều Tiên"
+    ],
+    [
+     "지형",
+     "địa hình"
+    ],
+    [
+     "한복판",
+     "chính giữa, ngay trung tâm"
+    ],
+    [
+     "가로지르다",
+     "băng ngang qua"
+    ],
+    [
+     "관통하다",
+     "xuyên qua"
+    ],
+    [
+     "도심",
+     "khu trung tâm thành phố"
+    ],
+    [
+     "행정 구역",
+     "đơn vị hành chính"
+    ],
+    [
+     "고층 빌딩",
+     "tòa nhà cao tầng"
+    ],
+    [
+     "강북",
+     "khu bờ bắc sông Hàn"
+    ],
+    [
+     "강남",
+     "khu bờ nam sông Hàn"
+    ]
+   ]
+  },
+  {
+   "group": "Du lịch",
+   "words": [
+    [
+     "도보관광",
+     "du lịch đi bộ"
+    ],
+    [
+     "관광 상품",
+     "sản phẩm du lịch"
+    ],
+    [
+     "전망대",
+     "đài quan sát"
+    ],
+    [
+     "산책로",
+     "đường đi dạo"
+    ],
+    [
+     "번화하다",
+     "sầm uất"
+    ],
+    [
+     "손꼽히다",
+     "được kể vào hàng đầu"
+    ],
+    [
+     "북적이다",
+     "đông nghịt, tấp nập"
+    ],
+    [
+     "즐길 거리",
+     "thứ để vui chơi, thưởng thức"
+    ]
+   ]
+  },
+  {
+   "group": "Vấn đề đô thị",
+   "words": [
+    [
+     "유동인구",
+     "lượng người qua lại"
+    ],
+    [
+     "교통 체증",
+     "ùn tắc giao thông"
+    ],
+    [
+     "만원",
+     "chật kín người"
+    ],
+    [
+     "혼잡하다",
+     "hỗn loạn, chen chúc"
+    ],
+    [
+     "밀집되다",
+     "tập trung dày đặc"
+    ],
+    [
+     "과밀",
+     "sự quá tải, quá đông"
+    ],
+    [
+     "대책을 마련하다",
+     "đề ra biện pháp"
+    ],
+    [
+     "시행하다",
+     "thi hành, áp dụng"
+    ]
+   ]
+  },
+  {
+   "group": "Từ mới trong bài",
+   "words": [
+    [
+     "공존하다",
+     "cùng tồn tại"
+    ],
+    [
+     "도약하다",
+     "nhảy vọt, vươn lên"
+    ],
+    [
+     "어우러지다",
+     "hòa quyện"
+    ],
+    [
+     "부각하다",
+     "làm nổi bật"
+    ],
+    [
+     "연계되다",
+     "được liên kết"
+    ],
+    [
+     "연관을 짓다",
+     "liên hệ (cái này với cái kia)"
+    ],
+    [
+     "둘러싸이다",
+     "được bao quanh"
+    ],
+    [
+     "탁 트이다",
+     "thoáng đãng, mở rộng tầm mắt"
+    ],
+    [
+     "대표하다",
+     "đại diện, tiêu biểu cho"
+    ],
+    [
+     "선정되다",
+     "được chọn, được bình chọn"
+    ],
+    [
+     "책임을 다하다",
+     "làm tròn trách nhiệm"
+    ],
+    [
+     "주민",
+     "cư dân"
+    ],
+    [
+     "늘어서다",
+     "đứng thành hàng, san sát nhau"
+    ]
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "pattern": "A-(으)ㄴ/V-는/V-(으)ㄴ 만큼",
+   "title": "bằng chừng, bao nhiêu… bấy nhiêu; vì… nên",
+   "note": [
+    "Mức độ: vế sau tương xứng với vế trước (노력한 만큼 결과가 나온다). Danh từ dùng N만큼.",
+    "Căn cứ, lý do: “vì là… nên đương nhiên” (한 나라의 수도인 만큼 볼거리가 많다). Nghĩa này hay gặp trong văn viết, phát biểu.",
+    "Chia: động từ hiện tại -는, quá khứ -(으)ㄴ, tương lai -(으)ㄹ; tính từ -(으)ㄴ; danh từ N인 만큼."
+   ],
+   "examples": [
+    [
+     "서울은 역사가 긴 만큼 볼거리도 많다.",
+     "Seoul có lịch sử lâu đời nên thứ đáng xem cũng nhiều."
+    ],
+    [
+     "아는 만큼 보인다는 말이 있다.",
+     "Có câu nói rằng hiểu biết bao nhiêu thì nhìn thấy bấy nhiêu."
+    ],
+    [
+     "많은 사람이 모이는 행사인 만큼 안전에 신경을 써야 합니다.",
+     "Vì là sự kiện đông người tham gia nên phải chú ý đến an toàn."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "열심히 ___ 만큼 좋은 결과가 있을 거예요.",
+     "options": [
+      "준비한",
+      "준비해",
+      "준비하고",
+      "준비할까"
+     ],
+     "explain": "Việc đã làm (quá khứ) → V-(으)ㄴ 만큼: 준비한 만큼."
+    },
+    {
+     "q": "이곳은 세계적인 ___ 만큼 일 년 내내 사람이 많다.",
+     "options": [
+      "관광지인",
+      "관광지이고",
+      "관광지여서",
+      "관광지라고"
+     ],
+     "explain": "Danh từ + 인 만큼: vì là… nên."
+    },
+    {
+     "q": "월급은 자기가 일한 ___ 받아야 한다.",
+     "options": [
+      "만큼",
+      "뿐",
+      "채",
+      "척"
+     ],
+     "explain": "Làm bao nhiêu nhận bấy nhiêu → -(으)ㄴ 만큼."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "이 지역은 유동인구가 많은 만큼 가게도 많다.",
+      "이 지역은 유동인구가 많는 만큼 가게도 많다.",
+      "이 지역은 유동인구가 많아 만큼 가게도 많다.",
+      "이 지역은 유동인구가 많고 만큼 가게도 많다."
+     ],
+     "explain": "Tính từ có 받침 → -은 만큼: 많은 만큼."
+    },
+    {
+     "q": "Nghĩa của \"처음 가는 곳인 만큼 미리 길을 알아봐야 해요.\"",
+     "options": [
+      "Vì là nơi đến lần đầu nên phải tìm hiểu đường trước.",
+      "Dù là nơi đến lần đầu cũng không cần xem đường.",
+      "Chỉ khi đến lần đầu mới cần tìm đường.",
+      "Nơi đến lần đầu bao giờ cũng xa."
+     ],
+     "explain": "N인 만큼 = vì là… nên (căn cứ)."
+    }
+   ]
+  },
+  {
+   "pattern": "A/V -(으)ㄹ 뿐이다",
+   "title": "chỉ… mà thôi",
+   "note": [
+    "Giới hạn: ngoài việc đó ra không có gì khác. Danh từ dùng N뿐이다.",
+    "Hay đi với 그저, 단지, 다만 để nhấn mạnh; quá khứ: -았/었을 뿐이다 (chỉ đã… thôi).",
+    "Gần nghĩa -(으)ㄹ 따름이다 (trang trọng hơn). Khác -(으)ㄹ 뿐만 아니라 (TC4 Bài 9): “không chỉ… mà còn”."
+   ],
+   "examples": [
+    [
+     "저는 해야 할 일을 했을 뿐입니다.",
+     "Tôi chỉ làm việc phải làm mà thôi."
+    ],
+    [
+     "이름만 들어 봤을 뿐이고 가 본 적은 없어요.",
+     "Tôi mới chỉ nghe tên thôi chứ chưa đến bao giờ."
+    ],
+    [
+     "말없이 웃고 있을 뿐이었다.",
+     "Người ấy chỉ lặng lẽ cười mà thôi."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "감사 인사는 괜찮아요. 저는 길을 알려 ___.",
+     "options": [
+      "드렸을 뿐이에요",
+      "드릴까 해요",
+      "드리는 편이에요",
+      "드릴 만해요"
+     ],
+     "explain": "“Tôi chỉ chỉ đường thôi” (việc đã làm) → -았/었을 뿐이다."
+    },
+    {
+     "q": "특별한 비결은 없습니다. 매일 꾸준히 ___ 뿐입니다.",
+     "options": [
+      "연습할",
+      "연습하는",
+      "연습한",
+      "연습하고"
+     ],
+     "explain": "Trước 뿐이다 dùng định ngữ -(으)ㄹ → 연습할 뿐이다."
+    },
+    {
+     "q": "지금 우리가 할 수 있는 일은 기다리는 것___.",
+     "options": [
+      "뿐이다",
+      "만큼이다",
+      "처럼이다",
+      "까지이다"
+     ],
+     "explain": "N뿐이다: chỉ có thể chờ mà thôi."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "그 사람과는 한 번 만났을 뿐이에요.",
+      "그 사람과는 한 번 만난 뿐이에요.",
+      "그 사람과는 한 번 만났는 뿐이에요.",
+      "그 사람과는 한 번 만나고 뿐이에요."
+     ],
+     "explain": "Việc đã xảy ra → -았/었을 뿐이다."
+    },
+    {
+     "q": "Nghĩa của \"아무도 대답하지 않고 서로 바라볼 뿐이었다.\"",
+     "options": [
+      "Không ai trả lời, chỉ nhìn nhau mà thôi.",
+      "Mọi người vừa trả lời vừa nhìn nhau.",
+      "Không những trả lời mà còn nhìn nhau.",
+      "Vì nhìn nhau nên không ai trả lời."
+     ],
+     "explain": "-(으)ㄹ 뿐이다 = chỉ… mà thôi."
+    }
+   ]
+  },
+  {
+   "pattern": "N(으)로서",
+   "title": "với tư cách là, là (một)…",
+   "note": [
+    "Nêu tư cách, thân phận, vị trí của người hoặc vật: 대표로서, 수도로서, 부모로서.",
+    "Danh từ kết thúc bằng nguyên âm hoặc ㄹ + 로서; phụ âm khác + 으로서 (학생으로서).",
+    "Dễ nhầm với (으)로써 (Bài 6): 로써 chỉ công cụ, phương tiện, nguyên liệu."
+   ],
+   "examples": [
+    [
+     "서울은 한국의 수도로서 정치와 경제의 중심지이다.",
+     "Với tư cách là thủ đô của Hàn Quốc, Seoul là trung tâm chính trị và kinh tế."
+    ],
+    [
+     "학생으로서 해야 할 일을 먼저 하세요.",
+     "Hãy làm việc cần làm với tư cách một học sinh trước đã."
+    ],
+    [
+     "저는 회사의 대표로서 이 자리에 나왔습니다.",
+     "Tôi có mặt ở đây với tư cách đại diện công ty."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "선생님은 ___ 학생들을 올바르게 이끌어야 한다.",
+     "options": [
+      "교육자로서",
+      "교육자로써",
+      "교육자에게서",
+      "교육자까지"
+     ],
+     "explain": "Tư cách nhà giáo dục → 로서 (không phải 로써)."
+    },
+    {
+     "q": "이웃 ___ 당연히 도와야지요.",
+     "options": [
+      "주민으로서",
+      "주민로서",
+      "주민으로써",
+      "주민에게서"
+     ],
+     "explain": "주민 có 받침 → 으로서; chỉ tư cách nên không dùng 으로써."
+    },
+    {
+     "q": "부산은 항구 도시___ 크게 발전했다.",
+     "options": [
+      "로서",
+      "로써",
+      "에서",
+      "에게"
+     ],
+     "explain": "Tư cách là thành phố cảng → 로서."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "저는 부모로서 책임을 느낍니다.",
+      "저는 부모로써 책임을 느낍니다.",
+      "저는 부모으로서 책임을 느낍니다.",
+      "저는 부모에서 책임을 느낍니다."
+     ],
+     "explain": "부모 (không có 받침) + 로서; tư cách nên là 로서."
+    },
+    {
+     "q": "Nghĩa của \"친구로서 충고 한마디 할게요.\"",
+     "options": [
+      "Với tư cách một người bạn, tôi khuyên một câu.",
+      "Tôi khuyên bạn hãy kết bạn.",
+      "Tôi sẽ nhờ bạn tôi khuyên.",
+      "Tôi nghe lời khuyên của bạn mình."
+     ],
+     "explain": "N(으)로서 = với tư cách là."
+    }
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "q": "한강은 서울의 ___을 가로질러 흐른다.",
+   "options": [
+    "한복판",
+    "도약",
+    "왕조",
+    "만원"
+   ],
+   "explain": "한복판: chính giữa. Sông Hàn chảy ngang giữa Seoul."
+  },
+  {
+   "q": "출근 시간의 지하철은 늘 ___이라서 앉을 자리가 없어요.",
+   "options": [
+    "만원",
+    "전망",
+    "상징",
+    "성곽"
+   ],
+   "explain": "만원: chật kín người."
+  },
+  {
+   "q": "전쟁 때 불에 탄 건물을 옛 모습 그대로 ___.",
+   "options": [
+    "복원했다",
+    "관통했다",
+    "유래했다",
+    "서식했다"
+   ],
+   "explain": "Khôi phục nguyên trạng → 복원하다."
+  },
+  {
+   "q": "이 동네에서는 전통 가옥과 현대식 건물이 아름답게 ___ 있다.",
+   "options": [
+    "어우러져",
+    "유래해",
+    "개최해",
+    "시행해"
+   ],
+   "explain": "어우러지다: hòa quyện với nhau."
+  },
+  {
+   "q": "이 지명은 옛날에 있던 큰 나무에서 ___ 것이라고 한다.",
+   "options": [
+    "유래한",
+    "도약한",
+    "번화한",
+    "혼잡한"
+   ],
+   "explain": "N에서 유래하다: bắt nguồn từ."
+  },
+  {
+   "q": "정부는 출퇴근 시간의 교통 체증을 줄이기 위한 ___을 마련했다.",
+   "options": [
+    "대책",
+    "상징",
+    "지형",
+    "왕조"
+   ],
+   "explain": "대책을 마련하다: đề ra biện pháp."
+  },
+  {
+   "q": "남산 위의 ___에 올라가면 서울 시내가 한눈에 들어온다.",
+   "options": [
+    "전망대",
+    "도읍",
+    "수도권",
+    "유동인구"
+   ],
+   "explain": "Nơi lên cao ngắm toàn cảnh → 전망대."
+  },
+  {
+   "q": "서울은 1988년에 올림픽을 ___ 도시이다.",
+   "options": [
+    "개최한",
+    "건국한",
+    "관통한",
+    "밀집한"
+   ],
+   "explain": "올림픽을 개최하다: đăng cai Olympic."
+  },
+  {
+   "q": "그 식당은 이 지역에서 가장 맛있는 집으로 ___.",
+   "options": [
+    "손꼽힌다",
+    "북적인다",
+    "가로지른다",
+    "공존한다"
+   ],
+   "explain": "N(으)로 손꼽히다: được kể vào hàng đầu."
+  }
+ ],
+ "listening": [
+  {
+   "listen": "가: 도와주셔서 정말 감사합니다. 나: 아니에요. 저는 이웃으로서 할 일을 했을 뿐이에요.",
+   "q": "Người thứ hai nói mình đã làm với tư cách gì?",
+   "options": [
+    "Người hàng xóm",
+    "Người bạn học",
+    "Nhân viên tòa nhà",
+    "Hướng dẫn viên"
+   ],
+   "explain": "이웃으로서 할 일을 했을 뿐이에요."
+  },
+  {
+   "listen": "가: 경복궁은 입장료가 비싼가요? 나: 아니요, 유명한 만큼 비쌀 줄 알았는데 별로 안 비싸더라고요.",
+   "q": "Người thứ hai nói gì về vé vào cổng?",
+   "options": [
+    "Không đắt như đã nghĩ",
+    "Đắt vì rất nổi tiếng",
+    "Miễn phí với mọi người",
+    "Vừa mới tăng giá"
+   ],
+   "explain": "비쌀 줄 알았는데 별로 안 비싸더라고요."
+  },
+  {
+   "listen": "가: 버스를 탈까요? 나: 지금은 길이 막힐 시간인 만큼 지하철이 나을 것 같아요.",
+   "q": "Vì sao nên đi tàu điện ngầm?",
+   "options": [
+    "Vì đang là giờ tắc đường",
+    "Vì xe buýt đắt hơn",
+    "Vì không có bến xe buýt",
+    "Vì tàu điện ngầm vắng"
+   ],
+   "explain": "지금은 길이 막힐 시간인 만큼…"
+  },
+  {
+   "listen": "가: 서울에서 뭐가 제일 인상적이었어요? 나: 고층 빌딩 사이에 옛날 궁궐이 있는 게 신기했어요. 과거와 현재가 공존하는 느낌이었어요.",
+   "q": "Điều gì gây ấn tượng nhất với người thứ hai?",
+   "options": [
+    "Quá khứ và hiện tại cùng tồn tại",
+    "Giao thông rất tiện lợi",
+    "Người dân thân thiện",
+    "Đồ ăn đa dạng"
+   ],
+   "explain": "과거와 현재가 공존하는 느낌이었어요."
+  },
+  {
+   "listen": "가: 그 전망대에 가 봤어요? 나: 아니요, 사진으로만 봤을 뿐이에요. 이번 주말에 같이 갈래요?",
+   "q": "Người thứ hai biết đài quan sát đó thế nào?",
+   "options": [
+    "Mới chỉ thấy qua ảnh",
+    "Đã đến nhiều lần",
+    "Đã đến tuần trước",
+    "Chưa từng nghe nói"
+   ],
+   "explain": "사진으로만 봤을 뿐이에요."
+  }
+ ],
+ "reading": {
+  "passage": "서울은 1394년에 조선의 도읍이 된 뒤로 지금까지 600년이 넘는 세월 동안 한반도의 중심지 역할을 해 왔다. 역사가 긴 만큼 도심 곳곳에 고궁과 성곽 같은 문화재가 남아 있고, 그 옆에는 고층 빌딩이 늘어서 있어 과거와 현재가 공존한다. 서울의 면적은 전체 국토의 1%도 되지 않지만 이곳에 사는 사람은 900만 명이 넘는다. 이처럼 좁은 땅에 인구가 밀집되어 교통 체증과 주택 부족 같은 문제도 심각하다. 서울이 한 나라의 수도로서 계속 발전하려면 이러한 문제를 해결할 대책이 필요하다.",
+  "passageVi": "Từ khi trở thành kinh đô của Joseon năm 1394, Seoul đã đóng vai trò trung tâm của bán đảo Triều Tiên suốt hơn 600 năm. Lịch sử lâu đời nên khắp khu trung tâm còn lại nhiều di sản như cung điện cổ và tường thành, ngay bên cạnh là các tòa nhà cao tầng san sát, quá khứ và hiện tại cùng tồn tại. Diện tích Seoul chưa đến 1% lãnh thổ nhưng số người sống ở đây vượt quá 9 triệu. Dân số tập trung dày đặc trên mảnh đất hẹp như vậy nên các vấn đề như ùn tắc giao thông và thiếu nhà ở cũng nghiêm trọng. Để tiếp tục phát triển với tư cách thủ đô của một nước, Seoul cần có biện pháp giải quyết những vấn đề này.",
+  "questions": [
+   {
+    "q": "Nội dung nào ĐÚNG với bài đọc?",
+    "options": [
+     "Seoul nhỏ nhưng dân cư rất đông.",
+     "Seoul chiếm hơn 1% diện tích cả nước.",
+     "Seoul không còn di sản cổ nào.",
+     "Seoul trở thành kinh đô vào thế kỷ 20."
+    ],
+    "explain": "면적은 전체 국토의 1%도 되지 않지만 이곳에 사는 사람은 900만 명이 넘는다."
+   },
+   {
+    "q": "Vì sao trong khu trung tâm Seoul có nhiều cung điện, tường thành?",
+    "options": [
+     "Vì Seoul có lịch sử lâu đời",
+     "Vì mới xây để hút khách du lịch",
+     "Vì có nhiều nhà cao tầng",
+     "Vì dân số tăng nhanh"
+    ],
+    "explain": "역사가 긴 만큼 도심 곳곳에 고궁과 성곽 같은 문화재가 남아 있고…"
+   }
+  ]
+ },
+ "writing": {
+  "samples": [
+   [
+    "하노이는 베트남의 수도로서 정치와 문화의 중심지이다.",
+    "Với tư cách là thủ đô Việt Nam, Hà Nội là trung tâm chính trị và văn hóa."
+   ],
+   [
+    "천 년이 넘는 역사를 가진 도시인 만큼 유적지가 많다.",
+    "Vì là thành phố có lịch sử hơn nghìn năm nên có nhiều di tích."
+   ],
+   [
+    "많은 관광객이 구시가지만 잠깐 둘러볼 뿐이다.",
+    "Nhiều du khách chỉ ghé qua khu phố cổ một lát mà thôi."
+   ],
+   [
+    "그러나 이른 아침 호숫가의 산책로도 꼭 걸어 보기를 권하고 싶다.",
+    "Nhưng tôi muốn khuyên mọi người nhất định đi dạo cả con đường ven hồ lúc sáng sớm."
+   ]
+  ],
+  "prompt": "Viết 4 câu giới thiệu thủ đô hoặc một thành phố của Việt Nam cho người Hàn. Dùng -(으)ㄴ/는 만큼, -(으)ㄹ 뿐이다 và (으)로서.",
+  "tips": "N인 만큼: vì là… nên. -(으)ㄹ 뿐이다: chỉ… thôi. (으)로서: tư cách (đừng nhầm 로써). Giới thiệu thành phố nên viết đuôi -다."
+ },
+ "topik": [
+  {
+   "type": "blank",
+   "q": "외국인이 많이 찾는 (    ) 안내판을 여러 언어로 만들어야 한다.",
+   "options": [
+    "곳인 만큼",
+    "곳일 뿐",
+    "곳에 비해",
+    "곳이라도"
+   ],
+   "explain": "Vì là nơi đông khách nước ngoài → N인 만큼."
+  },
+  {
+   "type": "blank",
+   "q": "저는 부탁받은 물건을 전해 (    ). 안에 뭐가 있는지 몰라요.",
+   "options": [
+    "주었을 뿐입니다",
+    "줄 만합니다",
+    "줄 뻔했습니다",
+    "준 척했습니다"
+   ],
+   "explain": "“Chỉ chuyển giúp thôi” → -았/었을 뿐이다."
+  },
+  {
+   "type": "blank",
+   "q": "그는 한 팀의 (    ) 선수들을 잘 이끌었다.",
+   "options": [
+    "주장으로서",
+    "주장으로써",
+    "주장에게서",
+    "주장까지"
+   ],
+   "explain": "Tư cách đội trưởng → (으)로서."
+  },
+  {
+   "type": "similar",
+   "q": "그 사람은 아무 말도 하지 않고 고개를 __끄덕일 뿐이었다__.",
+   "options": [
+    "끄덕이기만 했다",
+    "끄덕일 만했다",
+    "끄덕이려고 했다",
+    "끄덕인 셈이었다"
+   ],
+   "explain": "-(으)ㄹ 뿐이다 ≈ -기만 하다 (chỉ… mà thôi)."
+  },
+  {
+   "type": "similar",
+   "q": "이 도시는 역사가 오래된 __만큼__ 문화재가 많다.",
+   "options": [
+    "까닭에",
+    "반면에",
+    "대신에",
+    "데 비해"
+   ],
+   "explain": "Ở đây 만큼 nêu căn cứ, lý do ≈ -(으)ㄴ 까닭에 (vì)."
+  },
+  {
+   "type": "notice",
+   "passage": "🏯 야간 고궁 특별 관람 안내\n· 기간: 4월 1일~5월 31일 (매주 월·화 휴관)\n· 시간: 19:00~21:30 (입장 마감 20:30)\n· 관람료: 3,000원 (한복 착용 시 무료)\n· 예매: 인터넷 예매만 가능\n※ 외국인은 현장에서 표를 살 수 있습니다.",
+   "passageVi": "Hướng dẫn tham quan cung điện buổi tối đặc biệt. Thời gian: 1/4–31/5 (nghỉ thứ Hai, thứ Ba hằng tuần). Giờ: 19:00–21:30 (ngừng cho vào lúc 20:30). Phí: 3.000 won (mặc Hanbok được miễn phí). Đặt vé: chỉ qua mạng. ※ Người nước ngoài có thể mua vé tại chỗ.",
+   "q": "이 글의 내용과 같은 것을 고르십시오.",
+   "options": [
+    "한복을 입으면 돈을 내지 않아도 된다.",
+    "월요일에도 관람할 수 있다.",
+    "밤 9시에도 들어갈 수 있다.",
+    "외국인도 인터넷으로만 표를 살 수 있다."
+   ],
+   "explain": "한복 착용 시 무료 = mặc Hanbok thì miễn phí."
+  },
+  {
+   "type": "order",
+   "passage": "(가) 그 덕분에 지금은 시민들이 즐겨 찾는 휴식 공간이 되었다.\n(나) 청계천은 서울 도심을 가로지르는 작은 하천이다.\n(다) 그러나 2000년대에 들어 도로를 없애고 물길을 복원하는 사업이 시작되었다.\n(라) 20세기 중반에는 이 하천을 덮고 그 위에 도로를 만들었다.",
+   "passageVi": "(나) Cheonggyecheon là con suối nhỏ băng ngang trung tâm Seoul. (라) Giữa thế kỷ 20, người ta lấp kín con suối này và làm đường phía trên. (다) Nhưng bước sang những năm 2000, dự án dỡ bỏ con đường và khôi phục dòng nước bắt đầu. (가) Nhờ đó giờ đây nơi này trở thành không gian nghỉ ngơi được người dân ưa thích.",
+   "q": "다음을 순서대로 맞게 배열한 것을 고르십시오.",
+   "options": [
+    "(나)-(라)-(다)-(가)",
+    "(나)-(다)-(라)-(가)",
+    "(라)-(나)-(가)-(다)",
+    "(나)-(가)-(라)-(다)"
+   ],
+   "explain": "(나) giới thiệu → (라) 이 하천을 덮고 → (다) 그러나 khôi phục → (가) 그 덕분에 kết quả."
+  },
+  {
+   "type": "main",
+   "passage": "많은 관광객이 유명한 장소에서 사진만 찍고 바로 다음 장소로 이동한다. 이렇게 여행하면 여러 곳을 볼 수는 있지만 기억에 남는 것은 별로 없다. 한 동네라도 천천히 걸으면서 골목을 살펴보고 주민들과 이야기를 나눌 때 그 도시의 진짜 모습을 만날 수 있다.",
+   "passageVi": "Nhiều du khách chỉ chụp ảnh ở nơi nổi tiếng rồi đi ngay sang nơi khác. Du lịch kiểu này tuy xem được nhiều chỗ nhưng chẳng đọng lại bao nhiêu. Dù chỉ một khu phố, khi bạn thong thả đi bộ, ngắm nghía các con hẻm và trò chuyện với người dân thì mới gặp được dáng vẻ thật của thành phố đó.",
+   "q": "다음 글의 중심 생각으로 알맞은 것을 고르십시오.",
+   "options": [
+    "한 곳을 천천히 둘러보는 것이 도시를 제대로 아는 방법이다.",
+    "여행할 때는 유명한 장소를 많이 봐야 한다.",
+    "여행 사진은 많이 찍을수록 좋다.",
+    "주민들이 사는 골목에는 들어가지 말아야 한다."
+   ],
+   "explain": "Ý chính ở câu cuối: 천천히 걸으면서… 진짜 모습을 만날 수 있다."
+  },
+  {
+   "type": "dialog",
+   "lines": [
+    [
+     "여자",
+     "이번 주말에 부모님이 서울에 오시는데 어디를 모시고 가면 좋을까요?"
+    ],
+    [
+     "남자",
+     "부모님이 많이 걷는 걸 힘들어하시면 도보관광보다 한강 유람선이 어때요?"
+    ],
+    [
+     "여자",
+     "유람선이요? 그건 생각을 못 했네요."
+    ],
+    [
+     "남자",
+     "저녁에 타면 야경도 볼 수 있어서 부모님들이 좋아하시더라고요."
+    ]
+   ],
+   "linesVi": "Nữ: Cuối tuần này bố mẹ em lên Seoul, nên đưa bố mẹ đi đâu thì hay nhỉ? Nam: Nếu bố mẹ ngại đi bộ nhiều thì thay vì tour đi bộ, đi du thuyền sông Hàn thì sao? Nữ: Du thuyền ạ? Em không nghĩ ra. Nam: Đi buổi tối còn ngắm được cảnh đêm nên các bậc cha mẹ thích lắm.",
+   "q": "들은 내용과 같은 것을 고르십시오.",
+   "options": [
+    "남자는 유람선을 타 보라고 권하고 있다.",
+    "여자는 도보관광을 예약했다.",
+    "여자의 부모님은 서울에 사신다.",
+    "남자는 아침에 배를 타라고 했다."
+   ],
+   "explain": "한강 유람선이 어때요?"
+  },
+  {
+   "type": "dialog",
+   "lines": [
+    [
+     "남자",
+     "여기가 옛날 성곽을 따라 만든 산책로군요. 경치가 정말 좋네요."
+    ],
+    [
+     "여자",
+     "그렇죠? 저 위 전망대까지 가면 서울이 한눈에 보여요."
+    ],
+    [
+     "남자",
+     "그런데 벌써 여섯 시인데 늦지 않을까요?"
+    ],
+    [
+     "여자",
+     "전망대는 일곱 시에 닫으니까 지금 바로 올라가면 돼요. 빨리 갑시다."
+    ]
+   ],
+   "linesVi": "Nam: Đây là đường dạo làm men theo tường thành cổ nhỉ. Cảnh đẹp thật. Nữ: Đúng không? Lên đến đài quan sát trên kia là thấy toàn cảnh Seoul. Nam: Nhưng đã sáu giờ rồi, có muộn không? Nữ: Đài quan sát bảy giờ mới đóng nên lên ngay bây giờ là được. Đi nhanh nào.",
+   "q": "두 사람이 이어서 할 행동으로 알맞은 것을 고르십시오.",
+   "options": [
+    "전망대로 올라간다.",
+    "산책로에서 내려온다.",
+    "전망대에 전화해 본다.",
+    "내일 다시 오기로 한다."
+   ],
+   "explain": "지금 바로 올라가면 돼요. 빨리 갑시다."
+  }
+ ],
+ "fillWriting": [
+  {
+   "text": "제목: 서울 도보관광에 참가하실 분을 모집합니다\n서울시에서는 외국인을 위한 무료 도보관광을 운영하고 있습니다. 문화 해설사와 함께 걸으면서 서울의 역사에 대해 ( ㉠ ). 참가를 원하시는 분은 3일 전까지 홈페이지에서 ( ㉡ ).",
+   "textVi": "Tiêu đề: Tuyển người tham gia tour đi bộ Seoul. Thành phố Seoul tổ chức tour đi bộ miễn phí cho người nước ngoài. Quý vị có thể vừa đi bộ cùng thuyết minh viên vừa ( ㉠ ) về lịch sử Seoul. Ai muốn tham gia xin ( ㉡ ) trên trang web trước 3 ngày.",
+   "blanks": [
+    {
+     "mark": "㉠",
+     "answers": [
+      "배울 수 있습니다",
+      "알아볼 수 있습니다"
+     ]
+    },
+    {
+     "mark": "㉡",
+     "answers": [
+      "신청해 주시기 바랍니다",
+      "신청하시면 됩니다"
+     ]
+    }
+   ],
+   "tips": "㉠ nêu điều người tham gia làm được: -(으)ㄹ 수 있습니다. ㉡ 까지 + 홈페이지에서 → 신청해 주시기 바랍니다."
+  },
+  {
+   "text": "큰 도시에는 일자리와 편의 시설이 많다. 그래서 많은 사람들이 도시로 ( ㉠ ). 그러나 인구가 지나치게 밀집되면 교통 체증이나 환경 오염과 같은 문제가 생긴다. 이러한 문제를 해결하기 위해서는 지방에도 일자리와 문화 시설을 ( ㉡ ).",
+   "textVi": "Ở thành phố lớn có nhiều việc làm và tiện ích. Vì vậy nhiều người ( ㉠ ) về thành phố. Nhưng nếu dân số tập trung quá mức thì sẽ nảy sinh các vấn đề như ùn tắc hay ô nhiễm. Để giải quyết, cần ( ㉡ ) việc làm và cơ sở văn hóa ở cả các địa phương.",
+   "blanks": [
+    {
+     "mark": "㉠",
+     "answers": [
+      "모여든다",
+      "몰려든다"
+     ]
+    },
+    {
+     "mark": "㉡",
+     "answers": [
+      "늘려야 한다",
+      "만들어야 한다"
+     ]
+    }
+   ],
+   "tips": "㉠ 도시로 + động từ chỉ di chuyển: 모여들다 / 몰려들다, đuôi -ㄴ다. ㉡ -기 위해서는 … -아/어야 한다."
+  }
+ ]
+}

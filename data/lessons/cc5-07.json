@@ -1,0 +1,857 @@
+{
+ "id": "cc5-07",
+ "title": "Tục ngữ và quán ngữ",
+ "ko": "속담과 관용표현",
+ "goal": "Hiểu và dùng tục ngữ, quán ngữ tiếng Hàn đúng lúc; dùng “người ta nói… nên…”, “lẽ thường là…” và “như thể…”.",
+ "vocab": [
+  {
+   "group": "Đặc điểm của tục ngữ",
+   "words": [
+    [
+     "속담",
+     "tục ngữ"
+    ],
+    [
+     "격언",
+     "châm ngôn, cách ngôn"
+    ],
+    [
+     "관용표현",
+     "quán ngữ, cách nói cố định"
+    ],
+    [
+     "비유",
+     "sự ví von, ẩn dụ"
+    ],
+    [
+     "해학",
+     "sự hài hước dân gian"
+    ],
+    [
+     "지혜",
+     "trí tuệ"
+    ],
+    [
+     "함축하다",
+     "hàm chứa (ý nghĩa)"
+    ],
+    [
+     "직역하다",
+     "dịch sát nghĩa đen"
+    ],
+    [
+     "문맥",
+     "ngữ cảnh, mạch văn"
+    ]
+   ]
+  },
+  {
+   "group": "Tục ngữ về lời nói",
+   "words": [
+    [
+     "가는 말이 고와야 오는 말이 곱다",
+     "nói lời hay thì nhận lại lời hay"
+    ],
+    [
+     "낮말은 새가 듣고 밤말은 쥐가 듣는다",
+     "tai vách mạch rừng"
+    ],
+    [
+     "말 한마디에 천 냥 빚도 갚는다",
+     "một lời nói khéo trả được cả món nợ lớn"
+    ],
+    [
+     "발 없는 말이 천 리 간다",
+     "tiếng đồn lan rất xa"
+    ],
+    [
+     "말이 씨가 된다",
+     "nói gở thành thật"
+    ],
+    [
+     "호랑이도 제 말 하면 온다",
+     "vừa nhắc tào tháo, tào tháo đến"
+    ]
+   ]
+  },
+  {
+   "group": "Tục ngữ về cuộc sống",
+   "words": [
+    [
+     "고래 싸움에 새우 등 터진다",
+     "trâu bò húc nhau, ruồi muỗi chết"
+    ],
+    [
+     "원숭이도 나무에서 떨어질 때가 있다",
+     "người giỏi cũng có lúc sai"
+    ],
+    [
+     "우물 안 개구리",
+     "ếch ngồi đáy giếng"
+    ],
+    [
+     "꿩 먹고 알 먹기",
+     "một công đôi việc"
+    ],
+    [
+     "배보다 배꼽이 더 크다",
+     "phần phụ tốn hơn phần chính"
+    ],
+    [
+     "돌다리도 두들겨 보고 건너라",
+     "cẩn tắc vô áy náy"
+    ],
+    [
+     "천 리 길도 한 걸음부터",
+     "đường dài bắt đầu từ một bước chân"
+    ],
+    [
+     "비 온 뒤에 땅이 굳어진다",
+     "qua thử thách càng vững vàng"
+    ],
+    [
+     "고생 끝에 낙이 온다",
+     "khổ tận cam lai"
+    ],
+    [
+     "누워서 떡 먹기",
+     "dễ như trở bàn tay"
+    ],
+    [
+     "그림의 떡",
+     "thứ thấy được mà không với tới"
+    ],
+    [
+     "시작이 반이다",
+     "bắt đầu là đã xong một nửa"
+    ]
+   ]
+  },
+  {
+   "group": "Quán ngữ",
+   "words": [
+    [
+     "손이 크다",
+     "rộng rãi, hay làm nhiều (đồ ăn)"
+    ],
+    [
+     "어깨가 무겁다",
+     "gánh nặng trách nhiệm"
+    ],
+    [
+     "발 벗고 나서다",
+     "xắn tay áo giúp ngay"
+    ],
+    [
+     "눈길을 끌다",
+     "thu hút ánh nhìn"
+    ],
+    [
+     "가슴을 치다",
+     "đấm ngực hối hận"
+    ],
+    [
+     "발등에 불이 떨어지다",
+     "nước đến chân"
+    ],
+    [
+     "두 발 뻗고 자다",
+     "ngủ yên tâm"
+    ],
+    [
+     "발품을 팔다",
+     "cất công đi khắp nơi tìm"
+    ]
+   ]
+  },
+  {
+   "group": "Từ mới trong bài",
+   "words": [
+    [
+     "경계하다",
+     "cảnh giác, đề phòng"
+    ],
+    [
+     "꺼리다",
+     "ngại, né tránh"
+    ],
+    [
+     "무방하다",
+     "không sao, cũng được"
+    ],
+    [
+     "부풀리다",
+     "thổi phồng"
+    ],
+    [
+     "뻔히",
+     "rành rành, rõ mồn một"
+    ],
+    [
+     "속셈",
+     "tính toán trong bụng"
+    ],
+    [
+     "슬쩍",
+     "lén, một cách kín đáo"
+    ],
+    [
+     "씀씀이",
+     "mức chi tiêu"
+    ],
+    [
+     "번지다",
+     "lan ra, loang ra"
+    ],
+    [
+     "일상",
+     "đời thường"
+    ],
+    [
+     "화해하다",
+     "làm hòa"
+    ],
+    [
+     "조언하다",
+     "khuyên bảo"
+    ],
+    [
+     "실감하다",
+     "cảm nhận rõ rệt"
+    ],
+    [
+     "가리키다",
+     "chỉ, trỏ vào"
+    ]
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "pattern": "A-다고 / V-ㄴ/는다고 (trích dẫn)",
+   "title": "người ta nói… (nên, mà)",
+   "note": [
+    "Trích một câu tục ngữ, châm ngôn hoặc lời người khác để làm cơ sở cho điều sắp nói: 시작이 반이라고, 일단 해 봅시다.",
+    "Tính từ -다고, động từ -ㄴ/는다고, danh từ (이)라고; mệnh lệnh -(으)라고.",
+    "Cũng dùng nêu lý do nghe được: 몸에 좋다고 많이 먹으면 안 된다 (không phải vì nghe nói tốt mà ăn nhiều). Khác -다고 하다 (TC3 Bài 10) chỉ thuật lại lời nói."
+   ],
+   "examples": [
+    [
+     "천 리 길도 한 걸음부터라고 조금씩 시작해 봅시다.",
+     "Người ta nói đường dài bắt đầu từ một bước chân, ta hãy bắt đầu từng chút một."
+    ],
+    [
+     "발 없는 말이 천 리 간다고 소문은 금방 퍼지게 마련이에요.",
+     "Người ta nói lời không chân đi ngàn dặm, tin đồn thì lan nhanh lắm."
+    ],
+    [
+     "싸다고 아무거나 사면 안 돼요.",
+     "Không nên cứ thấy rẻ là mua bừa."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "시작이 ___ 일단 첫 줄부터 써 보세요.",
+     "options": [
+      "반이라고",
+      "반다고",
+      "반는다고",
+      "반자고"
+     ],
+     "explain": "Danh từ 반 + (이)라고 → 시작이 반이라고."
+    },
+    {
+     "q": "원숭이도 나무에서 떨어질 때가 ___ 선생님도 틀릴 수 있어요.",
+     "options": [
+      "있다고",
+      "있자고",
+      "있라고",
+      "있냐고"
+     ],
+     "explain": "Trích tục ngữ dạng trần thuật → 있다고."
+    },
+    {
+     "q": "고생 끝에 낙이 ___ 이제 좋은 일만 있을 거예요.",
+     "options": [
+      "온다고",
+      "오다고",
+      "오자고",
+      "오라고"
+     ],
+     "explain": "Động từ 오다 hiện tại → 온다고."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "비싸다고 꼭 좋은 것은 아니다.",
+      "비싼다고 꼭 좋은 것은 아니다.",
+      "비싸라고 꼭 좋은 것은 아니다.",
+      "비싸자고 꼭 좋은 것은 아니다."
+     ],
+     "explain": "Tính từ + 다고: 비싸다고."
+    },
+    {
+     "q": "Nghĩa của \"나이가 많다고 다 어른은 아니다.\"",
+     "options": [
+      "Không phải cứ nhiều tuổi là người lớn thực sự.",
+      "Nghe nói người đó nhiều tuổi.",
+      "Vì nhiều tuổi nên là người lớn.",
+      "Người lớn thì phải nhiều tuổi."
+     ],
+     "explain": "-다고 다 …은 아니다: không phải cứ… là…"
+    }
+   ]
+  },
+  {
+   "pattern": "A-(으)ㄴ / V-는 법이다",
+   "title": "vốn dĩ là…, lẽ thường là…",
+   "note": [
+    "Nói về quy luật tự nhiên, lẽ thường, điều đương nhiên ai cũng công nhận.",
+    "Hay đi với 누구나, 원래, -(으)면; gần nghĩa -게 마련이다 (Bài 14).",
+    "Không dùng cho sự việc riêng lẻ chỉ xảy ra một lần."
+   ],
+   "examples": [
+    [
+     "사랑에 빠지면 약점도 예뻐 보이는 법이다.",
+     "Khi yêu thì khuyết điểm cũng trông đáng yêu, lẽ thường là vậy."
+    ],
+    [
+     "기대가 크면 실망도 큰 법이에요.",
+     "Kỳ vọng càng lớn thì thất vọng càng lớn."
+    ],
+    [
+     "거짓말은 언젠가 드러나는 법이다.",
+     "Lời nói dối sớm muộn cũng lộ ra."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "누구나 처음에는 ___ 법이니까 너무 걱정하지 마세요.",
+     "options": [
+      "실수하는",
+      "실수하던",
+      "실수해",
+      "실수하고"
+     ],
+     "explain": "Động từ + 는 법이다: 실수하는 법이다."
+    },
+    {
+     "q": "노력하는 사람에게 기회가 ___ 법이다.",
+     "options": [
+      "오는",
+      "올",
+      "와서",
+      "오던"
+     ],
+     "explain": "Lẽ thường, động từ hiện tại → 오는 법이다."
+    },
+    {
+     "q": "올라갈 때가 있으면 내려갈 때도 있는 ___.",
+     "options": [
+      "법이다",
+      "뿐이다",
+      "척이다",
+      "채이다"
+     ],
+     "explain": "Quy luật cuộc sống → -는 법이다."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "겨울이 가면 봄이 오는 법이다.",
+      "어제 민수가 늦게 오는 법이다.",
+      "겨울이 가면 봄이 왔는 법이다.",
+      "지금 비가 오는 법이니까 우산을 쓰세요."
+     ],
+     "explain": "Chỉ dùng cho quy luật chung, không dùng cho sự việc cụ thể một lần."
+    },
+    {
+     "q": "Nghĩa của \"급할수록 실수가 많아지는 법이다.\"",
+     "options": [
+      "Càng vội càng dễ mắc lỗi, đó là lẽ thường.",
+      "Vội nên tôi đã mắc nhiều lỗi.",
+      "Dù vội cũng không được mắc lỗi.",
+      "Mắc nhiều lỗi nên phải làm gấp."
+     ],
+     "explain": "-는 법이다 = lẽ thường là."
+    }
+   ]
+  },
+  {
+   "pattern": "A/V -듯(이)",
+   "title": "như, như thể…",
+   "note": [
+    "So sánh vế sau giống như vế trước. Động từ, tính từ + 듯(이); quá khứ: -았/었듯이 (앞에서 말했듯이).",
+    "Rất hay gặp trong quán ngữ: 비 오듯이 (땀이 흐르다), 물 쓰듯이 (돈을 쓰다), 불 보듯 뻔하다, 눈 녹듯이 (사라지다).",
+    "Danh từ dùng N처럼 (TC3 Bài 7) hoặc N이듯이."
+   ],
+   "examples": [
+    [
+     "긴장해서 땀이 비 오듯이 흘렀어요.",
+     "Tôi căng thẳng, mồ hôi chảy như mưa."
+    ],
+    [
+     "사람마다 얼굴이 다르듯이 생각도 다르다.",
+     "Mỗi người một khuôn mặt khác nhau, suy nghĩ cũng khác nhau như vậy."
+    ],
+    [
+     "그는 돈을 물 쓰듯 쓴다.",
+     "Anh ta tiêu tiền như nước."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "앞에서 ___ 속담에는 조상들의 지혜가 담겨 있습니다.",
+     "options": [
+      "말했듯이",
+      "말하더라면",
+      "말하느라고",
+      "말할까 봐"
+     ],
+     "explain": "“Như đã nói ở trên” → 말했듯이."
+    },
+    {
+     "q": "화해하고 나니 미움이 눈 ___ 사라졌다.",
+     "options": [
+      "녹듯이",
+      "녹아서",
+      "녹다가",
+      "녹으러"
+     ],
+     "explain": "Quán ngữ 눈 녹듯이 사라지다: tan biến như tuyết tan."
+    },
+    {
+     "q": "그렇게 놀기만 하면 시험에 떨어질 것이 불 ___ 뻔하다.",
+     "options": [
+      "보듯",
+      "보니",
+      "보자",
+      "보다"
+     ],
+     "explain": "Quán ngữ 불 보듯 뻔하다: rõ như ban ngày."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "부모가 자식을 사랑하듯이 선생님도 학생을 아낀다.",
+      "부모가 자식을 사랑하는듯이로 선생님도 학생을 아낀다.",
+      "부모가 자식을 사랑할듯이는 선생님도 학생을 아낀다.",
+      "부모가 자식을 사랑해듯이 선생님도 학생을 아낀다."
+     ],
+     "explain": "-듯이 gắn vào thân từ: 사랑하듯이."
+    },
+    {
+     "q": "Nghĩa của \"아이가 자기 집에 온 듯이 편하게 앉아 있다.\"",
+     "options": [
+      "Đứa bé ngồi thoải mái như thể về nhà mình.",
+      "Đứa bé về nhà rồi mới ngồi nghỉ.",
+      "Đứa bé muốn về nhà vì không thoải mái.",
+      "Đứa bé ngồi chờ người nhà đến."
+     ],
+     "explain": "-(으)ㄴ 듯이 = như thể đã…"
+    }
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "q": "어머니는 ___ 음식을 한번 하면 온 동네 사람이 먹을 만큼 하세요.",
+   "options": [
+    "손이 커서",
+    "어깨가 무거워서",
+    "귀가 얇아서",
+    "입이 무거워서"
+   ],
+   "explain": "Làm gì cũng nhiều, hào phóng → 손이 크다."
+  },
+  {
+   "q": "내일이 마감인데 아직 시작도 안 했어? 완전히 ___.",
+   "options": [
+    "발등에 불이 떨어졌구나",
+    "두 발 뻗고 자는구나",
+    "눈길을 끄는구나",
+    "발품을 팔았구나"
+   ],
+   "explain": "Gấp lắm rồi → 발등에 불이 떨어지다."
+  },
+  {
+   "q": "만 원짜리 물건을 샀는데 배송비가 이만 원이라니 “___”는 말이 맞네요.",
+   "options": [
+    "배보다 배꼽이 더 크다",
+    "시작이 반이다",
+    "고생 끝에 낙이 온다",
+    "비 온 뒤에 땅이 굳어진다"
+   ],
+   "explain": "Phí giao còn đắt hơn hàng → 배보다 배꼽이 더 크다."
+  },
+  {
+   "q": "지금 막 민호 이야기를 하고 있었는데 저기 오네. “___”더니!",
+   "options": [
+    "호랑이도 제 말 하면 온다",
+    "말이 씨가 된다",
+    "시작이 반이다",
+    "고생 끝에 낙이 온다"
+   ],
+   "explain": "Vừa nhắc đã đến → 호랑이도 제 말 하면 온다."
+  },
+  {
+   "q": "드디어 시험이 다 끝났으니 오늘 밤은 ___ 수 있겠다.",
+   "options": [
+    "두 발 뻗고 잘",
+    "가슴을 칠",
+    "발품을 팔",
+    "어깨가 무거울"
+   ],
+   "explain": "Yên tâm ngủ ngon → 두 발 뻗고 자다."
+  },
+  {
+   "q": "싸고 좋은 집을 구하려고 한 달 동안 ___.",
+   "options": [
+    "발품을 팔았다",
+    "눈길을 끌었다",
+    "손이 컸다",
+    "가슴을 쳤다"
+   ],
+   "explain": "Đi khắp nơi tìm → 발품을 팔다."
+  },
+  {
+   "q": "외국 속담을 글자 그대로 ___ 뜻이 통하지 않을 때가 많다.",
+   "options": [
+    "직역하면",
+    "경계하면",
+    "꺼리면",
+    "부풀리면"
+   ],
+   "explain": "Dịch sát chữ → 직역하다."
+  },
+  {
+   "q": "주말에 등산을 갔다가 약초까지 캐 왔으니 ___네요.",
+   "options": [
+    "꿩 먹고 알 먹기",
+    "그림의 떡이 되겠",
+    "우물 안 개구리",
+    "누워서 떡 먹기"
+   ],
+   "explain": "Một công đôi việc → 꿩 먹고 알 먹기."
+  },
+  {
+   "q": "인터넷에서 작은 사건이 사실보다 크게 ___ 퍼지는 경우가 있다.",
+   "options": [
+    "부풀려져서",
+    "직역되어서",
+    "함축되어서",
+    "무방해서"
+   ],
+   "explain": "Bị thổi phồng → 부풀려지다."
+  }
+ ],
+ "listening": [
+  {
+   "listen": "가: 한국어 공부를 언제 다 하죠? 끝이 안 보여요. 나: 천 리 길도 한 걸음부터라고 하루에 열 단어씩만 외워 보세요.",
+   "q": "Người thứ hai khuyên gì?",
+   "options": [
+    "Học mỗi ngày mười từ",
+    "Đi bộ đường dài",
+    "Nghỉ học một thời gian",
+    "Học dồn cuối tuần"
+   ],
+   "explain": "하루에 열 단어씩만 외워 보세요."
+  },
+  {
+   "listen": "가: 저 사람은 월급을 받자마자 다 써 버린대요. 나: 네, 돈을 물 쓰듯이 쓰더라고요.",
+   "q": "Người được nhắc đến là người thế nào?",
+   "options": [
+    "Tiêu tiền như nước",
+    "Rất tiết kiệm nước",
+    "Lương rất cao",
+    "Hay cho vay tiền"
+   ],
+   "explain": "돈을 물 쓰듯이 쓰더라고요."
+  },
+  {
+   "listen": "가: 발표하다가 말이 막혀서 너무 창피했어요. 나: 원숭이도 나무에서 떨어질 때가 있다고 하잖아요. 누구나 실수하는 법이에요.",
+   "q": "Người thứ hai muốn nói gì?",
+   "options": [
+    "Ai cũng có lúc mắc lỗi",
+    "Nên tập phát biểu nhiều hơn",
+    "Đừng phát biểu nữa",
+    "Thuyết trình rất dễ"
+   ],
+   "explain": "누구나 실수하는 법이에요."
+  },
+  {
+   "listen": "가: 이번 대회 주장을 맡았다면서요? 나: 네, 어깨가 무겁네요. 최선을 다해야죠.",
+   "q": "Người thứ hai cảm thấy thế nào?",
+   "options": [
+    "Thấy trách nhiệm nặng nề",
+    "Bị đau vai",
+    "Muốn từ chối",
+    "Thấy nhẹ nhõm"
+   ],
+   "explain": "어깨가 무겁다 = cảm thấy trách nhiệm nặng nề."
+  },
+  {
+   "listen": "가: 저 차 정말 멋있죠? 나: 멋있긴 한데 저한테는 그림의 떡이에요.",
+   "q": "Người thứ hai nghĩ gì về chiếc xe?",
+   "options": [
+    "Thích nhưng không mua nổi",
+    "Sẽ mua ngay",
+    "Thấy không đẹp",
+    "Thích ăn bánh hơn"
+   ],
+   "explain": "그림의 떡 = thứ thấy được mà không có được."
+  }
+ ],
+ "reading": {
+  "passage": "속담에는 오랜 세월 동안 쌓인 조상들의 지혜가 담겨 있다. 한국 속담 중에는 말에 관한 것이 특히 많다. “말 한마디에 천 냥 빚도 갚는다”는 말을 잘하면 어려운 일도 해결할 수 있다는 뜻이고, “발 없는 말이 천 리 간다”는 소문이 빨리 퍼지니 말을 조심하라는 뜻이다. 재미있는 것은 다른 나라에도 비슷한 속담이 있다는 점이다. 베트남에는 “벽에도 귀가 있다”는 뜻의 속담이 있는데, 이것은 한국의 “낮말은 새가 듣고 밤말은 쥐가 듣는다”와 통한다. 언어와 문화가 달라도 사람이 살아가면서 느끼는 것은 비슷한 법이다.",
+  "passageVi": "Tục ngữ chứa đựng trí tuệ của tổ tiên tích lũy qua năm tháng dài. Trong tục ngữ Hàn, câu nói về lời ăn tiếng nói đặc biệt nhiều. “Một lời nói trả được món nợ nghìn lạng” nghĩa là khéo nói thì việc khó cũng giải quyết được, còn “Lời không chân đi ngàn dặm” nghĩa là tin đồn lan nhanh nên hãy cẩn thận lời nói. Điều thú vị là nước khác cũng có câu tương tự. Việt Nam có câu nghĩa là “Tường cũng có tai” (tai vách mạch rừng), tương đồng với câu “Lời ban ngày chim nghe, lời ban đêm chuột nghe” của Hàn Quốc. Ngôn ngữ và văn hóa có khác, nhưng điều con người cảm nhận khi sống vốn dĩ giống nhau.",
+  "questions": [
+   {
+    "q": "“발 없는 말이 천 리 간다” khuyên điều gì?",
+    "options": [
+     "Cẩn thận lời nói vì tin đồn lan nhanh",
+     "Phải đi nhiều nơi để học hỏi",
+     "Nói khéo thì trả được nợ",
+     "Nên nuôi ngựa để đi xa"
+    ],
+    "explain": "소문이 빨리 퍼지니 말을 조심하라는 뜻이다."
+   },
+   {
+    "q": "Ý chính của bài là gì?",
+    "options": [
+     "Tục ngữ các nước có nhiều điểm tương đồng",
+     "Tục ngữ Hàn Quốc khó dịch hơn",
+     "Tục ngữ ngày nay ít được dùng",
+     "Mỗi nước có tục ngữ hoàn toàn khác"
+    ],
+    "explain": "언어와 문화가 달라도 사람이 살아가면서 느끼는 것은 비슷한 법이다."
+   }
+  ]
+ },
+ "writing": {
+  "samples": [
+   [
+    "시작이 반이라고 일단 시작했으니 벌써 반은 온 거예요.",
+    "Người ta nói bắt đầu là xong một nửa, bạn đã bắt đầu tức là đi được nửa đường rồi."
+   ],
+   [
+    "누구나 처음에는 어렵게 느끼는 법이에요.",
+    "Ai lúc đầu cũng thấy khó, lẽ thường là vậy."
+   ],
+   [
+    "비 온 뒤에 땅이 굳어지듯이 지금의 어려움이 나중에 힘이 될 거예요.",
+    "Như sau mưa đất cứng lại, khó khăn bây giờ sau này sẽ thành sức mạnh."
+   ],
+   [
+    "너무 서두르지 말고 하루에 조금씩 해 보세요.",
+    "Đừng vội quá, hãy làm mỗi ngày một chút."
+   ]
+  ],
+  "prompt": "Viết 4 câu khuyên một người bạn đang nản lòng, có trích ít nhất một câu tục ngữ. Dùng -다고/(이)라고, -는 법이다 và -듯(이).",
+  "tips": "Tục ngữ kết thúc bằng danh từ + 이다 → (이)라고 (시작이 반이라고); kết thúc bằng động từ → -ㄴ/는다고 (땅이 굳어진다고). -는 법이다 an ủi rất hợp vì nêu lẽ thường."
+ },
+ "topik": [
+  {
+   "type": "blank",
+   "q": "돌다리도 두들겨 보고 (    ) 계약서는 꼼꼼히 읽어야 합니다.",
+   "options": [
+    "건너라고",
+    "건너자고",
+    "건너냐고",
+    "건너더니"
+   ],
+   "explain": "Tục ngữ ở dạng mệnh lệnh (건너라) → 건너라고."
+  },
+  {
+   "type": "blank",
+   "q": "열심히 노력하면 언젠가 좋은 결과가 (    ).",
+   "options": [
+    "나오는 법이다",
+    "나올 뻔했다",
+    "나온 척한다",
+    "나오고 말았다"
+   ],
+   "explain": "Lẽ thường → -는 법이다."
+  },
+  {
+   "type": "blank",
+   "q": "어제 (    ) 내일은 수업이 없습니다.",
+   "options": [
+    "말씀드렸듯이",
+    "말씀드리든지",
+    "말씀드리려면",
+    "말씀드릴수록"
+   ],
+   "explain": "“Như tôi đã nói hôm qua” → -았/었듯이."
+  },
+  {
+   "type": "similar",
+   "q": "욕심이 많으면 친구를 __잃는 법이다__.",
+   "options": [
+    "잃게 마련이다",
+    "잃을 뻔했다",
+    "잃은 셈이다",
+    "잃을 만하다"
+   ],
+   "explain": "-는 법이다 ≈ -게 마련이다 (lẽ thường, tất yếu)."
+  },
+  {
+   "type": "similar",
+   "q": "민수는 이웃에 어려운 일이 생기면 항상 __발 벗고 나선다__.",
+   "options": [
+    "적극적으로 돕는다",
+    "신발을 벗고 들어간다",
+    "먼저 자리를 피한다",
+    "걱정만 하고 있다"
+   ],
+   "explain": "발 벗고 나서다 = nhiệt tình đứng ra giúp."
+  },
+  {
+   "type": "notice",
+   "passage": "🗣️ 외국인 속담 말하기 대회\n· 참가 자격: 한국에 사는 외국인 누구나\n· 방법: 속담 하나를 골라 관련된 경험을 3분 안에 발표\n· 예선: 5월 3일까지 영상 제출\n· 본선: 5월 20일(토) 14시, 시민회관\n· 상금: 1등 50만 원, 참가자 모두 기념품 증정",
+   "passageVi": "Cuộc thi nói về tục ngữ dành cho người nước ngoài. Điều kiện: bất kỳ người nước ngoài nào sống ở Hàn Quốc. Cách thi: chọn một câu tục ngữ, trình bày trải nghiệm liên quan trong 3 phút. Vòng loại: nộp video đến hết 3/5. Chung kết: 14 giờ thứ Bảy 20/5 tại nhà văn hóa. Giải thưởng: giải nhất 500.000 won, mọi người tham gia đều có quà lưu niệm.",
+   "q": "이 글의 내용과 같은 것을 고르십시오.",
+   "options": [
+    "예선에 참가하려면 영상을 보내야 한다.",
+    "속담을 세 개 골라 발표해야 한다.",
+    "기념품은 1등만 받을 수 있다.",
+    "외국에 사는 사람도 참가할 수 있다."
+   ],
+   "explain": "예선: 5월 3일까지 영상 제출."
+  },
+  {
+   "type": "order",
+   "passage": "(가) 이 말을 들은 나는 다시 용기를 내서 공부를 시작했다.\n(나) 지난 시험에서 떨어진 후 나는 한동안 책을 펴지 않았다.\n(다) 그런 나에게 할머니께서 “비 온 뒤에 땅이 굳어진다”고 말씀해 주셨다.\n(라) 그리고 마침내 올해 시험에 합격할 수 있었다.",
+   "passageVi": "(나) Sau khi trượt kỳ thi trước, suốt một thời gian tôi không mở sách. (다) Thấy tôi như vậy, bà nói với tôi rằng “Sau mưa đất sẽ cứng lại”. (가) Nghe câu đó, tôi lại lấy can đảm bắt đầu học. (라) Và cuối cùng năm nay tôi đã thi đỗ.",
+   "q": "다음을 순서대로 맞게 배열한 것을 고르십시오.",
+   "options": [
+    "(나)-(다)-(가)-(라)",
+    "(나)-(가)-(다)-(라)",
+    "(다)-(나)-(라)-(가)",
+    "(가)-(나)-(다)-(라)"
+   ],
+   "explain": "(나) trượt, bỏ bê → (다) 그런 나에게 → (가) 이 말을 들은 나는 → (라) 마침내 đỗ."
+  },
+  {
+   "type": "main",
+   "passage": "외국어를 배울 때 단어와 문법만 공부하는 사람이 많다. 그러나 속담이나 관용표현을 모르면 말의 진짜 뜻을 놓치기 쉽다. “손이 크다”를 손의 크기로만 이해한다면 대화가 이어지지 않을 것이다. 속담과 관용표현을 함께 익혀야 그 나라 사람들의 생각까지 이해할 수 있다.",
+   "passageVi": "Khi học ngoại ngữ, nhiều người chỉ học từ và ngữ pháp. Nhưng nếu không biết tục ngữ hay quán ngữ thì dễ bỏ lỡ ý thật của lời nói. Nếu chỉ hiểu “손이 크다” là bàn tay to thì cuộc trò chuyện sẽ không tiếp tục được. Phải học cả tục ngữ và quán ngữ thì mới hiểu được đến suy nghĩ của người nước đó.",
+   "q": "다음 글의 중심 생각으로 알맞은 것을 고르십시오.",
+   "options": [
+    "외국어를 배울 때 속담과 관용표현도 익혀야 한다.",
+    "외국어는 단어를 많이 외우는 것이 가장 중요하다.",
+    "속담은 뜻이 어려워서 나중에 배워도 된다.",
+    "대화할 때는 관용표현을 쓰지 않는 것이 좋다."
+   ],
+   "explain": "Ý chính ở câu cuối: 속담과 관용표현을 함께 익혀야."
+  },
+  {
+   "type": "dialog",
+   "lines": [
+    [
+     "여자",
+     "이사 준비는 다 됐어요?"
+    ],
+    [
+     "남자",
+     "아니요, 내일모레가 이사인데 짐을 하나도 못 쌌어요. 발등에 불이 떨어졌어요."
+    ],
+    [
+     "여자",
+     "어머, 그럼 제가 내일 퇴근하고 가서 도와줄게요."
+    ],
+    [
+     "남자",
+     "정말요? 바쁘실 텐데 미안해서 어떡하죠?"
+    ]
+   ],
+   "linesVi": "Nữ: Chuẩn bị chuyển nhà xong cả chưa? Nam: Chưa, ngày kia chuyển rồi mà tôi chưa gói được món nào. Nước đến chân rồi. Nữ: Ôi, vậy mai tan làm tôi sang giúp nhé. Nam: Thật ạ? Chắc chị bận mà, ngại quá.",
+   "q": "들은 내용과 같은 것을 고르십시오.",
+   "options": [
+    "남자는 아직 이삿짐을 싸지 못했다.",
+    "남자는 내일 이사를 한다.",
+    "여자는 오늘 짐을 싸러 간다.",
+    "여자는 바빠서 도울 수 없다."
+   ],
+   "explain": "짐을 하나도 못 쌌어요."
+  },
+  {
+   "type": "dialog",
+   "lines": [
+    [
+     "남자",
+     "이 문장에서 “눈길을 끌다”가 무슨 뜻이에요? 길이 나오는데 이해가 안 돼요."
+    ],
+    [
+     "여자",
+     "길이 아니라 사람들의 관심을 받는다는 뜻이에요."
+    ],
+    [
+     "남자",
+     "아, 그렇구나. 이런 표현은 어디서 찾아볼 수 있어요?"
+    ],
+    [
+     "여자",
+     "국어사전에 다 나와 있어요. 제 휴대전화로 지금 같이 찾아볼까요?"
+    ],
+    [
+     "남자",
+     "네, 좋아요. 여기 다른 표현도 몇 개 있거든요."
+    ]
+   ],
+   "linesVi": "Nam: Trong câu này “눈길을 끌다” nghĩa là gì vậy? Có chữ “đường” mà tôi không hiểu. Nữ: Không phải con đường đâu, nghĩa là được mọi người chú ý. Nam: À ra vậy. Những cách nói thế này tra ở đâu được ạ? Nữ: Trong từ điển tiếng Hàn có hết. Mình cùng tra bằng điện thoại của tôi luôn nhé? Nam: Vâng, hay quá. Ở đây còn mấy cách nói khác nữa.",
+   "q": "두 사람이 이어서 할 행동으로 알맞은 것을 고르십시오.",
+   "options": [
+    "휴대전화로 표현의 뜻을 찾는다.",
+    "서점에 가서 사전을 산다.",
+    "선생님께 전화로 물어본다.",
+    "새로운 문장을 써 본다."
+   ],
+   "explain": "지금 같이 찾아볼까요? - 네, 좋아요."
+  }
+ ],
+ "fillWriting": [
+  {
+   "text": "제목: 속담 책을 빌려주세요\n한국 속담에 대해 발표를 준비하고 있는 학생입니다. 도서관에 책이 없어서 이 게시판에 글을 ( ㉠ ). 속담을 쉽게 설명한 책을 가지고 계신 분은 저에게 며칠만 ( ㉡ ). 깨끗하게 보고 돌려드리겠습니다.",
+   "textVi": "Tiêu đề: Xin cho mượn sách tục ngữ. Tôi là sinh viên đang chuẩn bị bài thuyết trình về tục ngữ Hàn. Thư viện không có sách nên tôi ( ㉠ ) trên bảng tin này. Ai có sách giải thích tục ngữ dễ hiểu xin ( ㉡ ) cho tôi vài hôm. Tôi sẽ giữ sạch sẽ và trả lại.",
+   "blanks": [
+    {
+     "mark": "㉠",
+     "answers": [
+      "올립니다",
+      "쓰게 되었습니다"
+     ]
+    },
+    {
+     "mark": "㉡",
+     "answers": [
+      "빌려주시면 감사하겠습니다",
+      "빌려주시기 바랍니다"
+     ]
+    }
+   ],
+   "tips": "㉠ 글을 올리다 (đăng bài). ㉡ lời nhờ vả lịch sự: -아/어 주시면 감사하겠습니다."
+  },
+  {
+   "text": "말은 한번 하면 다시 주워 담을 수 없다. 그래서 말을 하기 전에 상대방이 어떻게 받아들일지 한 번 더 ( ㉠ ). 특히 화가 났을 때 한 말은 상대방에게 큰 상처를 ( ㉡ ). 좋은 말은 좋은 관계를 만들고, 나쁜 말은 오랜 관계도 무너뜨린다.",
+   "textVi": "Lời đã nói ra thì không nhặt lại được. Vì vậy trước khi nói cần ( ㉠ ) thêm một lần xem người nghe sẽ đón nhận thế nào. Đặc biệt lời nói lúc nóng giận ( ㉡ ) vết thương lớn cho đối phương. Lời hay tạo quan hệ tốt, lời xấu làm đổ vỡ cả mối quan hệ lâu năm.",
+   "blanks": [
+    {
+     "mark": "㉠",
+     "answers": [
+      "생각해야 한다",
+      "생각해 봐야 한다"
+     ]
+    },
+    {
+     "mark": "㉡",
+     "answers": [
+      "줄 수 있다",
+      "주기 쉽다"
+     ]
+    }
+   ],
+   "tips": "㉠ -(으)ㄹ지 + 생각하다; 그래서 → nêu việc nên làm. ㉡ kết hợp 상처를 주다 + khả năng -(으)ㄹ 수 있다."
+  }
+ ]
+}

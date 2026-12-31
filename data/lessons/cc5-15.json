@@ -1,0 +1,856 @@
+{
+ "id": "cc5-15",
+ "title": "Du học Hàn Quốc",
+ "ko": "한국 유학",
+ "goal": "Chuẩn bị hồ sơ, đăng ký học và sống đời sinh viên ở Hàn Quốc; dùng “nếu… thì hãy…”, “làm được (sau bao cố gắng)” và “nào là… hay…”.",
+ "vocab": [
+  {
+   "group": "Tuyển sinh",
+   "words": [
+    [
+     "정원 외 모집",
+     "tuyển sinh ngoài chỉ tiêu"
+    ],
+    [
+     "서류 심사",
+     "xét hồ sơ"
+    ],
+    [
+     "원서 접수",
+     "nhận đơn dự tuyển"
+    ],
+    [
+     "필기시험",
+     "thi viết"
+    ],
+    [
+     "학사 일정",
+     "lịch học vụ của trường"
+    ],
+    [
+     "경쟁률",
+     "tỉ lệ chọi"
+    ],
+    [
+     "최종 학력",
+     "trình độ học vấn cao nhất"
+    ],
+    [
+     "신입학",
+     "nhập học năm đầu"
+    ],
+    [
+     "편입학",
+     "nhập học chuyển tiếp"
+    ],
+    [
+     "재직 증명서",
+     "giấy xác nhận đang làm việc"
+    ],
+    [
+     "원본",
+     "bản gốc"
+    ],
+    [
+     "납부하다",
+     "nộp (tiền)"
+    ]
+   ]
+  },
+  {
+   "group": "Học tập",
+   "words": [
+    [
+     "수강 신청",
+     "đăng ký môn học"
+    ],
+    [
+     "전공과목",
+     "môn chuyên ngành"
+    ],
+    [
+     "교양 과목",
+     "môn đại cương"
+    ],
+    [
+     "필수",
+     "bắt buộc"
+    ],
+    [
+     "선택 과목",
+     "môn tự chọn"
+    ],
+    [
+     "선수 과목",
+     "môn tiên quyết"
+    ],
+    [
+     "강의 계획서",
+     "đề cương môn học"
+    ],
+    [
+     "폐강",
+     "hủy lớp (do ít người)"
+    ],
+    [
+     "보강",
+     "học bù"
+    ],
+    [
+     "재수강",
+     "học lại môn"
+    ],
+    [
+     "강의 평가",
+     "đánh giá giảng viên, môn học"
+    ],
+    [
+     "학점을 따다",
+     "lấy được tín chỉ"
+    ],
+    [
+     "답사",
+     "đi thực địa"
+    ],
+    [
+     "실습",
+     "thực tập, thực hành"
+    ]
+   ]
+  },
+  {
+   "group": "Nơi trong trường, sau tốt nghiệp",
+   "words": [
+    [
+     "교무처",
+     "phòng đào tạo"
+    ],
+    [
+     "입학처",
+     "phòng tuyển sinh"
+    ],
+    [
+     "학생처",
+     "phòng công tác sinh viên"
+    ],
+    [
+     "진출하다",
+     "bước vào (lĩnh vực, thị trường)"
+    ],
+    [
+     "종사하다",
+     "làm việc trong (ngành)"
+    ],
+    [
+     "전념하다",
+     "chuyên tâm vào một việc"
+    ],
+    [
+     "수료하다",
+     "hoàn thành khóa học"
+    ]
+   ]
+  },
+  {
+   "group": "Từ mới trong bài",
+   "words": [
+    [
+     "연체료",
+     "phí trả muộn"
+    ],
+    [
+     "반환하다",
+     "hoàn trả"
+    ],
+    [
+     "변상하다",
+     "bồi thường"
+    ],
+    [
+     "자발적",
+     "tự nguyện, tự giác"
+    ],
+    [
+     "체계적",
+     "có hệ thống"
+    ],
+    [
+     "커리큘럼",
+     "chương trình học"
+    ],
+    [
+     "짜임새",
+     "kết cấu, sự chặt chẽ"
+    ],
+    [
+     "발휘하다",
+     "phát huy"
+    ],
+    [
+     "좌우하다",
+     "chi phối, quyết định"
+    ],
+    [
+     "불리하다",
+     "bất lợi"
+    ],
+    [
+     "현혹되다",
+     "bị mê hoặc, bị lôi kéo"
+    ],
+    [
+     "호평",
+     "lời khen, đánh giá tốt"
+    ],
+    [
+     "융합",
+     "sự dung hợp, kết hợp liên ngành"
+    ],
+    [
+     "잦다",
+     "thường xuyên, hay xảy ra"
+    ],
+    [
+     "상의하다",
+     "bàn bạc, tham khảo ý kiến"
+    ],
+    [
+     "학사 경고",
+     "cảnh cáo học vụ"
+    ],
+    [
+     "휴학하다",
+     "nghỉ học tạm thời, bảo lưu"
+    ]
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "pattern": "A/V -거든 (조건)",
+   "title": "nếu… thì (hãy)…",
+   "note": [
+    "Điều kiện cho lời dặn, nhờ, rủ, hứa ở vế sau: 한국에 도착하거든 연락해. Vế sau là mệnh lệnh, rủ rê, ý định hoặc -(으)ㄹ게요.",
+    "Khác -거든(요) ở cuối câu (TC3 Bài 14) dùng để giải thích lý do.",
+    "Khác -(으)면: -거든 không dùng cho quy luật chung (봄이 오거든 꽃이 핀다 ✗ → 봄이 오면 꽃이 핀다)."
+   ],
+   "examples": [
+    [
+     "모르는 것이 있거든 언제든지 물어보세요.",
+     "Nếu có gì không biết thì cứ hỏi bất cứ lúc nào nhé."
+    ],
+    [
+     "합격 소식을 듣거든 바로 알려 줘.",
+     "Nếu nghe tin đỗ thì báo tớ ngay nhé."
+    ],
+    [
+     "몸이 안 좋거든 오늘은 쉬어라.",
+     "Nếu không khỏe thì hôm nay nghỉ đi."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "서울에 ___ 꼭 전화해.",
+     "options": [
+      "도착하거든",
+      "도착하더니",
+      "도착해서야",
+      "도착하는데도"
+     ],
+     "explain": "Điều kiện + lời dặn → -거든."
+    },
+    {
+     "q": "시간이 없거든 다음에 ___.",
+     "options": [
+      "만나자",
+      "만났다",
+      "만나는 법이다",
+      "만난 셈이다"
+     ],
+     "explain": "Vế sau của -거든 là rủ rê, mệnh lệnh, ý định → 만나자."
+    },
+    {
+     "q": "강의가 너무 ___ 교수님과 상의해 보세요.",
+     "options": [
+      "어렵거든",
+      "어려운 채로",
+      "어렵기가 무섭게",
+      "어려운 만큼도"
+     ],
+     "explain": "Điều kiện + lời khuyên → 어렵거든."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "민수를 만나거든 이 책을 전해 주세요.",
+      "물이 100도가 되거든 끓는다.",
+      "봄이 오거든 꽃이 핀다.",
+      "어제 민수를 만나거든 이 책을 전했다."
+     ],
+     "explain": "-거든 đi với mệnh lệnh, nhờ vả; quy luật chung và quá khứ phải dùng -(으)면, -아/어서."
+    },
+    {
+     "q": "Nghĩa của \"먹기 싫거든 먹지 마.\"",
+     "options": [
+      "Nếu không muốn ăn thì đừng ăn.",
+      "Vì không muốn ăn nên tôi không ăn.",
+      "Dù không muốn ăn cũng phải ăn.",
+      "Ăn xong rồi thì đừng nói là không thích."
+     ],
+     "explain": "-거든 = nếu… thì hãy/đừng…"
+    }
+   ]
+  },
+  {
+   "pattern": "V -아/어 내다",
+   "title": "làm được (đến cùng, sau bao cố gắng)",
+   "note": [
+    "Nhấn mạnh việc đã hoàn thành nhờ nỗ lực, vượt khó: 이겨 내다, 참아 내다, 찾아내다, 해내다.",
+    "Một số từ đã thành từ ghép viết liền: 해내다, 찾아내다, 알아내다, 밝혀내다.",
+    "Khác -아/어 버리다 (Bài 10) nhấn vào sự kết thúc, không còn gì; -아/어 내다 nhấn vào thành quả."
+   ],
+   "examples": [
+    [
+     "그는 어려운 유학 생활을 잘 견뎌 냈다.",
+     "Anh ấy đã chịu đựng vượt qua cuộc sống du học vất vả."
+    ],
+    [
+     "며칠 동안 고민한 끝에 답을 찾아냈어요.",
+     "Sau mấy ngày trăn trở tôi đã tìm ra đáp án."
+    ],
+    [
+     "힘들겠지만 너라면 꼭 해낼 수 있을 거야.",
+     "Chắc sẽ vất vả nhưng là cậu thì nhất định làm được."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "많은 어려움을 ___ 마침내 졸업했다.",
+     "options": [
+      "이겨 내고",
+      "이겨 버릴걸",
+      "이기거든",
+      "이기라든가"
+     ],
+     "explain": "Vượt qua khó khăn → 이겨 내다."
+    },
+    {
+     "q": "경찰은 결국 사고의 원인을 ___.",
+     "options": [
+      "밝혀냈다",
+      "밝힐 뻔했다",
+      "밝히는 척했다",
+      "밝히기 싫었다"
+     ],
+     "explain": "Sau nỗ lực đã làm rõ → 밝혀내다."
+    },
+    {
+     "q": "마라톤을 처음 뛰었는데 끝까지 달려 ___.",
+     "options": [
+      "냈어요",
+      "봤을걸요",
+      "뒀어요",
+      "놓았어요"
+     ],
+     "explain": "Chạy được đến cùng → 달려 내다."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "아픈 것을 끝까지 참아 냈다.",
+      "아픈 것을 끝까지 참고 냈다.",
+      "아픈 것을 끝까지 참은 냈다.",
+      "아픈 것을 끝까지 참으러 냈다."
+     ],
+     "explain": "V-아/어 내다: 참다 → 참아 냈다."
+    },
+    {
+     "q": "Nghĩa của \"그 학생은 혼자 힘으로 논문을 써 냈다.\"",
+     "options": [
+      "Bạn ấy đã tự sức mình viết xong luận văn.",
+      "Bạn ấy định viết luận văn một mình.",
+      "Bạn ấy bỏ dở luận văn.",
+      "Bạn ấy nhờ người viết hộ luận văn."
+     ],
+     "explain": "-아/어 내다 = hoàn thành được nhờ cố gắng."
+    }
+   ]
+  },
+  {
+   "pattern": "N(이)라든가 N(이)라든가",
+   "title": "nào là… hay…, chẳng hạn như…",
+   "note": [
+    "Nêu vài ví dụ trong nhiều thứ cùng loại. Danh từ có 받침 + 이라든가, không 받침 + 라든가.",
+    "Động từ, tính từ: V-ㄴ/는다든가, A-다든가 (운동을 한다든가 책을 읽는다든가). Hay kết bằng 하다, 같은 것.",
+    "Gần nghĩa (이)나, (이)며 (Bài 6) nhưng (이)라든가 mang ý “ví dụ như”."
+   ],
+   "examples": [
+    [
+     "졸업 증명서라든가 성적 증명서라든가 필요한 서류가 많다.",
+     "Nào bằng tốt nghiệp, nào bảng điểm, nhiều giấy tờ cần có lắm."
+    ],
+    [
+     "심심할 때는 영화를 본다든가 산책을 한다든가 해요.",
+     "Khi buồn chán tôi xem phim hoặc đi dạo chẳng hạn."
+    ],
+    [
+     "김치라든가 불고기 같은 한국 음식을 좋아해요.",
+     "Tôi thích món Hàn, chẳng hạn như kimchi hay bulgogi."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "볼펜___ 연필이라든가 쓸 것을 가져오세요.",
+     "options": [
+      "이라든가",
+      "라든가",
+      "다든가",
+      "는다든가"
+     ],
+     "explain": "볼펜 có 받침 → 이라든가."
+    },
+    {
+     "q": "스트레스를 받으면 노래를 ___ 친구를 만난다든가 합니다.",
+     "options": [
+      "부른다든가",
+      "부르라든가",
+      "부르다든가",
+      "부름이라든가"
+     ],
+     "explain": "Động từ hiện tại → V-ㄴ/는다든가."
+    },
+    {
+     "q": "버스___ 지하철이라든가 대중교통을 이용하세요.",
+     "options": [
+      "라든가",
+      "이라든가",
+      "다든가",
+      "으라든가"
+     ],
+     "explain": "버스 không có 받침 → 라든가."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "과일이라든가 채소라든가 몸에 좋은 것을 드세요.",
+      "과일라든가 채소이라든가 몸에 좋은 것을 드세요.",
+      "과일다든가 채소다든가 몸에 좋은 것을 드세요.",
+      "과일는다든가 채소는다든가 몸에 좋은 것을 드세요."
+     ],
+     "explain": "Có 받침 + 이라든가, không 받침 + 라든가."
+    },
+    {
+     "q": "Nghĩa của \"주말에는 청소를 한다든가 장을 본다든가 해요.\"",
+     "options": [
+      "Cuối tuần tôi hay làm việc như dọn dẹp hay đi chợ.",
+      "Cuối tuần tôi phải dọn dẹp xong mới đi chợ.",
+      "Cuối tuần tôi không dọn dẹp cũng không đi chợ.",
+      "Cuối tuần nghe nói tôi phải đi chợ."
+     ],
+     "explain": "-ㄴ/는다든가: nêu ví dụ vài hoạt động."
+    }
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "q": "도서관에서 빌린 책을 늦게 내서 ___를 냈어요.",
+   "options": [
+    "연체료",
+    "입학금",
+    "커리큘럼",
+    "원서"
+   ],
+   "explain": "Trả muộn → 연체료를 내다."
+  },
+  {
+   "q": "신청한 학생이 다섯 명밖에 안 돼서 그 수업은 ___되었다.",
+   "options": [
+    "폐강",
+    "보강",
+    "재수강",
+    "실습"
+   ],
+   "explain": "Ít người, hủy lớp → 폐강."
+  },
+  {
+   "q": "지난 학기에 점수가 너무 나빠서 그 과목을 ___하기로 했다.",
+   "options": [
+    "재수강",
+    "폐강",
+    "편입학",
+    "답사"
+   ],
+   "explain": "Học lại môn điểm kém → 재수강."
+  },
+  {
+   "q": "교수님이 다음 주에 학회에 가셔서 토요일에 ___을 한다고 합니다.",
+   "options": [
+    "보강",
+    "폐강",
+    "원본",
+    "호평"
+   ],
+   "explain": "Học bù → 보강."
+  },
+  {
+   "q": "‘한국어 문법 1’은 ‘한국어 문법 2’를 듣기 전에 꼭 들어야 하는 ___이다.",
+   "options": [
+    "선수 과목",
+    "선택 과목",
+    "교양 과목",
+    "강의 평가"
+   ],
+   "explain": "Phải học trước → 선수 과목."
+  },
+  {
+   "q": "과목의 내용과 시험 날짜는 ___에 자세히 나와 있습니다.",
+   "options": [
+    "강의 계획서",
+    "재직 증명서",
+    "합격자 발표",
+    "서류 심사"
+   ],
+   "explain": "Đề cương môn học → 강의 계획서."
+  },
+  {
+   "q": "그는 회사를 그만두고 연구에만 ___ 있다.",
+   "options": [
+    "전념하고",
+    "변상하고",
+    "반환하고",
+    "현혹되고"
+   ],
+   "explain": "Toàn tâm vào nghiên cứu → 전념하다."
+  },
+  {
+   "q": "작은 습관 하나가 인생을 ___ 수도 있다.",
+   "options": [
+    "좌우할",
+    "납부할",
+    "변상할",
+    "진출할"
+   ],
+   "explain": "Quyết định cuộc đời → 좌우하다."
+  },
+  {
+   "q": "이 학교의 유학생 프로그램은 짜임새가 있어서 학생들에게 ___을 받고 있다.",
+   "options": [
+    "호평",
+    "융합",
+    "필수",
+    "원본"
+   ],
+   "explain": "호평을 받다: được khen ngợi."
+  }
+ ],
+ "listening": [
+  {
+   "listen": "가: 다음 주에 한국으로 떠나는구나. 나: 네, 도착하거든 바로 연락드릴게요.",
+   "q": "Người thứ hai hứa gì?",
+   "options": [
+    "Đến nơi sẽ liên lạc ngay",
+    "Tuần sau sẽ về nước",
+    "Sẽ gửi quà",
+    "Sẽ gọi trước khi đi"
+   ],
+   "explain": "도착하거든 바로 연락드릴게요."
+  },
+  {
+   "listen": "가: 논문 쓰느라 고생 많았지? 나: 응, 몇 번이나 포기하고 싶었는데 결국 해냈어.",
+   "q": "Kết quả thế nào?",
+   "options": [
+    "Đã hoàn thành",
+    "Đã bỏ cuộc",
+    "Vẫn đang viết",
+    "Phải nộp muộn"
+   ],
+   "explain": "결국 해냈어 = cuối cùng đã làm được."
+  },
+  {
+   "listen": "가: 한국 대학교에 지원하려면 뭐가 필요해요? 나: 졸업 증명서라든가 성적 증명서라든가 여러 서류가 필요해요.",
+   "q": "Người thứ hai nói cần gì?",
+   "options": [
+    "Bằng tốt nghiệp, bảng điểm và giấy tờ khác",
+    "Chỉ cần hộ chiếu còn hạn",
+    "Phải nộp học phí trước",
+    "Thư giới thiệu của bạn bè"
+   ],
+   "explain": "졸업 증명서라든가 성적 증명서라든가 여러 서류."
+  },
+  {
+   "listen": "가: 수강 신청은 했어요? 나: 네, 그런데 듣고 싶은 전공과목이 벌써 다 차서 교양 과목을 넣었어요.",
+   "q": "Vì sao người thứ hai chọn môn đại cương?",
+   "options": [
+    "Vì môn chuyên ngành đã đủ người",
+    "Vì môn đại cương dễ hơn",
+    "Vì quên giờ đăng ký",
+    "Vì giáo sư khuyên"
+   ],
+   "explain": "듣고 싶은 전공과목이 벌써 다 차서."
+  },
+  {
+   "listen": "가: 유학 생활에서 제일 힘든 게 뭐예요? 나: 말도 말이지만 혼자 다 해결해야 하는 게 외로워요.",
+   "q": "Khó khăn lớn nhất là gì?",
+   "options": [
+    "Cô đơn vì phải tự lo mọi việc",
+    "Đồ ăn không hợp",
+    "Học phí quá đắt",
+    "Không có bạn cùng phòng"
+   ],
+   "explain": "혼자 다 해결해야 하는 게 외로워요."
+  }
+ ],
+ "reading": {
+  "passage": "한국에서 공부하려는 외국인 학생이 해마다 늘고 있다. 유학을 잘 준비하려면 먼저 자신이 무엇을 배우고 싶은지부터 분명히 정해야 한다. 학교의 이름이나 광고에 현혹되지 말고 커리큘럼이라든가 장학 제도라든가 실제로 도움이 되는 정보를 찾아보는 것이 좋다. 전공 수업을 따라가려면 한국어 실력도 충분히 쌓아야 한다. 처음에는 낯선 환경 때문에 힘들게 마련이다. 그럴 때 어려운 일이 있거든 혼자 고민하지 말고 학교의 유학생 상담실을 찾아가 보자. 많은 선배들도 그렇게 도움을 받으며 힘든 시간을 이겨 냈다.",
+  "passageVi": "Số sinh viên nước ngoài muốn học ở Hàn Quốc tăng hằng năm. Muốn chuẩn bị du học tốt, trước hết phải xác định rõ mình muốn học gì. Đừng bị cuốn theo tên trường hay quảng cáo mà nên tìm thông tin thực sự hữu ích như chương trình học hay chế độ học bổng. Để theo kịp giờ chuyên ngành còn phải tích lũy đủ năng lực tiếng Hàn. Lúc đầu ai cũng vất vả vì môi trường lạ. Khi ấy nếu có chuyện khó khăn thì đừng lo nghĩ một mình mà hãy thử tìm đến phòng tư vấn du học sinh của trường. Nhiều anh chị khóa trước cũng nhận được giúp đỡ như vậy và vượt qua quãng thời gian khó khăn.",
+  "questions": [
+   {
+    "q": "Khi chọn trường nên xem điều gì?",
+    "options": [
+     "Chương trình học, học bổng",
+     "Tên trường nổi tiếng",
+     "Quảng cáo hấp dẫn",
+     "Trường gần nhà người quen"
+    ],
+    "explain": "커리큘럼이라든가 장학 제도라든가 실제로 도움이 되는 정보."
+   },
+   {
+    "q": "Gặp khó khăn thì nên làm gì?",
+    "options": [
+     "Đến phòng tư vấn du học sinh",
+     "Tự mình chịu đựng",
+     "Về nước ngay",
+     "Đổi sang trường khác"
+    ],
+    "explain": "혼자 고민하지 말고 학교의 유학생 상담실을 찾아가 보자."
+   }
+  ]
+ },
+ "writing": {
+  "samples": [
+   [
+    "한국에 가거든 먼저 학교 근처의 병원과 은행을 알아 두세요.",
+    "Nếu sang Hàn thì trước tiên hãy tìm hiểu sẵn bệnh viện và ngân hàng gần trường."
+   ],
+   [
+    "여권 사본이라든가 사진이라든가 자주 쓰는 서류는 미리 준비하는 게 좋아요.",
+    "Những giấy tờ hay dùng như bản sao hộ chiếu, ảnh thì nên chuẩn bị trước."
+   ],
+   [
+    "처음 한두 달은 힘들겠지만 그 시간을 견뎌 내면 금방 익숙해질 거예요.",
+    "Một hai tháng đầu chắc vất vả nhưng vượt qua được thì sẽ nhanh quen thôi."
+   ],
+   [
+    "어려운 일이 있거든 언제든지 저한테 연락하세요.",
+    "Nếu có gì khó khăn thì cứ liên lạc với chị bất cứ lúc nào."
+   ]
+  ],
+  "prompt": "Viết 4 câu nhắn cho em khóa dưới sắp đi du học Hàn Quốc. Dùng -거든, -아/어 내다 và (이)라든가.",
+  "tips": "-거든 + lời dặn. V-아/어 내다: vượt qua được (이겨 내다, 견뎌 내다). N(이)라든가: nêu ví dụ. Nhắn cho đàn em dùng -아/어요 là vừa thân vừa lịch sự."
+ },
+ "topik": [
+  {
+   "type": "blank",
+   "q": "궁금한 점이 (    ) 학과 사무실로 문의하십시오.",
+   "options": [
+    "있거든",
+    "있더니",
+    "있느라고",
+    "있기가 무섭게"
+   ],
+   "explain": "Điều kiện + mệnh lệnh → -거든."
+  },
+  {
+   "type": "blank",
+   "q": "그는 다친 다리로 끝까지 뛰어 마침내 완주(    ).",
+   "options": [
+    "해 냈다",
+    "할 뻔했다",
+    "하는 척했다",
+    "할까 했다"
+   ],
+   "explain": "Hoàn thành nhờ nỗ lực → -아/어 내다."
+  },
+  {
+   "type": "blank",
+   "q": "휴일에는 책을 (    ) 음악을 듣는다든가 하면서 쉬어요.",
+   "options": [
+    "읽는다든가",
+    "읽더라도",
+    "읽자마자",
+    "읽느라고"
+   ],
+   "explain": "Nêu ví dụ song song với 듣는다든가 → 읽는다든가."
+  },
+  {
+   "type": "similar",
+   "q": "날씨가 __춥거든__ 창문을 닫으세요.",
+   "options": [
+    "추우면",
+    "추워서",
+    "추운데도",
+    "추울수록"
+   ],
+   "explain": "-거든 (điều kiện) ≈ -(으)면."
+  },
+  {
+   "type": "similar",
+   "q": "여러 번 실패한 끝에 새로운 방법을 __찾아냈다__.",
+   "options": [
+    "발견했다",
+    "잊어버렸다",
+    "포기했다",
+    "물려받았다"
+   ],
+   "explain": "찾아내다 ≈ 발견하다 (tìm ra)."
+  },
+  {
+   "type": "notice",
+   "passage": "🎓 외국인 유학생 신입생 모집\n· 원서 접수: 5월 7일~5월 24일 (온라인)\n· 제출 서류: 졸업 증명서, 성적 증명서, 자기소개서, 한국어능력시험 3급 이상 성적표\n· 전형 방법: 서류 심사 후 온라인 면접\n· 합격자 발표: 6월 28일\n※ 제출한 서류는 돌려드리지 않습니다.",
+   "passageVi": "Tuyển tân sinh viên là du học sinh nước ngoài. Nhận đơn: 7/5–24/5 (trực tuyến). Hồ sơ: bằng tốt nghiệp, bảng điểm, bản tự giới thiệu, kết quả TOPIK cấp 3 trở lên. Cách xét: xét hồ sơ rồi phỏng vấn trực tuyến. Công bố kết quả: 28/6. ※ Hồ sơ đã nộp không trả lại.",
+   "q": "이 글의 내용과 같은 것을 고르십시오.",
+   "options": [
+    "면접은 인터넷으로 본다.",
+    "원서는 학교에 직접 내야 한다.",
+    "한국어 시험 성적은 필요 없다.",
+    "낸 서류는 나중에 돌려받을 수 있다."
+   ],
+   "explain": "서류 심사 후 온라인 면접."
+  },
+  {
+   "type": "order",
+   "passage": "(가) 그래서 기숙사 친구들에게 매일 한국어로 말을 걸기 시작했다.\n(나) 한국에 처음 왔을 때 나는 강의를 거의 알아듣지 못했다.\n(다) 한 학기가 지나자 강의 내용이 조금씩 귀에 들어왔다.\n(라) 책으로만 공부해서 실제로 듣고 말하는 연습이 부족했던 것이다.",
+   "passageVi": "(나) Khi mới đến Hàn Quốc tôi hầu như không nghe hiểu bài giảng. (라) Đó là vì tôi chỉ học qua sách nên thiếu luyện nghe nói thực tế. (가) Vì vậy tôi bắt đầu bắt chuyện bằng tiếng Hàn với bạn cùng ký túc xá mỗi ngày. (다) Qua một học kỳ, nội dung bài giảng dần lọt vào tai tôi.",
+   "q": "다음을 순서대로 맞게 배열한 것을 고르십시오.",
+   "options": [
+    "(나)-(라)-(가)-(다)",
+    "(나)-(가)-(라)-(다)",
+    "(라)-(나)-(다)-(가)",
+    "(나)-(다)-(라)-(가)"
+   ],
+   "explain": "(나) vấn đề → (라) giải thích lý do (-던 것이다) → (가) 그래서 → (다) kết quả sau một học kỳ."
+  },
+  {
+   "type": "main",
+   "passage": "대학에서 좋은 학점을 따는 것도 중요하다. 그러나 졸업한 뒤에 실제로 힘이 되는 것은 여러 사람과 함께 문제를 해결해 본 경험인 경우가 많다. 동아리 활동이나 봉사, 답사와 같은 활동은 교실에서 배울 수 없는 것을 가르쳐 준다. 학점에만 매달리지 말고 다양한 경험을 쌓는 대학 생활을 하기 바란다.",
+   "passageVi": "Ở đại học lấy điểm tốt cũng quan trọng. Nhưng sau khi tốt nghiệp, điều thực sự thành sức mạnh thường là kinh nghiệm cùng nhiều người giải quyết vấn đề. Các hoạt động như câu lạc bộ, tình nguyện, đi thực địa dạy ta điều không học được trong lớp. Mong các bạn đừng chỉ bám vào điểm số mà hãy có đời sinh viên tích lũy nhiều trải nghiệm.",
+   "q": "다음 글의 중심 생각으로 알맞은 것을 고르십시오.",
+   "options": [
+    "대학에서는 다양한 경험을 쌓는 것이 중요하다.",
+    "대학에서는 좋은 학점만 따면 된다.",
+    "동아리 활동은 공부에 방해가 된다.",
+    "졸업하기 전에 취직해야 한다."
+   ],
+   "explain": "Ý chính ở câu cuối: 학점에만 매달리지 말고 다양한 경험을 쌓는."
+  },
+  {
+   "type": "dialog",
+   "lines": [
+    [
+     "여자",
+     "교수님, 다음 학기에 어떤 과목을 들으면 좋을지 모르겠습니다."
+    ],
+    [
+     "남자",
+     "전공 필수 과목은 다 들었어요?"
+    ],
+    [
+     "여자",
+     "하나 남았는데, 그 과목이 어렵다고 해서 걱정입니다."
+    ],
+    [
+     "남자",
+     "어려워도 이번에 듣는 게 좋아요. 그 과목을 들어야 4학년 수업을 들을 수 있거든요."
+    ]
+   ],
+   "linesVi": "Nữ: Thưa thầy, em không biết học kỳ sau nên học môn nào ạ. Nam: Em học hết môn chuyên ngành bắt buộc chưa? Nữ: Còn một môn, nhưng nghe nói môn đó khó nên em lo ạ. Nam: Khó thì cũng nên học kỳ này. Vì phải học môn đó mới học được các môn năm thứ tư.",
+   "q": "들은 내용과 같은 것을 고르십시오.",
+   "options": [
+    "여자는 전공 필수 과목이 하나 남았다.",
+    "여자는 4학년 수업을 이미 들었다.",
+    "남자는 쉬운 과목을 들으라고 했다.",
+    "여자는 전공을 바꾸려고 한다."
+   ],
+   "explain": "하나 남았는데."
+  },
+  {
+   "type": "dialog",
+   "lines": [
+    [
+     "남자",
+     "어떡하죠? 도서관에서 빌린 책을 잃어버렸어요."
+    ],
+    [
+     "여자",
+     "분실 신고는 했어요? 신고가 늦으면 연체료까지 내야 해요."
+    ],
+    [
+     "남자",
+     "아직이요. 같은 책을 사서 내도 돼요?"
+    ],
+    [
+     "여자",
+     "그럴 수 있을 거예요. 우선 도서관에 가서 신고부터 하세요."
+    ],
+    [
+     "남자",
+     "네, 지금 가 볼게요."
+    ]
+   ],
+   "linesVi": "Nam: Làm sao đây? Tôi làm mất sách mượn thư viện rồi. Nữ: Anh báo mất chưa? Báo muộn là phải nộp cả phí trễ hạn đấy. Nam: Chưa ạ. Tôi mua quyển giống thế nộp lại có được không? Nữ: Chắc là được. Trước hết anh đến thư viện báo mất đã. Nam: Vâng, tôi đi ngay.",
+   "q": "남자가 이어서 할 행동으로 알맞은 것을 고르십시오.",
+   "options": [
+    "도서관에 가서 분실 신고를 한다.",
+    "서점에서 같은 책을 산다.",
+    "연체료를 은행에 낸다.",
+    "집에서 책을 다시 찾는다."
+   ],
+   "explain": "우선 도서관에 가서 신고부터 하세요 - 네, 지금 가 볼게요."
+  }
+ ],
+ "fillWriting": [
+  {
+   "text": "제목: 추천서를 부탁드립니다\n교수님, 안녕하십니까? 저는 작년에 교수님 수업을 들은 응웬 란입니다. 이번에 대학원 장학금을 신청하려고 하는데 교수님의 추천서가 ( ㉠ ). 바쁘시겠지만 이번 달 말까지 추천서를 ( ㉡ ). 필요한 자료는 이메일에 첨부했습니다.",
+   "textVi": "Tiêu đề: Em xin thư giới thiệu. Em chào thầy ạ. Em là Nguyễn Lan, năm ngoái học lớp của thầy. Lần này em định xin học bổng cao học nên ( ㉠ ) thư giới thiệu của thầy. Biết thầy bận nhưng xin thầy ( ㉡ ) thư giới thiệu trước cuối tháng này. Tài liệu cần thiết em đã đính kèm trong email.",
+   "blanks": [
+    {
+     "mark": "㉠",
+     "answers": [
+      "필요합니다",
+      "꼭 필요합니다"
+     ]
+    },
+    {
+     "mark": "㉡",
+     "answers": [
+      "써 주실 수 있으십니까",
+      "써 주시면 감사하겠습니다"
+     ]
+    }
+   ],
+   "tips": "㉠ N이/가 필요하다. ㉡ nhờ giáo sư phải lịch sự: 써 주시면 감사하겠습니다 (tránh 써 주세요)."
+  },
+  {
+   "text": "외국에서 공부하면 새로운 문화를 배우고 다양한 사람을 만날 수 있다. 그러나 유학 생활에 좋은 점만 ( ㉠ ). 가족과 떨어져 지내는 외로움과 언어 문제로 힘들 때도 많다. 그래서 유학을 떠나기 전에 자신이 왜 유학을 가려고 하는지 충분히 ( ㉡ ).",
+   "textVi": "Học ở nước ngoài thì được học văn hóa mới và gặp nhiều người. Nhưng đời du học không ( ㉠ ) chỉ điểm tốt. Cũng nhiều khi vất vả vì nỗi cô đơn xa gia đình và vấn đề ngôn ngữ. Vì vậy trước khi đi cần ( ㉡ ) cho kỹ vì sao mình muốn du học.",
+   "blanks": [
+    {
+     "mark": "㉠",
+     "answers": [
+      "있는 것은 아니다",
+      "있는 것이 아니다"
+     ]
+    },
+    {
+     "mark": "㉡",
+     "answers": [
+      "생각해 봐야 한다",
+      "고민해 봐야 한다"
+     ]
+    }
+   ],
+   "tips": "㉠ 그러나 + 만: phủ định một phần -는 것은 아니다. ㉡ 충분히 + 생각해 보다; 그래서 → -아/어야 한다."
+  }
+ ]
+}

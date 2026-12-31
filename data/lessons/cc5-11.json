@@ -1,0 +1,870 @@
+{
+ "id": "cc5-11",
+ "title": "Du lịch và hướng dẫn",
+ "ko": "관광과 안내",
+ "goal": "Lên lịch trình, giới thiệu điểm đến và nói về ngành du lịch; dùng “mặc dù… vẫn…”, “coi như là…” và “vô cùng…”.",
+ "vocab": [
+  {
+   "group": "Loại hình du lịch",
+   "words": [
+    [
+     "테마 관광",
+     "du lịch theo chủ đề"
+    ],
+    [
+     "생태 체험",
+     "trải nghiệm sinh thái"
+    ],
+    [
+     "의료 관광",
+     "du lịch chữa bệnh"
+    ],
+    [
+     "맛 기행",
+     "du lịch ẩm thực"
+    ],
+    [
+     "자연 휴양림",
+     "khu rừng nghỉ dưỡng"
+    ],
+    [
+     "자연유산",
+     "di sản thiên nhiên"
+    ],
+    [
+     "한옥 마을",
+     "làng nhà cổ hanok"
+    ],
+    [
+     "관광단지",
+     "khu du lịch tổng hợp"
+    ],
+    [
+     "탐방로",
+     "đường mòn tham quan"
+    ],
+    [
+     "산사",
+     "chùa trên núi"
+    ]
+   ]
+  },
+  {
+   "group": "Ngành du lịch",
+   "words": [
+    [
+     "관광 자원",
+     "tài nguyên du lịch"
+    ],
+    [
+     "관광 수지",
+     "cán cân du lịch"
+    ],
+    [
+     "외래 관광객",
+     "khách du lịch nước ngoài"
+    ],
+    [
+     "내국인",
+     "người trong nước"
+    ],
+    [
+     "외화 획득",
+     "thu ngoại tệ"
+    ],
+    [
+     "수요",
+     "nhu cầu (thị trường)"
+    ],
+    [
+     "인프라",
+     "cơ sở hạ tầng"
+    ],
+    [
+     "구축하다",
+     "xây dựng (hệ thống)"
+    ],
+    [
+     "주력하다",
+     "dồn sức vào"
+    ],
+    [
+     "종사자",
+     "người làm trong ngành"
+    ]
+   ]
+  },
+  {
+   "group": "Hướng dẫn, lịch trình",
+   "words": [
+    [
+     "문화유산 해설사",
+     "thuyết minh viên di sản"
+    ],
+    [
+     "관광 안내소",
+     "quầy thông tin du lịch"
+    ],
+    [
+     "인솔하다",
+     "dẫn đoàn"
+    ],
+    [
+     "영접하다",
+     "nghênh đón"
+    ],
+    [
+     "여행 경로",
+     "lộ trình du lịch"
+    ],
+    [
+     "물색하다",
+     "tìm kiếm, lùng tìm"
+    ],
+    [
+     "경비",
+     "kinh phí"
+    ],
+    [
+     "산출하다",
+     "tính ra (chi phí)"
+    ],
+    [
+     "예산",
+     "ngân sách"
+    ],
+    [
+     "정산하다",
+     "quyết toán"
+    ],
+    [
+     "대행하다",
+     "làm thay, làm đại lý"
+    ],
+    [
+     "예비 조사",
+     "khảo sát trước"
+    ],
+    [
+     "시차 적응",
+     "thích nghi lệch múi giờ"
+    ]
+   ]
+  },
+  {
+   "group": "Miêu tả",
+   "words": [
+    [
+     "경치가 빼어나다",
+     "phong cảnh tuyệt đẹp"
+    ],
+    [
+     "신비롭다",
+     "huyền bí"
+    ],
+    [
+     "고풍스럽다",
+     "cổ kính"
+    ],
+    [
+     "안성맞춤이다",
+     "hợp như đo ni đóng giày"
+    ],
+    [
+     "발 디딜 틈이 없다",
+     "đông không có chỗ đặt chân"
+    ],
+    [
+     "발길이 끊이지 않다",
+     "người đến nườm nượp không ngớt"
+    ],
+    [
+     "옛 모습을 간직하다",
+     "giữ được dáng vẻ xưa"
+    ]
+   ]
+  },
+  {
+   "group": "Từ mới trong bài",
+   "words": [
+    [
+     "실태",
+     "thực trạng"
+    ],
+    [
+     "격차",
+     "khoảng cách chênh lệch"
+    ],
+    [
+     "성행하다",
+     "thịnh hành"
+    ],
+    [
+     "온전히",
+     "nguyên vẹn, trọn vẹn"
+    ],
+    [
+     "철저히",
+     "một cách triệt để"
+    ],
+    [
+     "풋풋하다",
+     "tươi mới, non tơ"
+    ],
+    [
+     "빽빽하다",
+     "dày đặc, san sát"
+    ],
+    [
+     "예불",
+     "lễ Phật"
+    ]
+   ]
+  },
+  {
+   "group": "Từ hay gặp khi đi tour",
+   "words": [
+    [
+     "당일치기",
+     "chuyến đi về trong ngày"
+    ],
+    [
+     "비상 연락처",
+     "số liên lạc khẩn cấp"
+    ],
+    [
+     "일정표",
+     "bảng lịch trình"
+    ],
+    [
+     "자유 시간",
+     "thời gian tự do"
+    ]
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "pattern": "A-(으)ㄴ데도 / V-는데도 (불구하고)",
+   "title": "mặc dù… vẫn…",
+   "note": [
+    "Vế sau trái ngược với điều đáng ra phải xảy ra từ vế trước. Thêm 불구하고 thì trang trọng và nhấn mạnh hơn.",
+    "Danh từ: N인데도; N에도 불구하고 (폭우에도 불구하고). Quá khứ: -았/었는데도.",
+    "Khác -더라도 (Bài 9): -는데도 nói về sự thật đang/đã xảy ra, -더라도 là giả định. Vế sau không dùng mệnh lệnh, rủ rê."
+   ],
+   "examples": [
+    [
+     "평일인데도 불구하고 관광객이 발 디딜 틈이 없이 많았다.",
+     "Mặc dù là ngày thường, khách du lịch vẫn đông không có chỗ đặt chân."
+    ],
+    [
+     "지도를 봤는데도 길을 잃어버렸어요.",
+     "Dù đã xem bản đồ tôi vẫn bị lạc."
+    ],
+    [
+     "비가 많이 오는데도 사람들의 발길이 끊이지 않았다.",
+     "Dù mưa to, người vẫn đến nườm nượp."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "여러 번 ___ 외국인이 길을 이해하지 못했어요.",
+     "options": [
+      "설명했는데도",
+      "설명하기에",
+      "설명하더라도",
+      "설명하도록"
+     ],
+     "explain": "Đã giải thích (sự thật) mà vẫn không hiểu → -았/었는데도."
+    },
+    {
+     "q": "값이 ___ 불구하고 그 호텔은 예약이 다 찼다.",
+     "options": [
+      "비싼데도",
+      "비싸는데도",
+      "비쌀데도",
+      "비싸데도"
+     ],
+     "explain": "Tính từ + (으)ㄴ데도 → 비싼데도 불구하고."
+    },
+    {
+     "q": "궂은 날씨___ 불구하고 많은 분이 와 주셨습니다.",
+     "options": [
+      "에도",
+      "인데",
+      "까지",
+      "라도"
+     ],
+     "explain": "Danh từ + 에도 불구하고."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "약을 먹었는데도 머리가 계속 아파요.",
+      "약을 먹었는데도 푹 쉬세요.",
+      "약을 먹었는데도 병원에 갑시다.",
+      "약을 먹은데도 머리가 계속 아파요."
+     ],
+     "explain": "Vế sau không dùng mệnh lệnh, rủ rê; quá khứ -았/었는데도."
+    },
+    {
+     "q": "Nghĩa của \"성수기인데도 관광객이 별로 없다.\"",
+     "options": [
+      "Dù là mùa cao điểm nhưng ít khách du lịch.",
+      "Vì là mùa cao điểm nên đông khách.",
+      "Nếu là mùa cao điểm thì sẽ đông khách.",
+      "Hết mùa cao điểm nên vắng khách."
+     ],
+     "explain": "N인데도 = mặc dù là… mà vẫn…"
+    }
+   ]
+  },
+  {
+   "pattern": "A-(으)ㄴ / V-(으)ㄴ/는 셈이다",
+   "title": "coi như là…, kể như…",
+   "note": [
+    "Thực tế không hẳn thế nhưng tính ra, xét ra thì gần như thế.",
+    "Việc đã xong: V-(으)ㄴ 셈이다; đang, thường xuyên: V-는 셈이다; danh từ: N인 셈이다.",
+    "Hay đi với (이) 정도면, -(으)니까, 거의."
+   ],
+   "examples": [
+    [
+     "일정이 하루밖에 안 남았으니 여행이 거의 끝난 셈이다.",
+     "Lịch trình chỉ còn một ngày nên chuyến đi coi như gần kết thúc."
+    ],
+    [
+     "두 장 값으로 세 장을 샀으니 한 장은 공짜인 셈이에요.",
+     "Mua ba vé với giá hai vé, coi như được miễn phí một vé."
+    ],
+    [
+     "일주일에 다섯 번 만나니까 거의 매일 보는 셈이죠.",
+     "Tuần gặp năm lần thì coi như gần như ngày nào cũng gặp."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "이제 한 과만 남았으니까 책을 다 ___ 셈이다.",
+     "options": [
+      "끝낸",
+      "끝낼",
+      "끝내던",
+      "끝내서"
+     ],
+     "explain": "Gần như đã xong → V-(으)ㄴ 셈이다."
+    },
+    {
+     "q": "열 명 중에 아홉 명이 찬성했으니 거의 모두 찬성한 ___.",
+     "options": [
+      "셈이다",
+      "법이다",
+      "채이다",
+      "통이다"
+     ],
+     "explain": "Tính ra gần như tất cả → -(으)ㄴ 셈이다."
+    },
+    {
+     "q": "어릴 때부터 할머니가 키워 주셨으니 할머니가 어머니___ 셈이다.",
+     "options": [
+      "인",
+      "는",
+      "을",
+      "와"
+     ],
+     "explain": "Danh từ + 인 셈이다."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "만 원짜리를 오천 원에 샀으니 싸게 산 셈이다.",
+      "만 원짜리를 오천 원에 샀으니 싸게 살 셈이었다.",
+      "만 원짜리를 오천 원에 샀으니 싸게 사고 셈이다.",
+      "만 원짜리를 오천 원에 샀으니 싸게 샀는 셈이다."
+     ],
+     "explain": "Kết quả đã xong → 산 셈이다. (-(으)ㄹ 셈이다 là “định sẽ”.)"
+    },
+    {
+     "q": "Nghĩa của \"여기서 10년을 살았으니 이곳이 고향인 셈이에요.\"",
+     "options": [
+      "Sống ở đây 10 năm nên coi như đây là quê tôi.",
+      "Quê tôi ở đây nên tôi sống 10 năm.",
+      "Sau 10 năm tôi sẽ về quê.",
+      "Tôi đã rời quê được 10 năm."
+     ],
+     "explain": "N인 셈이다 = coi như là."
+    }
+   ]
+  },
+  {
+   "pattern": "여간 A/V-지 않다 / 여간 A-(으)ㄴ 것이 아니다",
+   "title": "vô cùng…, không phải… vừa đâu",
+   "note": [
+    "여간 (bình thường, vừa phải) + phủ định → nhấn mạnh “rất, hết sức”: 여간 어렵지 않다 = 아주 어렵다.",
+    "Hình thức phủ định nhưng nghĩa là khẳng định mạnh, dễ hiểu ngược khi đọc, nghe.",
+    "Dùng với tính từ hoặc động từ chỉ mức độ; không đi với 아주, 매우."
+   ],
+   "examples": [
+    [
+     "성수기에 방을 구하기가 여간 어렵지 않다.",
+     "Tìm phòng mùa cao điểm khó vô cùng."
+    ],
+    [
+     "그 산사의 풍경이 여간 아름답지 않았어요.",
+     "Phong cảnh ngôi chùa trên núi đó đẹp hết sức."
+    ],
+    [
+     "많은 관광객을 인솔하는 일은 여간 힘든 것이 아니다.",
+     "Dẫn một đoàn đông khách vất vả lắm chứ không vừa."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "외국어로 안내를 하는 것이 여간 ___ 않아요.",
+     "options": [
+      "어렵지",
+      "어려워",
+      "어렵게",
+      "어려운"
+     ],
+     "explain": "Mẫu: 여간 A-지 않다."
+    },
+    {
+     "q": "그 가이드는 ___ 친절하지 않아서 손님들이 모두 좋아한다.",
+     "options": [
+      "여간",
+      "전혀",
+      "별로",
+      "조금도"
+     ],
+     "explain": "Khách đều thích → “rất tử tế”: 여간 친절하지 않다."
+    },
+    {
+     "q": "아이 셋을 데리고 여행하는 것은 여간 힘든 일이 ___.",
+     "options": [
+      "아니다",
+      "이다",
+      "있다",
+      "많다"
+     ],
+     "explain": "여간 -(으)ㄴ 일이 아니다: không phải chuyện vất vả vừa."
+    },
+    {
+     "q": "\"그 음식이 여간 맵지 않다\" có nghĩa gần nhất là câu nào?",
+     "options": [
+      "그 음식이 아주 맵다.",
+      "그 음식이 전혀 맵지 않다.",
+      "그 음식이 별로 맵지 않다.",
+      "그 음식이 조금 맵다."
+     ],
+     "explain": "여간 -지 않다 = rất."
+    },
+    {
+     "q": "Nghĩa của \"요즘 비행기표를 구하기가 여간 어렵지 않아요.\"",
+     "options": [
+      "Dạo này mua vé máy bay khó vô cùng.",
+      "Dạo này mua vé máy bay không khó chút nào.",
+      "Dạo này không ai mua vé máy bay.",
+      "Dạo này vé máy bay hơi khó mua thôi."
+     ],
+     "explain": "Phủ định hình thức, khẳng định mạnh về nghĩa."
+    }
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "q": "외국에서 온 손님을 공항에서 ___ 호텔까지 모시고 갔다.",
+   "options": [
+    "영접해서",
+    "정산해서",
+    "산출해서",
+    "대행해서"
+   ],
+   "explain": "Đón khách ở sân bay → 영접하다."
+  },
+  {
+   "q": "단풍철이 되면 설악산은 ___ 정도로 사람이 많다.",
+   "options": [
+    "발 디딜 틈이 없을",
+    "옛 모습을 간직할",
+    "안성맞춤일",
+    "시차에 적응할"
+   ],
+   "explain": "Đông nghẹt → 발 디딜 틈이 없다."
+  },
+  {
+   "q": "이 여관은 백 년 전에 지은 건물이라 분위기가 아주 ___.",
+   "options": [
+    "고풍스럽다",
+    "풋풋하다",
+    "성행하다",
+    "빽빽하다"
+   ],
+   "explain": "Cổ kính → 고풍스럽다."
+  },
+  {
+   "q": "여행이 끝난 뒤 쓴 돈을 모두 ___ 보니 예산보다 적게 들었다.",
+   "options": [
+    "정산해",
+    "물색해",
+    "인솔해",
+    "영접해"
+   ],
+   "explain": "Quyết toán sau chuyến đi → 정산하다."
+  },
+  {
+   "q": "숲속의 작은 집은 조용히 쉬고 싶은 사람에게 ___이다.",
+   "options": [
+    "안성맞춤",
+    "예비 조사",
+    "성수기",
+    "관광 수지"
+   ],
+   "explain": "Rất phù hợp → 안성맞춤이다."
+  },
+  {
+   "q": "미국에서 돌아온 지 이틀이 지났는데 아직 ___이 안 돼서 밤에 잠이 안 와요.",
+   "options": [
+    "시차 적응",
+    "여행 경로",
+    "외화 획득",
+    "자유 시간"
+   ],
+   "explain": "Lệch múi giờ → 시차 적응."
+  },
+  {
+   "q": "우리 여행사는 고객을 대신해 비자 신청 업무를 ___ 드립니다.",
+   "options": [
+    "대행해",
+    "주력해",
+    "간직해",
+    "성행해"
+   ],
+   "explain": "Làm thay khách → 대행하다."
+  },
+  {
+   "q": "여름휴가철 같은 ___에는 숙박비가 평소의 두 배까지 오른다.",
+   "options": [
+    "성수기",
+    "비수기",
+    "실태",
+    "격차"
+   ],
+   "explain": "Mùa cao điểm → 성수기."
+  },
+  {
+   "q": "길을 모를 때는 역 앞에 있는 ___에서 지도를 받으세요.",
+   "options": [
+    "관광 안내소",
+    "관광 자원",
+    "자연유산",
+    "산사"
+   ],
+   "explain": "Quầy thông tin du lịch → 관광 안내소."
+  }
+ ],
+ "listening": [
+  {
+   "listen": "가: 제주도 여행은 어땠어요? 나: 비가 왔는데도 경치가 정말 아름다웠어요.",
+   "q": "Chuyến đi thế nào?",
+   "options": [
+    "Trời mưa nhưng cảnh vẫn đẹp",
+    "Trời đẹp suốt chuyến đi",
+    "Bị hủy vì mưa",
+    "Cảnh không đẹp như mong đợi"
+   ],
+   "explain": "비가 왔는데도 경치가 정말 아름다웠어요."
+  },
+  {
+   "listen": "가: 여행 가이드 일은 재미있지요? 나: 재미있긴 한데 여간 힘들지 않아요.",
+   "q": "Người thứ hai nói gì về nghề hướng dẫn viên?",
+   "options": [
+    "Thú vị nhưng rất vất vả",
+    "Không vất vả chút nào",
+    "Vừa chán vừa mệt",
+    "Nhẹ nhàng, lương cao"
+   ],
+   "explain": "여간 힘들지 않아요 = rất vất vả."
+  },
+  {
+   "listen": "가: 호텔비에 아침 식사도 포함돼 있어요? 나: 네, 그래서 하루에 5만 원이면 아주 싼 셈이에요.",
+   "q": "Người thứ hai nghĩ gì về giá phòng?",
+   "options": [
+    "Coi như rất rẻ",
+    "Hơi đắt",
+    "Chưa gồm bữa sáng",
+    "Bằng các khách sạn khác"
+   ],
+   "explain": "아주 싼 셈이에요."
+  },
+  {
+   "listen": "가: 산사 체험은 처음인데 뭘 해요? 나: 새벽에 일어나서 예불을 드리고 스님과 차를 마셔요.",
+   "q": "Trong chương trình có hoạt động gì?",
+   "options": [
+    "Dậy sớm lễ Phật và uống trà với sư",
+    "Leo núi ban đêm",
+    "Học nấu món Hàn",
+    "Xem biểu diễn âm nhạc"
+   ],
+   "explain": "새벽에 일어나서 예불을 드리고 스님과 차를 마셔요."
+  },
+  {
+   "listen": "가: 일정이 너무 빡빡하지 않아요? 나: 그럼 둘째 날 오후는 자유 시간으로 바꿀까요?",
+   "q": "Hai người đang làm gì?",
+   "options": [
+    "Điều chỉnh lịch trình",
+    "Đặt vé máy bay",
+    "Tính chi phí",
+    "Chọn khách sạn"
+   ],
+   "explain": "둘째 날 오후는 자유 시간으로 바꿀까요?"
+  }
+ ],
+ "reading": {
+  "passage": "예전에는 유명한 곳을 빨리 둘러보며 사진을 찍는 여행이 많았다. 그런데 요즘은 한 가지 주제를 정해 깊이 있게 즐기는 테마 관광이 성행하고 있다. 지역의 음식을 맛보는 맛 기행, 갯벌이나 숲을 찾는 생태 체험, 산사에서 며칠을 보내는 체험 등 종류도 다양하다. 교통이 불편한데도 이런 곳을 찾는 사람들의 발길이 끊이지 않는다. 지역 주민들에게도 관광객은 반가운 손님이다. 다만 갑자기 사람이 몰리면 자연이 훼손되기 쉽다. 아름다운 경치를 지키지 못한다면 결국 관광 자원을 스스로 없애는 셈이다.",
+  "passageVi": "Trước đây phần lớn là những chuyến đi xem lướt các nơi nổi tiếng và chụp ảnh. Nhưng dạo này du lịch theo chủ đề, chọn một đề tài và thưởng thức thật sâu, đang thịnh hành. Có nhiều loại: du lịch ẩm thực nếm món địa phương, trải nghiệm sinh thái ở bãi triều hay rừng, ở lại vài ngày trong chùa trên núi. Dù giao thông bất tiện, người ta vẫn tìm đến những nơi này không ngớt. Với người dân địa phương, du khách cũng là vị khách đáng mừng. Có điều, người đổ về đột ngột thì thiên nhiên dễ bị tổn hại. Nếu không giữ được cảnh đẹp thì rốt cuộc coi như tự mình xóa bỏ tài nguyên du lịch.",
+  "questions": [
+   {
+    "q": "Du lịch dạo này có đặc điểm gì?",
+    "options": [
+     "Chọn một chủ đề và trải nghiệm sâu",
+     "Đi thật nhiều nơi trong thời gian ngắn",
+     "Chỉ đến nơi giao thông thuận tiện",
+     "Chủ yếu để chụp ảnh"
+    ],
+    "explain": "한 가지 주제를 정해 깊이 있게 즐기는 테마 관광이 성행하고 있다."
+   },
+   {
+    "q": "Người viết lo ngại điều gì?",
+    "options": [
+     "Thiên nhiên bị tổn hại khi quá đông người",
+     "Người dân không thích du khách",
+     "Chi phí du lịch tăng cao",
+     "Khách du lịch giảm dần"
+    ],
+    "explain": "갑자기 사람이 몰리면 자연이 훼손되기 쉽다."
+   }
+  ]
+ },
+ "writing": {
+  "samples": [
+   [
+    "닌빈은 하노이에서 차로 두 시간밖에 안 걸려서 당일 여행지로 안성맞춤이에요.",
+    "Ninh Bình chỉ cách Hà Nội hai tiếng xe nên rất hợp cho chuyến đi trong ngày."
+   ],
+   [
+    "작은 배를 타고 보는 강 풍경이 여간 아름답지 않아요.",
+    "Phong cảnh sông nước ngắm từ thuyền nhỏ đẹp vô cùng."
+   ],
+   [
+    "주말에는 아침 일찍 가는데도 사람이 많으니까 평일에 가세요.",
+    "Cuối tuần dù đi từ sáng sớm vẫn đông, nên hãy đi ngày thường."
+   ],
+   [
+    "배표에 안내까지 포함되어 있으니 값도 싼 셈이에요.",
+    "Vé thuyền gồm cả hướng dẫn nên giá coi như cũng rẻ."
+   ]
+  ],
+  "prompt": "Viết 4 câu giới thiệu một điểm du lịch của Việt Nam cho khách Hàn. Dùng -는데도, -(으)ㄴ/는 셈이다 và 여간 -지 않다.",
+  "tips": "여간 -지 않다 = rất (đừng thêm 아주). -는데도: sự thật trái mong đợi. -(으)ㄴ/는 셈이다: tính ra thì coi như. Giới thiệu cho khách nên thêm một lời khuyên thực tế."
+ },
+ "topik": [
+  {
+   "type": "blank",
+   "q": "미리 (    ) 방이 없다고 해서 다른 호텔로 갔다.",
+   "options": [
+    "예약했는데도",
+    "예약하기에",
+    "예약했더라면",
+    "예약하려면"
+   ],
+   "explain": "Đã đặt trước mà vẫn không có phòng → -았/었는데도."
+  },
+  {
+   "type": "blank",
+   "q": "하루에 여덟 시간씩 일주일에 엿새를 일하니 쉬는 날이 거의 (    ).",
+   "options": [
+    "없는 셈이다",
+    "없는 법이다",
+    "없을 뻔했다",
+    "없는 척한다"
+   ],
+   "explain": "Tính ra gần như không có ngày nghỉ → -는 셈이다."
+  },
+  {
+   "type": "blank",
+   "q": "아이를 키우면서 공부하는 일이 (    ) 힘들지 않아서 밤마다 지쳐 쓰러진다.",
+   "options": [
+    "여간",
+    "별로",
+    "전혀",
+    "그다지"
+   ],
+   "explain": "Tối nào cũng kiệt sức → “rất vất vả”: 여간 -지 않다."
+  },
+  {
+   "type": "similar",
+   "q": "할 일이 __많은데도__ 자꾸 졸려요.",
+   "options": [
+    "많지만",
+    "많아서",
+    "많으면",
+    "많을수록"
+   ],
+   "explain": "-(으)ㄴ데도 gần nghĩa -지만 (tương phản)."
+  },
+  {
+   "type": "similar",
+   "q": "그 문제는 __여간 복잡하지 않다__.",
+   "options": [
+    "아주 복잡하다",
+    "전혀 복잡하지 않다",
+    "별로 복잡하지 않다",
+    "복잡할 뻔했다"
+   ],
+   "explain": "여간 -지 않다 = 아주 -다."
+  },
+  {
+   "type": "notice",
+   "passage": "🚌 시티 투어 버스 이용 안내\n· 운행: 매일 09:00~18:00, 30분 간격 (월요일 휴무)\n· 요금: 어른 15,000원, 어린이 8,000원\n· 표 한 장으로 하루 동안 몇 번이든 타고 내릴 수 있습니다.\n· 좌석마다 5개 국어 음성 안내 제공\n· 예약 없이 버스에서 바로 표를 살 수 있습니다.",
+   "passageVi": "Hướng dẫn đi xe buýt tham quan thành phố. Hoạt động: hằng ngày 9:00–18:00, 30 phút một chuyến (nghỉ thứ Hai). Giá: người lớn 15.000 won, trẻ em 8.000 won. Một vé lên xuống bao nhiêu lần cũng được trong ngày. Mỗi ghế có thuyết minh bằng 5 thứ tiếng. Mua vé ngay trên xe, không cần đặt trước.",
+   "q": "이 글의 내용과 같은 것을 고르십시오.",
+   "options": [
+    "표 한 장으로 여러 번 탈 수 있다.",
+    "버스는 한 시간마다 있다.",
+    "표는 미리 예약해야 한다.",
+    "버스는 매일 쉬지 않고 운행한다."
+   ],
+   "explain": "하루 동안 몇 번이든 타고 내릴 수 있습니다."
+  },
+  {
+   "type": "order",
+   "passage": "(가) 먼저 예산을 정하고 가고 싶은 곳을 두세 군데 고른다.\n(나) 혼자 여행을 떠날 때는 준비를 철저히 해야 한다.\n(다) 이렇게 준비하면 낯선 곳에서도 당황하지 않고 여행을 즐길 수 있다.\n(라) 그다음에 교통편과 숙소를 알아보고 비상 연락처도 적어 둔다.",
+   "passageVi": "(나) Khi đi du lịch một mình phải chuẩn bị kỹ càng. (가) Trước tiên định ngân sách và chọn hai ba nơi muốn đến. (라) Sau đó tìm hiểu phương tiện, chỗ ở và ghi sẵn số liên lạc khẩn cấp. (다) Chuẩn bị như vậy thì ở nơi xa lạ cũng không lúng túng và tận hưởng được chuyến đi.",
+   "q": "다음을 순서대로 맞게 배열한 것을 고르십시오.",
+   "options": [
+    "(나)-(가)-(라)-(다)",
+    "(나)-(라)-(가)-(다)",
+    "(가)-(나)-(다)-(라)",
+    "(나)-(가)-(다)-(라)"
+   ],
+   "explain": "(나) nêu vấn đề → (가) 먼저 → (라) 그다음에 → (다) 이렇게 준비하면."
+  },
+  {
+   "type": "main",
+   "passage": "어떤 나라를 여행하고 나서 가장 오래 기억에 남는 것은 멋진 건물이 아니라 그곳에서 만난 사람인 경우가 많다. 길을 알려 준 학생, 웃으며 인사해 준 가게 주인이 그 나라의 인상을 결정한다. 관광객을 더 많이 오게 하려면 시설을 늘리는 것보다 먼저 친절하게 손님을 맞는 태도를 갖추어야 한다.",
+   "passageVi": "Sau khi du lịch một nước, điều đọng lại lâu nhất thường không phải tòa nhà đẹp mà là người ta gặp ở đó. Cậu học sinh chỉ đường, người chủ tiệm tươi cười chào hỏi quyết định ấn tượng về đất nước ấy. Muốn thu hút thêm du khách, trước khi tăng cơ sở vật chất phải có thái độ đón khách niềm nở.",
+   "q": "다음 글의 중심 생각으로 알맞은 것을 고르십시오.",
+   "options": [
+    "관광객을 친절하게 맞는 태도가 가장 중요하다.",
+    "멋진 건물을 많이 지어야 한다.",
+    "여행할 때는 길을 잘 찾아야 한다.",
+    "관광객은 가게에서 물건을 많이 산다."
+   ],
+   "explain": "Ý chính ở câu cuối: 시설보다 먼저 친절하게 손님을 맞는 태도."
+  },
+  {
+   "type": "dialog",
+   "lines": [
+    [
+     "여자",
+     "이번 여름휴가에 어디로 갈 거예요?"
+    ],
+    [
+     "남자",
+     "작년에는 바다에 갔다가 사람이 너무 많아서 고생했거든요. 그래서 올해는 자연 휴양림에 가려고요."
+    ],
+    [
+     "여자",
+     "거기는 예약하기가 여간 어렵지 않다던데요."
+    ],
+    [
+     "남자",
+     "네, 그래서 지난달에 겨우 예약했어요."
+    ]
+   ],
+   "linesVi": "Nữ: Kỳ nghỉ hè này anh đi đâu? Nam: Năm ngoái tôi đi biển đông quá nên khổ sở. Vì vậy năm nay tôi định đến khu rừng nghỉ dưỡng. Nữ: Nghe nói chỗ đó đặt được khó lắm. Nam: Vâng, nên tháng trước tôi chật vật mới đặt được.",
+   "q": "들은 내용과 같은 것을 고르십시오.",
+   "options": [
+    "남자는 휴양림을 이미 예약했다.",
+    "남자는 올해 바다에 갈 것이다.",
+    "휴양림은 예약하기 쉽다.",
+    "여자는 작년에 바다에 갔다."
+   ],
+   "explain": "지난달에 겨우 예약했어요."
+  },
+  {
+   "type": "dialog",
+   "lines": [
+    [
+     "남자",
+     "손님, 이쪽이 이 마을에서 가장 오래된 한옥입니다."
+    ],
+    [
+     "여자",
+     "정말 고풍스럽네요. 안에 들어가서 봐도 돼요?"
+    ],
+    [
+     "남자",
+     "죄송하지만 지금은 수리 중이라 들어가실 수 없습니다. 대신 옆집에서 한복을 입어 보실 수 있어요."
+    ],
+    [
+     "여자",
+     "한복 체험이요? 재미있겠네요. 지금 가 볼게요."
+    ]
+   ],
+   "linesVi": "Nam: Thưa quý khách, đây là ngôi nhà hanok cổ nhất làng. Nữ: Cổ kính thật. Tôi vào trong xem được không? Nam: Rất tiếc, hiện đang sửa chữa nên không vào được ạ. Thay vào đó, quý khách có thể mặc thử Hanbok ở nhà bên. Nữ: Trải nghiệm Hanbok à? Hay đấy. Tôi sang ngay đây.",
+   "q": "여자가 이어서 할 행동으로 알맞은 것을 고르십시오.",
+   "options": [
+    "옆집에 한복을 입어 보러 간다.",
+    "가장 오래된 한옥 안을 구경한다.",
+    "한옥을 수리하는 사람을 만난다.",
+    "다른 마을로 이동한다."
+   ],
+   "explain": "한복 체험이요? 지금 가 볼게요."
+  }
+ ],
+ "fillWriting": [
+  {
+   "text": "제목: 자원봉사 안내원을 모집합니다\n우리 시에서는 외국인 관광객을 도와줄 자원봉사 안내원을 ( ㉠ ). 영어나 베트남어를 할 수 있는 분이면 누구나 지원하실 수 있습니다. 지원하실 분은 신청서를 써서 이메일로 ( ㉡ ).",
+   "textVi": "Tiêu đề: Tuyển hướng dẫn viên tình nguyện. Thành phố chúng tôi ( ㉠ ) hướng dẫn viên tình nguyện hỗ trợ du khách nước ngoài. Ai nói được tiếng Anh hoặc tiếng Việt đều có thể ứng tuyển. Xin viết đơn và ( ㉡ ) qua email.",
+   "blanks": [
+    {
+     "mark": "㉠",
+     "answers": [
+      "모집합니다",
+      "찾고 있습니다"
+     ]
+    },
+    {
+     "mark": "㉡",
+     "answers": [
+      "보내 주시기 바랍니다",
+      "제출해 주시기 바랍니다"
+     ]
+    }
+   ],
+   "tips": "㉠ theo tiêu đề → 모집합니다. ㉡ 이메일로 + 보내다 / 제출하다, đề nghị lịch sự."
+  },
+  {
+   "text": "여행을 하면 돈과 시간이 든다. 그런데도 사람들이 여행을 떠나는 이유는 여행에서 많은 것을 ( ㉠ ). 새로운 문화를 접하면서 생각이 넓어지고 일상에서 쌓인 피로도 풀 수 있다. 그러나 무조건 멀리 가야만 좋은 여행이 되는 것은 아니다. 가까운 곳이라도 새로운 눈으로 보면 좋은 여행이 ( ㉡ ).",
+   "textVi": "Du lịch thì tốn tiền và thời gian. Dù vậy, lý do người ta vẫn đi là vì ( ㉠ ) nhiều điều từ chuyến đi. Tiếp xúc văn hóa mới, suy nghĩ rộng mở hơn và xua được mệt mỏi thường ngày. Nhưng không phải cứ đi xa mới là chuyến đi hay. Dù là nơi gần, nếu nhìn bằng con mắt mới thì cũng ( ㉡ ) một chuyến đi tốt.",
+   "blanks": [
+    {
+     "mark": "㉠",
+     "answers": [
+      "얻을 수 있기 때문이다",
+      "배울 수 있기 때문이다"
+     ]
+    },
+    {
+     "mark": "㉡",
+     "answers": [
+      "될 수 있다",
+      "되기도 한다"
+     ]
+    }
+   ],
+   "tips": "㉠ mẫu 이유는 … 때문이다: câu bắt đầu bằng 이유는 phải kết bằng -기 때문이다. ㉡ đối lại “không phải cứ đi xa”: 될 수 있다."
+  }
+ ]
+}

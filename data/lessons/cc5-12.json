@@ -1,0 +1,861 @@
+{
+ "id": "cc5-12",
+ "title": "Công nghiệp và kinh tế",
+ "ko": "산업과 경제",
+ "goal": "Nói về cơ cấu ngành, tăng trưởng và thay đổi kinh tế; dùng “theo đà… mà…”, “chỉ riêng… thôi / mới…” và “ngay khi…”.",
+ "vocab": [
+  {
+   "group": "Ngành nghề",
+   "words": [
+    [
+     "산업 구조",
+     "cơ cấu ngành"
+    ],
+    [
+     "축산업",
+     "ngành chăn nuôi"
+    ],
+    [
+     "수산업",
+     "ngành thủy sản"
+    ],
+    [
+     "임업",
+     "lâm nghiệp"
+    ],
+    [
+     "제조업",
+     "ngành chế tạo"
+    ],
+    [
+     "서비스업",
+     "ngành dịch vụ"
+    ],
+    [
+     "유통업",
+     "ngành phân phối"
+    ],
+    [
+     "금융업",
+     "ngành tài chính"
+    ],
+    [
+     "건설업",
+     "ngành xây dựng"
+    ],
+    [
+     "경공업",
+     "công nghiệp nhẹ"
+    ],
+    [
+     "중공업",
+     "công nghiệp nặng"
+    ],
+    [
+     "반도체",
+     "chất bán dẫn"
+    ]
+   ]
+  },
+  {
+   "group": "Chỉ số kinh tế",
+   "words": [
+    [
+     "국민 소득",
+     "thu nhập quốc dân"
+    ],
+    [
+     "국내 총생산",
+     "tổng sản phẩm quốc nội (GDP)"
+    ],
+    [
+     "경제 성장률",
+     "tỉ lệ tăng trưởng kinh tế"
+    ],
+    [
+     "물가 상승률",
+     "tỉ lệ lạm phát, tăng giá"
+    ],
+    [
+     "무역 수지",
+     "cán cân thương mại"
+    ],
+    [
+     "금리",
+     "lãi suất"
+    ],
+    [
+     "구매력",
+     "sức mua"
+    ],
+    [
+     "흑자",
+     "thặng dư, lãi"
+    ],
+    [
+     "적자",
+     "thâm hụt, lỗ"
+    ]
+   ]
+  },
+  {
+   "group": "Quan hệ kinh tế",
+   "words": [
+    [
+     "공급",
+     "cung (cung ứng)"
+    ],
+    [
+     "수요자",
+     "bên có nhu cầu, bên cầu"
+    ],
+    [
+     "관세",
+     "thuế quan"
+    ],
+    [
+     "자유 무역 협정",
+     "hiệp định thương mại tự do (FTA)"
+    ],
+    [
+     "개발 도상국",
+     "nước đang phát triển"
+    ],
+    [
+     "선진국",
+     "nước tiên tiến"
+    ],
+    [
+     "수출하다",
+     "xuất khẩu"
+    ]
+   ]
+  },
+  {
+   "group": "Vấn đề, chính sách",
+   "words": [
+    [
+     "빈부 격차",
+     "khoảng cách giàu nghèo"
+    ],
+    [
+     "빈곤층",
+     "tầng lớp nghèo"
+    ],
+    [
+     "복지",
+     "phúc lợi"
+    ],
+    [
+     "불균형",
+     "sự mất cân bằng"
+    ],
+    [
+     "경기 침체",
+     "suy thoái kinh tế"
+    ],
+    [
+     "호황",
+     "(kinh tế) phát đạt"
+    ],
+    [
+     "삶의 질",
+     "chất lượng cuộc sống"
+    ],
+    [
+     "완화하다",
+     "nới lỏng, làm dịu bớt"
+    ]
+   ]
+  },
+  {
+   "group": "Từ mới trong bài",
+   "words": [
+    [
+     "성장 동력",
+     "động lực tăng trưởng"
+    ],
+    [
+     "유망하다",
+     "có triển vọng"
+    ],
+    [
+     "차세대",
+     "thế hệ kế tiếp (công nghệ)"
+    ],
+    [
+     "주력 산업",
+     "ngành công nghiệp chủ lực"
+    ],
+    [
+     "풍력 발전",
+     "điện gió"
+    ],
+    [
+     "태양광 발전",
+     "điện mặt trời"
+    ],
+    [
+     "파괴되다",
+     "bị phá hủy"
+    ],
+    [
+     "개편하다",
+     "cải tổ, sắp xếp lại"
+    ],
+    [
+     "거론되다",
+     "được đưa ra bàn luận"
+    ],
+    [
+     "추격하다",
+     "bám đuổi"
+    ],
+    [
+     "뿌리치다",
+     "giũ bỏ, bứt lên"
+    ],
+    [
+     "망각하다",
+     "lãng quên"
+    ],
+    [
+     "자동화",
+     "tự động hóa"
+    ],
+    [
+     "창업하다",
+     "khởi nghiệp"
+    ]
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "pattern": "V-(으)ㅁ에 따라 / N에 따라",
+   "title": "theo đà…, khi… thì cũng…",
+   "note": [
+    "Vế trước thay đổi, vế sau thay đổi theo. Hai vế thường có từ chỉ biến đổi: 늘다, 줄다, 발전하다, -아/어지다.",
+    "Động từ, tính từ đổi thành danh từ bằng -(으)ㅁ: 발전하다 → 발전함에 따라, 늘다 → 늚에 따라.",
+    "Khác N에 따라(서) ở TC4 Bài 1 (“tùy theo từng…”: 사람에 따라 다르다). Trong văn nói thay bằng -(으)면서, -아/어서."
+   ],
+   "examples": [
+    [
+     "소득이 늘어남에 따라 여가에 쓰는 돈도 많아졌다.",
+     "Thu nhập tăng lên thì tiền chi cho giải trí cũng nhiều hơn."
+    ],
+    [
+     "기술이 발전함에 따라 새로운 직업이 생겨나고 있다.",
+     "Theo đà phát triển của công nghệ, những nghề mới đang ra đời."
+    ],
+    [
+     "물가가 오름에 따라 소비가 줄어들고 있다.",
+     "Vật giá tăng khiến tiêu dùng giảm dần."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "출산율이 ___에 따라 학교 수도 줄고 있다.",
+     "options": [
+      "낮아짐",
+      "낮아지는",
+      "낮아진",
+      "낮아질"
+     ],
+     "explain": "Trước 에 따라 cần dạng danh từ -(으)ㅁ → 낮아짐에 따라."
+    },
+    {
+     "q": "인터넷이 보급___ 온라인 쇼핑이 크게 늘었다.",
+     "options": [
+      "됨에 따라",
+      "되는 통에",
+      "되는 채로",
+      "되더라도"
+     ],
+     "explain": "Một thay đổi kéo theo thay đổi khác → -(으)ㅁ에 따라."
+    },
+    {
+     "q": "도시 인구가 늘어남에 따라 주택 가격도 ___.",
+     "options": [
+      "상승했다",
+      "상승하세요",
+      "상승합시다",
+      "상승할까요"
+     ],
+     "explain": "Vế sau là sự thay đổi tương ứng, không dùng mệnh lệnh, rủ rê."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "날씨가 추워짐에 따라 난방비가 늘었다.",
+      "날씨가 추워지는에 따라 난방비가 늘었다.",
+      "날씨가 추워지고에 따라 난방비가 늘었다.",
+      "날씨가 추워진에 따라 난방비가 늘었다."
+     ],
+     "explain": "-(으)ㅁ에 따라: 추워짐에 따라."
+    },
+    {
+     "q": "Nghĩa của \"수출이 증가함에 따라 일자리도 늘고 있다.\"",
+     "options": [
+      "Xuất khẩu tăng thì việc làm cũng tăng theo.",
+      "Xuất khẩu tăng nhưng việc làm giảm.",
+      "Vì muốn tăng xuất khẩu nên cần thêm người.",
+      "Tùy từng công ty mà xuất khẩu khác nhau."
+     ],
+     "explain": "-(으)ㅁ에 따라: thay đổi kéo theo thay đổi."
+    }
+   ]
+  },
+  {
+   "pattern": "N만 해도",
+   "title": "chỉ riêng… thôi (cũng đã…); mới… thôi (mà)",
+   "note": [
+    "Nêu một ví dụ để thấy cả vấn đề: 우리 반만 해도 다섯 명이 창업했다 (chỉ riêng lớp tôi đã có năm người khởi nghiệp).",
+    "Với danh từ thời gian: so sánh trước và nay (10년 전만 해도: mới 10 năm trước thôi).",
+    "Vế sau của nghĩa thời gian thường là tình trạng trái với hiện tại."
+   ],
+   "examples": [
+    [
+     "20년 전만 해도 이곳은 논밭이었다.",
+     "Mới 20 năm trước thôi nơi này còn là ruộng đồng."
+    ],
+    [
+     "우리 회사만 해도 직원의 절반이 외국인이에요.",
+     "Chỉ riêng công ty tôi đã có một nửa nhân viên là người nước ngoài."
+    ],
+    [
+     "교통비만 해도 한 달에 십만 원이 넘게 든다.",
+     "Riêng tiền đi lại thôi mỗi tháng đã tốn hơn 100.000 won."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "몇 년 ___ 해도 휴대전화로 은행 일을 볼 수 없었다.",
+     "options": [
+      "전만",
+      "전도",
+      "전에",
+      "전부터"
+     ],
+     "explain": "N만 해도: 몇 년 전만 해도 = mới mấy năm trước thôi."
+    },
+    {
+     "q": "이번 달 전기 요금___ 해도 20만 원이 넘게 나왔어요.",
+     "options": [
+      "만",
+      "도",
+      "까지",
+      "밖에"
+     ],
+     "explain": "Riêng tiền điện thôi đã… → 만 해도."
+    },
+    {
+     "q": "어제만 해도 멀쩡하던 컴퓨터가 오늘 갑자기 ___.",
+     "options": [
+      "고장이 났다",
+      "고장이 날 것이다",
+      "잘 된다",
+      "고장 나지 않았다"
+     ],
+     "explain": "Trái với hôm qua (멀쩡하다) → 고장이 났다."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "작년만 해도 이 근처에 식당이 없었다.",
+      "작년만 하도 이 근처에 식당이 없었다.",
+      "작년을 해도 이 근처에 식당이 없었다.",
+      "작년만 했도 이 근처에 식당이 없었다."
+     ],
+     "explain": "Mẫu cố định N만 해도."
+    },
+    {
+     "q": "Nghĩa của \"아침까지만 해도 날씨가 맑았는데 지금은 비가 온다.\"",
+     "options": [
+      "Mới sáng nay trời còn quang mà giờ đã mưa.",
+      "Trời mưa từ sáng đến giờ.",
+      "Sáng mai trời sẽ quang.",
+      "Chỉ buổi sáng mới có mưa."
+     ],
+     "explain": "-까지만 해도: mới đến lúc đó thôi còn…"
+    }
+   ]
+  },
+  {
+   "pattern": "V -는 대로",
+   "title": "ngay khi… (thì liền)",
+   "note": [
+    "Vế trước vừa xong thì làm vế sau ngay, thường là kế hoạch, lời hứa, lời dặn. Gần nghĩa -자마자 (TC4 Bài 2).",
+    "Khác -(으)ㄴ/는 대로 ở TC3 Bài 15 (“đúng như, theo như”: 배운 대로). Nghĩa “ngay khi” chỉ dùng dạng hiện tại -는 대로.",
+    "Không hợp với việc tình cờ trong quá khứ; khi đó dùng -자마자."
+   ],
+   "examples": [
+    [
+     "회의가 끝나는 대로 연락드리겠습니다.",
+     "Họp xong tôi sẽ liên lạc ngay."
+    ],
+    [
+     "결과가 나오는 대로 알려 주세요.",
+     "Có kết quả là báo cho tôi ngay nhé."
+    ],
+    [
+     "졸업하는 대로 창업할 생각이다.",
+     "Tôi định khởi nghiệp ngay khi tốt nghiệp."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "물건이 ___ 바로 보내 드리겠습니다.",
+     "options": [
+      "도착하는 대로",
+      "도착한 채로",
+      "도착하는 통에",
+      "도착하더니"
+     ],
+     "explain": "Ngay khi hàng đến → -는 대로."
+    },
+    {
+     "q": "한국에 ___ 대로 전화할게요.",
+     "options": [
+      "도착하는",
+      "도착할",
+      "도착하던",
+      "도착했는"
+     ],
+     "explain": "Nghĩa “ngay khi” chỉ dùng V-는 대로."
+    },
+    {
+     "q": "돈을 받는 대로 빌린 돈을 ___.",
+     "options": [
+      "갚겠습니다",
+      "갚더니요",
+      "갚았더라면",
+      "갚는 법입니다"
+     ],
+     "explain": "Lời hứa làm ngay sau đó → 갚겠습니다."
+    },
+    {
+     "q": "Trong câu nào, “대로” có nghĩa “ngay khi”?",
+     "options": [
+      "비가 그치는 대로 출발합시다.",
+      "배운 대로 해 보세요.",
+      "마음대로 고르세요.",
+      "약속대로 여섯 시에 만났다."
+     ],
+     "explain": "그치는 대로 = vừa tạnh là đi; các câu kia là “theo như”."
+    },
+    {
+     "q": "Nghĩa của \"집에 들어오는 대로 손부터 씻어라.\"",
+     "options": [
+      "Vừa về đến nhà là phải rửa tay ngay.",
+      "Rửa tay rồi mới về nhà.",
+      "Về nhà lúc nào cũng được.",
+      "Làm theo những gì ở nhà dặn."
+     ],
+     "explain": "-는 대로 = ngay khi."
+    }
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "q": "석유나 석탄 대신 바람의 힘으로 전기를 만드는 것을 ___이라고 한다.",
+   "options": [
+    "풍력 발전",
+    "태양광 발전",
+    "중공업",
+    "자동화"
+   ],
+   "explain": "Dùng sức gió → 풍력 발전."
+  },
+  {
+   "q": "수출이 수입보다 많아서 올해 무역 수지가 ___를 기록했다.",
+   "options": [
+    "흑자",
+    "적자",
+    "관세",
+    "금리"
+   ],
+   "explain": "Xuất nhiều hơn nhập → 흑자 (thặng dư)."
+  },
+  {
+   "q": "은행 ___가 오르면 돈을 빌린 사람들의 부담이 커진다.",
+   "options": [
+    "금리",
+    "복지",
+    "구매력",
+    "공급"
+   ],
+   "explain": "Lãi suất tăng, người vay gánh nặng hơn → 금리."
+  },
+  {
+   "q": "정부는 ___를 줄이기 위해 저소득층에 대한 지원을 늘리기로 했다.",
+   "options": [
+    "빈부 격차",
+    "국민 소득",
+    "삶의 질",
+    "산업 구조"
+   ],
+   "explain": "Hỗ trợ người thu nhập thấp → giảm 빈부 격차."
+  },
+  {
+   "q": "외국에서 들어오는 물건에 붙는 세금을 ___라고 한다.",
+   "options": [
+    "관세",
+    "흑자",
+    "금리",
+    "물가"
+   ],
+   "explain": "Thuế đánh vào hàng nhập khẩu → 관세."
+  },
+  {
+   "q": "그는 다니던 회사를 그만두고 작은 식품 회사를 ___.",
+   "options": [
+    "창업했다",
+    "추격했다",
+    "개편했다",
+    "망각했다"
+   ],
+   "explain": "Mở công ty riêng → 창업하다."
+  },
+  {
+   "q": "전문가들은 의료와 환경 분야가 앞으로 가장 ___ 산업이라고 말한다.",
+   "options": [
+    "유망한",
+    "파괴된",
+    "불균형한",
+    "침체된"
+   ],
+   "explain": "Có triển vọng → 유망하다."
+  },
+  {
+   "q": "___가 계속되면서 문을 닫는 가게가 늘고 있다.",
+   "options": [
+    "경기 침체",
+    "호황",
+    "경제 성장",
+    "풍력 발전"
+   ],
+   "explain": "Cửa hàng đóng cửa nhiều → 경기 침체."
+  },
+  {
+   "q": "물건을 사려는 사람은 많은데 ___이 부족하면 가격이 오른다.",
+   "options": [
+    "공급",
+    "수요",
+    "적자",
+    "복지"
+   ],
+   "explain": "Cầu nhiều, cung thiếu → giá tăng: 공급이 부족하다."
+  }
+ ],
+ "listening": [
+  {
+   "listen": "가: 계약서는 언제 받을 수 있을까요? 나: 사장님이 서명하시는 대로 보내 드리겠습니다.",
+   "q": "Khi nào hợp đồng được gửi?",
+   "options": [
+    "Ngay khi giám đốc ký",
+    "Vào tuần sau",
+    "Sau khi thanh toán",
+    "Sau khi họp"
+   ],
+   "explain": "사장님이 서명하시는 대로 보내 드리겠습니다."
+  },
+  {
+   "listen": "가: 이 동네 정말 많이 변했네요. 나: 네, 5년 전만 해도 공장밖에 없었어요.",
+   "q": "Năm năm trước khu này thế nào?",
+   "options": [
+    "Chỉ có nhà máy",
+    "Có nhiều nhà hàng",
+    "Là khu chung cư",
+    "Là ruộng đồng"
+   ],
+   "explain": "5년 전만 해도 공장밖에 없었어요."
+  },
+  {
+   "listen": "가: 요즘 물가가 너무 올랐어요. 나: 맞아요. 채소값만 해도 작년의 두 배예요.",
+   "q": "Giá rau thế nào?",
+   "options": [
+    "Gấp đôi năm ngoái",
+    "Bằng năm ngoái",
+    "Rẻ hơn năm ngoái",
+    "Gấp ba năm ngoái"
+   ],
+   "explain": "채소값만 해도 작년의 두 배예요."
+  },
+  {
+   "listen": "가: 왜 공장 직원 수가 줄었어요? 나: 자동화가 됨에 따라 사람이 하던 일을 기계가 하게 됐거든요.",
+   "q": "Vì sao số công nhân giảm?",
+   "options": [
+    "Vì máy móc làm thay",
+    "Vì nhà máy đóng cửa",
+    "Vì lương thấp",
+    "Vì thiếu nguyên liệu"
+   ],
+   "explain": "사람이 하던 일을 기계가 하게 됐거든요."
+  },
+  {
+   "listen": "가: 졸업하면 어떤 분야에서 일하고 싶어요? 나: 태양광 같은 친환경 산업이 유망하다고 해서 그쪽으로 가려고요.",
+   "q": "Người thứ hai muốn làm ngành nào?",
+   "options": [
+    "Năng lượng sạch",
+    "Tài chính",
+    "Xây dựng",
+    "Thủy sản"
+   ],
+   "explain": "태양광 같은 친환경 산업이 유망하다고 해서."
+  }
+ ],
+ "reading": {
+  "passage": "1960년대만 해도 한국은 국민 대부분이 농사를 짓는 가난한 나라였다. 그 뒤 옷이나 신발을 만드는 경공업 제품을 수출하면서 경제가 성장하기 시작했다. 1970년대부터는 철강, 배, 자동차와 같은 중공업이 발달했고, 오늘날에는 반도체가 주력 산업으로 꼽힌다. 이렇게 산업 구조가 바뀜에 따라 사람들의 생활도 크게 달라졌다. 그러나 빠른 성장 뒤에는 빈부 격차와 환경 문제도 남았다. 앞으로는 성장률뿐만 아니라 모든 국민의 삶의 질을 함께 높이는 방향으로 나아가야 한다.",
+  "passageVi": "Mới những năm 1960 thôi, Hàn Quốc còn là nước nghèo, phần lớn người dân làm nông. Sau đó, nhờ xuất khẩu sản phẩm công nghiệp nhẹ như quần áo, giày dép, kinh tế bắt đầu tăng trưởng. Từ những năm 1970, công nghiệp nặng như thép, tàu thủy, ô tô phát triển, còn ngày nay chất bán dẫn được xem là ngành chủ lực. Cơ cấu ngành thay đổi như vậy thì cuộc sống người dân cũng đổi khác nhiều. Nhưng đằng sau tăng trưởng nhanh cũng còn lại vấn đề giàu nghèo và môi trường. Từ nay phải tiến theo hướng nâng cao cả chất lượng cuộc sống của mọi người dân chứ không chỉ tỉ lệ tăng trưởng.",
+  "questions": [
+   {
+    "q": "Hàn Quốc xuất khẩu gì khi kinh tế bắt đầu tăng trưởng?",
+    "options": [
+     "Quần áo, giày dép",
+     "Ô tô, tàu thủy",
+     "Chất bán dẫn",
+     "Nông sản"
+    ],
+    "explain": "옷이나 신발을 만드는 경공업 제품을 수출하면서."
+   },
+   {
+    "q": "Theo người viết, từ nay cần hướng tới điều gì?",
+    "options": [
+     "Nâng cao chất lượng sống của mọi người dân",
+     "Chỉ tập trung tăng trưởng nhanh",
+     "Quay lại làm nông nghiệp",
+     "Giảm xuất khẩu"
+    ],
+    "explain": "모든 국민의 삶의 질을 함께 높이는 방향으로."
+   }
+  ]
+ },
+ "writing": {
+  "samples": [
+   [
+    "10년 전만 해도 우리 고향에는 공장이 하나도 없었다.",
+    "Mới 10 năm trước thôi quê tôi còn chưa có nhà máy nào."
+   ],
+   [
+    "큰 회사가 들어옴에 따라 일자리가 많이 생겼다.",
+    "Các công ty lớn vào thì nhiều việc làm được tạo ra."
+   ],
+   [
+    "그래서 도시로 떠났던 젊은이들도 하나둘 돌아오고 있다.",
+    "Vì vậy những người trẻ từng ra thành phố cũng lần lượt quay về."
+   ],
+   [
+    "나도 졸업하는 대로 고향에 돌아가서 일할 생각이다.",
+    "Tôi cũng định về quê làm việc ngay khi tốt nghiệp."
+   ]
+  ],
+  "prompt": "Viết 4 câu về sự thay đổi kinh tế, công việc ở quê hoặc thành phố bạn. Dùng -(으)ㅁ에 따라, 만 해도 và -는 대로.",
+  "tips": "N 전만 해도: so sánh xưa và nay. V-(으)ㅁ에 따라: thay đổi kéo theo. V-는 대로: ngay khi (kế hoạch). Bài về kinh tế nên dùng đuôi -다."
+ },
+ "topik": [
+  {
+   "type": "blank",
+   "q": "외국인 관광객이 (    ) 외국어 안내원도 많이 필요해졌다.",
+   "options": [
+    "늘어남에 따라",
+    "늘어나더라도",
+    "늘어나는 통에",
+    "늘어나기에는"
+   ],
+   "explain": "Thay đổi kéo theo thay đổi → -(으)ㅁ에 따라."
+  },
+  {
+   "type": "blank",
+   "q": "자세한 일정은 (    ) 다시 안내해 드리겠습니다.",
+   "options": [
+    "정해지는 대로",
+    "정해지는 한",
+    "정해진 채로",
+    "정해지더니"
+   ],
+   "explain": "“Ngay khi được quyết định” → -는 대로."
+  },
+  {
+   "type": "blank",
+   "q": "몇 년 (    ) 이 길은 차가 거의 다니지 않았다.",
+   "options": [
+    "전만 해도",
+    "전에 따라",
+    "전으로서",
+    "전이더라도"
+   ],
+   "explain": "Mới mấy năm trước thôi → 전만 해도."
+  },
+  {
+   "type": "similar",
+   "q": "수업이 __끝나는 대로__ 사무실로 오세요.",
+   "options": [
+    "끝나자마자",
+    "끝나기 전에",
+    "끝날 때까지",
+    "끝나는 동안"
+   ],
+   "explain": "-는 대로 (ngay khi) ≈ -자마자."
+  },
+  {
+   "type": "similar",
+   "q": "인구가 __감소함에 따라__ 빈집이 늘고 있다.",
+   "options": [
+    "감소하면서",
+    "감소해도",
+    "감소하려고",
+    "감소하기 전에"
+   ],
+   "explain": "-(으)ㅁ에 따라 ≈ -(으)면서 (hai thay đổi đi cùng nhau)."
+  },
+  {
+   "type": "notice",
+   "passage": "💼 청년 창업 지원 사업 안내\n· 대상: 만 39세 이하, 창업한 지 3년 이내인 사람\n· 지원 내용: 사무실 1년 무료, 최대 2천만 원 지원\n· 모집: 20팀\n· 신청: 3월 4일~3월 22일, 홈페이지에서 사업 계획서 제출\n· 결과 발표: 4월 10일 (개별 연락)",
+   "passageVi": "Hướng dẫn chương trình hỗ trợ thanh niên khởi nghiệp. Đối tượng: từ 39 tuổi trở xuống, khởi nghiệp trong vòng 3 năm. Hỗ trợ: văn phòng miễn phí 1 năm, tối đa 20 triệu won. Tuyển: 20 nhóm. Đăng ký: 4/3–22/3, nộp kế hoạch kinh doanh trên trang web. Công bố kết quả: 10/4 (liên hệ riêng).",
+   "q": "이 글의 내용과 같은 것을 고르십시오.",
+   "options": [
+    "뽑힌 팀은 1년 동안 사무실을 무료로 쓴다.",
+    "창업한 지 5년 된 사람도 신청할 수 있다.",
+    "사업 계획서는 우편으로 보내야 한다.",
+    "결과는 3월에 발표된다."
+   ],
+   "explain": "사무실 1년 무료."
+  },
+  {
+   "type": "order",
+   "passage": "(가) 사람들은 재료 대신 완성된 음식을 배달시키거나 간편식을 산다.\n(나) 1인 가구와 맞벌이 부부가 늘면서 집에서 요리하는 시간이 줄었다.\n(다) 식품 회사들도 이런 변화에 맞춰 다양한 간편식을 내놓고 있다.\n(라) 그 결과 간편식 시장은 해마다 빠르게 커지고 있다.",
+   "passageVi": "(나) Hộ một người và vợ chồng cùng đi làm tăng lên khiến thời gian nấu ăn ở nhà giảm. (가) Người ta gọi giao đồ ăn làm sẵn hoặc mua thực phẩm tiện lợi thay cho nguyên liệu. (다) Các công ty thực phẩm cũng đón theo thay đổi này, tung ra nhiều món tiện lợi. (라) Kết quả là thị trường thực phẩm tiện lợi mỗi năm lớn lên nhanh chóng.",
+   "q": "다음을 순서대로 맞게 배열한 것을 고르십시오.",
+   "options": [
+    "(나)-(가)-(다)-(라)",
+    "(나)-(다)-(가)-(라)",
+    "(가)-(나)-(라)-(다)",
+    "(라)-(나)-(다)-(가)"
+   ],
+   "explain": "(나) nguyên nhân → (가) cách tiêu dùng đổi → (다) công ty 이런 변화에 맞춰 → (라) 그 결과."
+  },
+  {
+   "type": "main",
+   "passage": "값이 싸다는 이유로 필요하지 않은 물건까지 사는 사람이 많다. 이렇게 산 물건은 몇 번 쓰지 않고 버려져 환경까지 오염시킨다. 물건을 살 때는 가격만 볼 것이 아니라 정말 필요한지, 오래 쓸 수 있는지 먼저 따져 보아야 한다. 그것이 돈도 아끼고 환경도 지키는 길이다.",
+   "passageVi": "Nhiều người lấy lý do rẻ mà mua cả thứ không cần. Đồ mua như vậy dùng vài lần rồi bị vứt, làm ô nhiễm cả môi trường. Khi mua đồ, đừng chỉ nhìn giá mà phải cân nhắc trước xem có thật cần không, có dùng được lâu không. Đó là cách vừa tiết kiệm tiền vừa bảo vệ môi trường.",
+   "q": "다음 글의 중심 생각으로 알맞은 것을 고르십시오.",
+   "options": [
+    "물건을 살 때는 필요한지 먼저 생각해야 한다.",
+    "값이 싼 물건을 많이 사는 것이 좋다.",
+    "쓰던 물건은 빨리 버려야 한다.",
+    "비싼 물건이 환경에 더 좋다."
+   ],
+   "explain": "Ý chính: 정말 필요한지, 오래 쓸 수 있는지 먼저 따져 보아야 한다."
+  },
+  {
+   "type": "dialog",
+   "lines": [
+    [
+     "남자",
+     "요즘 가게는 어때요? 손님이 좀 있어요?"
+    ],
+    [
+     "여자",
+     "작년만 해도 괜찮았는데 재료값이 올라서 많이 힘들어요."
+    ],
+    [
+     "남자",
+     "그럼 음식값을 올리셨어요?"
+    ],
+    [
+     "여자",
+     "아직요. 값을 올리면 단골손님이 줄어들까 봐 고민하고 있어요."
+    ]
+   ],
+   "linesVi": "Nam: Dạo này cửa hàng thế nào? Có khách không chị? Nữ: Mới năm ngoái còn ổn, nhưng giá nguyên liệu tăng nên vất vả lắm. Nam: Vậy chị tăng giá món chưa? Nữ: Chưa. Tôi đang đắn đo vì sợ tăng giá thì khách quen giảm.",
+   "q": "들은 내용과 같은 것을 고르십시오.",
+   "options": [
+    "여자는 아직 음식값을 올리지 않았다.",
+    "여자의 가게는 작년부터 어려웠다.",
+    "재료값이 작년보다 내렸다.",
+    "남자는 가게에서 일하고 있다."
+   ],
+   "explain": "음식값을 올리셨어요? - 아직요."
+  },
+  {
+   "type": "dialog",
+   "lines": [
+    [
+     "여자",
+     "팀장님, 수출 계약 건으로 베트남 회사에서 전화가 왔습니다."
+    ],
+    [
+     "남자",
+     "그래요? 뭐라고 하던가요?"
+    ],
+    [
+     "여자",
+     "가격표를 오늘 안에 받고 싶다고 합니다. 이메일로 보내면 될까요?"
+    ],
+    [
+     "남자",
+     "네, 그런데 지난달 가격이니까 숫자부터 고쳐야 해요. 고치는 대로 보내세요."
+    ],
+    [
+     "여자",
+     "알겠습니다. 바로 수정하겠습니다."
+    ]
+   ],
+   "linesVi": "Nữ: Trưởng nhóm ơi, công ty Việt Nam gọi về vụ hợp đồng xuất khẩu ạ. Nam: Vậy à? Họ nói gì? Nữ: Họ muốn nhận bảng giá trong hôm nay. Tôi gửi qua email được không ạ? Nam: Được, nhưng đó là giá tháng trước nên phải sửa số trước đã. Sửa xong thì gửi ngay nhé. Nữ: Vâng, tôi sửa ngay đây ạ.",
+   "q": "여자가 이어서 할 행동으로 알맞은 것을 고르십시오.",
+   "options": [
+    "가격표의 숫자를 고친다.",
+    "바로 이메일을 보낸다.",
+    "베트남 회사에 전화한다.",
+    "계약서에 서명한다."
+   ],
+   "explain": "바로 수정하겠습니다 (sửa trước rồi mới gửi)."
+  }
+ ],
+ "fillWriting": [
+  {
+   "text": "제목: 제품에 대해 문의드립니다\n안녕하세요? 저는 하노이에서 작은 가게를 운영하고 있습니다. 귀사의 제품을 베트남에서 ( ㉠ ). 제품의 종류와 가격을 알 수 있는 자료를 이메일로 ( ㉡ ). 답장을 기다리겠습니다.",
+   "textVi": "Tiêu đề: Xin hỏi về sản phẩm. Xin chào, tôi điều hành một cửa hàng nhỏ ở Hà Nội. Tôi ( ㉠ ) sản phẩm của quý công ty tại Việt Nam. Xin ( ㉡ ) qua email tài liệu cho biết chủng loại và giá sản phẩm. Tôi chờ hồi âm.",
+   "blanks": [
+    {
+     "mark": "㉠",
+     "answers": [
+      "판매하고 싶습니다",
+      "팔고 싶습니다"
+     ]
+    },
+    {
+     "mark": "㉡",
+     "answers": [
+      "보내 주시면 감사하겠습니다",
+      "보내 주시기 바랍니다"
+     ]
+    }
+   ],
+   "tips": "㉠ mục đích viết thư: -고 싶습니다. ㉡ 이메일로 보내다 + lời nhờ lịch sự: -아/어 주시면 감사하겠습니다."
+  },
+  {
+   "text": "기계가 사람의 일을 대신하면서 일자리가 줄어들 것이라고 걱정하는 사람이 많다. 실제로 사라지는 직업도 있다. 그러나 새로운 기술이 생기면 그 기술과 관련된 새로운 직업도 ( ㉠ ). 따라서 변화를 두려워하기보다는 새로운 기술을 배우려고 ( ㉡ ).",
+   "textVi": "Nhiều người lo việc làm sẽ giảm khi máy móc làm thay con người. Thực tế cũng có nghề biến mất. Nhưng khi công nghệ mới ra đời thì những nghề mới liên quan cũng ( ㉠ ). Vì vậy thay vì sợ thay đổi, cần ( ㉡ ) học công nghệ mới.",
+   "blanks": [
+    {
+     "mark": "㉠",
+     "answers": [
+      "생긴다",
+      "생겨난다"
+     ]
+    },
+    {
+     "mark": "㉡",
+     "answers": [
+      "노력해야 한다",
+      "노력하는 것이 좋다"
+     ]
+    }
+   ],
+   "tips": "㉠ 그러나 đối lại “nghề biến mất” → nghề mới 생긴다. ㉡ 따라서 + -(으)려고 노력해야 한다."
+  }
+ ]
+}

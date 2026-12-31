@@ -1,0 +1,853 @@
+{
+ "id": "cc5-13",
+ "title": "Cách nghĩ của người Hàn Quốc",
+ "ko": "한국인의 사고방식",
+ "goal": "Bàn về giá trị quan, tính cách và nếp giao tiếp của người Hàn; dùng “vừa… (vậy mà) lại…”, “vừa… xong là… ngay” và “chắc vì… hay sao mà…”.",
+ "vocab": [
+  {
+   "group": "Giá trị quan",
+   "words": [
+    [
+     "세계관",
+     "thế giới quan"
+    ],
+    [
+     "공동체 의식",
+     "ý thức cộng đồng"
+    ],
+    [
+     "서열 의식",
+     "ý thức thứ bậc"
+    ],
+    [
+     "혈연",
+     "quan hệ huyết thống"
+    ],
+    [
+     "가족주의",
+     "chủ nghĩa gia đình"
+    ],
+    [
+     "집단주의",
+     "chủ nghĩa tập thể"
+    ],
+    [
+     "개인주의",
+     "chủ nghĩa cá nhân"
+    ],
+    [
+     "이기주의",
+     "chủ nghĩa ích kỷ"
+    ],
+    [
+     "이타주의",
+     "chủ nghĩa vị tha"
+    ],
+    [
+     "우리 의식",
+     "ý thức “chúng ta”"
+    ]
+   ]
+  },
+  {
+   "group": "Tính cách",
+   "words": [
+    [
+     "감성적",
+     "thiên về cảm xúc"
+    ],
+    [
+     "이성적",
+     "lý trí"
+    ],
+    [
+     "낙천적",
+     "lạc quan"
+    ],
+    [
+     "논리적",
+     "logic"
+    ],
+    [
+     "보수적",
+     "bảo thủ"
+    ],
+    [
+     "진취적",
+     "cầu tiến, dám tiên phong"
+    ],
+    [
+     "열정적",
+     "nhiệt huyết"
+    ],
+    [
+     "조급하다",
+     "nóng vội"
+    ],
+    [
+     "느긋하다",
+     "thong thả, ung dung"
+    ],
+    [
+     "끈기",
+     "sự kiên trì, bền chí"
+    ]
+   ]
+  },
+  {
+   "group": "Tình cảm Hàn Quốc",
+   "words": [
+    [
+     "정이 들다",
+     "nảy sinh tình cảm gắn bó"
+    ],
+    [
+     "정이 떨어지다",
+     "hết cảm tình, chán ghét"
+    ],
+    [
+     "정에 약하다",
+     "dễ mềm lòng"
+    ],
+    [
+     "한",
+     "nỗi hận, nỗi sầu dồn nén"
+    ],
+    [
+     "흥",
+     "sự hứng khởi"
+    ],
+    [
+     "효",
+     "đạo hiếu"
+    ],
+    [
+     "체면",
+     "thể diện"
+    ],
+    [
+     "눈치",
+     "sự tinh ý, để ý sắc mặt"
+    ],
+    [
+     "의리",
+     "nghĩa khí, tình nghĩa"
+    ]
+   ]
+  },
+  {
+   "group": "Giao tiếp",
+   "words": [
+    [
+     "간섭",
+     "sự can thiệp, xen vào"
+    ],
+    [
+     "맥락",
+     "mạch, ngữ cảnh chung"
+    ],
+    [
+     "경어법",
+     "phép kính ngữ"
+    ],
+    [
+     "유대감",
+     "cảm giác gắn kết"
+    ],
+    [
+     "배려하다",
+     "nghĩ cho người khác"
+    ],
+    [
+     "주의를 기울이다",
+     "dồn sự chú ý"
+    ],
+    [
+     "돌려 말하다",
+     "nói vòng, nói tránh"
+    ]
+   ]
+  },
+  {
+   "group": "Từ mới trong bài",
+   "words": [
+    [
+     "산업화",
+     "công nghiệp hóa"
+    ],
+    [
+     "창의성",
+     "tính sáng tạo"
+    ],
+    [
+     "직급",
+     "cấp bậc chức vụ"
+    ],
+    [
+     "대처하다",
+     "đối phó, xử trí"
+    ],
+    [
+     "그르치다",
+     "làm hỏng việc"
+    ],
+    [
+     "겸손하다",
+     "khiêm tốn"
+    ],
+    [
+     "사양하다",
+     "từ chối khéo, khước từ"
+    ],
+    [
+     "참견하다",
+     "xen vào chuyện người khác"
+    ],
+    [
+     "손윗사람",
+     "người bề trên"
+    ],
+    [
+     "형성되다",
+     "được hình thành"
+    ],
+    [
+     "틀에 박히다",
+     "rập khuôn, theo lối mòn"
+    ],
+    [
+     "일반화하다",
+     "khái quát hóa, vơ đũa cả nắm"
+    ]
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "pattern": "A/V -(으)면서도",
+   "title": "vừa… vậy mà lại…, tuy… nhưng…",
+   "note": [
+    "Cùng một chủ ngữ có hai điều trái ngược nhau. Thêm 도 vào -(으)면서 (SC2 Bài 12) để nhấn sự tương phản.",
+    "Quá khứ: -았/었으면서도. Danh từ: N(이)면서도.",
+    "Khác -는데도 (Bài 11): -(으)면서도 bắt buộc hai vế cùng chủ ngữ."
+   ],
+   "examples": [
+    [
+     "그 사람은 사정을 다 알면서도 모르는 척했다.",
+     "Người đó biết hết sự tình vậy mà lại vờ như không biết."
+    ],
+    [
+     "한국 사람들은 간섭을 싫어하면서도 서로에게 관심이 많다.",
+     "Người Hàn ghét bị can thiệp nhưng lại rất quan tâm đến nhau."
+    ],
+    [
+     "이 동네는 조용하면서도 교통이 편리하다.",
+     "Khu này yên tĩnh mà giao thông lại thuận tiện."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "동생은 잘못을 ___ 끝까지 사과하지 않았다.",
+     "options": [
+      "했으면서도",
+      "하느라고",
+      "했더라면",
+      "하자마자"
+     ],
+     "explain": "Đã sai mà vẫn không xin lỗi, cùng chủ ngữ → -았/었으면서도."
+    },
+    {
+     "q": "그 가게는 값이 ___ 품질이 좋아서 인기가 많다.",
+     "options": [
+      "싸면서도",
+      "싸더니",
+      "싸기에",
+      "싸더라도"
+     ],
+     "explain": "Hai đặc điểm tưởng trái nhau của một chủ thể → 싸면서도."
+    },
+    {
+     "q": "돈이 많___ 늘 없다고 말한다.",
+     "options": [
+      "으면서도",
+      "느라고",
+      "아다가",
+      "기가 무섭게"
+     ],
+     "explain": "많다 + (으)면서도 → 많으면서도."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "민수는 피곤하면서도 쉬지 않았다.",
+      "민수는 피곤하면서도 수진이는 쉬지 않았다.",
+      "민수는 피곤하는면서도 쉬지 않았다.",
+      "민수는 피곤해면서도 쉬지 않았다."
+     ],
+     "explain": "Hai vế phải cùng chủ ngữ; 피곤하다 → 피곤하면서도."
+    },
+    {
+     "q": "Nghĩa của \"좋아하면서도 좋아한다는 말을 못 한다.\"",
+     "options": [
+      "Thích mà lại không nói được lời thích.",
+      "Vì thích nên nói ra ngay.",
+      "Nói thích nhưng thật ra không thích.",
+      "Vừa thích vừa nói ra."
+     ],
+     "explain": "-(으)면서도: hai điều trái nhau ở cùng một người."
+    }
+   ]
+  },
+  {
+   "pattern": "V -기가 무섭게",
+   "title": "vừa… xong là… ngay tức khắc",
+   "note": [
+    "Vế trước vừa kết thúc, vế sau xảy ra ngay, nhấn vào độ nhanh. Mạnh hơn -자마자 (TC4 Bài 2).",
+    "Vế sau thường là sự thật (quá khứ hoặc thói quen), ít dùng với mệnh lệnh, rủ rê.",
+    "무섭다 ở đây không mang nghĩa “sợ”. Tương tự: -기가 바쁘게."
+   ],
+   "examples": [
+    [
+     "수업이 끝나기가 무섭게 학생들이 식당으로 뛰어갔다.",
+     "Vừa tan học là học sinh chạy ngay xuống nhà ăn."
+    ],
+    [
+     "새 책은 나오기가 무섭게 다 팔렸다.",
+     "Sách mới vừa ra là bán hết veo."
+    ],
+    [
+     "그는 월급을 받기가 무섭게 다 써 버린다.",
+     "Anh ta vừa nhận lương là tiêu sạch."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "전화를 ___ 다시 벨이 울렸다.",
+     "options": [
+      "끊기가 무섭게",
+      "끊는 통에",
+      "끊는 한",
+      "끊을 테니까"
+     ],
+     "explain": "Vừa cúp máy là chuông reo ngay → -기가 무섭게."
+    },
+    {
+     "q": "아이는 숙제를 ___ 무섭게 밖으로 나갔다.",
+     "options": [
+      "끝내기가",
+      "끝내는 것이",
+      "끝낸 것을",
+      "끝내서"
+     ],
+     "explain": "Mẫu cố định V-기가 무섭게."
+    },
+    {
+     "q": "가게 문을 열기가 무섭게 손님들이 ___.",
+     "options": [
+      "몰려들었다",
+      "몰려드세요",
+      "몰려들자",
+      "몰려들까요"
+     ],
+     "explain": "Vế sau là sự việc xảy ra ngay, không dùng mệnh lệnh, rủ rê."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "침대에 눕기가 무섭게 잠이 들었다.",
+      "침대에 눕기가 무섭게 주무세요.",
+      "침대에 누웠기가 무섭게 잠이 들었다.",
+      "침대에 눕는 무섭게 잠이 들었다."
+     ],
+     "explain": "Không chia quá khứ trước -기가; vế sau là sự thật."
+    },
+    {
+     "q": "Nghĩa của \"말이 떨어지기가 무섭게 모두 움직였다.\"",
+     "options": [
+      "Lời vừa dứt là mọi người hành động ngay.",
+      "Nghe nói vậy mọi người sợ không dám động.",
+      "Mọi người di chuyển trước khi có lệnh.",
+      "Lời nói đáng sợ nên ai cũng bỏ đi."
+     ],
+     "explain": "-기가 무섭게 = vừa… là… ngay."
+    }
+   ]
+  },
+  {
+   "pattern": "A/V -아/어서 그런지",
+   "title": "chắc vì… hay sao mà…",
+   "note": [
+    "Đoán nguyên nhân mà không chắc chắn; vế sau là sự thật đang thấy.",
+    "Quá khứ: -았/었어서 그런지, nói gọn -아/어서 그런지. Danh từ: N(이)라서 그런지.",
+    "Vế sau không dùng mệnh lệnh, rủ rê, phỏng đoán."
+   ],
+   "examples": [
+    [
+     "가족처럼 지내서 그런지 헤어질 때 눈물이 났다.",
+     "Chắc vì sống với nhau như người nhà hay sao mà lúc chia tay tôi rơi nước mắt."
+    ],
+    [
+     "성격이 급해서 그런지 기다리는 것을 싫어해요.",
+     "Chắc do tính nóng vội mà anh ấy ghét chờ đợi."
+    ],
+    [
+     "주말이라서 그런지 길에 차가 많네요.",
+     "Chắc vì là cuối tuần hay sao mà đường đông xe ghê."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "잠을 못 ___ 머리가 아파요.",
+     "options": [
+      "자서 그런지",
+      "자기가 무섭게",
+      "자면서도",
+      "자더라도"
+     ],
+     "explain": "Đoán nguyên nhân đau đầu → -아/어서 그런지."
+    },
+    {
+     "q": "외국에서 오래 살___ 그런지 생각이 개방적이다.",
+     "options": [
+      "아서",
+      "으면",
+      "도록",
+      "자마자"
+     ],
+     "explain": "Mẫu: -아/어서 그런지 → 살아서 그런지."
+    },
+    {
+     "q": "처음 만난 ___ 그런지 분위기가 좀 어색했다.",
+     "options": [
+      "자리라서",
+      "자리로서",
+      "자리만큼",
+      "자리조차"
+     ],
+     "explain": "Danh từ + (이)라서 그런지."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "비가 와서 그런지 손님이 별로 없네요.",
+      "비가 와서 그런지 우산을 쓰세요.",
+      "비가 와서 그런지 집에 있읍시다.",
+      "비가 오는서 그런지 손님이 별로 없네요."
+     ],
+     "explain": "Vế sau là sự thật quan sát được, không dùng mệnh lệnh, rủ rê."
+    },
+    {
+     "q": "Nghĩa của \"나이가 들어서 그런지 옛날 노래가 좋다.\"",
+     "options": [
+      "Chắc do có tuổi hay sao mà tôi thích nhạc xưa.",
+      "Dù có tuổi tôi vẫn không thích nhạc xưa.",
+      "Người có tuổi phải nghe nhạc xưa.",
+      "Tôi nghe nhạc xưa từ hồi còn trẻ."
+     ],
+     "explain": "-아/어서 그런지 = chắc vì… hay sao mà."
+    }
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "q": "일이 조금만 늦어져도 참지 못하는 걸 보면 성격이 참 ___.",
+   "options": [
+    "조급하다",
+    "느긋하다",
+    "겸손하다",
+    "낙천적이다"
+   ],
+   "explain": "Không chờ được → 조급하다."
+  },
+  {
+   "q": "어려운 일이 있어도 늘 “잘될 거야”라고 말하는 걸 보면 아주 ___이다.",
+   "options": [
+    "낙천적",
+    "보수적",
+    "논리적",
+    "이성적"
+   ],
+   "explain": "Lạc quan → 낙천적."
+  },
+  {
+   "q": "3년 동안 같은 기숙사에서 지내다 보니 친구들과 ___이 많이 들었다.",
+   "options": [
+    "정",
+    "한",
+    "흥",
+    "효"
+   ],
+   "explain": "정이 들다: gắn bó tình cảm."
+  },
+  {
+   "q": "한국어는 상대에 따라 말을 높이는 ___이 발달했다.",
+   "options": [
+    "경어법",
+    "혈연",
+    "산업화",
+    "간섭"
+   ],
+   "explain": "Nói kính trọng theo đối tượng → 경어법."
+  },
+  {
+   "q": "배가 고팠지만 ___ 때문에 음식을 더 달라는 말을 하지 못했다.",
+   "options": [
+    "체면",
+    "의리",
+    "끈기",
+    "맥락"
+   ],
+   "explain": "Sợ mất mặt → 체면 때문에."
+  },
+  {
+   "q": "여러 번 실패했지만 ___ 있게 도전해서 결국 성공했다.",
+   "options": [
+    "끈기",
+    "눈치",
+    "서열",
+    "간섭"
+   ],
+   "explain": "Kiên trì → 끈기 있게."
+  },
+  {
+   "q": "급하게 서두르다가 다 된 일을 ___ 말았다.",
+   "options": [
+    "그르치고",
+    "형성하고",
+    "사양하고",
+    "배려하고"
+   ],
+   "explain": "Làm hỏng việc → 일을 그르치다."
+  },
+  {
+   "q": "몇 사람만 보고 “한국 사람은 다 그렇다”고 ___ 안 된다.",
+   "options": [
+    "일반화하면",
+    "겸손하면",
+    "대처하면",
+    "사양하면"
+   ],
+   "explain": "Vơ đũa cả nắm → 일반화하다."
+  },
+  {
+   "q": "자기만 생각하지 말고 다른 사람을 ___ 마음이 필요하다.",
+   "options": [
+    "배려하는",
+    "간섭하는",
+    "그르치는",
+    "조급한"
+   ],
+   "explain": "Nghĩ cho người khác → 배려하다."
+  }
+ ],
+ "listening": [
+  {
+   "listen": "가: 한국 생활에서 뭐가 제일 놀라웠어요? 나: 음식을 주문하기가 무섭게 바로 나오는 거요. 정말 빠르더라고요.",
+   "q": "Điều gì làm người thứ hai ngạc nhiên?",
+   "options": [
+    "Món ăn ra rất nhanh",
+    "Đồ ăn rất cay",
+    "Giá rất rẻ",
+    "Phải chờ rất lâu"
+   ],
+   "explain": "음식을 주문하기가 무섭게 바로 나오는 거요."
+  },
+  {
+   "listen": "가: 룸메이트와는 잘 지내요? 나: 네, 성격이 비슷해서 그런지 금방 친해졌어요.",
+   "q": "Vì sao người thứ hai nhanh thân với bạn cùng phòng?",
+   "options": [
+    "Chắc vì tính cách giống nhau",
+    "Vì cùng quê",
+    "Vì học cùng lớp",
+    "Vì cùng tuổi"
+   ],
+   "explain": "성격이 비슷해서 그런지 금방 친해졌어요."
+  },
+  {
+   "listen": "가: 왜 싫으면 싫다고 말하지 않았어요? 나: 속으로는 싫으면서도 분위기 때문에 말을 못 했어요.",
+   "q": "Vì sao người thứ hai không nói ra?",
+   "options": [
+    "Vì ngại không khí chung",
+    "Vì thật ra rất thích",
+    "Vì không nghe rõ",
+    "Vì không biết nói thế nào bằng tiếng Hàn"
+   ],
+   "explain": "분위기 때문에 말을 못 했어요."
+  },
+  {
+   "listen": "가: 처음 만난 사람이 왜 나이를 물어볼까요? 나: 한국에서는 나이에 따라 말투가 달라지니까 물어보는 거예요.",
+   "q": "Vì sao người Hàn hỏi tuổi?",
+   "options": [
+    "Để chọn cách nói phù hợp",
+    "Để biết cung hoàng đạo",
+    "Để khoe mình trẻ",
+    "Vì tò mò về gia đình"
+   ],
+   "explain": "나이에 따라 말투가 달라지니까 물어보는 거예요."
+  },
+  {
+   "listen": "가: ‘우리 엄마’라고 하는데, 형제가 많다는 뜻이에요? 나: 아니요, 한국 사람은 ‘내’보다 ‘우리’라는 말을 자주 써요.",
+   "q": "Người thứ hai giải thích gì?",
+   "options": [
+    "Người Hàn hay nói “chúng tôi” thay cho “của tôi”",
+    "Người Hàn có nhiều anh chị em",
+    "Mẹ của hai người là một",
+    "“우리” chỉ dùng cho mẹ"
+   ],
+   "explain": "‘내’보다 ‘우리’라는 말을 자주 써요."
+  }
+ ],
+ "reading": {
+  "passage": "한국 사람들은 ‘내 집’, ‘내 엄마’보다 ‘우리 집’, ‘우리 엄마’라는 말을 자연스럽게 쓴다. 이 말에는 개인보다 공동체를 먼저 생각하던 문화가 담겨 있다. 예전에는 농사를 지을 때 마을 사람들이 힘을 합쳐야 했기 때문에 이러한 의식이 형성되었다고 보는 사람이 많다. 공동체 의식은 어려울 때 서로 돕는 힘이 되면서도 때로는 지나친 간섭으로 느껴지기도 한다. 요즘 젊은 세대는 개인의 생활을 중요하게 여겨서 그런지 이런 간섭을 불편해하는 경우가 많다. 그러나 몇 가지 모습만 보고 한국인은 모두 이렇다고 일반화하는 것은 바람직하지 않다.",
+  "passageVi": "Người Hàn nói “nhà chúng tôi”, “mẹ chúng tôi” tự nhiên hơn “nhà tôi”, “mẹ tôi”. Trong cách nói này có nét văn hóa từng nghĩ đến cộng đồng trước cá nhân. Nhiều người cho rằng ý thức ấy hình thành vì ngày xưa khi làm nông dân làng phải chung sức. Ý thức cộng đồng là sức mạnh giúp nhau lúc khó khăn, nhưng cũng có khi bị cảm nhận là sự can thiệp quá mức. Thế hệ trẻ dạo này, chắc vì coi trọng đời sống cá nhân, thường thấy khó chịu với sự can thiệp đó. Tuy nhiên chỉ nhìn vài biểu hiện rồi khái quát rằng mọi người Hàn đều như vậy là điều không nên.",
+  "questions": [
+   {
+    "q": "Theo bài, vì sao ý thức cộng đồng được hình thành?",
+    "options": [
+     "Vì làm nông cần chung sức",
+     "Vì nhà cửa chật chội",
+     "Vì pháp luật quy định",
+     "Vì ảnh hưởng của phim ảnh"
+    ],
+    "explain": "농사를 지을 때 마을 사람들이 힘을 합쳐야 했기 때문에."
+   },
+   {
+    "q": "Người viết cho rằng điều gì không nên?",
+    "options": [
+     "Khái quát rằng mọi người Hàn đều giống nhau",
+     "Giúp đỡ nhau khi khó khăn",
+     "Coi trọng đời sống cá nhân",
+     "Nói “우리” thay cho “내”"
+    ],
+    "explain": "한국인은 모두 이렇다고 일반화하는 것은 바람직하지 않다."
+   }
+  ]
+ },
+ "writing": {
+  "samples": [
+   [
+    "한국 사람들은 처음에는 차가워 보이면서도 친해지면 정이 많은 것 같다.",
+    "Người Hàn lúc đầu trông lạnh lùng nhưng khi đã thân thì có vẻ giàu tình cảm."
+   ],
+   [
+    "무엇이든 빨리 해서 그런지 식당에서도 주문하기가 무섭게 음식이 나온다.",
+    "Chắc vì làm gì cũng nhanh mà ở quán ăn vừa gọi là món ra ngay."
+   ],
+   [
+    "베트남 사람들도 가족을 무척 소중하게 생각한다.",
+    "Người Việt cũng vô cùng coi trọng gia đình."
+   ],
+   [
+    "물론 사람마다 다르기 때문에 이것이 전부라고 말할 수는 없다.",
+    "Tất nhiên mỗi người mỗi khác nên không thể nói tất cả đều như vậy."
+   ]
+  ],
+  "prompt": "Viết 4 câu so sánh cách nghĩ hoặc nếp sống của người Hàn và người Việt mà bạn thấy. Dùng -(으)면서도, -기가 무섭게 và -아/어서 그런지.",
+  "tips": "Khi viết về tính cách một dân tộc, dùng -는 것 같다, -는 편이다, 사람마다 다르다 để tránh khái quát quá mức. -(으)면서도 cần cùng chủ ngữ."
+ },
+ "topik": [
+  {
+   "type": "blank",
+   "q": "그는 내 말을 (    ) 못 들은 척했다.",
+   "options": [
+    "들었으면서도",
+    "듣기가 무섭게",
+    "들어서 그런지",
+    "들을 테니까"
+   ],
+   "explain": "Đã nghe mà vờ không nghe, cùng chủ ngữ → -았/었으면서도."
+  },
+  {
+   "type": "blank",
+   "q": "어제 늦게 (    ) 하루 종일 졸리다.",
+   "options": [
+    "자서 그런지",
+    "자면서도",
+    "자기에",
+    "자더라도"
+   ],
+   "explain": "Đoán nguyên nhân → -아/어서 그런지."
+  },
+  {
+   "type": "blank",
+   "q": "시험이 (    ) 학생들은 교실을 빠져나갔다.",
+   "options": [
+    "끝나기가 무섭게",
+    "끝나는 통에",
+    "끝나더라도",
+    "끝나는 만큼"
+   ],
+   "explain": "Vừa xong là ra ngay → -기가 무섭게."
+  },
+  {
+   "type": "similar",
+   "q": "문을 __열기가 무섭게__ 손님이 들어왔다.",
+   "options": [
+    "열자마자",
+    "열기 전에",
+    "열다 보니",
+    "열지 않으면"
+   ],
+   "explain": "-기가 무섭게 ≈ -자마자."
+  },
+  {
+   "type": "similar",
+   "q": "그 일은 힘들__면서도__ 재미있다.",
+   "options": [
+    "지만",
+    "어서",
+    "니까",
+    "도록"
+   ],
+   "explain": "-(으)면서도 ≈ -지만 (hai đặc điểm trái nhau)."
+  },
+  {
+   "type": "notice",
+   "passage": "🏫 한국 문화 특강 ‘한국인의 마음 읽기’\n· 강사: 김하늘 교수 (한국대학교)\n· 일시: 6월 8일(금) 16:00~18:00\n· 장소: 국제교류관 대강당\n· 대상: 유학생 및 외국인 직원\n· 신청: 선착순 100명, 전화 또는 방문\n※ 참석하신 분께는 간단한 저녁을 드립니다.",
+   "passageVi": "Chuyên đề văn hóa Hàn “Đọc trái tim người Hàn”. Diễn giả: GS Kim Ha-neul (Đại học Hanguk). Thời gian: thứ Sáu 8/6, 16:00–18:00. Địa điểm: hội trường lớn Nhà giao lưu quốc tế. Đối tượng: du học sinh và nhân viên người nước ngoài. Đăng ký: 100 người đầu tiên, qua điện thoại hoặc đến trực tiếp. ※ Người tham dự được phục vụ bữa tối nhẹ.",
+   "q": "이 글의 내용과 같은 것을 고르십시오.",
+   "options": [
+    "먼저 신청한 100명만 들을 수 있다.",
+    "이메일로 신청해야 한다.",
+    "특강은 오전에 열린다.",
+    "저녁 식사는 제공되지 않는다."
+   ],
+   "explain": "선착순 100명 = theo thứ tự đăng ký, 100 người."
+  },
+  {
+   "type": "order",
+   "passage": "(가) 그런데 이런 상황에서 바로 음식을 받으면 예의가 없다고 생각하는 어른도 있었다.\n(나) 한국에서는 음식을 권하면 처음에는 사양하는 일이 많다.\n(다) 그래서 권하는 사람도 한 번에 그치지 않고 두세 번 더 권하곤 했다.\n(라) 요즘은 이런 모습이 줄었지만 어른들 사이에서는 아직도 볼 수 있다.",
+   "passageVi": "(나) Ở Hàn Quốc, khi được mời ăn, nhiều người lúc đầu từ chối khéo. (가) Và cũng có người lớn tuổi cho rằng nhận ngay đồ ăn trong tình huống này là thiếu lễ phép. (다) Vì vậy người mời cũng không dừng ở một lần mà thường mời thêm hai ba lần. (라) Dạo này cảnh ấy đã bớt nhưng giữa những người lớn tuổi vẫn còn thấy.",
+   "q": "다음을 순서대로 맞게 배열한 것을 고르십시오.",
+   "options": [
+    "(나)-(가)-(다)-(라)",
+    "(나)-(다)-(가)-(라)",
+    "(라)-(나)-(가)-(다)",
+    "(가)-(다)-(나)-(라)"
+   ],
+   "explain": "(나) hiện tượng → (가) 이런 상황에서 lý do → (다) 그래서 người mời → (라) 요즘은."
+  },
+  {
+   "type": "main",
+   "passage": "한국의 ‘빨리빨리’ 문화를 나쁘게만 보는 사람이 많다. 물론 서두르다가 일을 그르치는 경우도 있다. 하지만 짧은 기간에 경제를 발전시키고 빠른 인터넷과 배달 서비스를 만든 힘도 바로 여기에서 나왔다. 어떤 문화든지 좋은 면과 나쁜 면을 함께 보아야 한다.",
+   "passageVi": "Nhiều người chỉ nhìn văn hóa “nhanh nhanh” của Hàn Quốc theo hướng xấu. Tất nhiên cũng có lúc vội vàng làm hỏng việc. Nhưng sức mạnh giúp phát triển kinh tế trong thời gian ngắn và tạo ra Internet, dịch vụ giao hàng nhanh cũng từ đây mà ra. Với bất kỳ nền văn hóa nào cũng phải nhìn cả mặt tốt lẫn mặt xấu.",
+   "q": "다음 글의 중심 생각으로 알맞은 것을 고르십시오.",
+   "options": [
+    "문화는 좋은 면과 나쁜 면을 같이 봐야 한다.",
+    "‘빨리빨리’ 문화는 하루빨리 없어져야 한다.",
+    "일을 할 때는 빠른 것이 가장 중요하다.",
+    "한국의 배달 서비스는 더 빨라져야 한다."
+   ],
+   "explain": "Ý chính ở câu cuối."
+  },
+  {
+   "type": "dialog",
+   "lines": [
+    [
+     "여자",
+     "어제 회식에서 부장님이 “괜찮으니까 먼저 가”라고 하셔서 바로 집에 갔어요."
+    ],
+    [
+     "남자",
+     "그래요? 부장님 표정은 어땠어요?"
+    ],
+    [
+     "여자",
+     "그러고 보니 좀 서운해하시는 것 같았어요. 진짜 가라는 뜻이 아니었을까요?"
+    ],
+    [
+     "남자",
+     "한국에서는 돌려 말하는 경우가 있어서 상황을 잘 봐야 해요. 그래도 너무 걱정하지 마세요."
+    ]
+   ],
+   "linesVi": "Nữ: Hôm qua ở buổi liên hoan, trưởng phòng bảo “Không sao, em về trước đi” nên tôi về luôn. Nam: Thế à? Nét mặt trưởng phòng thế nào? Nữ: Giờ nghĩ lại thì hình như ông ấy hơi buồn. Hay ý ông ấy không phải bảo về thật? Nam: Ở Hàn Quốc có khi người ta nói vòng nên phải để ý tình huống. Nhưng chị đừng lo quá.",
+   "q": "들은 내용과 같은 것을 고르십시오.",
+   "options": [
+    "여자는 회식에서 먼저 집에 갔다.",
+    "남자는 어제 회식에 갔다.",
+    "부장님은 회식에 오지 않았다.",
+    "여자는 부장님께 화를 냈다."
+   ],
+   "explain": "바로 집에 갔어요."
+  },
+  {
+   "type": "dialog",
+   "lines": [
+    [
+     "남자",
+     "한국 친구 집에 처음 초대받았는데 뭘 가져가면 좋을까요?"
+    ],
+    [
+     "여자",
+     "과일이나 휴지 같은 걸 많이 사 가요. 부담스럽지 않은 게 좋아요."
+    ],
+    [
+     "남자",
+     "휴지요? 재미있네요. 왜 휴지를 사 가요?"
+    ],
+    [
+     "여자",
+     "일이 술술 잘 풀리라는 뜻이에요. 새집으로 이사했을 때 주로 선물하죠."
+    ],
+    [
+     "남자",
+     "이사한 건 아니니까 저는 과일을 사야겠어요. 저 앞 가게에 들렀다 갈게요."
+    ]
+   ],
+   "linesVi": "Nam: Lần đầu tôi được mời đến nhà bạn người Hàn, mang gì đi thì hay nhỉ? Nữ: Người ta hay mua trái cây hoặc giấy vệ sinh. Thứ gì không gây ngại là tốt. Nam: Giấy vệ sinh à? Thú vị thật. Sao lại mua giấy? Nữ: Nghĩa là chúc mọi việc trôi chảy suôn sẻ. Chủ yếu tặng khi chuyển nhà mới. Nam: Bạn tôi không chuyển nhà nên tôi phải mua trái cây thôi. Tôi ghé cửa hàng phía trước rồi đi đây.",
+   "q": "남자가 이어서 할 행동으로 알맞은 것을 고르십시오.",
+   "options": [
+    "가게에서 과일을 산다.",
+    "휴지를 사러 간다.",
+    "친구에게 전화를 건다.",
+    "새집으로 이사한다."
+   ],
+   "explain": "저는 과일을 사야겠어요. 저 앞 가게에 들렀다 갈게요."
+  }
+ ],
+ "fillWriting": [
+  {
+   "text": "제목: 초대해 주셔서 감사합니다\n지난 주말에 집에 초대해 주셔서 정말 감사합니다. 어머님께서 만들어 주신 음식이 아주 ( ㉠ ). 다음에는 제가 베트남 음식을 준비할 테니까 우리 집에 꼭 한번 ( ㉡ ).",
+   "textVi": "Tiêu đề: Cảm ơn đã mời tôi. Rất cảm ơn bạn đã mời tôi đến nhà cuối tuần trước. Món ăn mẹ bạn nấu ( ㉠ ) lắm. Lần sau tôi sẽ chuẩn bị món Việt nên nhất định hãy ( ㉡ ) nhà tôi một lần nhé.",
+   "blanks": [
+    {
+     "mark": "㉠",
+     "answers": [
+      "맛있었습니다",
+      "훌륭했습니다"
+     ]
+    },
+    {
+     "mark": "㉡",
+     "answers": [
+      "놀러 오세요",
+      "와 주세요"
+     ]
+    }
+   ],
+   "tips": "㉠ kể việc cuối tuần trước → quá khứ. ㉡ -(으)ㄹ 테니까 + lời mời: 꼭 놀러 오세요."
+  },
+  {
+   "text": "나라마다 생각하는 방식이 다르다. 그래서 다른 나라 사람의 행동이 이해되지 않을 때가 ( ㉠ ). 그럴 때는 바로 나쁘다고 판단하지 말고 왜 그렇게 행동하는지 이유를 ( ㉡ ). 이유를 알게 되면 오해가 줄어들고 더 좋은 관계를 만들 수 있다.",
+   "textVi": "Mỗi nước có cách suy nghĩ khác nhau. Vì vậy ( ㉠ ) lúc không hiểu nổi hành động của người nước khác. Những lúc ấy đừng vội phán xét là xấu mà nên ( ㉡ ) lý do vì sao họ hành động như vậy. Khi biết lý do, hiểu lầm giảm đi và có thể xây dựng quan hệ tốt hơn.",
+   "blanks": [
+    {
+     "mark": "㉠",
+     "answers": [
+      "있다",
+      "많다"
+     ]
+    },
+    {
+     "mark": "㉡",
+     "answers": [
+      "물어보는 것이 좋다",
+      "생각해 봐야 한다"
+     ]
+    }
+   ],
+   "tips": "㉠ -(으)ㄹ 때가 있다/많다. ㉡ mẫu “-지 말고 …”: vế sau nêu việc nên làm; 이유를 물어보다/생각해 보다."
+  }
+ ]
+}

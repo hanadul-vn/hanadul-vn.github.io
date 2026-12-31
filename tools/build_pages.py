@@ -301,9 +301,9 @@ def lesson_page(lv, l, d, prev, nxt):
 def list_page(all_):
     url = f"{SITE}/bai/"
     total = len(all_)
-    title = "Tất cả bài học tiếng Hàn: sơ cấp, trung cấp | Hana Dul"
+    title = "Tất cả bài học tiếng Hàn: sơ cấp, trung cấp, cao cấp | Hana Dul"
     desc = clip(
-        f"{total} bài học tiếng Hàn miễn phí cho người Việt, từ bảng chữ Hangeul, sơ cấp tới trung cấp: "
+        f"{total} bài học tiếng Hàn miễn phí cho người Việt, từ bảng chữ Hangeul, sơ cấp tới cao cấp: "
         "từ vựng, ngữ pháp có ví dụ và trắc nghiệm có giải thích.", 200)
     items = []
     for i, (lv, l, d) in enumerate(all_, 1):

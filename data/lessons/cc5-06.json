@@ -1,0 +1,945 @@
+{
+ "id": "cc5-06",
+ "title": "Nhân vật lịch sử",
+ "ko": "역사 속의 인물",
+ "goal": "Giới thiệu cuộc đời, công lao của nhân vật lịch sử; dùng “như… đã biết”, “bằng cách…”, “nào là… nào là…” và “giá như đã… thì…”.",
+ "vocab": [
+  {
+   "group": "Đánh giá nhân vật",
+   "words": [
+    [
+     "위인",
+     "vĩ nhân"
+    ],
+    [
+     "선구자",
+     "người tiên phong"
+    ],
+    [
+     "업적",
+     "công trạng, thành tựu"
+    ],
+    [
+     "평판",
+     "tiếng tăm, sự đánh giá của người khác"
+    ],
+    [
+     "비범하다",
+     "phi thường"
+    ],
+    [
+     "고매하다",
+     "cao thượng, thanh cao"
+    ],
+    [
+     "모범이 되다",
+     "làm gương"
+    ],
+    [
+     "귀감으로 삼다",
+     "lấy làm gương để noi theo"
+    ],
+    [
+     "기리다",
+     "tưởng nhớ, ngợi ca (công đức)"
+    ],
+    [
+     "후세에 전하다",
+     "truyền lại cho đời sau"
+    ],
+    [
+     "이름을 떨치다",
+     "lừng danh, vang danh"
+    ]
+   ]
+  },
+  {
+   "group": "Sách, tranh về nhân vật",
+   "words": [
+    [
+     "위인전",
+     "truyện danh nhân"
+    ],
+    [
+     "자서전",
+     "tự truyện"
+    ],
+    [
+     "일대기",
+     "truyện ghi lại cả cuộc đời"
+    ],
+    [
+     "초상화",
+     "tranh chân dung"
+    ],
+    [
+     "영정",
+     "ảnh thờ, tranh thờ"
+    ],
+    [
+     "일화",
+     "giai thoại"
+    ],
+    [
+     "인명사전",
+     "từ điển tên người"
+    ]
+   ]
+  },
+  {
+   "group": "Lịch sử",
+   "words": [
+    [
+     "백성",
+     "bách tính, dân chúng"
+    ],
+    [
+     "벼슬",
+     "chức quan"
+    ],
+    [
+     "침략",
+     "sự xâm lược"
+    ],
+    [
+     "식민 지배",
+     "ách thống trị thực dân"
+    ],
+    [
+     "항일 운동",
+     "phong trào kháng Nhật"
+    ],
+    [
+     "독립",
+     "độc lập"
+    ],
+    [
+     "거북선",
+     "thuyền rùa"
+    ],
+    [
+     "유교 사회",
+     "xã hội Nho giáo"
+    ],
+    [
+     "학자",
+     "học giả"
+    ],
+    [
+     "창제하다",
+     "sáng chế, sáng tạo ra (chữ viết)"
+    ],
+    [
+     "보급하다",
+     "phổ cập"
+    ],
+    [
+     "노예 해방",
+     "giải phóng nô lệ"
+    ]
+   ]
+  },
+  {
+   "group": "Thành ngữ Hán Hàn",
+   "words": [
+    [
+     "청출어람",
+     "trò giỏi hơn thầy"
+    ],
+    [
+     "군계일학",
+     "nổi bật giữa đám đông (hạc giữa bầy gà)"
+    ],
+    [
+     "입신양명",
+     "lập thân, làm rạng danh"
+    ],
+    [
+     "맹모삼천",
+     "mẹ Mạnh Tử ba lần chuyển nhà vì con"
+    ],
+    [
+     "개천에서 용 난다",
+     "nhà nghèo khó sinh con xuất chúng"
+    ]
+   ]
+  },
+  {
+   "group": "Từ mới trong bài",
+   "words": [
+    [
+     "신념",
+     "niềm tin, tín niệm"
+    ],
+    [
+     "헌신하다",
+     "cống hiến, hy sinh cho"
+    ],
+    [
+     "타협하다",
+     "thỏa hiệp"
+    ],
+    [
+     "바로잡다",
+     "uốn nắn, sửa cho đúng"
+    ],
+    [
+     "구제하다",
+     "cứu giúp (dân nghèo)"
+    ],
+    [
+     "자긍심",
+     "lòng tự hào"
+    ],
+    [
+     "고취하다",
+     "khơi dậy, cổ vũ (tinh thần)"
+    ],
+    [
+     "재조명하다",
+     "nhìn nhận lại dưới ánh sáng mới"
+    ],
+    [
+     "저술",
+     "trước tác, sách viết ra"
+    ],
+    [
+     "품성",
+     "phẩm chất, tính nết"
+    ],
+    [
+     "함양하다",
+     "bồi dưỡng (nhân cách)"
+    ],
+    [
+     "무력",
+     "vũ lực"
+    ],
+    [
+     "허송세월",
+     "lãng phí thời gian vô ích"
+    ]
+   ]
+  },
+  {
+   "group": "Từ dùng khi kể tiểu sử",
+   "words": [
+    [
+     "신분",
+     "thân phận, địa vị"
+    ],
+    [
+     "물리치다",
+     "đánh lui, đẩy lùi"
+    ],
+    [
+     "세상을 떠나다",
+     "qua đời"
+    ]
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "pattern": "V -다시피",
+   "title": "như… (đã biết, đã thấy); gần như là…",
+   "note": [
+    "Với 알다, 보다, 느끼다, 듣다, 말하다: nhắc lại điều người nghe cũng đã biết (아시다시피, 보시다시피). Quá khứ: 말씀드렸다시피.",
+    "V-다시피 하다: không hẳn là thế nhưng gần như thế (매일 울다시피 했다: gần như ngày nào cũng khóc).",
+    "Gắn thẳng vào thân từ, hay dùng mở đầu bài phát biểu, thuyết trình."
+   ],
+   "examples": [
+    [
+     "여러분도 아시다시피 한글은 세종대왕이 만드셨습니다.",
+     "Như các bạn cũng biết, chữ Hangeul do vua Sejong tạo ra."
+    ],
+    [
+     "앞에서 말씀드렸다시피 이 책은 그의 자서전입니다.",
+     "Như tôi đã nói ở trên, cuốn sách này là tự truyện của ông ấy."
+    ],
+    [
+     "시험 기간에는 도서관에서 살다시피 했어요.",
+     "Mùa thi tôi gần như sống ở thư viện."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "여러분도 ___ 이순신 장군은 거북선으로 유명합니다.",
+     "options": [
+      "아시다시피",
+      "아신 채로",
+      "아시느라고",
+      "아실 만큼"
+     ],
+     "explain": "“Như các bạn cũng biết” → 아시다시피."
+    },
+    {
+     "q": "___ 방이 좁아서 앉을 자리가 없습니다.",
+     "options": [
+      "보시다시피",
+      "보시든지",
+      "보시느라",
+      "보시거나"
+     ],
+     "explain": "“Như quý vị thấy” → 보시다시피."
+    },
+    {
+     "q": "며칠 동안 밥을 굶___ 하면서 책을 썼다.",
+     "options": [
+      "다시피",
+      "도록",
+      "든지",
+      "자면"
+     ],
+     "explain": "V-다시피 하다: gần như nhịn ăn."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "아까 말했다시피 회의는 세 시에 시작해요.",
+      "아까 말하는다시피 회의는 세 시에 시작해요.",
+      "아까 말한다시피 회의는 세 시에 시작해요.",
+      "아까 말할다시피 회의는 세 시에 시작해요."
+     ],
+     "explain": "Quá khứ: 말했다시피; không dùng dạng -는다/-ㄹ."
+    },
+    {
+     "q": "Nghĩa của \"바빠서 회사에서 살다시피 하고 있어요.\"",
+     "options": [
+      "Bận đến mức gần như sống ở công ty.",
+      "Vì bận nên tôi chuyển nhà gần công ty.",
+      "Tôi thực sự ở luôn trong công ty.",
+      "Tôi bận vì mới vào công ty."
+     ],
+     "explain": "-다시피 하다 = gần như là."
+    }
+   ]
+  },
+  {
+   "pattern": "N(으)로써 / V-(으)ㅁ으로써",
+   "title": "bằng (cách)…",
+   "note": [
+    "Nêu phương tiện, công cụ, cách thức: 대화로써, 노력함으로써. Trang trọng hơn (으)로.",
+    "Động từ đổi thành danh từ bằng -(으)ㅁ rồi thêm 으로써: 만들다 → 만듦으로써, 읽다 → 읽음으로써.",
+    "Phân biệt với (으)로서 (Bài 2) chỉ tư cách: 학자로서 (với tư cách học giả), 책으로써 (bằng sách)."
+   ],
+   "examples": [
+    [
+     "세종은 쉬운 글자를 만듦으로써 백성들의 불편을 덜어 주었다.",
+     "Vua Sejong đã giảm bớt bất tiện cho dân bằng cách tạo ra chữ viết dễ học."
+    ],
+    [
+     "갈등은 무력이 아니라 대화로써 풀어야 한다.",
+     "Mâu thuẫn phải giải quyết bằng đối thoại chứ không phải vũ lực."
+    ],
+    [
+     "책을 꾸준히 읽음으로써 생각의 폭을 넓힐 수 있다.",
+     "Có thể mở rộng tư duy bằng cách đọc sách đều đặn."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "두 나라는 전쟁이 아니라 ___ 문제를 해결했다.",
+     "options": [
+      "대화로써",
+      "대화로서",
+      "대화만큼",
+      "대화에게"
+     ],
+     "explain": "Phương tiện giải quyết → 로써 (không phải 로서)."
+    },
+    {
+     "q": "서로 조금씩 ___ 문제를 해결할 수 있었다.",
+     "options": [
+      "양보함으로써",
+      "양보함으로서",
+      "양보하므로서",
+      "양보한으로써"
+     ],
+     "explain": "Cách thức: V-(으)ㅁ + 으로써 → 양보함으로써."
+    },
+    {
+     "q": "그는 평생 모은 책을 도서관에 ___으로써 나라에 도움을 주었다.",
+     "options": [
+      "기증함",
+      "기증하는",
+      "기증한",
+      "기증할"
+     ],
+     "explain": "Trước 으로써 cần dạng danh từ -(으)ㅁ → 기증함으로써."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "그는 의사로서 많은 환자를 구했다.",
+      "그는 의사로써 많은 환자를 구했다.",
+      "그는 약으로서 많은 환자를 구했다.",
+      "그는 의사으로서 많은 환자를 구했다."
+     ],
+     "explain": "Tư cách bác sĩ → 로서. (“Bằng thuốc” phải là 약으로써.)"
+    },
+    {
+     "q": "Nghĩa của \"일기를 씀으로써 하루를 정리한다.\"",
+     "options": [
+      "Tôi tổng kết một ngày bằng cách viết nhật ký.",
+      "Tôi viết nhật ký với tư cách nhà văn.",
+      "Tôi viết nhật ký vì một ngày quá dài.",
+      "Hết ngày rồi mà tôi chưa viết nhật ký."
+     ],
+     "explain": "V-(으)ㅁ으로써 = bằng cách…"
+    }
+   ]
+  },
+  {
+   "pattern": "N(이)며 N(이)며",
+   "title": "nào là… nào là…",
+   "note": [
+    "Liệt kê nhiều thứ cùng loại, ngụ ý còn nhiều nữa. Danh từ có 받침 + 이며, không 받침 + 며.",
+    "Hay kết thúc bằng 모두, 다, 할 것 없이.",
+    "Khác A/V-(으)며 (TC4 Bài 13) là nối hai vế câu."
+   ],
+   "examples": [
+    [
+     "그의 방에는 책이며 그림이며 온갖 자료가 가득했다.",
+     "Trong phòng ông ấy đầy ắp nào sách, nào tranh, đủ mọi tài liệu."
+    ],
+    [
+     "학문이며 예술이며 못하는 것이 없는 사람이었다.",
+     "Ông là người giỏi mọi thứ, nào học thuật nào nghệ thuật."
+    ],
+    [
+     "옷이며 신발이며 다 새로 샀어요.",
+     "Nào quần áo nào giày dép, tôi đều mua mới hết."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "시장에서 과일___ 채소며 잔뜩 사 왔어요.",
+     "options": [
+      "이며",
+      "이나",
+      "만큼",
+      "으로써"
+     ],
+     "explain": "Liệt kê, 과일 có 받침 → 이며."
+    },
+    {
+     "q": "아이의 웃는 얼굴이며 ___ 아버지를 꼭 닮았다.",
+     "options": [
+      "목소리며",
+      "목소리이며",
+      "목소리으며",
+      "목소리만"
+     ],
+     "explain": "목소리 không có 받침 → 며."
+    },
+    {
+     "q": "불고기며 김밥이며 ___ 맛있게 먹었어요.",
+     "options": [
+      "모두",
+      "별로",
+      "전혀",
+      "아직"
+     ],
+     "explain": "Sau liệt kê (이)며 thường có 모두/다."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "책상이며 의자며 모두 낡았다.",
+      "책상며 의자이며 모두 낡았다.",
+      "책상이며 의자이며를 모두 낡았다.",
+      "책상으며 의자으며 모두 낡았다."
+     ],
+     "explain": "Có 받침 + 이며 (책상이며), không 받침 + 며 (의자며)."
+    },
+    {
+     "q": "Nghĩa của \"노래며 춤이며 못하는 게 없다.\"",
+     "options": [
+      "Nào hát nào nhảy, gì cũng giỏi.",
+      "Hát được nhưng không biết nhảy.",
+      "Vừa hát vừa nhảy thì khó.",
+      "Không hát mà cũng không nhảy."
+     ],
+     "explain": "(이)며 … (이)며 = nào… nào…"
+    }
+   ]
+  },
+  {
+   "pattern": "A/V -았/었더라면",
+   "title": "giá như (lúc đó) đã… thì…",
+   "note": [
+    "Giả định trái với sự thật trong quá khứ, thường tiếc nuối hoặc thấy may. Danh từ: N이었더라면/였더라면.",
+    "Vế sau: -았/었을 것이다, -았/었을 텐데, -(으)ㄹ 뻔했다.",
+    "Có thể thay bằng -았/었으면 nhưng -았/었더라면 nhấn mạnh việc đó đã không xảy ra."
+   ],
+   "examples": [
+    [
+     "조금만 더 일찍 태어났더라면 그분을 만날 수 있었을 텐데.",
+     "Giá mà sinh sớm hơn chút nữa thì đã có thể gặp được ông ấy."
+    ],
+    [
+     "한글이 없었더라면 우리는 지금도 한자를 쓰고 있을 것이다.",
+     "Nếu không có chữ Hangeul thì giờ chúng ta vẫn đang dùng chữ Hán."
+    ],
+    [
+     "네가 도와주지 않았더라면 큰일 날 뻔했어.",
+     "Nếu không có cậu giúp thì suýt nữa gay to rồi."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "어제 우산을 ___ 비를 맞지 않았을 거예요.",
+     "options": [
+      "가져갔더라면",
+      "가져갔더니",
+      "가져가다시피",
+      "가져감으로써"
+     ],
+     "explain": "Giả định trái quá khứ → -았/었더라면."
+    },
+    {
+     "q": "네가 깨워 주지 않았더라면 회사에 ___.",
+     "options": [
+      "지각할 뻔했다",
+      "지각하는 중이다",
+      "지각한 채로 있다",
+      "지각하고 싶다"
+     ],
+     "explain": "Vế sau của -았/었더라면: -(으)ㄹ 뻔했다."
+    },
+    {
+     "q": "그때 포기하지 않고 계속 공부했더라면 지금쯤 의사가 ___.",
+     "options": [
+      "되었을 텐데",
+      "되었더니",
+      "된 채로",
+      "되는 한"
+     ],
+     "explain": "Kết quả không xảy ra → -았/었을 텐데."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "미리 알았더라면 준비를 했을 거예요.",
+      "미리 알더라면 준비를 했을 거예요.",
+      "미리 아는더라면 준비를 했을 거예요.",
+      "미리 알겠더라면 준비를 했을 거예요."
+     ],
+     "explain": "Phải chia quá khứ: 알았더라면."
+    },
+    {
+     "q": "Nghĩa của \"조금만 늦었더라면 비행기를 놓쳤을 거예요.\"",
+     "options": [
+      "Chỉ cần muộn chút nữa là đã lỡ chuyến bay.",
+      "Vì đến muộn nên đã lỡ chuyến bay.",
+      "Nếu muộn thì đi chuyến bay sau.",
+      "Chuyến bay cất cánh muộn một chút."
+     ],
+     "explain": "Trái sự thật: thực tế không muộn, không lỡ."
+    }
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "q": "어려운 사람들을 위해 평생을 ___ 그의 삶은 많은 사람에게 감동을 준다.",
+   "options": [
+    "헌신한",
+    "침략한",
+    "타협한",
+    "물리친"
+   ],
+   "explain": "Cống hiến cả đời → 평생을 헌신하다."
+  },
+  {
+   "q": "이순신 장군은 적은 수의 배로 적을 ___.",
+   "options": [
+    "물리쳤다",
+    "구제했다",
+    "본받았다",
+    "보급했다"
+   ],
+   "explain": "적을 물리치다: đánh lui giặc."
+  },
+  {
+   "q": "그 과학자는 어려운 환경에서도 큰 ___을 남겼다.",
+   "options": [
+    "업적",
+    "벼슬",
+    "신분",
+    "무력"
+   ],
+   "explain": "업적을 남기다: để lại thành tựu."
+  },
+  {
+   "q": "제자가 스승보다 더 뛰어날 때 “___”이라고 한다.",
+   "options": [
+    "청출어람",
+    "맹모삼천",
+    "군계일학",
+    "허송세월"
+   ],
+   "explain": "Trò giỏi hơn thầy → 청출어람."
+  },
+  {
+   "q": "아이들에게 훌륭한 사람의 이야기를 읽히려고 ___을 사 주었다.",
+   "options": [
+    "위인전",
+    "인명사전",
+    "영정",
+    "초상화"
+   ],
+   "explain": "Truyện về danh nhân cho trẻ → 위인전."
+  },
+  {
+   "q": "그는 어떤 어려움 앞에서도 자신의 ___을 굽히지 않았다.",
+   "options": [
+    "신념",
+    "백성",
+    "일화",
+    "저술"
+   ],
+   "explain": "신념을 굽히지 않다: không từ bỏ niềm tin."
+  },
+  {
+   "q": "가난한 집에서 태어나 대통령이 되었으니 “___”는 말이 딱 맞다.",
+   "options": [
+    "개천에서 용 난다",
+    "가는 날이 장날이다",
+    "소 잃고 외양간 고친다",
+    "등잔 밑이 어둡다"
+   ],
+   "explain": "Nhà nghèo sinh người tài → 개천에서 용 난다."
+  },
+  {
+   "q": "아무 목표도 없이 놀기만 하면서 ___을 보내지 마라.",
+   "options": [
+    "허송세월",
+    "입신양명",
+    "식민 지배",
+    "자긍심"
+   ],
+   "explain": "허송세월을 보내다: sống phí hoài thời gian."
+  },
+  {
+   "q": "최근 잘 알려지지 않았던 여성 독립운동가들의 삶이 새롭게 ___ 있다.",
+   "options": [
+    "재조명되고",
+    "침략되고",
+    "타협되고",
+    "구제되고"
+   ],
+   "explain": "Được nhìn nhận lại → 재조명되다."
+  }
+ ],
+ "listening": [
+  {
+   "listen": "가: 존경하는 인물이 누구예요? 나: 세종대왕이요. 아시다시피 백성을 위해 한글을 만드신 분이잖아요.",
+   "q": "Vì sao người thứ hai kính trọng vua Sejong?",
+   "options": [
+    "Vì đã tạo ra Hangeul cho dân",
+    "Vì đã đánh thắng giặc",
+    "Vì đã viết nhiều sách",
+    "Vì đã xây cung điện"
+   ],
+   "explain": "백성을 위해 한글을 만드신 분이잖아요."
+  },
+  {
+   "listen": "가: 발표 준비는 다 했어? 나: 응, 네가 자료를 안 찾아 줬더라면 아직도 못 끝냈을 거야.",
+   "q": "Người thứ hai làm xong nhờ điều gì?",
+   "options": [
+    "Nhờ bạn tìm giúp tài liệu",
+    "Nhờ thức cả đêm",
+    "Nhờ thầy gia hạn",
+    "Nhờ có sẵn bài cũ"
+   ],
+   "explain": "네가 자료를 안 찾아 줬더라면 아직도 못 끝냈을 거야."
+  },
+  {
+   "listen": "가: 그 학자는 왜 유명해요? 나: 어려운 책을 쉬운 말로 풀어 씀으로써 많은 사람이 읽을 수 있게 했거든요.",
+   "q": "Học giả đó nổi tiếng vì điều gì?",
+   "options": [
+    "Viết lại sách khó bằng lời dễ hiểu",
+    "Viết sách rất khó",
+    "Sưu tầm nhiều sách quý",
+    "Dạy nhiều học trò"
+   ],
+   "explain": "어려운 책을 쉬운 말로 풀어 씀으로써…"
+  },
+  {
+   "listen": "가: 박물관에는 뭐가 있었어요? 나: 편지며 옷이며 그분이 쓰시던 물건이 다 있었어요.",
+   "q": "Trong bảo tàng có gì?",
+   "options": [
+    "Thư, quần áo, đồ dùng của người đó",
+    "Chỉ có tranh chân dung",
+    "Mô hình thuyền chiến",
+    "Sách của các học giả khác"
+   ],
+   "explain": "편지며 옷이며 그분이 쓰시던 물건이 다 있었어요."
+  },
+  {
+   "listen": "가: 요즘 얼굴 보기 힘드네요. 나: 졸업 논문 때문에 연구실에서 살다시피 하고 있어요.",
+   "q": "Dạo này người thứ hai thế nào?",
+   "options": [
+    "Gần như ở suốt trong phòng nghiên cứu",
+    "Đã tốt nghiệp và đi làm",
+    "Bị ốm phải ở nhà",
+    "Đi du lịch dài ngày"
+   ],
+   "explain": "연구실에서 살다시피 하고 있어요."
+  }
+ ],
+ "reading": {
+  "passage": "여러분도 아시다시피 세종대왕은 한국 사람들이 가장 존경하는 위인 가운데 한 사람이다. 15세기까지 조선의 백성들은 글자를 몰라 억울한 일을 당하는 경우가 많았다. 그때 쓰던 한자는 배우기가 너무 어려웠기 때문이다. 세종은 이를 안타깝게 여겨 1443년에 새 글자를 만들고 1446년에 세상에 널리 알렸다. 일부 신하들이 반대했지만 그는 뜻을 굽히지 않았다. 누구나 쉽게 배울 수 있는 글자를 만듦으로써 백성들이 자신의 생각을 표현할 수 있게 한 것이다. 만약 그때 세종이 신하들의 반대에 부딪혀 포기했더라면 오늘날 우리는 한글을 쓰지 못했을 것이다.",
+  "passageVi": "Như các bạn cũng biết, vua Sejong là một trong những vĩ nhân được người Hàn kính trọng nhất. Đến thế kỷ 15, dân chúng Joseon không biết chữ nên nhiều khi phải chịu oan ức, vì chữ Hán dùng thời ấy quá khó học. Thương dân, vua Sejong tạo ra chữ mới vào năm 1443 và công bố rộng rãi năm 1446. Một số bề tôi phản đối nhưng ông không từ bỏ ý chí. Bằng cách tạo ra chữ viết ai cũng học dễ dàng, ông đã giúp dân bày tỏ được suy nghĩ của mình. Nếu khi ấy vua Sejong gặp sự phản đối mà bỏ cuộc thì ngày nay chúng ta đã không thể dùng chữ Hangeul.",
+  "questions": [
+   {
+    "q": "Vì sao vua Sejong tạo ra chữ mới?",
+    "options": [
+     "Vì thương dân không biết chữ",
+     "Vì các bề tôi yêu cầu",
+     "Vì muốn viết nhiều sách hơn",
+     "Vì chữ Hán bị cấm"
+    ],
+    "explain": "백성들은 글자를 몰라 억울한 일을 당하는 경우가 많았다… 이를 안타깝게 여겨."
+   },
+   {
+    "q": "Nội dung nào ĐÚNG với bài đọc?",
+    "options": [
+     "Có bề tôi phản đối việc tạo chữ mới",
+     "Mọi bề tôi đều ủng hộ",
+     "Chữ Hán thời đó rất dễ học",
+     "Vua Sejong đã bỏ cuộc giữa chừng"
+    ],
+    "explain": "일부 신하들이 반대했지만 그는 뜻을 굽히지 않았다."
+   }
+  ]
+ },
+ "writing": {
+  "samples": [
+   [
+    "베트남 사람이라면 누구나 알다시피 쩐흥다오는 나라를 지킨 장군이다.",
+    "Như người Việt nào cũng biết, Trần Hưng Đạo là vị tướng đã bảo vệ đất nước."
+   ],
+   [
+    "그는 강의 물때를 이용함으로써 강한 적을 물리쳤다.",
+    "Ông đã đánh lui kẻ địch mạnh bằng cách lợi dụng con nước thủy triều trên sông."
+   ],
+   [
+    "그가 없었더라면 나라의 운명이 달라졌을지도 모른다.",
+    "Nếu không có ông, vận mệnh đất nước có lẽ đã khác."
+   ],
+   [
+    "지금도 많은 사람들이 그의 지혜와 신념을 본받으려고 한다.",
+    "Đến nay nhiều người vẫn muốn noi theo trí tuệ và niềm tin của ông."
+   ]
+  ],
+  "prompt": "Viết 4 câu giới thiệu một nhân vật lịch sử Việt Nam. Dùng -다시피, -(으)ㅁ으로써 và -았/었더라면.",
+  "tips": "알다시피 mở đầu bằng điều ai cũng biết; -(으)ㅁ으로써 nêu cách làm nên công trạng; -았/었더라면 giả định trái quá khứ để nhấn mạnh ý nghĩa."
+ },
+ "topik": [
+  {
+   "type": "blank",
+   "q": "앞에서 (    ) 이 제품은 물에 약하므로 조심해야 합니다.",
+   "options": [
+    "말씀드렸다시피",
+    "말씀드렸더니",
+    "말씀드렸더라면",
+    "말씀드리느라고"
+   ],
+   "explain": "“Như tôi đã nói ở trên” → -았/었다시피."
+  },
+  {
+   "type": "blank",
+   "q": "정부는 세금을 (    ) 기업의 부담을 덜어 주기로 했다.",
+   "options": [
+    "줄임으로써",
+    "줄임으로서",
+    "줄이다시피",
+    "줄이더라면"
+   ],
+   "explain": "Phương thức “bằng cách giảm thuế” → -(으)ㅁ으로써."
+  },
+  {
+   "type": "blank",
+   "q": "표를 미리 (    ) 이렇게 오래 기다리지 않았을 텐데.",
+   "options": [
+    "샀더라면",
+    "샀더니",
+    "사다가",
+    "사는 한"
+   ],
+   "explain": "Giả định trái quá khứ → -았/었더라면."
+  },
+  {
+   "type": "similar",
+   "q": "그분이 __안 계셨더라면__ 저는 이 자리에 없었을 것입니다.",
+   "options": [
+    "안 계셨다면",
+    "안 계시더니",
+    "안 계셔도",
+    "안 계시다시피"
+   ],
+   "explain": "-았/었더라면 ≈ -았/었다면 (giả định trái quá khứ)."
+  },
+  {
+   "type": "similar",
+   "q": "그 배우는 __노래며 춤이며__ 못하는 것이 없다.",
+   "options": [
+    "노래든 춤이든",
+    "노래보다 춤을",
+    "노래 대신 춤을",
+    "노래만큼 춤을"
+   ],
+   "explain": "노래며 춤이며 ≈ 노래든 춤이든 (nào hát nào nhảy, thứ gì cũng)."
+  },
+  {
+   "type": "notice",
+   "passage": "🖼️ 특별전 ‘붓으로 나라를 지킨 사람들’\n· 기간: 8월 1일~9월 30일 (매주 월요일 휴관)\n· 장소: 역사박물관 1층 전시실\n· 내용: 독립운동가의 편지, 일기, 사진 80여 점\n· 해설: 매일 11시, 15시 (무료)\n· 관람료: 어른 4,000원, 초등학생 이하 무료",
+   "passageVi": "Triển lãm đặc biệt “Những người giữ nước bằng ngòi bút”. Thời gian: 1/8–30/9 (nghỉ thứ Hai hằng tuần). Địa điểm: phòng triển lãm tầng 1 Bảo tàng Lịch sử. Nội dung: hơn 80 hiện vật thư từ, nhật ký, ảnh của các nhà hoạt động độc lập. Thuyết minh: 11 giờ và 15 giờ mỗi ngày (miễn phí). Vé: người lớn 4.000 won, từ học sinh tiểu học trở xuống miễn phí.",
+   "q": "이 글의 내용과 같은 것을 고르십시오.",
+   "options": [
+    "하루에 두 번 해설을 들을 수 있다.",
+    "전시회는 매일 열린다.",
+    "해설을 들으려면 돈을 내야 한다.",
+    "초등학생은 4,000원을 내야 한다."
+   ],
+   "explain": "매일 11시, 15시 = mỗi ngày hai lần thuyết minh."
+  },
+  {
+   "type": "order",
+   "passage": "(가) 그 결과 가난한 사람들도 주변에서 구할 수 있는 약재로 병을 고칠 수 있게 되었다.\n(나) 조선 시대의 의사 허준은 『동의보감』이라는 책으로 유명하다.\n(다) 당시의 의학책은 대부분 중국의 약재를 중심으로 쓰여 있어 백성들에게 큰 도움이 되지 못했다.\n(라) 그래서 허준은 우리 땅에서 나는 약재를 쉽게 찾아 쓸 수 있도록 책을 썼다.",
+   "passageVi": "(나) Thầy thuốc thời Joseon Heo Jun nổi tiếng với cuốn “Đông y bảo giám”. (다) Sách y thời ấy phần lớn viết xoay quanh dược liệu Trung Quốc nên không giúp được nhiều cho dân chúng. (라) Vì vậy Heo Jun viết sách để người ta dễ tìm dùng dược liệu có ở đất nước mình. (가) Kết quả là người nghèo cũng có thể chữa bệnh bằng dược liệu kiếm được quanh mình.",
+   "q": "다음을 순서대로 맞게 배열한 것을 고르십시오.",
+   "options": [
+    "(나)-(다)-(라)-(가)",
+    "(나)-(라)-(가)-(다)",
+    "(다)-(나)-(가)-(라)",
+    "(라)-(나)-(다)-(가)"
+   ],
+   "explain": "(나) giới thiệu → (다) vấn đề thời đó → (라) 그래서 viết sách → (가) 그 결과."
+  },
+  {
+   "type": "main",
+   "passage": "위인전을 읽으면 위인들은 처음부터 우리와 다른 특별한 사람처럼 느껴진다. 그러나 자세히 살펴보면 그들도 수없이 실패하고 좌절했다. 다만 그때마다 포기하지 않고 다시 일어섰을 뿐이다. 우리가 위인에게서 배워야 할 것은 타고난 재능이 아니라 바로 이런 태도이다.",
+   "passageVi": "Đọc truyện danh nhân, ta cảm thấy họ như những người đặc biệt, khác ta ngay từ đầu. Nhưng nhìn kỹ thì họ cũng thất bại, nản lòng vô số lần. Chỉ là mỗi lần như vậy họ không bỏ cuộc mà lại đứng lên. Điều ta cần học ở danh nhân không phải tài năng trời cho mà chính là thái độ ấy.",
+   "q": "다음 글의 중심 생각으로 알맞은 것을 고르십시오.",
+   "options": [
+    "위인의 포기하지 않는 태도를 배워야 한다.",
+    "위인은 태어날 때부터 재능이 있다.",
+    "위인전은 어릴 때 읽는 것이 좋다.",
+    "실패를 피하는 방법을 배워야 한다."
+   ],
+   "explain": "Ý chính ở câu cuối: 타고난 재능이 아니라 이런 태도 (không bỏ cuộc)."
+  },
+  {
+   "type": "dialog",
+   "lines": [
+    [
+     "남자",
+     "이번 역사 시간 발표, 누구에 대해 할지 정했어?"
+    ],
+    [
+     "여자",
+     "장영실에 대해 하려고. 낮은 신분으로 태어났는데 뛰어난 과학자가 됐잖아."
+    ],
+    [
+     "남자",
+     "아, 물시계를 만든 사람이지? 재미있겠다."
+    ],
+    [
+     "여자",
+     "응, 세종대왕이 그 재능을 알아보지 못했더라면 그런 발명품은 나오지 못했을 거야."
+    ]
+   ],
+   "linesVi": "Nam: Bài thuyết trình giờ lịch sử lần này cậu chọn ai chưa? Nữ: Tớ định nói về Jang Yeong-sil. Ông sinh ra với thân phận thấp nhưng trở thành nhà khoa học xuất sắc mà. Nam: À, người chế tạo đồng hồ nước phải không? Hay đấy. Nữ: Ừ, nếu vua Sejong không nhận ra tài năng ấy thì đã không có những phát minh đó.",
+   "q": "들은 내용과 같은 것을 고르십시오.",
+   "options": [
+    "장영실은 낮은 신분으로 태어났다.",
+    "여자는 세종대왕에 대해 발표한다.",
+    "남자는 발표를 이미 끝냈다.",
+    "세종대왕은 장영실의 재능을 알아보지 못했다."
+   ],
+   "explain": "낮은 신분으로 태어났는데 뛰어난 과학자가 됐잖아."
+  },
+  {
+   "type": "dialog",
+   "lines": [
+    [
+     "여자",
+     "주말에 아이하고 이순신 장군 기념관에 가려고 하는데 표를 어디서 사요?"
+    ],
+    [
+     "남자",
+     "인터넷으로 예매하면 할인을 받을 수 있어요."
+    ],
+    [
+     "여자",
+     "그래요? 저는 거기 가서 사려고 했는데요."
+    ],
+    [
+     "남자",
+     "주말에는 사람이 몰려서 오래 기다려야 해요. 지금 휴대전화로 예매하세요."
+    ],
+    [
+     "여자",
+     "그럼 그렇게 할게요. 고마워요."
+    ]
+   ],
+   "linesVi": "Nữ: Cuối tuần tôi định cùng con đến nhà tưởng niệm tướng Yi Sun-sin, mua vé ở đâu ạ? Nam: Đặt trên mạng thì được giảm giá đấy. Nữ: Vậy à? Tôi định đến đó mới mua. Nam: Cuối tuần đông lắm, phải chờ lâu. Chị đặt bằng điện thoại ngay bây giờ đi. Nữ: Vậy tôi làm thế. Cảm ơn anh.",
+   "q": "여자가 이어서 할 행동으로 알맞은 것을 고르십시오.",
+   "options": [
+    "인터넷으로 표를 예매한다.",
+    "기념관에 가서 줄을 선다.",
+    "아이에게 전화를 한다.",
+    "할인 카드를 만든다."
+   ],
+   "explain": "지금 휴대전화로 예매하세요 - 그렇게 할게요."
+  }
+ ],
+ "fillWriting": [
+  {
+   "text": "제목: 독서 토론 모임 안내\n이번 달에는 헬렌 켈러의 자서전을 읽고 이야기를 ( ㉠ ). 토론에 참가하실 분은 모임 전까지 책을 끝까지 ( ㉡ ). 책이 없으신 분은 도서관에서 빌리실 수 있습니다.",
+   "textVi": "Tiêu đề: Thông báo buổi thảo luận sách. Tháng này chúng ta sẽ đọc tự truyện của Helen Keller rồi ( ㉠ ). Ai tham gia thảo luận xin ( ㉡ ) hết cuốn sách trước buổi gặp. Ai không có sách có thể mượn ở thư viện.",
+   "blanks": [
+    {
+     "mark": "㉠",
+     "answers": [
+      "나누려고 합니다",
+      "나눌 예정입니다"
+     ]
+    },
+    {
+     "mark": "㉡",
+     "answers": [
+      "읽어 오시기 바랍니다",
+      "읽어 오십시오"
+     ]
+    }
+   ],
+   "tips": "㉠ kết hợp 이야기를 나누다 + kế hoạch: -(으)려고 합니다. ㉡ 까지 + 읽어 오다 (đọc trước rồi đến): -(으)시기 바랍니다."
+  },
+  {
+   "text": "우리는 역사를 과거의 이야기라고만 생각하기 쉽다. 그러나 역사는 오늘의 우리에게도 중요한 의미가 있다. 과거에 어떤 잘못이 있었는지 알면 같은 잘못을 ( ㉠ ). 또 어려움을 이겨 낸 사람들의 이야기를 통해 용기를 얻을 수도 있다. 그러므로 우리는 역사에 관심을 가지고 꾸준히 ( ㉡ ).",
+   "textVi": "Ta dễ nghĩ lịch sử chỉ là chuyện quá khứ. Nhưng lịch sử cũng có ý nghĩa quan trọng với chúng ta hôm nay. Biết quá khứ đã có sai lầm gì thì ( ㉠ ) sai lầm tương tự. Ta còn có thể có thêm dũng khí qua câu chuyện của những người vượt khó. Vì vậy chúng ta cần quan tâm đến lịch sử và bền bỉ ( ㉡ ).",
+   "blanks": [
+    {
+     "mark": "㉠",
+     "answers": [
+      "되풀이하지 않을 수 있다",
+      "반복하지 않게 된다"
+     ]
+    },
+    {
+     "mark": "㉡",
+     "answers": [
+      "공부해야 한다",
+      "배워야 한다"
+     ]
+    }
+   ],
+   "tips": "㉠ 알면 + kết quả tốt: 같은 잘못을 되풀이하지 않다. ㉡ 그러므로 우리는 … -아/어야 한다."
+  }
+ ]
+}

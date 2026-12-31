@@ -1,0 +1,853 @@
+{
+ "id": "cc5-09",
+ "title": "Thay đổi lối sống và nhà ở",
+ "ko": "생활의 변화와 주거",
+ "goal": "Nói về lối sống, kiểu nhà, thuê mua nhà và sự cố trong nhà; dùng “dù có… cũng…”, “do… (nên bị)…” và “để… thì (tốt, tiện)…”.",
+ "vocab": [
+  {
+   "group": "Kiểu sống",
+   "words": [
+    [
+     "전원생활",
+     "cuộc sống điền viên"
+    ],
+    [
+     "농촌",
+     "nông thôn"
+    ],
+    [
+     "신혼 생활",
+     "cuộc sống mới cưới"
+    ],
+    [
+     "노후",
+     "tuổi già"
+    ],
+    [
+     "1인 가구",
+     "hộ một người"
+    ],
+    [
+     "핵가족",
+     "gia đình hạt nhân"
+    ],
+    [
+     "대가족",
+     "đại gia đình"
+    ],
+    [
+     "주거 환경",
+     "môi trường sống, nơi ở"
+    ],
+    [
+     "귀농하다",
+     "về quê làm nông"
+    ]
+   ]
+  },
+  {
+   "group": "Nhà truyền thống",
+   "words": [
+    [
+     "온돌",
+     "hệ thống sưởi sàn"
+    ],
+    [
+     "대청",
+     "gian nhà sàn gỗ ở giữa"
+    ],
+    [
+     "사랑방",
+     "phòng tiếp khách của chủ nhà nam"
+    ],
+    [
+     "아궁이",
+     "cửa bếp lò"
+    ],
+    [
+     "굴뚝",
+     "ống khói"
+    ],
+    [
+     "외양간",
+     "chuồng trâu bò"
+    ]
+   ]
+  },
+  {
+   "group": "Thuê, mua nhà",
+   "words": [
+    [
+     "임대하다",
+     "cho thuê"
+    ],
+    [
+     "임차인",
+     "người thuê"
+    ],
+    [
+     "시세",
+     "giá thị trường"
+    ],
+    [
+     "분양",
+     "việc mở bán căn hộ"
+    ],
+    [
+     "재개발",
+     "tái phát triển (đô thị)"
+    ],
+    [
+     "재건축",
+     "xây lại, tái xây dựng"
+    ],
+    [
+     "투기",
+     "đầu cơ"
+    ],
+    [
+     "주택난",
+     "nạn thiếu nhà ở"
+    ],
+    [
+     "공실",
+     "phòng, căn hộ bỏ trống"
+    ],
+    [
+     "내 집 마련",
+     "việc mua được nhà riêng"
+    ],
+    [
+     "치솟다",
+     "tăng vọt"
+    ],
+    [
+     "침체되다",
+     "trì trệ, đình trệ"
+    ]
+   ]
+  },
+  {
+   "group": "Sự cố, tiện nghi",
+   "words": [
+    [
+     "누수",
+     "rò rỉ nước"
+    ],
+    [
+     "누전",
+     "rò điện"
+    ],
+    [
+     "층간 소음",
+     "tiếng ồn giữa các tầng"
+    ],
+    [
+     "채광",
+     "ánh sáng tự nhiên trong nhà"
+    ],
+    [
+     "통풍",
+     "sự thông gió"
+    ],
+    [
+     "냉난방 시설",
+     "hệ thống làm lạnh và sưởi"
+    ],
+    [
+     "단독 주택",
+     "nhà riêng biệt lập"
+    ]
+   ]
+  },
+  {
+   "group": "Từ mới trong bài",
+   "words": [
+    [
+     "취약하다",
+     "yếu kém, dễ bị tổn thương"
+    ],
+    [
+     "용이하다",
+     "dễ dàng (từ trang trọng)"
+    ],
+    [
+     "부양하다",
+     "chu cấp, phụng dưỡng"
+    ],
+    [
+     "수소문하다",
+     "hỏi thăm khắp nơi"
+    ],
+    [
+     "들이닥치다",
+     "ập đến"
+    ],
+    [
+     "미련하다",
+     "ngốc nghếch, khờ khạo"
+    ],
+    [
+     "절충안",
+     "phương án dung hòa"
+    ],
+    [
+     "상극",
+     "tương khắc, kỵ nhau"
+    ],
+    [
+     "친환경",
+     "thân thiện với môi trường"
+    ],
+    [
+     "경관",
+     "cảnh quan"
+    ],
+    [
+     "가지각색",
+     "muôn hình muôn vẻ"
+    ],
+    [
+     "콘크리트",
+     "bê tông"
+    ],
+    [
+     "단열",
+     "cách nhiệt"
+    ],
+    [
+     "아담하다",
+     "nhỏ xinh, ấm cúng"
+    ],
+    [
+     "한적하다",
+     "vắng vẻ yên tĩnh"
+    ]
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "pattern": "A/V -더라도",
+   "title": "dù có… cũng…, cho dù…",
+   "note": [
+    "Giả định một tình huống (thường khó xảy ra hoặc cực đoan), vế sau vẫn không thay đổi. Danh từ: N(이)더라도 / N(이)라도.",
+    "Mạnh hơn -아/어도 (TC3 Bài 14) vì nhấn vào giả định. Hay đi với 아무리, 설령, 비록.",
+    "Quá khứ: -았/었더라도 (dù đã…)."
+   ],
+   "examples": [
+    [
+     "집이 좁더라도 채광이 좋으면 괜찮아요.",
+     "Dù nhà có chật nhưng nhiều ánh sáng thì vẫn ổn."
+    ],
+    [
+     "무슨 일이 있더라도 이달 안에 이사해야 합니다.",
+     "Dù có chuyện gì cũng phải chuyển nhà trong tháng này."
+    ],
+    [
+     "월세가 조금 비싸더라도 회사에서 가까운 곳이 낫겠어요.",
+     "Dù tiền thuê có đắt hơn chút, chỗ gần công ty vẫn hơn."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "아무리 ___ 밥은 꼭 챙겨 드세요.",
+     "options": [
+      "바쁘더라도",
+      "바쁘기에",
+      "바쁜 통에",
+      "바쁠 테니까"
+     ],
+     "explain": "“Dù bận đến đâu” → 아무리 -더라도."
+    },
+    {
+     "q": "내일 비가 ___ 행사는 예정대로 진행됩니다.",
+     "options": [
+      "오더라도",
+      "오느라고",
+      "오는 통에",
+      "오기에"
+     ],
+     "explain": "Giả định dù mưa, sự kiện vẫn diễn ra → -더라도."
+    },
+    {
+     "q": "설령 이번에 ___ 포기하지 마세요.",
+     "options": [
+      "실패하더라도",
+      "실패하더니",
+      "실패하다시피",
+      "실패하는 한"
+     ],
+     "explain": "설령 + -더라도: cho dù thất bại."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "돈이 많더라도 아껴 써야 한다.",
+      "돈이 많는더라도 아껴 써야 한다.",
+      "돈이 많을더라도 아껴 써야 한다.",
+      "돈이 많아더라도 아껴 써야 한다."
+     ],
+     "explain": "-더라도 gắn thẳng vào thân từ: 많더라도."
+    },
+    {
+     "q": "Nghĩa của \"부모님이 반대하시더라도 저는 귀농할 거예요.\"",
+     "options": [
+      "Dù bố mẹ phản đối tôi vẫn sẽ về quê làm nông.",
+      "Vì bố mẹ phản đối nên tôi không về quê.",
+      "Nếu bố mẹ đồng ý tôi sẽ về quê.",
+      "Bố mẹ phản đối khi tôi đã về quê."
+     ],
+     "explain": "-더라도 = cho dù… vẫn…"
+    }
+   ]
+  },
+  {
+   "pattern": "V -는 통에",
+   "title": "do… (ồn ào, lộn xộn) nên bị…",
+   "note": [
+    "Nguyên nhân là tình huống lộn xộn, ngoài ý muốn; vế sau là kết quả không tốt.",
+    "Vế sau không dùng mệnh lệnh, rủ rê, kế hoạch. Danh từ cũng dùng được với vài từ: 전쟁 통에, 난리 통에.",
+    "Gần nghĩa -는 바람에 (TC3 Bài 8): -는 바람에 là việc bất ngờ, còn -는 통에 nhấn vào sự ồn ào, rối ren."
+   ],
+   "examples": [
+    [
+     "윗집 아이들이 뛰는 통에 밤새 잠을 못 잤어요.",
+     "Do bọn trẻ nhà trên chạy nhảy nên cả đêm tôi không ngủ được."
+    ],
+    [
+     "여러 사람이 한꺼번에 떠드는 통에 아무 말도 들리지 않았다.",
+     "Do nhiều người cùng ồn ào nên tôi chẳng nghe thấy gì."
+    ],
+    [
+     "급하게 서두르는 통에 열쇠를 집에 두고 나왔어요.",
+     "Do cuống cuồng vội vàng nên tôi để quên chìa khóa ở nhà."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "옆집에서 공사를 ___ 낮잠을 못 잤어요.",
+     "options": [
+      "하는 통에",
+      "하는 덕분에",
+      "하더라도",
+      "하기 위해"
+     ],
+     "explain": "Nguyên nhân ồn ào, kết quả xấu → -는 통에."
+    },
+    {
+     "q": "아이가 옆에서 계속 ___ 통에 전화 소리를 못 들었어요.",
+     "options": [
+      "우는",
+      "울",
+      "운",
+      "울던"
+     ],
+     "explain": "Mẫu V-는 통에: 울다 → 우는 통에."
+    },
+    {
+     "q": "사람들이 서로 먼저 타려고 미는 통에 신발이 ___.",
+     "options": [
+      "벗겨졌어요",
+      "벗기세요",
+      "벗읍시다",
+      "벗을까요"
+     ],
+     "explain": "Vế sau là kết quả không hay đã xảy ra, không dùng mệnh lệnh, rủ rê."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "강아지가 짖는 통에 아기가 깼어요.",
+      "강아지가 짖는 통에 아기를 깨우세요.",
+      "강아지가 짖은 통에 아기가 깼어요.",
+      "강아지가 짖을 통에 아기가 깼어요."
+     ],
+     "explain": "V-는 통에 + kết quả không tốt; không dùng mệnh lệnh."
+    },
+    {
+     "q": "Nghĩa của \"다들 떠드는 통에 선생님 말씀을 못 들었다.\"",
+     "options": [
+      "Do mọi người ồn ào nên không nghe được lời thầy.",
+      "Mọi người im lặng để nghe thầy nói.",
+      "Dù mọi người ồn ào vẫn nghe được lời thầy.",
+      "Thầy nói to nên mọi người ồn ào."
+     ],
+     "explain": "-는 통에 = do (ồn ào, rối ren) nên…"
+    }
+   ]
+  },
+  {
+   "pattern": "V -기에 좋다/편하다/적당하다…",
+   "title": "(để) làm… thì tốt, tiện, vừa…",
+   "note": [
+    "Đánh giá một nơi, vật, thời điểm có phù hợp với một việc hay không. Sau 기에 là 좋다, 편하다, 적당하다, 알맞다, 충분하다, 부족하다, 이르다, 늦다.",
+    "Khi nói có thể bỏ 에: 살기 좋다, 먹기 편하다.",
+    "Khác -기에 nghĩa “vì… nên” (văn viết) trong câu có mệnh đề kết quả: 비가 오기에 우산을 가져왔다."
+   ],
+   "examples": [
+    [
+     "이 동네는 조용해서 아이를 키우기에 좋아요.",
+     "Khu này yên tĩnh nên nuôi con nhỏ rất tốt."
+    ],
+    [
+     "이 방은 혼자 살기에 딱 적당하다.",
+     "Căn phòng này một người ở là vừa đẹp."
+    ],
+    [
+     "포기하기에는 아직 이르다.",
+     "Bỏ cuộc lúc này thì còn quá sớm."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "봄은 여행을 ___ 가장 좋은 계절이다.",
+     "options": [
+      "하기에",
+      "하느라고",
+      "하더라도",
+      "하는 통에"
+     ],
+     "explain": "Phù hợp để đi du lịch → V-기에 좋다."
+    },
+    {
+     "q": "이 의자는 오래 ___ 불편해요.",
+     "options": [
+      "앉기에",
+      "앉아서야",
+      "앉으려고",
+      "앉도록"
+     ],
+     "explain": "Đánh giá sự phù hợp: 앉기에 불편하다."
+    },
+    {
+     "q": "이 가방은 매일 들고 다니기에 너무 ___.",
+     "options": [
+      "무거워요",
+      "들어요",
+      "샀어요",
+      "걸어요"
+     ],
+     "explain": "Sau -기에 là từ đánh giá (무겁다, 편하다…)."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "이 책은 초등학생이 읽기에 알맞다.",
+      "이 책은 초등학생이 읽는기에 알맞다.",
+      "이 책은 초등학생이 읽을기에 알맞다.",
+      "이 책은 초등학생이 읽었기에 알맞다."
+     ],
+     "explain": "-기에 gắn vào thân động từ: 읽기에 알맞다."
+    },
+    {
+     "q": "Nghĩa của \"다섯 식구가 살기에는 집이 좀 좁다.\"",
+     "options": [
+      "Nhà hơi chật cho năm người ở.",
+      "Năm người thích sống ở nhà chật.",
+      "Nhà rộng nên năm người ở được.",
+      "Vì có năm người nên phải chuyển nhà."
+     ],
+     "explain": "-기에는 좁다: để (ở) thì hơi chật."
+    }
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "q": "겨울에 방바닥이 따뜻한 것은 한국의 전통 난방 방식인 ___ 덕분이다.",
+   "options": [
+    "온돌",
+    "굴뚝",
+    "대청",
+    "외양간"
+   ],
+   "explain": "Sưởi sàn truyền thống → 온돌."
+  },
+  {
+   "q": "위층에서 나는 발소리 때문에 ___ 문제로 이웃과 다투었다.",
+   "options": [
+    "층간 소음",
+    "주택난",
+    "분리배출",
+    "재개발"
+   ],
+   "explain": "Tiếng ồn giữa các tầng → 층간 소음."
+  },
+  {
+   "q": "천장에서 물이 떨어지는 걸 보니 ___가 있는 것 같아요.",
+   "options": [
+    "누수",
+    "누전",
+    "시세",
+    "투기"
+   ],
+   "explain": "Rò nước → 누수."
+  },
+  {
+   "q": "이 방은 창문이 남쪽으로 나 있어서 ___이 아주 좋다.",
+   "options": [
+    "채광",
+    "단열재",
+    "공실",
+    "임차"
+   ],
+   "explain": "Nhiều ánh sáng tự nhiên → 채광이 좋다."
+  },
+  {
+   "q": "혼자 사는 사람이 늘면서 작은 냉장고 같은 ___용 제품이 인기다.",
+   "options": [
+    "1인 가구",
+    "대가족",
+    "신혼 생활",
+    "핵가족"
+   ],
+   "explain": "Hộ một người → 1인 가구."
+  },
+  {
+   "q": "전세금이 갑자기 크게 ___ 집을 구하기가 더 어려워졌다.",
+   "options": [
+    "치솟아",
+    "침체되어",
+    "들이닥쳐",
+    "한적해"
+   ],
+   "explain": "Giá tăng vọt → 치솟다."
+  },
+  {
+   "q": "플라스틱과 종이는 따로 모아서 ___을 해야 합니다.",
+   "options": [
+    "분리배출",
+    "분양",
+    "통풍",
+    "재건축"
+   ],
+   "explain": "Phân loại rác khi đổ → 분리배출."
+  },
+  {
+   "q": "서로 원하는 것이 달라서 두 의견을 합친 ___을 만들었다.",
+   "options": [
+    "절충안",
+    "상극",
+    "경관",
+    "시세"
+   ],
+   "explain": "Phương án dung hòa → 절충안."
+  },
+  {
+   "q": "믿을 만한 의사를 찾으려고 여기저기 ___ 다녔다.",
+   "options": [
+    "수소문하고",
+    "부양하고",
+    "임대하고",
+    "귀농하고"
+   ],
+   "explain": "Hỏi thăm khắp nơi → 수소문하다."
+  }
+ ],
+ "listening": [
+  {
+   "listen": "가: 왜 이렇게 피곤해 보여요? 나: 옆집에서 밤늦게까지 파티를 하는 통에 한숨도 못 잤어요.",
+   "q": "Vì sao người thứ hai mệt?",
+   "options": [
+    "Hàng xóm tiệc tùng ồn ào cả đêm",
+    "Phải làm việc đêm",
+    "Đi dự tiệc về muộn",
+    "Bị ốm nên mất ngủ"
+   ],
+   "explain": "옆집에서 밤늦게까지 파티를 하는 통에 한숨도 못 잤어요."
+  },
+  {
+   "listen": "가: 이 집 어떠세요? 역에서 5분 거리예요. 나: 혼자 살기에는 좋은데 월세가 좀 비싸네요.",
+   "q": "Người thứ hai nghĩ gì về căn nhà?",
+   "options": [
+    "Hợp ở một mình nhưng hơi đắt",
+    "Quá xa ga tàu",
+    "Quá chật cho một người",
+    "Rẻ và rộng"
+   ],
+   "explain": "혼자 살기에는 좋은데 월세가 좀 비싸네요."
+  },
+  {
+   "listen": "가: 회사에서 먼데 괜찮겠어요? 나: 출근 시간이 길어지더라도 공기 좋은 곳에서 살고 싶어요.",
+   "q": "Điều gì quan trọng với người thứ hai?",
+   "options": [
+    "Không khí trong lành",
+    "Gần công ty",
+    "Giá thuê rẻ",
+    "Gần trường học"
+   ],
+   "explain": "공기 좋은 곳에서 살고 싶어요."
+  },
+  {
+   "listen": "가: 관리사무소죠? 싱크대 밑에서 물이 새요. 나: 네, 바로 사람을 보내 드리겠습니다.",
+   "q": "Vấn đề gì xảy ra?",
+   "options": [
+    "Nước rò dưới bồn rửa",
+    "Mất điện",
+    "Mất nước",
+    "Lò sưởi hỏng"
+   ],
+   "explain": "싱크대 밑에서 물이 새요."
+  },
+  {
+   "listen": "가: 시골로 이사하니까 어때요? 나: 조용해서 좋긴 한데 병원이 멀어서 부모님이 지내시기에는 좀 불편해요.",
+   "q": "Điều bất tiện là gì?",
+   "options": [
+    "Bệnh viện xa",
+    "Quá ồn ào",
+    "Hàng xóm khó tính",
+    "Nhà quá nhỏ"
+   ],
+   "explain": "병원이 멀어서 부모님이 지내시기에는 좀 불편해요."
+  }
+ ],
+ "reading": {
+  "passage": "한국인의 주거 모습은 지난 수십 년 동안 크게 달라졌다. 예전에는 여러 세대가 한집에 모여 사는 대가족이 많았지만 지금은 핵가족을 지나 1인 가구가 가장 흔한 형태가 되었다. 집을 고르는 기준도 바뀌고 있다. 집이 조금 좁더라도 교통이 편하고 편의 시설이 가까운 곳을 찾는 사람이 많다. 반대로 도시의 소음에 지쳐 한적한 농촌으로 떠나는 사람들도 있다. 그러나 혼자 사는 노인이 늘면서 외로움이나 안전 문제도 커지고 있다. 이제 집은 단순히 살기에 편한 곳을 넘어 이웃과 이어지는 공간이 되어야 한다.",
+  "passageVi": "Nơi ở của người Hàn đã thay đổi nhiều trong mấy chục năm qua. Trước kia nhiều đại gia đình các thế hệ sống chung một nhà, còn nay, qua giai đoạn gia đình hạt nhân, hộ một người đã trở thành hình thức phổ biến nhất. Tiêu chí chọn nhà cũng đang đổi. Nhiều người tìm nơi giao thông thuận tiện, gần tiện ích dù nhà hơi chật. Ngược lại cũng có người mệt mỏi vì tiếng ồn đô thị mà rời về nông thôn yên tĩnh. Nhưng số người già sống một mình tăng khiến vấn đề cô đơn và an toàn cũng lớn dần. Giờ đây ngôi nhà không chỉ là nơi tiện để ở mà phải trở thành không gian kết nối với hàng xóm.",
+  "questions": [
+   {
+    "q": "Hiện nay hình thức hộ gia đình nào phổ biến nhất ở Hàn Quốc theo bài?",
+    "options": [
+     "Hộ một người",
+     "Đại gia đình",
+     "Gia đình hạt nhân",
+     "Gia đình ba thế hệ"
+    ],
+    "explain": "지금은 핵가족을 지나 1인 가구가 가장 흔한 형태가 되었다."
+   },
+   {
+    "q": "Người viết cho rằng ngôi nhà cần trở thành gì?",
+    "options": [
+     "Không gian kết nối với hàng xóm",
+     "Tài sản để đầu tư",
+     "Nơi thật rộng rãi",
+     "Nơi tránh xa mọi người"
+    ],
+    "explain": "이웃과 이어지는 공간이 되어야 한다."
+   }
+  ]
+ },
+ "writing": {
+  "samples": [
+   [
+    "지금 사는 집은 차들이 밤늦게까지 다니는 통에 잠을 자기가 힘들다.",
+    "Nhà tôi đang ở xe chạy đến khuya nên khó ngủ."
+   ],
+   [
+    "그래서 조금 멀더라도 조용한 동네로 이사하고 싶다.",
+    "Vì vậy dù có xa một chút tôi vẫn muốn chuyển đến khu yên tĩnh."
+   ],
+   [
+    "작은 마당이 있고 책을 읽기에 좋은 창가 자리가 있으면 좋겠다.",
+    "Ước gì có khoảng sân nhỏ và một chỗ bên cửa sổ thích hợp để đọc sách."
+   ],
+   [
+    "무엇보다 이웃과 인사를 나누며 지낼 수 있는 곳이었으면 한다.",
+    "Trên hết, tôi mong đó là nơi có thể chào hỏi, sống thân tình với hàng xóm."
+   ]
+  ],
+  "prompt": "Viết 4 câu về ngôi nhà bạn muốn sống. Dùng -더라도, -는 통에 và -기에 좋다/편하다.",
+  "tips": "-더라도: chấp nhận một điểm trừ. -는 통에: lý do gây phiền. V-기에 좋다: hợp để làm gì. -(으)면 좋겠다 / -았/었으면 한다: nêu mong muốn."
+ },
+ "topik": [
+  {
+   "type": "blank",
+   "q": "아무리 (    ) 약속은 지켜야 한다.",
+   "options": [
+    "힘들더라도",
+    "힘든 통에",
+    "힘들기에",
+    "힘들 테니까"
+   ],
+   "explain": "아무리 + -더라도: dù vất vả thế nào."
+  },
+  {
+   "type": "blank",
+   "q": "아이들이 떠드는 (    ) 책에 집중할 수가 없었다.",
+   "options": [
+    "통에",
+    "한",
+    "대신",
+    "김에"
+   ],
+   "explain": "Ồn ào gây kết quả xấu → -는 통에."
+  },
+  {
+   "type": "blank",
+   "q": "이곳은 바람이 많이 불어서 연을 (    ) 아주 좋다.",
+   "options": [
+    "날리기에",
+    "날리느라고",
+    "날리더라도",
+    "날리는 통에"
+   ],
+   "explain": "V-기에 좋다: hợp để thả diều."
+  },
+  {
+   "type": "similar",
+   "q": "갑자기 손님이 __들이닥치는 통에__ 정신이 없었다.",
+   "options": [
+    "들이닥치는 바람에",
+    "들이닥치는 대신에",
+    "들이닥치기 전에",
+    "들이닥치는 덕분에"
+   ],
+   "explain": "-는 통에 ≈ -는 바람에 (nguyên nhân gây kết quả xấu)."
+  },
+  {
+   "type": "similar",
+   "q": "비용이 더 __들더라도__ 튼튼하게 지어야 한다.",
+   "options": [
+    "든다고 해도",
+    "들기 때문에",
+    "들 정도로",
+    "들자마자"
+   ],
+   "explain": "-더라도 ≈ -ㄴ/는다고 해도."
+  },
+  {
+   "type": "notice",
+   "passage": "🏠 방 구하실 분!\n· 위치: 대학교 정문에서 걸어서 7분\n· 구조: 원룸 (침대, 책상, 세탁기 있음)\n· 월세: 보증금 500만 원 / 월 45만 원 (관리비 5만 원 별도)\n· 입주: 3월 1일부터 가능\n· 반려동물 불가\n· 연락: 오후 6시 이후에 전화 주세요.",
+   "passageVi": "Ai cần phòng! Vị trí: cách cổng chính trường đại học 7 phút đi bộ. Kiểu phòng: phòng khép kín (có giường, bàn học, máy giặt). Tiền thuê: đặt cọc 5 triệu won / 450.000 won mỗi tháng (phí quản lý 50.000 won tính riêng). Vào ở: từ 1/3. Không nuôi thú cưng. Liên hệ: xin gọi sau 6 giờ chiều.",
+   "q": "이 글의 내용과 같은 것을 고르십시오.",
+   "options": [
+    "한 달에 내는 돈은 모두 50만 원이다.",
+    "가구를 직접 사야 한다.",
+    "강아지와 함께 살 수 있다.",
+    "아침에 전화해야 한다."
+   ],
+   "explain": "Tiền thuê 45만 + phí quản lý 5만 = 50만 원 mỗi tháng."
+  },
+  {
+   "type": "order",
+   "passage": "(가) 이 열기로 방바닥을 따뜻하게 하고 연기는 굴뚝으로 내보냈다.\n(나) 온돌은 한국의 전통적인 난방 방식이다.\n(다) 오늘날 아파트에서도 방식은 달라졌지만 바닥을 데우는 난방은 그대로 이어지고 있다.\n(라) 옛날에는 부엌 아궁이에 불을 때면 뜨거운 열기가 방 밑으로 지나갔다.",
+   "passageVi": "(나) Ondol là phương thức sưởi truyền thống của Hàn Quốc. (라) Ngày xưa khi đốt lửa ở bếp lò, hơi nóng đi qua bên dưới phòng. (가) Hơi nóng này làm ấm sàn nhà, còn khói thoát ra qua ống khói. (다) Ngày nay ở chung cư, tuy cách làm đã khác nhưng việc sưởi ấm sàn vẫn được tiếp nối.",
+   "q": "다음을 순서대로 맞게 배열한 것을 고르십시오.",
+   "options": [
+    "(나)-(라)-(가)-(다)",
+    "(나)-(가)-(라)-(다)",
+    "(라)-(나)-(다)-(가)",
+    "(나)-(다)-(라)-(가)"
+   ],
+   "explain": "(나) định nghĩa → (라) 옛날에는 → (가) 이 열기로 → (다) 오늘날."
+  },
+  {
+   "type": "main",
+   "passage": "층간 소음으로 이웃끼리 다투는 일이 많다. 건물을 튼튼하게 짓는 것도 중요하지만 그것만으로는 문제를 다 해결할 수 없다. 밤에는 세탁기를 돌리지 않고 아이에게 뛰지 않도록 가르치는 등 서로를 배려하는 마음이 있어야 한다. 얼굴을 아는 이웃끼리는 다툼도 훨씬 적다고 한다.",
+   "passageVi": "Nhiều vụ hàng xóm cãi nhau vì tiếng ồn giữa các tầng. Xây nhà chắc chắn cũng quan trọng nhưng chỉ vậy thì không giải quyết hết được. Cần có tấm lòng nghĩ cho nhau, như ban đêm không chạy máy giặt, dạy con không chạy nhảy. Nghe nói giữa những hàng xóm quen mặt thì tranh cãi cũng ít hơn nhiều.",
+   "q": "다음 글의 중심 생각으로 알맞은 것을 고르십시오.",
+   "options": [
+    "층간 소음을 줄이려면 서로 배려해야 한다.",
+    "건물을 튼튼하게 지으면 소음 문제가 없어진다.",
+    "이웃과는 만나지 않는 것이 좋다.",
+    "아이가 있는 집은 1층에 살아야 한다."
+   ],
+   "explain": "Ý chính: 서로를 배려하는 마음이 있어야 한다."
+  },
+  {
+   "type": "dialog",
+   "lines": [
+    [
+     "여자",
+     "이 아파트는 지은 지 얼마 안 돼서 깨끗해요. 채광도 좋고요."
+    ],
+    [
+     "남자",
+     "정말 밝네요. 그런데 지하철역까지는 얼마나 걸려요?"
+    ],
+    [
+     "여자",
+     "걸어서 20분쯤 걸려요. 버스를 타면 5분이고요."
+    ],
+    [
+     "남자",
+     "음, 매일 출근하기에는 조금 머네요. 조금 좁더라도 역에서 가까운 집을 보고 싶어요."
+    ]
+   ],
+   "linesVi": "Nữ: Chung cư này mới xây nên sạch sẽ, lại nhiều ánh sáng. Nam: Sáng thật. Nhưng đến ga tàu điện ngầm mất bao lâu ạ? Nữ: Đi bộ khoảng 20 phút, đi xe buýt thì 5 phút. Nam: Ừm, đi làm hằng ngày thì hơi xa. Dù chật hơn một chút tôi vẫn muốn xem nhà gần ga.",
+   "q": "들은 내용과 같은 것을 고르십시오.",
+   "options": [
+    "남자는 역에서 가까운 집을 원한다.",
+    "이 아파트는 아주 오래됐다.",
+    "이 집은 햇빛이 잘 들지 않는다.",
+    "역까지 걸어서 5분이 걸린다."
+   ],
+   "explain": "역에서 가까운 집을 보고 싶어요."
+  },
+  {
+   "type": "dialog",
+   "lines": [
+    [
+     "남자",
+     "엄마, 갑자기 불이 다 꺼졌어요."
+    ],
+    [
+     "여자",
+     "우리 집만 그런가? 창밖을 한번 봐."
+    ],
+    [
+     "남자",
+     "다른 집은 불이 켜져 있어요. 우리 집만 정전인 것 같아요."
+    ],
+    [
+     "여자",
+     "누전일 수도 있으니까 아무것도 만지지 마. 내가 관리사무소에 전화해 볼게."
+    ]
+   ],
+   "linesVi": "Nam: Mẹ ơi, tự nhiên tắt hết đèn rồi. Nữ: Chỉ nhà mình thế à? Con nhìn ra ngoài cửa sổ xem. Nam: Nhà khác vẫn sáng đèn. Hình như chỉ nhà mình mất điện. Nữ: Có thể bị rò điện nên con đừng chạm vào gì nhé. Để mẹ gọi cho ban quản lý.",
+   "q": "여자가 이어서 할 행동으로 알맞은 것을 고르십시오.",
+   "options": [
+    "관리사무소에 연락한다.",
+    "옆집에 가서 물어본다.",
+    "전기 제품을 만져 본다.",
+    "창밖을 다시 확인한다."
+   ],
+   "explain": "내가 관리사무소에 전화해 볼게."
+  }
+ ],
+ "fillWriting": [
+  {
+   "text": "제목: 이사 떡을 드세요\n안녕하세요? 이번 주에 502호로 이사 온 사람입니다. 이삿짐을 옮기느라 시끄럽게 해서 정말 ( ㉠ ). 직접 인사를 드려야 하는데 댁에 안 계셔서 문 앞에 떡을 ( ㉡ ). 앞으로 잘 부탁드립니다.",
+   "textVi": "Tiêu đề: Mời dùng bánh tân gia. Xin chào, tôi là người mới chuyển đến phòng 502 tuần này. Tôi thật ( ㉠ ) vì chuyển đồ gây ồn. Đáng lẽ phải chào trực tiếp nhưng quý vị không có nhà nên tôi ( ㉡ ) bánh trước cửa. Mong được giúp đỡ.",
+   "blanks": [
+    {
+     "mark": "㉠",
+     "answers": [
+      "죄송합니다",
+      "죄송했습니다"
+     ]
+    },
+    {
+     "mark": "㉡",
+     "answers": [
+      "두고 갑니다",
+      "놓고 갑니다"
+     ]
+    }
+   ],
+   "tips": "㉠ 시끄럽게 해서 + lời xin lỗi: 죄송합니다 (không dùng 미안합니다 với người lạ khi viết trang trọng). ㉡ 문 앞에 + 두고 가다 / 놓고 가다."
+  },
+  {
+   "text": "도시에서 농촌으로 이사하는 사람이 늘고 있다. 그러나 준비 없이 떠났다가 다시 도시로 ( ㉠ ). 농사일이 생각보다 힘들고 생활 방식도 다르기 때문이다. 따라서 농촌에서 살고 싶다면 이사하기 전에 그곳에서 미리 몇 달 정도 ( ㉡ ).",
+   "textVi": "Ngày càng nhiều người chuyển từ thành phố về nông thôn. Nhưng cũng có người đi mà không chuẩn bị rồi lại ( ㉠ ) thành phố. Vì việc đồng áng vất vả hơn tưởng tượng và lối sống cũng khác. Do đó nếu muốn sống ở nông thôn thì trước khi chuyển hẳn nên ( ㉡ ) ở đó trước vài tháng.",
+   "blanks": [
+    {
+     "mark": "㉠",
+     "answers": [
+      "돌아오는 사람도 있다",
+      "돌아오는 경우도 많다"
+     ]
+    },
+    {
+     "mark": "㉡",
+     "answers": [
+      "살아 보는 것이 좋다",
+      "지내 보는 것이 좋다"
+     ]
+    }
+   ],
+   "tips": "㉠ -았/었다가 다시 + 돌아오다, câu trước nói 사람이 늘고 있다 → 돌아오는 사람도 있다. ㉡ khuyên thử trước: -아/어 보는 것이 좋다."
+  }
+ ]
+}

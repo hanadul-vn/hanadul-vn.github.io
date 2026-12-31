@@ -1,0 +1,853 @@
+{
+ "id": "cc5-04",
+ "title": "Xã hội và hoạt động tình nguyện",
+ "ko": "사회와 봉사",
+ "goal": "Nói về người khó khăn, các hoạt động từ thiện và kết quả khảo sát; dùng “lấy… mang đến rồi…”, “tôi đã… thì (thấy)…” và “nếu muốn… thì…”.",
+ "vocab": [
+  {
+   "group": "Người cần giúp đỡ",
+   "words": [
+    [
+     "불우 이웃",
+     "người có hoàn cảnh khó khăn quanh ta"
+    ],
+    [
+     "이재민",
+     "nạn nhân thiên tai"
+    ],
+    [
+     "독거노인",
+     "người già sống một mình"
+    ],
+    [
+     "노숙자",
+     "người vô gia cư"
+    ],
+    [
+     "난민",
+     "người tị nạn"
+    ],
+    [
+     "빈민",
+     "dân nghèo"
+    ],
+    [
+     "고아",
+     "trẻ mồ côi"
+    ],
+    [
+     "결식아동",
+     "trẻ em thiếu ăn"
+    ],
+    [
+     "다문화 가정",
+     "gia đình đa văn hóa"
+    ],
+    [
+     "소외되다",
+     "bị gạt ra ngoài lề"
+    ]
+   ]
+  },
+  {
+   "group": "Nơi hỗ trợ",
+   "words": [
+    [
+     "사회 복지관",
+     "trung tâm phúc lợi xã hội"
+    ],
+    [
+     "청소년 쉼터",
+     "nhà tạm trú cho thanh thiếu niên"
+    ],
+    [
+     "난민촌",
+     "trại tị nạn"
+    ],
+    [
+     "무료 급식소",
+     "bếp ăn miễn phí"
+    ],
+    [
+     "자선 단체",
+     "tổ chức từ thiện"
+    ]
+   ]
+  },
+  {
+   "group": "Hoạt động",
+   "words": [
+    [
+     "봉사단",
+     "đội tình nguyện"
+    ],
+    [
+     "모금하다",
+     "gây quỹ, thu tiền quyên góp"
+    ],
+    [
+     "성금을 내다",
+     "đóng tiền ủng hộ"
+    ],
+    [
+     "기부하다",
+     "hiến tặng (tiền, đồ vật)"
+    ],
+    [
+     "구호 활동",
+     "hoạt động cứu trợ"
+    ],
+    [
+     "일손을 돕다",
+     "phụ giúp công việc (khi thiếu người)"
+    ],
+    [
+     "피해를 복구하다",
+     "khắc phục thiệt hại"
+    ],
+    [
+     "자선을 베풀다",
+     "làm việc thiện"
+    ],
+    [
+     "후원자",
+     "nhà hảo tâm, người bảo trợ"
+    ],
+    [
+     "기금",
+     "quỹ"
+    ],
+    [
+     "환원하다",
+     "hoàn trả (cho xã hội)"
+    ],
+    [
+     "재능 기부",
+     "đóng góp tài năng miễn phí"
+    ]
+   ]
+  },
+  {
+   "group": "Khảo sát",
+   "words": [
+    [
+     "설문 대상",
+     "đối tượng khảo sát"
+    ],
+    [
+     "응답하다",
+     "trả lời (khảo sát)"
+    ],
+    [
+     "백분율",
+     "tỉ lệ phần trăm"
+    ],
+    [
+     "드러나다",
+     "lộ ra, được làm rõ"
+    ],
+    [
+     "평가하다",
+     "đánh giá"
+    ],
+    [
+     "과반수",
+     "quá bán, đa số"
+    ]
+   ]
+  },
+  {
+   "group": "Từ mới trong bài",
+   "words": [
+    [
+     "미덕",
+     "đức tính tốt"
+    ],
+    [
+     "헌혈하다",
+     "hiến máu"
+    ],
+    [
+     "미풍양속",
+     "thuần phong mỹ tục"
+    ],
+    [
+     "상부상조",
+     "tương thân tương ái"
+    ],
+    [
+     "몸소",
+     "đích thân"
+    ],
+    [
+     "인색하다",
+     "keo kiệt"
+    ],
+    [
+     "차츰",
+     "dần dần"
+    ],
+    [
+     "온정",
+     "tình thương, hơi ấm tình người"
+    ],
+    [
+     "영예",
+     "vinh dự"
+    ],
+    [
+     "주축을 이루다",
+     "trở thành lực lượng nòng cốt"
+    ],
+    [
+     "탈바꿈하다",
+     "lột xác, thay đổi hẳn"
+    ],
+    [
+     "문맹 퇴치",
+     "xóa nạn mù chữ"
+    ],
+    [
+     "따뜻한 손길",
+     "bàn tay giúp đỡ ấm áp"
+    ],
+    [
+     "연탄",
+     "than tổ ong"
+    ],
+    [
+     "거창하다",
+     "to tát, hoành tráng"
+    ]
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "pattern": "V -아/어다(가)",
+   "title": "lấy/làm (ở nơi này) rồi mang đến…",
+   "note": [
+    "Chuyển vật ở một nơi sang nơi khác rồi làm tiếp việc với chính vật đó: 사다가, 빌려다가, 가져다가, 만들어다가.",
+    "Vế trước phải là ngoại động từ có tân ngữ là vật; hai vế cùng chủ ngữ. Có thể bỏ 가.",
+    "Khác -아/어서: 사서 먹다 là mua rồi ăn; 사다가 먹다 nhấn mạnh mua ở nơi khác, mang về rồi ăn. Khác -다가 (TC3 Bài 5): đang làm thì chuyển việc."
+   ],
+   "examples": [
+    [
+     "시장에서 반찬을 사다가 할머니 댁에 갖다 드렸어요.",
+     "Tôi mua thức ăn ở chợ rồi mang đến nhà bà."
+    ],
+    [
+     "도서관에서 책을 빌려다가 아이들에게 읽어 주었다.",
+     "Tôi mượn sách ở thư viện về đọc cho bọn trẻ nghe."
+    ],
+    [
+     "집에서 김밥을 만들어다가 봉사단 친구들과 나눠 먹었어요.",
+     "Tôi làm gimbap ở nhà mang đến ăn cùng các bạn trong đội tình nguyện."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "약국에서 약을 ___ 어머니께 드렸어요.",
+     "options": [
+      "사다가",
+      "사도록",
+      "사느라고",
+      "사거나"
+     ],
+     "explain": "Mua ở hiệu thuốc, mang về đưa mẹ → 사다가."
+    },
+    {
+     "q": "복지관에서 휠체어를 ___ 할아버지를 모시고 산책했다.",
+     "options": [
+      "빌려다가",
+      "빌리든지",
+      "빌리려고",
+      "빌릴수록"
+     ],
+     "explain": "Mượn ở trung tâm mang về dùng → 빌려다가."
+    },
+    {
+     "q": "아이가 마당에서 꽃을 ___ 엄마에게 주었다.",
+     "options": [
+      "꺾어다가",
+      "꺾다가",
+      "꺾었다가",
+      "꺾으면서"
+     ],
+     "explain": "Hái ở sân rồi mang vào cho mẹ → 꺾어다가 (꺾다가: đang hái thì…)."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "과일을 씻어다가 손님에게 냈어요.",
+      "과일을 씻다다가 손님에게 냈어요.",
+      "과일을 씻는다가 손님에게 냈어요.",
+      "과일을 씻을다가 손님에게 냈어요."
+     ],
+     "explain": "V-아/어다가: 씻다 → 씻어다가."
+    },
+    {
+     "q": "Nghĩa của \"은행에서 돈을 찾아다가 성금으로 냈다.\"",
+     "options": [
+      "Tôi rút tiền ở ngân hàng mang đi ủng hộ.",
+      "Tôi đang rút tiền thì có người xin ủng hộ.",
+      "Tôi ủng hộ xong mới đi rút tiền.",
+      "Tôi tìm thấy tiền rồi gửi vào ngân hàng."
+     ],
+     "explain": "찾아다가 = rút (tiền) ở đó rồi mang đi."
+    }
+   ]
+  },
+  {
+   "pattern": "V -았/었더니",
+   "title": "tôi đã… thì (thấy, kết quả là)…",
+   "note": [
+    "Người nói đã làm việc ở vế trước, vế sau là kết quả hoặc điều phát hiện ra sau đó.",
+    "Chủ ngữ vế trước thường là 나/우리; vế sau thường là chủ ngữ khác hoặc trạng thái của mình.",
+    "Vế sau không dùng mệnh lệnh, rủ rê, tương lai. Khác -더니 (Bài 10): thuật lại điều quan sát thấy ở người, vật khác."
+   ],
+   "examples": [
+    [
+     "할머니 댁 청소를 해 드렸더니 아주 기뻐하셨어요.",
+     "Tôi dọn nhà giúp bà, thế là bà rất vui."
+    ],
+    [
+     "하루 종일 연탄을 날랐더니 팔이 아파요.",
+     "Tôi khuân than cả ngày nên giờ đau tay."
+    ],
+    [
+     "복지관에 전화했더니 벌써 신청이 끝났다고 했다.",
+     "Tôi gọi đến trung tâm phúc lợi thì họ bảo đã hết hạn đăng ký."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "어제 매운 음식을 너무 많이 ___ 오늘 배가 아파요.",
+     "options": [
+      "먹었더니",
+      "먹도록",
+      "먹든지",
+      "먹으려고"
+     ],
+     "explain": "Tôi đã ăn nhiều → kết quả đau bụng: -았/었더니."
+    },
+    {
+     "q": "창문을 ___ 밖에 눈이 오고 있었어요.",
+     "options": [
+      "열었더니",
+      "열더라도",
+      "열도록",
+      "열든지"
+     ],
+     "explain": "Mở cửa sổ thì phát hiện tuyết đang rơi → 열었더니."
+    },
+    {
+     "q": "선생님께 고민을 ___ 좋은 방법을 알려 주셨어요.",
+     "options": [
+      "말씀드렸더니",
+      "말씀드리든지",
+      "말씀드리느라고",
+      "말씀드리도록"
+     ],
+     "explain": "Tôi đã nói → thầy chỉ cách: -았/었더니."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "아침에 일찍 일어났더니 피곤해요.",
+      "아침에 일찍 일어났더니 운동하세요.",
+      "아침에 일찍 일어났더니 운동합시다.",
+      "아침에 일찍 일어났더니 운동할까요?"
+     ],
+     "explain": "Vế sau là kết quả, không dùng mệnh lệnh hay rủ rê."
+    },
+    {
+     "q": "Nghĩa của \"아이에게 책을 읽어 주었더니 금방 잠이 들었다.\"",
+     "options": [
+      "Tôi đọc sách cho con nghe, con ngủ luôn.",
+      "Con đọc sách rồi ngủ luôn.",
+      "Tôi định đọc sách nhưng con đã ngủ.",
+      "Nếu đọc sách thì con sẽ ngủ."
+     ],
+     "explain": "-았/었더니: tôi đã làm → kết quả."
+    }
+   ]
+  },
+  {
+   "pattern": "V -자면",
+   "title": "nếu muốn/định… thì…; nếu… mà nói thì",
+   "note": [
+    "Nêu một ý định, mục đích làm giả định; vế sau là điều kiện cần có: 성공하자면 노력이 필요하다. Gần nghĩa -(으)려면 (TC3 Bài 6), hơi văn viết.",
+    "Cụm hay gặp: 예를 들자면 (lấy ví dụ thì), 비유하자면 (nếu ví von), 솔직히 말하자면 (nói thật thì).",
+    "Cũng là dạng rút gọn của -자고 하면 (nếu rủ…): 친구가 가자면 가겠어요."
+   ],
+   "examples": [
+    [
+     "이 많은 음식을 준비하자면 일손이 더 필요하다.",
+     "Muốn chuẩn bị ngần này món ăn thì cần thêm người."
+    ],
+    [
+     "솔직히 말하자면 처음에는 봉사 활동이 귀찮았어요.",
+     "Nói thật thì lúc đầu tôi thấy hoạt động tình nguyện phiền phức."
+    ],
+    [
+     "피해를 모두 복구하자면 적어도 석 달은 걸릴 것이다.",
+     "Muốn khắc phục hết thiệt hại thì ít nhất cũng phải ba tháng."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "이 일을 이번 주 안에 ___ 밤을 새워야 할 것 같아요.",
+     "options": [
+      "끝내자면",
+      "끝내거나",
+      "끝냈더니",
+      "끝내다가"
+     ],
+     "explain": "Nếu muốn xong trong tuần thì… → -자면."
+    },
+    {
+     "q": "예를 ___ 책을 읽어 주는 것도 봉사가 될 수 있습니다.",
+     "options": [
+      "들자면",
+      "들더니",
+      "들어다가",
+      "들자마자"
+     ],
+     "explain": "Cụm cố định 예를 들자면: lấy ví dụ thì."
+    },
+    {
+     "q": "집을 한 채 ___ 돈이 얼마나 들까요?",
+     "options": [
+      "짓자면",
+      "지었더니",
+      "짓다가",
+      "짓자마자"
+     ],
+     "explain": "“Muốn xây một căn nhà thì tốn bao nhiêu?” → 짓자면."
+    },
+    {
+     "q": "Câu nào ĐÚNG?",
+     "options": [
+      "외국에서 살자면 그 나라 말을 배워야 한다.",
+      "외국에서 살았자면 그 나라 말을 배워야 한다.",
+      "외국에서 사는자면 그 나라 말을 배워야 한다.",
+      "외국에서 살을자면 그 나라 말을 배워야 한다."
+     ],
+     "explain": "-자면 gắn thẳng vào thân động từ: 살자면."
+    },
+    {
+     "q": "Nghĩa của \"솔직히 말하자면 그 결과에 실망했다.\"",
+     "options": [
+      "Nói thật thì tôi thất vọng về kết quả đó.",
+      "Vì nói thật nên kết quả không tốt.",
+      "Hãy nói thật về kết quả đó.",
+      "Tôi nói thật nhưng họ thất vọng."
+     ],
+     "explain": "솔직히 말하자면 = nói thật thì."
+    }
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "q": "태풍으로 집을 잃은 ___들이 학교 체육관에서 지내고 있다.",
+   "options": [
+    "이재민",
+    "후원자",
+    "봉사단",
+    "상류층"
+   ],
+   "explain": "Người chịu thiệt hại thiên tai → 이재민."
+  },
+  {
+   "q": "그 기업은 이익의 일부를 사회에 ___ 약속했다.",
+   "options": [
+    "환원하겠다고",
+    "응답하겠다고",
+    "소외되겠다고",
+    "드러나겠다고"
+   ],
+   "explain": "이익을 사회에 환원하다: hoàn trả lợi nhuận cho xã hội."
+  },
+  {
+   "q": "큰 도움은 아니었지만 봉사를 하고 나니 큰 ___을 느꼈다.",
+   "options": [
+    "보람",
+    "비율",
+    "기금",
+    "영예"
+   ],
+   "explain": "보람을 느끼다: thấy việc mình làm có ý nghĩa."
+  },
+  {
+   "q": "농사일이 가장 바쁜 가을에는 농촌에 ___이 많이 부족하다.",
+   "options": [
+    "일손",
+    "성금",
+    "덕목",
+    "절반"
+   ],
+   "explain": "Thiếu người làm → 일손이 부족하다."
+  },
+  {
+   "q": "옛날부터 이웃끼리 서로 돕는 ___의 전통이 있었다.",
+   "options": [
+    "상부상조",
+    "문맹 퇴치",
+    "설문 대상",
+    "탈바꿈"
+   ],
+   "explain": "Giúp đỡ lẫn nhau → 상부상조."
+  },
+  {
+   "q": "그 부자는 돈이 많으면서도 남을 돕는 일에는 아주 ___.",
+   "options": [
+    "인색하다",
+    "거창하다",
+    "따뜻하다",
+    "몸소이다"
+   ],
+   "explain": "Có tiền mà không chịu giúp → 인색하다 (keo kiệt)."
+  },
+  {
+   "q": "연말이 되면 거리에서 불우 이웃을 위해 ___ 사람들을 볼 수 있다.",
+   "options": [
+    "모금하는",
+    "응답하는",
+    "인색한",
+    "소외된"
+   ],
+   "explain": "Quyên góp tiền → 모금하다."
+  },
+  {
+   "q": "조사 결과 대학생의 ___ 이상이 봉사 경험이 있는 것으로 나타났다.",
+   "options": [
+    "절반",
+    "기금",
+    "미덕",
+    "일손"
+   ],
+   "explain": "절반 이상: hơn một nửa."
+  },
+  {
+   "q": "사장님은 직원들에게 시키지 않고 ___ 청소를 하셨다.",
+   "options": [
+    "몸소",
+    "차츰",
+    "거창하게",
+    "인색하게"
+   ],
+   "explain": "Tự mình làm, không sai bảo → 몸소 (đích thân)."
+  }
+ ],
+ "listening": [
+  {
+   "listen": "가: 할머니께 뭘 해 드렸어요? 나: 시장에서 재료를 사다가 음식을 만들어 드렸어요.",
+   "q": "Người thứ hai đã làm gì cho bà?",
+   "options": [
+    "Mua nguyên liệu về nấu ăn cho bà",
+    "Dẫn bà đi chợ",
+    "Đưa bà đi ăn nhà hàng",
+    "Dọn nhà giúp bà"
+   ],
+   "explain": "재료를 사다가 음식을 만들어 드렸어요."
+  },
+  {
+   "listen": "가: 봉사 활동은 어땠어요? 나: 하루 종일 짐을 옮겼더니 허리가 아파요. 그래도 보람 있었어요.",
+   "q": "Người thứ hai cảm thấy thế nào?",
+   "options": [
+    "Đau lưng nhưng thấy ý nghĩa",
+    "Chán và không muốn đi nữa",
+    "Khỏe hơn hẳn",
+    "Tiếc vì đã về sớm"
+   ],
+   "explain": "허리가 아파요. 그래도 보람 있었어요."
+  },
+  {
+   "listen": "가: 이 행사를 제대로 준비하자면 몇 명이 필요할까요? 나: 적어도 스무 명은 있어야 할 거예요.",
+   "q": "Cần ít nhất bao nhiêu người?",
+   "options": [
+    "Hai mươi người",
+    "Mười người",
+    "Ba mươi người",
+    "Mười hai người"
+   ],
+   "explain": "적어도 스무 명 = ít nhất 20 người."
+  },
+  {
+   "listen": "가: 저는 가진 돈이 별로 없는데 기부를 할 수 있을까요? 나: 그럼요. 노래나 그림 같은 재능을 기부하는 방법도 있어요.",
+   "q": "Người thứ hai gợi ý gì?",
+   "options": [
+    "Đóng góp tài năng như hát, vẽ",
+    "Vay tiền để quyên góp",
+    "Đợi khi có nhiều tiền",
+    "Bán tranh lấy tiền"
+   ],
+   "explain": "재능을 기부하는 방법도 있어요."
+  },
+  {
+   "listen": "가: 복지관에 연락해 봤어요? 나: 네, 전화했더니 이번 주말에는 자원봉사자가 충분하대요.",
+   "q": "Trung tâm phúc lợi trả lời thế nào?",
+   "options": [
+    "Cuối tuần này đã đủ tình nguyện viên",
+    "Cuối tuần này đang thiếu người",
+    "Cuối tuần này đóng cửa",
+    "Phải đến tận nơi đăng ký"
+   ],
+   "explain": "자원봉사자가 충분하대요."
+  }
+ ],
+ "reading": {
+  "passage": "한 시민 단체가 20대 이상 성인 천 명을 대상으로 봉사 활동에 대한 설문 조사를 실시했다. 그 결과 응답자의 절반 이상이 봉사 활동을 해 본 적이 없다고 대답했다. 가장 큰 이유는 ‘시간이 없어서’였고, ‘어떻게 참여해야 할지 몰라서’가 그 뒤를 이었다. 그러나 봉사를 거창한 일로 생각할 필요는 없다. 혼자 사는 이웃 노인에게 반찬을 만들어다가 드리는 일, 아이들에게 책을 읽어 주는 일도 훌륭한 봉사이다. 더불어 사는 사회를 만들자면 이런 작은 실천부터 시작해야 할 것이다.",
+  "passageVi": "Một tổ chức dân sự đã khảo sát 1.000 người trưởng thành từ độ tuổi 20 trở lên về hoạt động tình nguyện. Kết quả, hơn một nửa số người trả lời nói rằng chưa từng làm tình nguyện. Lý do lớn nhất là “vì không có thời gian”, tiếp theo là “vì không biết tham gia thế nào”. Nhưng không cần nghĩ tình nguyện là việc gì to tát. Nấu thức ăn mang đến cho cụ già hàng xóm sống một mình, đọc sách cho trẻ em nghe cũng là việc tình nguyện đáng quý. Muốn xây dựng một xã hội cùng nhau chung sống thì phải bắt đầu từ những việc làm nhỏ như thế.",
+  "questions": [
+   {
+    "q": "Lý do nhiều người nêu nhất khi không làm tình nguyện là gì?",
+    "options": [
+     "Không có thời gian",
+     "Không biết cách tham gia",
+     "Không đủ tiền",
+     "Không thấy ý nghĩa"
+    ],
+    "explain": "가장 큰 이유는 ‘시간이 없어서’였고…"
+   },
+   {
+    "q": "Người viết muốn nói gì?",
+    "options": [
+     "Nên bắt đầu từ những việc giúp đỡ nhỏ",
+     "Chỉ tổ chức lớn mới làm được tình nguyện",
+     "Nên khảo sát thêm nhiều người",
+     "Người già nên tham gia tình nguyện"
+    ],
+    "explain": "이런 작은 실천부터 시작해야 할 것이다."
+   }
+  ]
+ },
+ "writing": {
+  "samples": [
+   [
+    "지난 주말에 옆집에 혼자 사시는 할아버지께 죽을 쒀다가 드렸다.",
+    "Cuối tuần trước tôi nấu cháo mang sang cho ông cụ sống một mình ở nhà bên."
+   ],
+   [
+    "같이 이야기를 나눴더니 할아버지께서 무척 좋아하셨다.",
+    "Tôi trò chuyện cùng ông, thế là ông rất vui."
+   ],
+   [
+    "솔직히 말하자면 처음에는 조금 귀찮은 마음도 있었다.",
+    "Nói thật thì lúc đầu tôi cũng thấy hơi ngại phiền."
+   ],
+   [
+    "그러나 작은 일로도 누군가를 기쁘게 할 수 있다는 것을 알게 되어 보람을 느꼈다.",
+    "Nhưng tôi thấy thật ý nghĩa khi biết rằng việc nhỏ cũng có thể làm ai đó vui."
+   ]
+  ],
+  "prompt": "Viết 4 câu kể một lần bạn giúp đỡ người khác. Dùng -아/어다가, -았/었더니 và -자면.",
+  "tips": "-아/어다가: làm/lấy ở chỗ này rồi mang đến chỗ khác. -았/었더니: mình đã làm → kết quả. -자면: nếu muốn… / cụm 솔직히 말하자면."
+ },
+ "topik": [
+  {
+   "type": "blank",
+   "q": "집 앞 가게에서 우유를 (    ) 아이에게 먹였어요.",
+   "options": [
+    "사다가",
+    "사려고",
+    "사든지",
+    "사도록"
+   ],
+   "explain": "Mua ở cửa hàng mang về cho con uống → -아/어다가."
+  },
+  {
+   "type": "blank",
+   "q": "오랜만에 운동을 (    ) 온몸이 아프다.",
+   "options": [
+    "했더니",
+    "하자면",
+    "해다가",
+    "하도록"
+   ],
+   "explain": "Mình đã tập → kết quả đau người: -았/었더니."
+  },
+  {
+   "type": "blank",
+   "q": "대회에서 (    ) 지금보다 두 배는 더 연습해야 한다.",
+   "options": [
+    "우승하자면",
+    "우승했더니",
+    "우승하느라고",
+    "우승하자마자"
+   ],
+   "explain": "“Nếu muốn vô địch thì…” → -자면."
+  },
+  {
+   "type": "similar",
+   "q": "이 문제를 __해결하자면__ 모두의 협력이 필요하다.",
+   "options": [
+    "해결하려면",
+    "해결하느라고",
+    "해결했더니",
+    "해결하고도"
+   ],
+   "explain": "-자면 ≈ -(으)려면 (nếu muốn… thì)."
+  },
+  {
+   "type": "similar",
+   "q": "봉사자가 늘면서 마을이 __차츰__ 활기를 되찾고 있다.",
+   "options": [
+    "점점",
+    "갑자기",
+    "겨우",
+    "아까"
+   ],
+   "explain": "차츰 ≈ 점점 (dần dần)."
+  },
+  {
+   "type": "notice",
+   "passage": "❤️ 사랑의 연탄 나눔 봉사자 모집\n· 일시: 12월 7일(토) 오전 9시~오후 1시\n· 모이는 곳: 구청 정문 앞\n· 대상: 중학생 이상 (중학생은 보호자와 함께 참가)\n· 준비물: 따뜻한 옷, 편한 신발 (장갑과 점심 제공)\n· 신청: 11월 30일까지 전화 접수",
+   "passageVi": "Tuyển tình nguyện viên trao than ấm tình thương. Thời gian: thứ Bảy 7/12, 9 giờ sáng–1 giờ chiều. Tập trung: trước cổng chính ủy ban quận. Đối tượng: từ học sinh cấp hai trở lên (học sinh cấp hai đi cùng người giám hộ). Chuẩn bị: áo ấm, giày thoải mái (được phát găng tay và bữa trưa). Đăng ký qua điện thoại đến hết 30/11.",
+   "q": "이 글의 내용과 같은 것을 고르십시오.",
+   "options": [
+    "장갑은 준비하지 않아도 된다.",
+    "중학생은 혼자 참가할 수 있다.",
+    "점심은 각자 가져와야 한다.",
+    "봉사는 하루 종일 계속된다."
+   ],
+   "explain": "장갑과 점심 제공 = được phát găng tay và bữa trưa."
+  },
+  {
+   "type": "order",
+   "passage": "(가) 그런데 아이들이 눈을 반짝이며 듣는 모습을 보니 마음이 달라졌다.\n(나) 지난 학기에 친구를 따라 보육원에 봉사를 하러 간 적이 있다.\n(다) 이제는 매주 토요일이 기다려질 정도로 봉사가 내 생활의 일부가 되었다.\n(라) 처음에는 무엇을 해야 할지 몰라서 책만 읽어 주고 빨리 돌아오고 싶었다.",
+   "passageVi": "(나) Học kỳ trước tôi từng theo bạn đến trại trẻ làm tình nguyện. (라) Lúc đầu không biết phải làm gì nên tôi chỉ đọc sách cho các em và muốn về thật nhanh. (가) Thế nhưng nhìn các em lắng nghe với đôi mắt long lanh, lòng tôi thay đổi. (다) Giờ đây tình nguyện đã thành một phần cuộc sống, đến mức tôi mong ngóng từng ngày thứ Bảy.",
+   "q": "다음을 순서대로 맞게 배열한 것을 고르십시오.",
+   "options": [
+    "(나)-(라)-(가)-(다)",
+    "(나)-(가)-(라)-(다)",
+    "(라)-(가)-(나)-(다)",
+    "(나)-(다)-(가)-(라)"
+   ],
+   "explain": "(나) kỷ niệm → (라) 처음에는 → (가) 그런데 thay đổi → (다) 이제는 hiện tại."
+  },
+  {
+   "type": "main",
+   "passage": "봉사는 가진 것이 많은 사람만 할 수 있는 일이라고 생각하기 쉽다. 하지만 봉사에 꼭 돈이 필요한 것은 아니다. 머리를 잘 자르는 사람은 노인들의 머리를 잘라 주고, 외국어를 잘하는 사람은 통역을 해 주면 된다. 자신이 잘하는 것을 나누는 마음만 있으면 누구나 봉사를 할 수 있다.",
+   "passageVi": "Người ta dễ nghĩ rằng tình nguyện chỉ dành cho người có nhiều của cải. Nhưng tình nguyện không nhất thiết cần tiền. Người cắt tóc giỏi thì cắt tóc cho người già, người giỏi ngoại ngữ thì phiên dịch giúp là được. Chỉ cần có tấm lòng chia sẻ điều mình làm tốt, ai cũng có thể làm tình nguyện.",
+   "q": "다음 글의 중심 생각으로 알맞은 것을 고르십시오.",
+   "options": [
+    "자신의 재능을 나누면 누구나 봉사할 수 있다.",
+    "봉사를 하려면 먼저 돈을 모아야 한다.",
+    "노인을 위한 봉사가 가장 중요하다.",
+    "외국어를 잘하는 사람이 봉사를 많이 한다."
+   ],
+   "explain": "Ý chính ở câu cuối: 자신이 잘하는 것을 나누는 마음만 있으면 누구나."
+  },
+  {
+   "type": "dialog",
+   "lines": [
+    [
+     "여자",
+     "민호 씨, 지난주 토요일에 뭐 했어요?"
+    ],
+    [
+     "남자",
+     "봉사단에서 독거노인 댁에 도시락을 배달했어요. 저는 다섯 집을 맡았고요."
+    ],
+    [
+     "여자",
+     "와, 힘들지 않았어요?"
+    ],
+    [
+     "남자",
+     "계단을 많이 올라갔더니 다리는 아픈데 할머니들이 반가워해 주셔서 기분이 좋았어요."
+    ]
+   ],
+   "linesVi": "Nữ: Min-ho, thứ Bảy tuần trước anh làm gì? Nam: Tôi cùng đội tình nguyện giao cơm hộp cho người già sống một mình. Tôi phụ trách năm nhà. Nữ: Ôi, có vất vả không? Nam: Leo nhiều cầu thang nên đau chân nhưng các bà mừng rỡ đón nên tôi thấy vui.",
+   "q": "들은 내용과 같은 것을 고르십시오.",
+   "options": [
+    "남자는 노인들에게 도시락을 가져다주었다.",
+    "남자는 다리를 다쳐서 병원에 갔다.",
+    "여자도 함께 봉사 활동을 했다.",
+    "남자는 할머니 댁에서 밥을 먹었다."
+   ],
+   "explain": "독거노인 댁에 도시락을 배달했어요."
+  },
+  {
+   "type": "dialog",
+   "lines": [
+    [
+     "남자",
+     "이번 수해로 피해를 입은 마을을 돕고 싶은데 어떻게 하면 돼요?"
+    ],
+    [
+     "여자",
+     "성금을 내셔도 되고, 직접 가서 복구를 도우셔도 돼요."
+    ],
+    [
+     "남자",
+     "주말에 시간이 있으니까 직접 가고 싶어요. 어디에 신청하죠?"
+    ],
+    [
+     "여자",
+     "구청 홈페이지에 신청서가 있어요. 오늘까지니까 서두르세요."
+    ],
+    [
+     "남자",
+     "그럼 지금 바로 써야겠네요."
+    ]
+   ],
+   "linesVi": "Nam: Tôi muốn giúp ngôi làng bị thiệt hại do lũ lần này, phải làm thế nào? Nữ: Anh có thể góp tiền, cũng có thể trực tiếp đến giúp khắc phục. Nam: Cuối tuần tôi rảnh nên muốn trực tiếp đi. Đăng ký ở đâu ạ? Nữ: Trên trang web của quận có đơn đăng ký. Hạn là hôm nay nên anh nhanh lên nhé. Nam: Vậy tôi phải điền ngay bây giờ.",
+   "q": "남자가 이어서 할 행동으로 알맞은 것을 고르십시오.",
+   "options": [
+    "홈페이지에서 신청서를 작성한다.",
+    "은행에 가서 성금을 보낸다.",
+    "주말까지 기다려 본다.",
+    "수해를 입은 마을로 출발한다."
+   ],
+   "explain": "그럼 지금 바로 써야겠네요 (viết đơn trên trang web)."
+  }
+ ],
+ "fillWriting": [
+  {
+   "text": "제목: 헌 옷을 모읍니다\n우리 학교 봉사 동아리에서는 어려운 이웃을 돕기 위해 헌 옷을 ( ㉠ ). 입지 않는 옷이 있으신 분은 깨끗이 빨아서 학생회관 1층으로 ( ㉡ ). 여러분의 따뜻한 손길을 기다리겠습니다.",
+   "textVi": "Tiêu đề: Thu gom quần áo cũ. Câu lạc bộ tình nguyện trường chúng tôi ( ㉠ ) quần áo cũ để giúp những người khó khăn. Ai có quần áo không mặc xin giặt sạch rồi ( ㉡ ) tầng 1 nhà sinh viên. Chúng tôi chờ tấm lòng của các bạn.",
+   "blanks": [
+    {
+     "mark": "㉠",
+     "answers": [
+      "모으고 있습니다",
+      "모읍니다"
+     ]
+    },
+    {
+     "mark": "㉡",
+     "answers": [
+      "가져와 주시기 바랍니다",
+      "가지고 와 주십시오"
+     ]
+    }
+   ],
+   "tips": "㉠ theo tiêu đề 모읍니다 → 모으고 있습니다. ㉡ (으)로 + 가져오다, đề nghị lịch sự: -아/어 주시기 바랍니다."
+  },
+  {
+   "text": "봉사 활동은 다른 사람을 돕는 일이다. 그런데 봉사를 해 본 사람들은 남을 도우면서 오히려 자신이 더 많은 것을 ( ㉠ ). 다른 사람을 도울 때 느끼는 보람과 기쁨이 크기 때문이다. 이처럼 봉사는 받는 사람뿐만 아니라 주는 사람도 ( ㉡ ).",
+   "textVi": "Hoạt động tình nguyện là giúp đỡ người khác. Thế nhưng những người từng làm tình nguyện nói rằng khi giúp người, chính mình lại ( ㉠ ) nhiều hơn. Bởi niềm vui và ý nghĩa cảm nhận được rất lớn. Như vậy tình nguyện ( ㉡ ) không chỉ người nhận mà cả người cho.",
+   "blanks": [
+    {
+     "mark": "㉠",
+     "answers": [
+      "얻는다고 말한다",
+      "배운다고 한다"
+     ]
+    },
+    {
+     "mark": "㉡",
+     "answers": [
+      "행복하게 만든다",
+      "행복하게 한다"
+     ]
+    }
+   ],
+   "tips": "㉠ chủ ngữ 봉사를 해 본 사람들은 → cần trích dẫn: -(느)ㄴ다고 말한다. ㉡ 사람도 ở vị trí tân ngữ: 행복하게 만든다."
+  }
+ ]
+}
