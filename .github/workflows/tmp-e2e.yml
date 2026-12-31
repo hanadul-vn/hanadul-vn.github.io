@@ -12,23 +12,36 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        t: [tools/e2e/run.js]
+        include:
+          - { n: reg-R2, t: tests/e2e_regression.js, only: 'R2' }
+          - { n: reg-R2b, t: tests/e2e_regression.js, only: 'R2b' }
+          - { n: reg-a, t: tests/e2e_regression.js, only: 'R3,R4,R6,R9' }
+          - { n: reg-b, t: tests/e2e_regression.js, only: 'R3b,R4b,R6b,R9b' }
+          - { n: reg-c, t: tests/e2e_regression.js, only: 'R5,R7,R8' }
+          - { n: run-R01-R06, t: tools/e2e/run.js, only: '^R0[1-6]' }
+          - { n: run-R07, t: tools/e2e/run.js, only: '^R07' }
+          - { n: run-R08, t: tools/e2e/run.js, only: '^R08' }
+          - { n: run-N0-T, t: tools/e2e/run.js, only: '^(N0[1-6]|N1|T0)' }
+          - { n: run-N07-N09, t: tools/e2e/run.js, only: '^N0[789]' }
+    name: ${{ matrix.n }}
     steps:
       - uses: actions/checkout@v4
-      - run: git fetch -q origin claude/sua-e2e-5-cap && git checkout FETCH_HEAD -- tools/e2e/run.js
+        with: { ref: claude/sua-e2e-5-cap }
       - run: npm install --no-save --no-package-lock playwright@1.63.0 && npx playwright install --with-deps chromium
       - name: Test
+        env: { ONLY: '${{ matrix.only }}' }
         run: |
           mkdir -p /tmp/out
           python3 -m http.server 8765 >/dev/null 2>&1 &
           sleep 1
           set -o pipefail
-          ONLY='^T08' node tools/e2e/run.js 2>&1 | tee /tmp/out/t08.log
+          node ${{ matrix.t }} 2>&1 | tee /tmp/out/${{ matrix.n }}.log
       - if: always()
         name: Lưu kết quả vào nhánh tạm
         run: |
+          git clone -q --depth 1 -b claude/tmp-e2e-cc5 https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} /tmp/k && cd /tmp/k
           mkdir -p tmp-out && cp /tmp/out/*.log tmp-out/
           git config user.name Claude
           git config user.email noreply@anthropic.com
-          git add tmp-out && git reset -q -- tools && git commit -qm "Kết quả e2e tạm"
-          for i in 1 2 3 4 5; do git checkout -q HEAD -- tools; git pull -q --rebase && git push -q && break; sleep 3; done
+          git add tmp-out && git commit -qm "Kết quả e2e tạm"
+          for i in 1 2 3 4 5 6 7 8; do git push -q && break; sleep 3; git pull -q --rebase; done
