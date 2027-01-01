@@ -1,0 +1,4 @@
+5f64ef8 Test R2: trang chủ nay mở tab của cấp vừa học
+PASS  R05  Trang giới thiệu: đếm 76 bài đang mở, thẻ Sơ cấp 1 báo "Đủ 15 bài", thẻ Sơ cấp 2 báo "Đủ 15 bài", thẻ Trung cấp 3 báo "Đủ 15 bài", thẻ Trung cấp 4 báo "Đủ 15 bài", thẻ Cao cấp 5 báo "Đủ 15 bài", không lỗi JS
+
+1/1 PASS
