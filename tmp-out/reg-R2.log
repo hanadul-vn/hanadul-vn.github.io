@@ -1,4 +1,4 @@
-8fd4cae Giao diện: sửa 12 chỗ sau đợt soát (đầu trang, khung kết quả, xếp lớp, thoát bài, tương phản...)
+c9350ce Khung kết quả: cuộn đủ để đáp án đúng không bị che
 FAIL R2 Mọi bài: trang học có thẻ từ, Luyện nhanh làm hết, lưu sao/XP, nút bài tiếp [config trống] 
    page.waitForSelector: Timeout 30000ms exceeded.
    Call log:
