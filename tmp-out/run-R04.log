@@ -1,0 +1,4 @@
+5f64ef8 Test R2: trang chủ nay mở tab của cấp vừa học
+FAIL  R04  Sổ câu sai: sai 2 câu ở SC2 Bài 3 (mới) + 1 câu ở SC1 Bài 5 (cũ) → sổ nhóm đúng theo bài, tên bài SC2 có ghi cấp; ôn đúng 2 lần thì sổ trống  — page.evaluate: SecurityError: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.
+
+0/1 PASS
