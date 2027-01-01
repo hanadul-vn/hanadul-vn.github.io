@@ -1,0 +1,56 @@
+c9350ce Khung kết quả: cuộn đủ để đáp án đúng không bị che
+PASS P01 Người mới: trang chủ có thẻ Kiểm tra xếp lớp → trang giới thiệu (4 phần, 24 câu, nút Bắt đầu, Tôi chưa biết chữ Hàn); footer có link
+PASS P02 Chưa biết gì (bấm Tôi chưa học cả 6 câu phần 1): dừng sau 6 câu, gợi ý Sơ cấp 1 từ Bảng chữ Hangeul; lưu placement; không cộng XP, không ghi Sổ câu sai
+PASS P03 Đúng hết Sơ cấp 1, 2; Trung cấp 3 sai 3 câu: dừng ở phần 3 (18 câu), gợi ý Trung cấp 3 từ bài sớm nhất có câu sai; thanh điểm 6/6, 6/6, 3/6
+PASS P04 Đúng hết 24 câu: mức "sẵn sàng luyện đề TOPIK II", gợi ý Cao cấp 5 Bài 1, có link đề thi thử
+PASS P04b Đúng hết 3 phần đầu, trượt phần TOPIK II: gợi ý Trung cấp 4 Bài 1
+PASS P05 Qua Sơ cấp 1 nhưng sai 1 câu, trượt Sơ cấp 2: gợi ý Sơ cấp 2 từ bài sớm nhất có câu sai; "Nên xem lại" có bài Sơ cấp 1 câu sai
+PASS P06 Sau khi xếp lớp: trang chủ không còn thẻ mời, nút "Bắt đầu học" đi thẳng tới bài gợi ý; tải lại vẫn giữ; giới thiệu hiện kết quả lần trước
+PASS P07 "Tôi chưa biết chữ Hàn": mở Bảng chữ Hangeul, lưu gợi ý sc1-00; người học đã làm ≥2 bài không thấy thẻ mời
+PASS P08 Bàn phím 1–4 chọn đáp án; ✕ thoát về giới thiệu và không lưu kết quả dở
+PASS F01 Trang bài có 4 chế độ Học / Làm bài / Thẻ từ / Chính tả; đúng chế độ đang mở được đánh dấu
+PASS F02 Thẻ từ: đủ số từ của bài; chưa lật thì chưa chấm được; lật thấy nghĩa + đọc to; Chưa nhớ đưa thẻ về cuối; Đã nhớ giảm chồng
+PASS F03 Thẻ từ: lật hết (bàn phím cách + →) → màn xong: XP = 5 + số từ nhớ ngay, giữ chuỗi ngày, từ của bài vào Ôn hôm nay; từ Chưa nhớ hiện trong danh sách xem lại
+PASS F04 Thẻ từ Việt → Hàn: mặt trước là nghĩa, lật mới đọc to; lựa chọn được nhớ khi mở lại
+PASS D01 Chép chính tả: 10 từ/lượt, máy đọc từ; gõ đúng ✅, sai ❌ kèm đáp án; ô trống không cho kiểm tra; xong: điểm, XP = 2 × số đúng, từ vào Ôn hôm nay
+PASS D02 So khớp chính tả: bỏ qua dấu cách/dấu câu/phần trong ngoặc, chấp nhận chữ đem đọc (PC방 = 피시방), bảng chữ chấp nhận âm tiết (ㄱ ↔ 가); từ khác thì sai
+PASS D03 Chép chính tả bài Bảng chữ (sc1-00) và bài Trung cấp chạy được; Nghe chậm đọc với tốc độ chậm; Gợi ý nghĩa hiện nghĩa
+PASS L01 Danh sách đề có Đề thi thử Nghe; giới thiệu nêu số lượt nghe, giọng đọc máy, có nút Nghe thử; bắt đầu: 35:00, 30 câu, mỗi bộ câu có 1 nút nghe
+PASS L02 Nghe: bấm loa đọc đúng lời thoại (nam giọng trầm, nữ giọng cao); đếm lượt còn lại; hết 2 lượt thì khóa nút; tải lại trang vẫn giữ số lượt
+PASS L03 Nghe: làm đúng hết → 30/30, 60 điểm; xem lại có lời thoại, bản dịch, giải thích; nút nghe lại không giới hạn; danh sách hiện điểm cao nhất
+PASS L04 Nghe: rời trang đang làm thì dừng đọc; sai/bỏ trống được đếm đúng, lọc "Sai và bỏ trống"
+PASS M01 Điện thoại 375px (sáng + tối): xếp lớp, kết quả, thẻ từ, chính tả, đề Nghe, trang Cài app không tràn ngang; 4 chế độ bài xếp 2 cột
+PASS W01 Manifest hợp lệ (tên, start_url, standalone, biểu tượng 192/512/maskable tải được); trang chủ và giới thiệu gắn manifest + apple-touch-icon
+PASS W02 Kiểm thử tự động không bật trường hợp đặc biệt: không đăng ký service worker (test cũ không bị ảnh hưởng)
+PASS W03 Service worker đăng ký và điều khiển trang; mất mạng: tải lại trang chủ vẫn mở, bài đã mở vẫn học được, bài chưa mở báo "chưa lưu trên máy" kèm link tải; báo mất mạng/có mạng
+PASS W04 Trang Cài app: tải tất cả bài (thanh tiến độ, "Đã tải đủ"), sau đó mất mạng vẫn mở được mọi bài và đề thi thử Nghe
+PASS W05 Trình duyệt báo cài được (beforeinstallprompt): trang Cài app hiện nút Cài, bấm gọi hộp cài của trình duyệt; trang chủ người đã học hiện thẻ Cài app
+
+P01 | Người mới: trang chủ có thẻ Kiểm tra xếp lớp → trang giới thiệu (4 phần, 24 câu, nút Bắt đầu, Tôi chưa biết chữ Hàn); footer có link | PASS
+P02 | Chưa biết gì (bấm Tôi chưa học cả 6 câu phần 1): dừng sau 6 câu, gợi ý Sơ cấp 1 từ Bảng chữ Hangeul; lưu placement; không cộng XP, không ghi Sổ câu sai | PASS
+P03 | Đúng hết Sơ cấp 1, 2; Trung cấp 3 sai 3 câu: dừng ở phần 3 (18 câu), gợi ý Trung cấp 3 từ bài sớm nhất có câu sai; thanh điểm 6/6, 6/6, 3/6 | PASS
+P04 | Đúng hết 24 câu: mức "sẵn sàng luyện đề TOPIK II", gợi ý Cao cấp 5 Bài 1, có link đề thi thử | PASS
+P04b | Đúng hết 3 phần đầu, trượt phần TOPIK II: gợi ý Trung cấp 4 Bài 1 | PASS
+P05 | Qua Sơ cấp 1 nhưng sai 1 câu, trượt Sơ cấp 2: gợi ý Sơ cấp 2 từ bài sớm nhất có câu sai; "Nên xem lại" có bài Sơ cấp 1 câu sai | PASS
+P06 | Sau khi xếp lớp: trang chủ không còn thẻ mời, nút "Bắt đầu học" đi thẳng tới bài gợi ý; tải lại vẫn giữ; giới thiệu hiện kết quả lần trước | PASS
+P07 | "Tôi chưa biết chữ Hàn": mở Bảng chữ Hangeul, lưu gợi ý sc1-00; người học đã làm ≥2 bài không thấy thẻ mời | PASS
+P08 | Bàn phím 1–4 chọn đáp án; ✕ thoát về giới thiệu và không lưu kết quả dở | PASS
+F01 | Trang bài có 4 chế độ Học / Làm bài / Thẻ từ / Chính tả; đúng chế độ đang mở được đánh dấu | PASS
+F02 | Thẻ từ: đủ số từ của bài; chưa lật thì chưa chấm được; lật thấy nghĩa + đọc to; Chưa nhớ đưa thẻ về cuối; Đã nhớ giảm chồng | PASS
+F03 | Thẻ từ: lật hết (bàn phím cách + →) → màn xong: XP = 5 + số từ nhớ ngay, giữ chuỗi ngày, từ của bài vào Ôn hôm nay; từ Chưa nhớ hiện trong danh sách xem lại | PASS
+F04 | Thẻ từ Việt → Hàn: mặt trước là nghĩa, lật mới đọc to; lựa chọn được nhớ khi mở lại | PASS
+D01 | Chép chính tả: 10 từ/lượt, máy đọc từ; gõ đúng ✅, sai ❌ kèm đáp án; ô trống không cho kiểm tra; xong: điểm, XP = 2 × số đúng, từ vào Ôn hôm nay | PASS
+D02 | So khớp chính tả: bỏ qua dấu cách/dấu câu/phần trong ngoặc, chấp nhận chữ đem đọc (PC방 = 피시방), bảng chữ chấp nhận âm tiết (ㄱ ↔ 가); từ khác thì sai | PASS
+D03 | Chép chính tả bài Bảng chữ (sc1-00) và bài Trung cấp chạy được; Nghe chậm đọc với tốc độ chậm; Gợi ý nghĩa hiện nghĩa | PASS
+L01 | Danh sách đề có Đề thi thử Nghe; giới thiệu nêu số lượt nghe, giọng đọc máy, có nút Nghe thử; bắt đầu: 35:00, 30 câu, mỗi bộ câu có 1 nút nghe | PASS
+L02 | Nghe: bấm loa đọc đúng lời thoại (nam giọng trầm, nữ giọng cao); đếm lượt còn lại; hết 2 lượt thì khóa nút; tải lại trang vẫn giữ số lượt | PASS
+L03 | Nghe: làm đúng hết → 30/30, 60 điểm; xem lại có lời thoại, bản dịch, giải thích; nút nghe lại không giới hạn; danh sách hiện điểm cao nhất | PASS
+L04 | Nghe: rời trang đang làm thì dừng đọc; sai/bỏ trống được đếm đúng, lọc "Sai và bỏ trống" | PASS
+M01 | Điện thoại 375px (sáng + tối): xếp lớp, kết quả, thẻ từ, chính tả, đề Nghe, trang Cài app không tràn ngang; 4 chế độ bài xếp 2 cột | PASS
+W01 | Manifest hợp lệ (tên, start_url, standalone, biểu tượng 192/512/maskable tải được); trang chủ và giới thiệu gắn manifest + apple-touch-icon | PASS
+W02 | Kiểm thử tự động không bật trường hợp đặc biệt: không đăng ký service worker (test cũ không bị ảnh hưởng) | PASS
+W03 | Service worker đăng ký và điều khiển trang; mất mạng: tải lại trang chủ vẫn mở, bài đã mở vẫn học được, bài chưa mở báo "chưa lưu trên máy" kèm link tải; báo mất mạng/có mạng | PASS
+W04 | Trang Cài app: tải tất cả bài (thanh tiến độ, "Đã tải đủ"), sau đó mất mạng vẫn mở được mọi bài và đề thi thử Nghe | PASS
+W05 | Trình duyệt báo cài được (beforeinstallprompt): trang Cài app hiện nút Cài, bấm gọi hộp cài của trình duyệt; trang chủ người đã học hiện thẻ Cài app | PASS
+
+26/26 PASS
