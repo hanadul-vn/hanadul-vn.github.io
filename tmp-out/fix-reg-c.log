@@ -1,5 +1,0 @@
-PASS R7 Dữ liệu cũ trong máy (trước khi có tài khoản: không có ts, wrongDel, writingAt) vẫn chạy
-PASS R5 Trang giới thiệu + Quyền riêng tư: tải không lỗi; câu hỏi "lưu ở đâu" đổi theo config
-PASS R8 Điện thoại 360px: trang chủ, trang học, làm bài không tràn ngang (config bật)
-
-3/3 PASS

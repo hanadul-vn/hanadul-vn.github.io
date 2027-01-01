@@ -1,4 +1,4 @@
-name: Tạm thời - chạy e2e Cao cấp 5
+name: Tạm thời - chạy e2e bản sửa giao diện
 on:
   push:
     branches: [claude/tmp-e2e-cc5]
@@ -8,43 +8,51 @@ permissions:
 jobs:
   e2e:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 45
     strategy:
       fail-fast: false
       matrix:
         include:
-          - { n: fix-shot }
-          - { n: fix-dotd, t: tests/e2e_dot_d.js }
-          - { n: fix-tabs, t: tools/e2e/run.js, only: '^(N06|N12|T0|R05|R08)' }
-          - { n: fix-R07, t: tools/e2e/run.js, only: '^R07' }
-          - { n: fix-seo, t: tests/e2e_seo.js }
-          - { n: fix-reg-c, t: tests/e2e_regression.js, only: 'R5,R7,R8' }
+          - { n: giao-dien, t: tests/e2e_giao_dien.js, only: '' }
+          - { n: dot-d, t: tests/e2e_dot_d.js, only: '' }
+          - { n: review, t: tests/e2e_review.js, only: '' }
+          - { n: exam, t: tests/e2e_exam.js, only: '' }
+          - { n: exam-them, t: tests/e2e_exam_them.js, only: '' }
+          - { n: seo, t: tests/e2e_seo.js, only: '' }
+          - { n: contact, t: tests/e2e_contact.js, only: '' }
+          - { n: promo, t: tests/e2e_promo.js, only: '' }
+          - { n: account, t: tests/e2e_account.js, only: '' }
+          - { n: reg-R2, t: tests/e2e_regression.js, only: 'R2' }
+          - { n: reg-R2b, t: tests/e2e_regression.js, only: 'R2b' }
+          - { n: reg-a, t: tests/e2e_regression.js, only: 'R3,R4,R6,R9' }
+          - { n: reg-b, t: tests/e2e_regression.js, only: 'R3b,R4b,R6b,R9b' }
+          - { n: reg-c, t: tests/e2e_regression.js, only: 'R5,R7,R8' }
+          - { n: run-R01-R06, t: tools/e2e/run.js, only: '^R0[1-6]' }
+          - { n: run-R07, t: tools/e2e/run.js, only: '^R07' }
+          - { n: run-R08, t: tools/e2e/run.js, only: '^R08' }
+          - { n: run-N0-T, t: tools/e2e/run.js, only: '^(N0[1-6]|N1|T0)' }
+          - { n: run-N07-N09, t: tools/e2e/run.js, only: '^N0[789]' }
     name: ${{ matrix.n }}
     steps:
       - uses: actions/checkout@v4
-        with: { ref: claude/sua-e2e-5-cap, path: sau }
-      - uses: actions/checkout@v4
-        with: { ref: main, path: truoc }
-      - uses: actions/checkout@v4
-        with: { path: tmp }
-      - working-directory: sau
-        run: npm install --no-save --no-package-lock playwright@1.63.0 && npx playwright install --with-deps chromium
+        with: { ref: claude/sua-giao-dien }
+      - run: npm install --no-save --no-package-lock playwright@1.63.0 && npx playwright install --with-deps chromium
       - name: Test
-        env: { ONLY: '${{ matrix.only }}' }
+        env: { ONLY: '${{ matrix.only }}', SHOTS: '/tmp/shots' }
         run: |
-          mkdir -p /tmp/out; set -o pipefail
-          if [ "${{ matrix.n }}" = fix-shot ]; then
-            (cd truoc && python3 -m http.server 8765 >/dev/null 2>&1 &) ; (cd sau && python3 -m http.server 8766 >/dev/null 2>&1 &) ; sleep 1
-            cd sau && cp ../tmp/tmp-shot/shot.js ./shot.js && node shot.js 2>&1 | tee /tmp/out/fix-shot.log
-          else
-            [ -z "$ONLY" ] && unset ONLY
-            cd sau; python3 -m http.server 8765 >/dev/null 2>&1 & sleep 1
-            node ${{ matrix.t }} 2>&1 | tee /tmp/out/${{ matrix.n }}.log
-          fi
+          mkdir -p /tmp/out /tmp/shots
+          python3 -m http.server 8765 >/dev/null 2>&1 &
+          sleep 1
+          git log --oneline -1 | tee /tmp/out/${{ matrix.n }}.log
+          set -o pipefail
+          node ${{ matrix.t }} 2>&1 | tee -a /tmp/out/${{ matrix.n }}.log
       - if: always()
-        working-directory: tmp
+        name: Lưu kết quả vào nhánh tạm
         run: |
-          mkdir -p tmp-out && cp /tmp/out/* tmp-out/
-          git config user.name Claude; git config user.email noreply@anthropic.com
+          git clone -q --depth 1 -b claude/tmp-e2e-cc5 https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} /tmp/k && cd /tmp/k
+          mkdir -p tmp-out && cp /tmp/out/*.log tmp-out/
+          if [ "${{ matrix.n }}" = giao-dien ]; then cp /tmp/shots/*.png tmp-out/; fi
+          git config user.name Claude
+          git config user.email noreply@anthropic.com
           git add tmp-out && git commit -qm "Kết quả e2e tạm"
-          for i in 1 2 3 4 5 6 7 8; do git push -q && break; sleep 3; git pull -q --rebase; done
+          for i in 1 2 3 4 5 6 7 8 9 10 11 12; do git push -q && break; sleep $((RANDOM % 5 + 2)); git pull -q --rebase; done
