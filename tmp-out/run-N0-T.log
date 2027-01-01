@@ -1,0 +1,23 @@
+8fd4cae Giao diện: sửa 12 chỗ sau đợt soát (đầu trang, khung kết quả, xếp lớp, thoát bài, tương phản...)
+PASS  N01  Dữ liệu hợp lệ: tools/check_data.py chạy OK cho toàn bộ 76 bài
+PASS  N02  Cao cấp 5 Bài 1–15 soạn đủ phần: ≥35 từ, ≥8 câu từ trong câu, 3–4 mẫu ngữ pháp ≥5 câu/mẫu, 5 câu nghe, đọc hiểu 2 câu, luyện viết; đủ 6 dạng TOPIK (điền 3, nghĩa gần 2, thông báo 1, sắp xếp 1, đoạn văn 1, hội thoại 2) và 2 bài viết điền ㉠㉡  — cc5-01: 52 từ, 10 câu TOPIK, cc5-02: 50 từ, 10 câu TOPIK, cc5-03: 50 từ, 10 câu TOPIK, cc5-04: 48 từ, 10 câu TOPIK, cc5-05: 51 từ, 10 câu TOPIK, cc5-06: 51 từ, 10 câu TOPIK, cc5-07: 49 từ, 10 câu TOPIK, cc5-08: 48 từ, 10 câu TOPIK, cc5-09: 49 từ, 10 câu TOPIK, cc5-10: 50 từ, 10 câu TOPIK, cc5-11: 52 từ, 10 câu TOPIK, cc5-12: 50 từ, 10 câu TOPIK, cc5-13: 48 từ, 10 câu TOPIK, cc5-14: 49 từ, 10 câu TOPIK, cc5-15: 50 từ, 10 câu TOPIK
+PASS  N03  Từ vựng Cao cấp 5 Bài 1–15 không lặp lại từ của Sơ cấp 1 (Hangeul + 15 bài), Sơ cấp 2 (15 bài), Trung cấp 3, Trung cấp 4, các bài khác cùng cấp và không lặp giữa các bài mới  — 747 từ mới, 0 trùng
+PASS  N04  Trong mỗi bài mới, nghĩa tiếng Việt không trùng nhau (đáp án nhiễu không bị trùng đáp án đúng)
+PASS  N05  index.json: Sơ cấp 1 (0→15), Sơ cấp 2 (1→15), Trung cấp 3 (1→15) giữ nguyên; Trung cấp 4 (tc4) gồm Bài 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15; Cao cấp 5 (cc5, ghi cấp trong tên bài) gồm Bài 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, mỗi bài có tên, chữ Hàn, tóm tắt ngữ pháp, icon
+PASS  N06  Trang chủ: đếm "76 bài học", hiện link 15 bài Trung cấp 3, 15 bài Trung cấp 4 và Bài 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 Cao cấp 5
+PASS  N12  Lộ trình tách rõ 5 cấp: 5 khối riêng theo thứ tự Sơ cấp 1 → Sơ cấp 2 → Trung cấp 3 → Trung cấp 4 → Cao cấp 5, mỗi khối chỉ chứa bài của cấp đó, nhãn "Cấp 1/2/3/4/5", đếm x/16, x/15, x/15, x/15, x/15, ô "Bài tiếp theo" chỉ ở cuối Cao cấp 5
+PASS  T01  Vào trang chủ: có thanh tab 5 cấp (role tablist), mặc định chọn và tô nổi tab Sơ cấp 1, chỉ hiện 16 bài Sơ cấp 1; Sơ cấp 2, Trung cấp 3, Trung cấp 4, Cao cấp 5 bị ẩn
+PASS  T02  Bấm tab Sơ cấp 2, Trung cấp 3, Trung cấp 4 rồi Cao cấp 5: đổi highlight, thay danh sách đúng bài cấp đó, KHÔNG cuộn trang, không vẽ lại trang (hero giữ nguyên), hash đổi thành #lo-trinh-<cấp>
+PASS  T03  Đổi tab không thêm bước vào lịch sử: SC1→SC2→TC3→TC4→CC5 rồi Back về đúng trang trước (không lùi từng tab)
+PASS  T04  Giữ tab khi F5 và khi vào bài rồi bấm Back: đang ở tab Sơ cấp 2 → mở bài SC2 Bài 3 → Back vẫn là tab Sơ cấp 2; F5 vẫn tab Sơ cấp 2
+PASS  T05  Mở thẳng link chia sẻ #lo-trinh-tc4 → tab Trung cấp 4 được chọn, thanh tab nằm đầu màn hình; hash lạ #lo-trinh-xyz → về mặc định Sơ cấp 1
+PASS  T06  Đường dẫn trang bài có link về đúng tab cấp (SC2 Bài 1 → "Sơ cấp 2" mở tab Sơ cấp 2); phím mũi tên trái/phải chuyển tab
+PASS  T07  Nút "Xem lộ trình" vẫn cuộn tới thanh tab (giữ hành vi cũ), tab đang chọn không đổi
+PASS  N14  Tên bài Cao cấp 5, Trung cấp 4, Trung cấp 3 và Sơ cấp 2 có ghi cấp (tiêu đề tab, đường dẫn) để không nhầm với bài cùng số; tên bài Sơ cấp 1 giữ nguyên
+PASS  N10  Cao cấp 5 Bài 2 – Ôn đầy đủ: gặp đủ 6 nhãn dạng TOPIK; câu nghe thường đọc đúng câu; hội thoại tự đọc ≥4 lượt với 2 giọng khác nhau, hiện lời thoại + bản dịch; sắp xếp câu hiện 4 dòng (가)(나)(다)(라); nghĩa gần nhất có gạch chân; thông báo/đoạn văn có bản dịch
+PASS  N11  Cao cấp 5 Bài 3 – Luyện viết + viết điền ㉠㉡: gõ được lưu trên máy (cả khi tải lại trang học), nút Xem câu mẫu/Xem đáp án mẫu bật/tắt
+PASS  N15  Sổ câu sai với câu TOPIK: sai câu điền chỗ trống và câu hội thoại ở Cao cấp 5 Bài 1 → sổ ghi "Cao cấp 5 · Bài 1: Gặp gỡ và giao lưu · 2 câu", câu hội thoại hiện 🎧; ôn lại được (có đoạn hội thoại) và đúng 2 lần thì sổ trống
+PASS  N16  Trang giới thiệu: lộ trình tách Trung cấp 3 ("Đủ 15 bài") và Trung cấp 4 ("Đủ 15 bài"), Cao cấp 5 ("Đủ 15 bài"), đúng thứ tự
+PASS  T08  Điện thoại 375px: đủ tab các cấp nằm trọn trên một hàng (không bị cắt), không tràn trang, chạm tab Sơ cấp 2 đổi danh sách và không cuộn trang
+
+20/20 PASS
