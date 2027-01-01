@@ -1,4 +1,4 @@
-name: Tạm thời - chạy e2e bản sửa giao diện (lượt 3)
+name: Tạm thời - chạy e2e bản sửa giao diện (lượt 4)
 on:
   push:
     branches: [claude/tmp-e2e-cc5]
@@ -13,8 +13,12 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { n: reg-R2, t: tests/e2e_regression.js, only: 'R2' }
-          - { n: reg-R2b, t: tests/e2e_regression.js, only: 'R2b' }
+          - { n: run-R01, t: tools/e2e/run.js, only: '^R01' }
+          - { n: run-R02, t: tools/e2e/run.js, only: '^R02' }
+          - { n: run-R03, t: tools/e2e/run.js, only: '^R03' }
+          - { n: run-R04, t: tools/e2e/run.js, only: '^R04' }
+          - { n: run-R05, t: tools/e2e/run.js, only: '^R05' }
+          - { n: run-R06, t: tools/e2e/run.js, only: '^R06' }
     name: ${{ matrix.n }}
     steps:
       - uses: actions/checkout@v4
