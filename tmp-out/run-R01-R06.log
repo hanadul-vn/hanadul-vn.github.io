@@ -1,4 +1,4 @@
-8fd4cae Giao diện: sửa 12 chỗ sau đợt soát (đầu trang, khung kết quả, xếp lớp, thoát bài, tương phản...)
+c9350ce Khung kết quả: cuộn đủ để đáp án đúng không bị che
 PASS  R01-00  Hồi quy Hangeul – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 56 câu
 PASS  R01-01  Hồi quy Bài 1 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 86 câu
 PASS  R01-02  Hồi quy Bài 2 – Ôn đầy đủ vẫn làm hết, 100%, không lỗi JS  — 91 câu
