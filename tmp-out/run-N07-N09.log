@@ -1,4 +1,4 @@
-8fd4cae Giao diện: sửa 12 chỗ sau đợt soát (đầu trang, khung kết quả, xếp lớp, thoát bài, tương phản...)
+c9350ce Khung kết quả: cuộn đủ để đáp án đúng không bị che
 PASS  N07-01  Trang học Cao cấp 5 Bài 1: tiêu đề, đủ nhóm từ, ghi chú đủ các mẫu ngữ pháp, mục viết điền ㉠㉡ (4 ô), nút Làm bài, không lỗi JS
 PASS  N07-02  Trang học Cao cấp 5 Bài 2: tiêu đề, đủ nhóm từ, ghi chú đủ các mẫu ngữ pháp, mục viết điền ㉠㉡ (4 ô), nút Làm bài, không lỗi JS
 PASS  N07-03  Trang học Cao cấp 5 Bài 3: tiêu đề, đủ nhóm từ, ghi chú đủ các mẫu ngữ pháp, mục viết điền ㉠㉡ (4 ô), nút Làm bài, không lỗi JS
