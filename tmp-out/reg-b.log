@@ -1,0 +1,7 @@
+8fd4cae Giao diện: sửa 12 chỗ sau đợt soát (đầu trang, khung kết quả, xếp lớp, thoát bài, tương phản...)
+PASS R3b Ôn đầy đủ + Sổ câu sai: sai vào sổ, ôn đúng 2 lần thì ra khỏi sổ [config tài khoản BẬT, chưa đăng nhập]
+PASS R4b Luyện viết tự lưu, tải lại vẫn còn; nút xem câu mẫu [config tài khoản BẬT, chưa đăng nhập]
+PASS R6b Làm bài bằng phím 1–4 + Enter; thanh trên hiện chuỗi ngày và XP [config tài khoản BẬT, chưa đăng nhập]
+PASS R9b Không lỗi console; chưa đăng nhập thì không gọi dữ liệu lên server [config tài khoản BẬT, chưa đăng nhập]
+
+4/4 PASS
