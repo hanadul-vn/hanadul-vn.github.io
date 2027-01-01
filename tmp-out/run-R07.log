@@ -1,4 +1,4 @@
-8fd4cae Giao diện: sửa 12 chỗ sau đợt soát (đầu trang, khung kết quả, xếp lớp, thoát bài, tương phản...)
+c9350ce Khung kết quả: cuộn đủ để đáp án đúng không bị che
 PASS  R07  Điện thoại 375px: trang chủ (4 khối cấp độ), trang học (gồm ô viết điền) và màn làm bài Cao cấp 5 Bài 1–15 (gồm câu TOPIK có đoạn văn, hội thoại) + SC2 Bài 15 + SC1 Bài 1 không tràn ngang
 
 1/1 PASS
