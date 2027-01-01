@@ -1,0 +1,6 @@
+8fd4cae Giao diện: sửa 12 chỗ sau đợt soát (đầu trang, khung kết quả, xếp lớp, thoát bài, tương phản...)
+PASS P1 Cấu hình thật: bài Sơ cấp hiện bộ Anki (không ghi tiếp thị liên kết) và italki (ghi Quảng cáo)
+PASS P2 Cấu hình thật: bài Trung cấp chỉ hiện italki
+PASS P3 Điền link: hiện đủ 3 mục, mục liên kết ghi Quảng cáo + hoa hồng, rel sponsored
+PASS P4 Link không phải https thì không hiện
+PASS P5 Kết quả đề thi thử: TOPIK I hiện Anki và italki; TOPIK II (Đọc, Viết) chỉ hiện mục liên kết có link
