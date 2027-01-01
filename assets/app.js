@@ -155,7 +155,7 @@
   // Cho assets/exam.js (đề thi thử) dùng chung.
   HD.lib = { esc: esc, ko: ko, koq: koq, loadJSON: loadJSON, readStore: readStore, writeStore: writeStore, renderStats: renderStats, today: today, toast: toast, streakOf: streakOf,
     shuffle: shuffle, getIndex: getIndex, allLessons: allLessons, fullName: fullName, runQuiz: function (o) { return runQuiz(o); },
-    findLesson: findLesson, lessonName: lessonName, lessonHero: function (d, f) { return lessonHero(d, f); }, seg: function (id, cur) { return seg(id, cur); },
+    findLesson: findLesson, lessonName: lessonName, lessonHero: function (d, f, compact) { return lessonHero(d, f, compact); }, seg: function (id, cur) { return seg(id, cur); },
     speak: function (t, r) { return speak(t, r); }, speakLines: function (l, r) { return speakLines(l, r); }, speakBtn: function (t) { return speakBtn(t); },
     starsHtml: starsHtml, fail: function (e) { return fail(e); } };
   HD.setCleanup = function (fn) { cleanup = fn; };
@@ -368,8 +368,9 @@
       if (HD.pwaHomeCard) h += HD.pwaHomeCard();
 
       var tabs = idx.levels.length > 1;
-      // Mặc định tab cấp đầu (Sơ cấp 1); link #lo-trinh-<cấp> mở đúng tab.
-      var active = idx.levels[0].id;
+      // Mặc định tab cấp đang học: cấp của bài gần nhất, chưa học thì cấp được gợi ý khi xếp lớp, còn lại là cấp đầu.
+      // Link #lo-trinh-<cấp> mở đúng tab.
+      var active = (lastId || (pi >= 0 && all[pi]) || all[0]).level.id;
       idx.levels.forEach(function (lv) { if (jump === 'lo-trinh-' + lv.id) active = lv.id; });
       if (window.HDSearch) h += HDSearch.html();
       if (tabs) {
@@ -402,7 +403,7 @@
         h += '</ol></section>';
       });
 
-      h += '<div class="features">' +
+      h += '<div class="features two">' +
         feature('🎯', 'var(--primary-soft)', 'Làm từng câu một', 'Chọn đáp án là biết đúng sai ngay, kèm giải thích ngắn gọn. Câu sai được hỏi lại cuối bài.') +
         feature('🔥', 'var(--sun-soft)', 'Giữ chuỗi ngày học', 'Học mỗi ngày để giữ lửa. Điểm, sao và chuỗi ngày được lưu ngay trên máy bạn.') +
         feature('🎧', 'var(--accent-soft)', 'Nghe, đọc, viết', 'Mỗi bài có phần nghe, đoạn đọc hiểu và bài tập viết câu kèm câu mẫu để tự so.') +
@@ -429,15 +430,16 @@
     }).catch(fail);
   }
 
-  function lessonHero(data, found) {
+  // compact: màn Thẻ từ, Chính tả. Trên điện thoại khung đầu bài chỉ còn tên bài để thấy ngay thẻ.
+  function lessonHero(data, found, compact) {
     var l = found ? found.lesson : { no: '', title: data.title, ko: data.ko };
     var words = countWords(data);
     var gcount = (data.grammar || []).length;
-    return '<div class="lesson-hero" data-ko="' + esc(data.ko) + '">' +
+    return '<div class="lesson-hero' + (compact ? ' compact' : '') + '" data-ko="' + esc(data.ko) + '">' +
       '<div class="crumbs"><a href="#/">Trang chủ</a>' + (found ? ' / <a href="#lo-trinh-' + esc(found.level.id) + '">' + esc(found.level.name) + '</a>' : '') + '</div>' +
       '<h1><span class="emoji">' + esc(l.icon || '📘') + '</span>' + esc(lessonName(l)) + ' <span class="ko" style="opacity:.85">' + esc(data.ko) + '</span></h1>' +
       (data.goal ? '<p>' + ko(data.goal) + '</p>' : '') +
-      '<div class="meta-chips"><span>📚 ' + words + ' từ</span>' + (gcount ? '<span>🧩 ' + gcount + ' mẫu ngữ pháp</span>' : '') + '<span>⏱️ ~10 phút</span></div>' +
+      '<div class="meta-chips"><span>📚 ' + words + ' từ</span>' + (gcount ? '<span>🧩 ' + gcount + ' mẫu ngữ pháp</span>' : '') + '<span>⏱️ 15–20 phút</span></div>' +
       '</div>';
   }
   function countWords(data) {
@@ -711,7 +713,17 @@
         '<p class="fb-text">' + (ok ? '' : 'Đáp án: <b>' + ko(q.answer) + '</b>' + (/[.?!]$/.test(q.answer) ? ' ' : '. ')) + (q.explain ? ko(q.explain) : '') + (q.sayAnswer ? ' ' + speakBtn(q.sayAnswer) : '') + '</p>' +
         '</div><button type="button" class="btn ' + (ok ? 'green' : 'red') + '" id="next">Tiếp tục</button></div>';
       document.getElementById('next').focus({ preventScroll: true });
-      fb.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+      // Điện thoại: khung kết quả nằm đè đáy màn hình, chừa đủ chỗ bên dưới để cuộn xem lại được mọi đáp án.
+      var sheet = fb.firstChild, quizEl = app.querySelector('.quiz');
+      if (getComputedStyle(sheet).position === 'fixed') {
+        var fit = function () { quizEl.style.paddingBottom = sheet.offsetHeight + 24 + 'px'; };
+        fit();
+        sheet.addEventListener('toggle', fit, true);
+        var right = app.querySelector('.opt.correct');
+        if (right && right.getBoundingClientRect().bottom > sheet.getBoundingClientRect().top) {
+          window.scrollBy({ top: right.getBoundingClientRect().bottom - sheet.getBoundingClientRect().top + 12, behavior: 'smooth' });
+        }
+      } else fb.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
     }
 
     function next() {
@@ -722,7 +734,27 @@
       window.scrollTo(0, 0);
     }
 
+    // ✕ khi đã trả lời ít nhất 1 câu: hỏi lại, vì lượt đang làm không được lưu.
+    var quitBox = null;
+    function closeQuit() {
+      if (!quitBox) return;
+      quitBox.remove(); quitBox = null;
+      var x = app.querySelector('.qclose');
+      if (x) x.focus();
+    }
+    function askQuit() {
+      quitBox = document.createElement('div');
+      quitBox.className = 'quit-modal';
+      quitBox.innerHTML = '<div class="quit-box" role="alertdialog" aria-modal="true" aria-labelledby="quitTitle" aria-describedby="quitText">' +
+        '<h2 id="quitTitle">Thoát bài đang làm?</h2><p id="quitText">Bạn đã làm ' + answeredFirst + '/' + total + ' câu. Thoát bây giờ thì lượt này không được tính điểm, lần sau phải làm lại từ đầu.</p>' +
+        '<div class="actions"><button type="button" class="btn" id="quitStay">Làm tiếp</button><a class="btn ghost" id="quitLeave" href="' + exitHref + '">Thoát</a></div></div>';
+      quitBox.addEventListener('click', function (e) { if (e.target === quitBox || e.target.closest('#quitStay')) closeQuit(); });
+      document.body.appendChild(quitBox);
+      document.getElementById('quitStay').focus();
+    }
+
     function onClick(e) {
+      if (e.target.closest('.qclose') && answeredFirst && !e.ctrlKey && !e.metaKey && !e.shiftKey) { e.preventDefault(); return askQuit(); }
       var o = e.target.closest('.opt');
       if (o && !o.disabled) return choose(+o.getAttribute('data-o'));
       if (e.target.closest('#next')) return next();
@@ -733,6 +765,11 @@
       }
     }
     function onKey(e) {
+      if (quitBox) {
+        if (e.key === 'Escape') { e.preventDefault(); closeQuit(); }
+        else if (e.key === 'Tab') { e.preventDefault(); document.getElementById(document.activeElement && document.activeElement.id === 'quitStay' ? 'quitLeave' : 'quitStay').focus(); }
+        return;
+      }
       if (e.altKey || e.ctrlKey || e.metaKey) return;
       if (e.target && /^(TEXTAREA|INPUT)$/.test(e.target.tagName)) return;
       if (!state && /^[1-4]$/.test(e.key)) { var b = app.querySelector('.opt[data-o="' + (+e.key - 1) + '"]'); if (b) { e.preventDefault(); choose(+e.key - 1); } }
@@ -741,6 +778,7 @@
     app.addEventListener('click', onClick);
     document.addEventListener('keydown', onKey);
     cleanup = function () {
+      if (quitBox) { quitBox.remove(); quitBox = null; }
       app.removeEventListener('click', onClick);
       document.removeEventListener('keydown', onKey);
     };

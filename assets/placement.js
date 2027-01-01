@@ -1,7 +1,7 @@
 /* Bài kiểm tra xếp lớp (#/xep-lop): khoảng 5–8 phút, gợi ý cấp độ và bài nên bắt đầu.
    Dữ liệu: data/placement.json — các phần theo cấp (sc1 → sc2 → tc3 → topik), mỗi câu gắn mã bài (l) dạy kiến thức đó,
    đáp án đúng đứng đầu options (web tự xáo). Làm lần lượt từng phần; phần nào đúng dưới `pass` câu thì dừng:
-   gợi ý cấp đó, bắt đầu từ bài sớm nhất có câu sai. Qua hết thì gợi ý Trung cấp + đề thi thử.
+   gợi ý cấp đó, bắt đầu từ bài sớm nhất có câu sai. Qua Trung cấp 3 thì gợi ý Trung cấp 4, qua hết thì gợi ý Cao cấp 5 + đề thi thử.
    Không ghi Sổ câu sai, không cộng XP. Kết quả lưu vào tiến độ (hanadul:v2 → placement { level, lesson, at, score })
    để nút "Bắt đầu học" ở trang chủ đi thẳng tới bài được gợi ý. Cần assets/app.js (HD.lib). */
 (function () {
@@ -38,11 +38,10 @@
       var ws = stop.wrong.slice().sort(function (x, y) { return pos(x) - pos(y); });
       lesson = ws[0] || stop.block.questions[0].l;
     } else {
-      // Qua hết Trung cấp: bài Trung cấp sớm nhất còn sai, không có thì bài Trung cấp mới nhất.
-      level = stop ? 'tc3' : 'topik';
+      // Còn sai ở Trung cấp 3: ôn từ bài sai sớm nhất. Không sai câu nào: chưa qua phần TOPIK II thì vào Trung cấp 4, qua rồi thì vào Cao cấp 5.
       var tcWrong = weak.filter(function (l) { return /^tc/.test(l); }).sort(function (x, y) { return pos(x) - pos(y); });
-      var tcAll = order.filter(function (id) { return /^tc/.test(id); });
-      lesson = tcWrong[0] || tcAll[tcAll.length - 1];
+      level = !stop ? 'topik' : tcWrong.length ? 'tc3' : 'tc4';
+      lesson = tcWrong[0] || (stop ? 'tc4-01' : 'cc5-01');
     }
     weak = weak.filter(function (l, i, arr) { return arr.indexOf(l) === i && l !== lesson && pos(l) < pos(lesson); })
       .sort(function (x, y) { return pos(x) - pos(y); });
@@ -147,9 +146,9 @@
     if (!p || !p.lesson) { location.replace('#/xep-lop'); return; }
     document.title = 'Kết quả xếp lớp – Hana Dul';
     var found = L().findLesson(idx, p.lesson);
-    var lvName = { sc1: 'Sơ cấp 1', sc2: 'Sơ cấp 2', tc3: 'Trung cấp 3', topik: 'Trung cấp, sẵn sàng luyện đề TOPIK II' }[p.level] || p.level;
+    var lvName = { sc1: 'Sơ cấp 1', sc2: 'Sơ cấp 2', tc3: 'Trung cấp 3', tc4: 'Trung cấp 4', topik: 'Sẵn sàng luyện đề TOPIK II' }[p.level] || p.level;
     var h = '<div class="container narrow">' + hero('Gợi ý dựa trên câu trả lời của bạn. Bạn vẫn có thể mở bất kỳ bài nào.') +
-      '<div class="panel pl-result"><div class="big-emoji">' + (p.level === 'topik' ? '🏆' : p.level === 'tc3' ? '🚀' : p.level === 'sc2' ? '🌱' : '👋') + '</div>' +
+      '<div class="panel pl-result"><div class="big-emoji">' + (p.level === 'topik' ? '🏆' : p.level === 'tc3' || p.level === 'tc4' ? '🚀' : p.level === 'sc2' ? '🌱' : '👋') + '</div>' +
       '<p class="muted" style="margin:0">Trình độ gợi ý</p><h2 id="plLevel">' + esc(lvName) + '</h2>';
     if (found) {
       h += '<a class="continue pl-start" id="plLesson" href="#/bai/' + esc(p.lesson) + '"><span class="emoji">' + esc(found.lesson.icon || '📘') + '</span>' +
@@ -165,7 +164,7 @@
     if (p.weak && p.weak.length) {
       h += '<p class="muted pl-weak">Nên xem lại: ' + p.weak.map(function (id) { return '<a href="#/bai/' + esc(id) + '">' + esc(nameOf(id)) + '</a>'; }).join(', ') + '</p>';
     }
-    if (p.level === 'topik' || p.level === 'tc3') h += '<p class="muted">Muốn thử sức như thi thật? <a href="#/thi-thu">Làm đề thi thử TOPIK II</a>.</p>';
+    if (p.level === 'topik' || p.level === 'tc3' || p.level === 'tc4') h += '<p class="muted">Muốn thử sức như thi thật? <a href="#/thi-thu">Làm đề thi thử TOPIK II</a>.</p>';
     h += '<div class="actions"><a class="btn ghost" href="#/xep-lop">🔁 Làm lại</a>' + (found ? '<a class="btn" href="#/bai/' + esc(p.lesson) + '">Bắt đầu học →</a>' : '<a class="btn" href="#/">Về trang chủ</a>') + '</div></div>';
     if (last) {
       var rows = '';
