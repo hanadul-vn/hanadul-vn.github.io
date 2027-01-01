@@ -1,0 +1,4 @@
+5f64ef8 Test R2: trang chủ nay mở tab của cấp vừa học
+FAIL  R03  Tiến độ (sao, XP, chuỗi ngày) của bài cũ vẫn giữ sau khi làm bài mới; trang chủ gợi ý "Học tiếp"  — page.evaluate: SecurityError: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.
+
+0/1 PASS
