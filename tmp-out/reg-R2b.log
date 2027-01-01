@@ -1,7 +1,4 @@
-c9350ce Khung kết quả: cuộn đủ để đáp án đúng không bị che
-FAIL R2b Mọi bài: trang học có thẻ từ, Luyện nhanh làm hết, lưu sao/XP, nút bài tiếp [config tài khoản BẬT, chưa đăng nhập] 
-   page.waitForSelector: Timeout 30000ms exceeded.
-   Call log:
-     - waiting for locator('.path .node.done') to be visible
+5f64ef8 Test R2: trang chủ nay mở tab của cấp vừa học
+PASS R2b Mọi bài: trang học có thẻ từ, Luyện nhanh làm hết, lưu sao/XP, nút bài tiếp [config tài khoản BẬT, chưa đăng nhập]
 
-0/1 PASS
+1/1 PASS
