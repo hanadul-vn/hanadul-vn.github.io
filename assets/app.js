@@ -720,9 +720,9 @@
         fit();
         sheet.addEventListener('toggle', fit, true);
         var right = app.querySelector('.opt.correct');
-        if (right && right.getBoundingClientRect().bottom > sheet.getBoundingClientRect().top) {
-          window.scrollBy({ top: right.getBoundingClientRect().bottom - sheet.getBoundingClientRect().top + 12, behavior: 'smooth' });
-        }
+        // Tính theo chiều cao khung (không theo vị trí hiện tại) vì khung còn đang trượt lên.
+        var hidden = right ? right.getBoundingClientRect().bottom - (window.innerHeight - sheet.offsetHeight) + 12 : 0;
+        if (hidden > 0) window.scrollBy({ top: hidden, behavior: 'smooth' });
       } else fb.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
     }
 
