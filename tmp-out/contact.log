@@ -1,0 +1,16 @@
+8fd4cae Giao diện: sửa 12 chỗ sau đợt soát (đầu trang, khung kết quả, xếp lớp, thoát bài, tương phản...)
+PASS C1 GA4: cả 3 trang tải gtag với đúng mã G-KV20QCEH0G và gọi config
+PASS C2 Trang học: mỗi màn ghi đúng 1 page_view với đường dẫn riêng (/ , /bai/sc1-01, /bai/sc1-01/lam-bai)
+PASS C3 Làm bài: ghi quiz_start (mode) và quiz_complete (lesson_id, score=100, mode)
+PASS C4 Trang giới thiệu: hiện khối đăng ký, form email, form cảm nhận, nút "Nhận báo bài mới"; ẩn nút Zalo/Facebook (chưa có link)
+PASS C5 Đăng ký: email sai/để trống báo lỗi, không gửi gì đi
+PASS C6 Đăng ký hợp lệ: POST đúng endpoint Formspree, đủ trường; báo thành công; ghi sign_up; trang chủ ẩn thẻ đăng ký sau đó
+PASS C7 Chống bot: ô bẫy bị điền thì không gửi
+PASS C8 Cảm nhận: dưới 10 ký tự báo lỗi; hợp lệ thì gửi message/name/email/publish, báo cảm ơn, ghi feedback_sent
+PASS C9 Formspree lỗi 500: báo "chưa gửi được", nút bấm lại được, không đánh dấu đã đăng ký, không ghi sign_up
+PASS C10 Trang học: thẻ đăng ký ở trang chủ và màn kết quả; gửi từ trang chủ ghi source=trang-chu
+PASS C11 Người dùng chặn GA (adblock): trang chủ, học, làm bài, form vẫn chạy, không lỗi JS
+PASS C12 Điện thoại 375px (sáng + tối): trang giới thiệu và trang chủ có form mà không tràn ngang
+PASS C13 Quyền riêng tư nêu rõ dùng Google Analytics và Formspree
+
+13/13 PASS
