@@ -1,0 +1,48 @@
+8fd4cae Giao diện: sửa 12 chỗ sau đợt soát (đầu trang, khung kết quả, xếp lớp, thoát bài, tương phản...)
+PASS  N07-01  Trang học Cao cấp 5 Bài 1: tiêu đề, đủ nhóm từ, ghi chú đủ các mẫu ngữ pháp, mục viết điền ㉠㉡ (4 ô), nút Làm bài, không lỗi JS
+PASS  N07-02  Trang học Cao cấp 5 Bài 2: tiêu đề, đủ nhóm từ, ghi chú đủ các mẫu ngữ pháp, mục viết điền ㉠㉡ (4 ô), nút Làm bài, không lỗi JS
+PASS  N07-03  Trang học Cao cấp 5 Bài 3: tiêu đề, đủ nhóm từ, ghi chú đủ các mẫu ngữ pháp, mục viết điền ㉠㉡ (4 ô), nút Làm bài, không lỗi JS
+PASS  N07-04  Trang học Cao cấp 5 Bài 4: tiêu đề, đủ nhóm từ, ghi chú đủ các mẫu ngữ pháp, mục viết điền ㉠㉡ (4 ô), nút Làm bài, không lỗi JS
+PASS  N07-05  Trang học Cao cấp 5 Bài 5: tiêu đề, đủ nhóm từ, ghi chú đủ các mẫu ngữ pháp, mục viết điền ㉠㉡ (4 ô), nút Làm bài, không lỗi JS
+PASS  N07-06  Trang học Cao cấp 5 Bài 6: tiêu đề, đủ nhóm từ, ghi chú đủ các mẫu ngữ pháp, mục viết điền ㉠㉡ (4 ô), nút Làm bài, không lỗi JS
+PASS  N07-07  Trang học Cao cấp 5 Bài 7: tiêu đề, đủ nhóm từ, ghi chú đủ các mẫu ngữ pháp, mục viết điền ㉠㉡ (4 ô), nút Làm bài, không lỗi JS
+PASS  N07-08  Trang học Cao cấp 5 Bài 8: tiêu đề, đủ nhóm từ, ghi chú đủ các mẫu ngữ pháp, mục viết điền ㉠㉡ (4 ô), nút Làm bài, không lỗi JS
+PASS  N07-09  Trang học Cao cấp 5 Bài 9: tiêu đề, đủ nhóm từ, ghi chú đủ các mẫu ngữ pháp, mục viết điền ㉠㉡ (4 ô), nút Làm bài, không lỗi JS
+PASS  N07-10  Trang học Cao cấp 5 Bài 10: tiêu đề, đủ nhóm từ, ghi chú đủ các mẫu ngữ pháp, mục viết điền ㉠㉡ (4 ô), nút Làm bài, không lỗi JS
+PASS  N07-11  Trang học Cao cấp 5 Bài 11: tiêu đề, đủ nhóm từ, ghi chú đủ các mẫu ngữ pháp, mục viết điền ㉠㉡ (4 ô), nút Làm bài, không lỗi JS
+PASS  N07-12  Trang học Cao cấp 5 Bài 12: tiêu đề, đủ nhóm từ, ghi chú đủ các mẫu ngữ pháp, mục viết điền ㉠㉡ (4 ô), nút Làm bài, không lỗi JS
+PASS  N07-13  Trang học Cao cấp 5 Bài 13: tiêu đề, đủ nhóm từ, ghi chú đủ các mẫu ngữ pháp, mục viết điền ㉠㉡ (4 ô), nút Làm bài, không lỗi JS
+PASS  N07-14  Trang học Cao cấp 5 Bài 14: tiêu đề, đủ nhóm từ, ghi chú đủ các mẫu ngữ pháp, mục viết điền ㉠㉡ (4 ô), nút Làm bài, không lỗi JS
+PASS  N07-15  Trang học Cao cấp 5 Bài 15: tiêu đề, đủ nhóm từ, ghi chú đủ các mẫu ngữ pháp, mục viết điền ㉠㉡ (4 ô), nút Làm bài, không lỗi JS
+PASS  N08-01  Cao cấp 5 Bài 1 – Ôn đầy đủ: làm hết (gồm 10 câu TOPIK), trả lời đúng hết → 100%, đúng số câu đã báo, có ô luyện viết + viết điền, nút bài tiếp theo đúng  — 93 câu
+PASS  N08-02  Cao cấp 5 Bài 2 – Ôn đầy đủ: làm hết (gồm 10 câu TOPIK), trả lời đúng hết → 100%, đúng số câu đã báo, có ô luyện viết + viết điền, nút bài tiếp theo đúng  — 91 câu
+PASS  N08-03  Cao cấp 5 Bài 3 – Ôn đầy đủ: làm hết (gồm 10 câu TOPIK), trả lời đúng hết → 100%, đúng số câu đã báo, có ô luyện viết + viết điền, nút bài tiếp theo đúng  — 91 câu
+PASS  N08-04  Cao cấp 5 Bài 4 – Ôn đầy đủ: làm hết (gồm 10 câu TOPIK), trả lời đúng hết → 100%, đúng số câu đã báo, có ô luyện viết + viết điền, nút bài tiếp theo đúng  — 89 câu
+PASS  N08-05  Cao cấp 5 Bài 5 – Ôn đầy đủ: làm hết (gồm 10 câu TOPIK), trả lời đúng hết → 100%, đúng số câu đã báo, có ô luyện viết + viết điền, nút bài tiếp theo đúng  — 92 câu
+PASS  N08-06  Cao cấp 5 Bài 6 – Ôn đầy đủ: làm hết (gồm 10 câu TOPIK), trả lời đúng hết → 100%, đúng số câu đã báo, có ô luyện viết + viết điền, nút bài tiếp theo đúng  — 97 câu
+PASS  N08-07  Cao cấp 5 Bài 7 – Ôn đầy đủ: làm hết (gồm 10 câu TOPIK), trả lời đúng hết → 100%, đúng số câu đã báo, có ô luyện viết + viết điền, nút bài tiếp theo đúng  — 90 câu
+PASS  N08-08  Cao cấp 5 Bài 8 – Ôn đầy đủ: làm hết (gồm 10 câu TOPIK), trả lời đúng hết → 100%, đúng số câu đã báo, có ô luyện viết + viết điền, nút bài tiếp theo đúng  — 89 câu
+PASS  N08-09  Cao cấp 5 Bài 9 – Ôn đầy đủ: làm hết (gồm 10 câu TOPIK), trả lời đúng hết → 100%, đúng số câu đã báo, có ô luyện viết + viết điền, nút bài tiếp theo đúng  — 90 câu
+PASS  N08-10  Cao cấp 5 Bài 10 – Ôn đầy đủ: làm hết (gồm 10 câu TOPIK), trả lời đúng hết → 100%, đúng số câu đã báo, có ô luyện viết + viết điền, nút bài tiếp theo đúng  — 91 câu
+PASS  N08-11  Cao cấp 5 Bài 11 – Ôn đầy đủ: làm hết (gồm 10 câu TOPIK), trả lời đúng hết → 100%, đúng số câu đã báo, có ô luyện viết + viết điền, nút bài tiếp theo đúng  — 93 câu
+PASS  N08-12  Cao cấp 5 Bài 12 – Ôn đầy đủ: làm hết (gồm 10 câu TOPIK), trả lời đúng hết → 100%, đúng số câu đã báo, có ô luyện viết + viết điền, nút bài tiếp theo đúng  — 91 câu
+PASS  N08-13  Cao cấp 5 Bài 13 – Ôn đầy đủ: làm hết (gồm 10 câu TOPIK), trả lời đúng hết → 100%, đúng số câu đã báo, có ô luyện viết + viết điền, nút bài tiếp theo đúng  — 89 câu
+PASS  N08-14  Cao cấp 5 Bài 14 – Ôn đầy đủ: làm hết (gồm 10 câu TOPIK), trả lời đúng hết → 100%, đúng số câu đã báo, có ô luyện viết + viết điền, nút bài tiếp theo đúng  — 90 câu
+PASS  N08-15  Cao cấp 5 Bài 15 – Ôn đầy đủ: làm hết (gồm 10 câu TOPIK), trả lời đúng hết → 100%, đúng số câu đã báo, có ô luyện viết + viết điền, nút bài tiếp theo đúng  — 91 câu
+PASS  N09-01  Cao cấp 5 Bài 1 – Luyện nhanh: số câu đúng như nút báo (10 từ + 3 câu từ trong câu + 2 câu/mẫu + 3 nghe + 2 đọc + 1 câu mỗi dạng TOPIK × 6)  — 30 câu
+PASS  N09-02  Cao cấp 5 Bài 2 – Luyện nhanh: số câu đúng như nút báo (10 từ + 3 câu từ trong câu + 2 câu/mẫu + 3 nghe + 2 đọc + 1 câu mỗi dạng TOPIK × 6)  — 30 câu
+PASS  N09-03  Cao cấp 5 Bài 3 – Luyện nhanh: số câu đúng như nút báo (10 từ + 3 câu từ trong câu + 2 câu/mẫu + 3 nghe + 2 đọc + 1 câu mỗi dạng TOPIK × 6)  — 30 câu
+PASS  N09-04  Cao cấp 5 Bài 4 – Luyện nhanh: số câu đúng như nút báo (10 từ + 3 câu từ trong câu + 2 câu/mẫu + 3 nghe + 2 đọc + 1 câu mỗi dạng TOPIK × 6)  — 30 câu
+PASS  N09-05  Cao cấp 5 Bài 5 – Luyện nhanh: số câu đúng như nút báo (10 từ + 3 câu từ trong câu + 2 câu/mẫu + 3 nghe + 2 đọc + 1 câu mỗi dạng TOPIK × 6)  — 30 câu
+PASS  N09-06  Cao cấp 5 Bài 6 – Luyện nhanh: số câu đúng như nút báo (10 từ + 3 câu từ trong câu + 2 câu/mẫu + 3 nghe + 2 đọc + 1 câu mỗi dạng TOPIK × 6)  — 32 câu
+PASS  N09-07  Cao cấp 5 Bài 7 – Luyện nhanh: số câu đúng như nút báo (10 từ + 3 câu từ trong câu + 2 câu/mẫu + 3 nghe + 2 đọc + 1 câu mỗi dạng TOPIK × 6)  — 30 câu
+PASS  N09-08  Cao cấp 5 Bài 8 – Luyện nhanh: số câu đúng như nút báo (10 từ + 3 câu từ trong câu + 2 câu/mẫu + 3 nghe + 2 đọc + 1 câu mỗi dạng TOPIK × 6)  — 30 câu
+PASS  N09-09  Cao cấp 5 Bài 9 – Luyện nhanh: số câu đúng như nút báo (10 từ + 3 câu từ trong câu + 2 câu/mẫu + 3 nghe + 2 đọc + 1 câu mỗi dạng TOPIK × 6)  — 30 câu
+PASS  N09-10  Cao cấp 5 Bài 10 – Luyện nhanh: số câu đúng như nút báo (10 từ + 3 câu từ trong câu + 2 câu/mẫu + 3 nghe + 2 đọc + 1 câu mỗi dạng TOPIK × 6)  — 30 câu
+PASS  N09-11  Cao cấp 5 Bài 11 – Luyện nhanh: số câu đúng như nút báo (10 từ + 3 câu từ trong câu + 2 câu/mẫu + 3 nghe + 2 đọc + 1 câu mỗi dạng TOPIK × 6)  — 30 câu
+PASS  N09-12  Cao cấp 5 Bài 12 – Luyện nhanh: số câu đúng như nút báo (10 từ + 3 câu từ trong câu + 2 câu/mẫu + 3 nghe + 2 đọc + 1 câu mỗi dạng TOPIK × 6)  — 30 câu
+PASS  N09-13  Cao cấp 5 Bài 13 – Luyện nhanh: số câu đúng như nút báo (10 từ + 3 câu từ trong câu + 2 câu/mẫu + 3 nghe + 2 đọc + 1 câu mỗi dạng TOPIK × 6)  — 30 câu
+PASS  N09-14  Cao cấp 5 Bài 14 – Luyện nhanh: số câu đúng như nút báo (10 từ + 3 câu từ trong câu + 2 câu/mẫu + 3 nghe + 2 đọc + 1 câu mỗi dạng TOPIK × 6)  — 30 câu
+PASS  N09-15  Cao cấp 5 Bài 15 – Luyện nhanh: số câu đúng như nút báo (10 từ + 3 câu từ trong câu + 2 câu/mẫu + 3 nghe + 2 đọc + 1 câu mỗi dạng TOPIK × 6)  — 30 câu
+
+45/45 PASS
