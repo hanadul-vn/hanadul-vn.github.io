@@ -43,7 +43,7 @@
   }
 
   function page(data, found, tab, body) {
-    return '<div class="container narrow">' + L().lessonHero(data, found) + L().seg(data.id, tab) + body + '</div>';
+    return '<div class="container narrow">' + L().lessonHero(data, found, true) + L().seg(data.id, tab) + body + '</div>';
   }
 
   // ---------- thẻ từ ----------

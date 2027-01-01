@@ -75,7 +75,8 @@ const store = (page) => page.evaluate(() => JSON.parse(localStorage.getItem('han
         assert.ok(s.lessons[id] && s.lessons[id].best === 100 && s.lessons[id].stars === 3, id + ' không lưu kết quả');
       }
       await p.goto(BASE + '#/');
-      await p.waitForSelector('.path .node.done');
+      // Trang chủ mở tab của cấp vừa học (cấp cuối), các cấp khác nằm trong tab đang ẩn.
+      await p.waitForSelector('#lo-trinh-' + index.levels[index.levels.length - 1].id + ' .path .node.done');
       assert.strictEqual(await p.locator('.path .node.done').count(), ids.length);
     });
 

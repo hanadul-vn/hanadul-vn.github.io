@@ -141,14 +141,21 @@ const lessonOfFirstWrong = (bi, wrongIdx) => wrongIdx.map((i) => PL.blocks[bi].q
     assert.strictEqual(await page.$$eval('.pl-review li', (e) => e.length), 3);
   });
 
-  await tc('P04', 'Đúng hết 24 câu: mức "sẵn sàng luyện đề TOPIK II", gợi ý bài Trung cấp mới nhất, có link đề thi thử', async () => {
+  await tc('P04', 'Đúng hết 24 câu: mức "sẵn sàng luyện đề TOPIK II", gợi ý Cao cấp 5 Bài 1, có link đề thi thử', async () => {
     await open(page, '#/xep-lop');
     const n = await placement(page, () => 'right');
     assert.strictEqual(n, 24);
     assert.ok(/TOPIK II/.test(await page.textContent('#plLevel')));
-    const tcs = ORDER.filter((x) => /^tc/.test(x));
-    assert.strictEqual(await page.getAttribute('#plLesson', 'href'), '#/bai/' + tcs[tcs.length - 1]);
+    assert.strictEqual(await page.getAttribute('#plLesson', 'href'), '#/bai/cc5-01');
     assert.ok(await page.$('.pl-result a[href="#/thi-thu"]'));
+  });
+
+  await tc('P04b', 'Đúng hết 3 phần đầu, trượt phần TOPIK II: gợi ý Trung cấp 4 Bài 1', async () => {
+    await open(page, '#/xep-lop');
+    const n = await placement(page, (bi) => (bi === 3 ? 'skip' : 'right'));
+    assert.strictEqual(n, 24);
+    assert.strictEqual(await page.textContent('#plLevel'), 'Trung cấp 4');
+    assert.strictEqual(await page.getAttribute('#plLesson', 'href'), '#/bai/tc4-01');
   });
 
   await tc('P05', 'Qua Sơ cấp 1 nhưng sai 1 câu, trượt Sơ cấp 2: gợi ý Sơ cấp 2 từ bài sớm nhất có câu sai; "Nên xem lại" có bài Sơ cấp 1 câu sai', async () => {

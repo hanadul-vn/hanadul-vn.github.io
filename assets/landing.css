@@ -32,7 +32,7 @@
 .steps li { display: flex; gap: 14px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; }
 .steps h3 { margin: 0 0 4px; font-size: 1.05rem; }
 .steps p { margin: 0; font-size: .93rem; }
-.step-no { flex: none; width: 36px; height: 36px; border-radius: 12px; display: grid; place-items: center; font-weight: 800; color: #fff; background: linear-gradient(135deg, var(--primary), var(--primary-2)); }
+.step-no { flex: none; width: 36px; height: 36px; border-radius: 12px; display: grid; place-items: center; font-weight: 800; color: #fff; background: linear-gradient(135deg, var(--btn-1), var(--btn-2)); }
 
 /* lộ trình */
 .roadmap { list-style: none; margin: 0 0 24px; padding: 0; position: relative; max-width: 720px; }
@@ -85,7 +85,7 @@
 .lp-cta .btn { margin-top: 8px; }
 
 /* trang văn bản (quyền riêng tư) */
-.doc { padding: 36px 0 20px; }
+.doc { padding: 36px 16px 20px; }
 .doc h1 { font-size: clamp(1.6rem, 5vw, 2.2rem); letter-spacing: -.02em; margin: 0 0 6px; }
 .doc h2 { font-size: 1.2rem; margin: 26px 0 6px; }
 .doc p, .doc li { color: var(--text); }
