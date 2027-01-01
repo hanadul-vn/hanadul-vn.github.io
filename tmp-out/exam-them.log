@@ -1,0 +1,22 @@
+8fd4cae Giao diện: sửa 12 chỗ sau đợt soát (đầu trang, khung kết quả, xếp lớp, thoát bài, tương phản...)
+PASS N1 Danh sách đề chia 2 nhóm: TOPIK I (Nghe 01–03, Đọc 01–03) và TOPIK II (8 đề, gồm Đọc 03, Nghe 02, Viết 02–03); mục đề thật có link topik.go.kr mở tab mới
+PASS N2 Trang chủ: thẻ đề thi thử ghi "TOPIK I, II", bấm vào ra danh sách đề
+PASS N3 Đọc TOPIK I: giới thiệu nêu điểm thang 100; làm bài 60:00, đánh số câu 31–70, lời dẫn [31~33], câu chèn câu có hộp 보기
+PASS N4 Đọc TOPIK I: 30/40 câu đúng → điểm quy đổi 75/100, +60 XP, lưu tiến độ; danh sách hiện Cao nhất 30/40
+PASS N5 Nghe TOPIK I: 30 câu, 40:00; chưa có file âm thanh thì đọc lời thoại bằng giọng trình duyệt, mỗi đoạn 2 lượt rồi khóa
+PASS N6 Nghe 02 (TOPIK II): đủ 50 câu, 60:00, có lời dẫn [21~22]; nộp đúng hết → 50/50 câu, điểm 100/100; xem lại có lời thoại và bản dịch
+PASS N7 Đọc 03 (TOPIK II): 70:00, 50 câu; tiêu đề báo và đoạn văn có bản dịch; 3 câu chèn câu có hộp 보기; 40 đúng → 80/100 (2 điểm/câu như cũ)
+PASS N8 Đề cũ không đổi cách chấm: Đọc 01 40/50 → 80/100, Nghe 01 (30 câu) 30/30 → 60/60
+PASS N9-viet-02 Viết 02: 4 câu 51–54, 50:00; điền đáp án mẫu 4 ô → 20/20 tự động; bài mẫu 53–54 đúng độ dài; tự chấm Tốt hết → 100
+PASS N9-viet-03 Viết 03: 4 câu 51–54, 50:00; điền đáp án mẫu 4 ô → 20/20 tự động; bài mẫu 53–54 đúng độ dài; tự chấm Tốt hết → 100
+PASS N12-02 Đọc TOPIK I số 2: 60:00, câu 31–70, câu chèn câu có hộp 보기; 30/40 đúng → 75/100, xem lại có bản dịch từng đoạn văn
+PASS N13-02 Nghe TOPIK I số 2: 30 câu, 40:00; đọc đúng lời thoại từng đoạn, 2 lượt rồi khóa
+PASS N14-02 Nghe TOPIK I số 2: đúng hết → 30/30, 100/100; xem lại đủ lời thoại; danh sách hiện Cao nhất của 2 đề mới
+PASS N12-03 Đọc TOPIK I số 3: 60:00, câu 31–70, câu chèn câu có hộp 보기; 30/40 đúng → 75/100, xem lại có bản dịch từng đoạn văn
+PASS N13-03 Nghe TOPIK I số 3: 30 câu, 40:00; đọc đúng lời thoại từng đoạn, 2 lượt rồi khóa
+PASS N14-03 Nghe TOPIK I số 3: đúng hết → 30/30, 100/100; xem lại đủ lời thoại; danh sách hiện Cao nhất của 2 đề mới
+PASS N15 Các đề TOPIK I số 1–3 không trùng lời thoại, đoạn văn hay câu dẫn với nhau
+PASS N10 Không lỗi console / JS trong cả lượt làm các đề mới
+PASS N11 Điện thoại 375px (sáng + tối): danh sách 2 nhóm + mục đề thật, làm bài Đọc TOPIK I, kết quả không tràn ngang
+
+19/19 PASS
