@@ -1,4 +1,4 @@
-name: Tạm thời - chạy e2e bản sửa giao diện
+name: Tạm thời - chạy e2e bản sửa giao diện (lượt 2)
 on:
   push:
     branches: [claude/tmp-e2e-cc5]

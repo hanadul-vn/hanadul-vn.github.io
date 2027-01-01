@@ -1,7 +1,0 @@
-8fd4cae Giao diện: sửa 12 chỗ sau đợt soát (đầu trang, khung kết quả, xếp lớp, thoát bài, tương phản...)
-PASS R3 Ôn đầy đủ + Sổ câu sai: sai vào sổ, ôn đúng 2 lần thì ra khỏi sổ [config trống]
-PASS R4 Luyện viết tự lưu, tải lại vẫn còn; nút xem câu mẫu [config trống]
-PASS R6 Làm bài bằng phím 1–4 + Enter; thanh trên hiện chuỗi ngày và XP [config trống]
-PASS R9 Không lỗi console; chưa đăng nhập thì không gọi dữ liệu lên server [config trống]
-
-4/4 PASS
