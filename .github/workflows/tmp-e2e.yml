@@ -1,4 +1,4 @@
-name: Tạm thời - chạy e2e bản sửa giao diện (lượt 2)
+name: Tạm thời - chạy e2e bản sửa giao diện (lượt 3)
 on:
   push:
     branches: [claude/tmp-e2e-cc5]
@@ -13,25 +13,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { n: giao-dien, t: tests/e2e_giao_dien.js, only: '' }
-          - { n: dot-d, t: tests/e2e_dot_d.js, only: '' }
-          - { n: review, t: tests/e2e_review.js, only: '' }
-          - { n: exam, t: tests/e2e_exam.js, only: '' }
-          - { n: exam-them, t: tests/e2e_exam_them.js, only: '' }
-          - { n: seo, t: tests/e2e_seo.js, only: '' }
-          - { n: contact, t: tests/e2e_contact.js, only: '' }
-          - { n: promo, t: tests/e2e_promo.js, only: '' }
-          - { n: account, t: tests/e2e_account.js, only: '' }
           - { n: reg-R2, t: tests/e2e_regression.js, only: 'R2' }
           - { n: reg-R2b, t: tests/e2e_regression.js, only: 'R2b' }
-          - { n: reg-a, t: tests/e2e_regression.js, only: 'R3,R4,R6,R9' }
-          - { n: reg-b, t: tests/e2e_regression.js, only: 'R3b,R4b,R6b,R9b' }
-          - { n: reg-c, t: tests/e2e_regression.js, only: 'R5,R7,R8' }
-          - { n: run-R01-R06, t: tools/e2e/run.js, only: '^R0[1-6]' }
-          - { n: run-R07, t: tools/e2e/run.js, only: '^R07' }
-          - { n: run-R08, t: tools/e2e/run.js, only: '^R08' }
-          - { n: run-N0-T, t: tools/e2e/run.js, only: '^(N0[1-6]|N1|T0)' }
-          - { n: run-N07-N09, t: tools/e2e/run.js, only: '^N0[789]' }
     name: ${{ matrix.n }}
     steps:
       - uses: actions/checkout@v4
